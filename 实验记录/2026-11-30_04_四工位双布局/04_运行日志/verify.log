@@ -1,0 +1,111 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/moving_table/T1/seed-1500.h5
+checked demonstrations/moving_table/T1/seed-1501.h5
+checked demonstrations/moving_table/T1/seed-1502.h5
+checked demonstrations/moving_table/T1/seed-1503.h5
+checked demonstrations/moving_table/T1/seed-1504.h5
+checked demonstrations/moving_table/T1/seed-1505.h5
+checked demonstrations/moving_table/T1/seed-1506.h5
+checked demonstrations/moving_table/T1/seed-1507.h5
+checked demonstrations/moving_table/T1/seed-1508.h5
+checked demonstrations/moving_table/T1/seed-1509.h5
+checked demonstrations/moving_table/T1/seed-1510.h5
+checked demonstrations/moving_table/T1/seed-1511.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/fixed_table/T1/seed-1500.h5
+checked demonstrations/fixed_table/T1/seed-1501.h5
+checked demonstrations/fixed_table/T1/seed-1502.h5
+checked demonstrations/fixed_table/T1/seed-1503.h5
+checked demonstrations/fixed_table/T1/seed-1504.h5
+checked demonstrations/fixed_table/T1/seed-1505.h5
+checked demonstrations/fixed_table/T1/seed-1506.h5
+checked demonstrations/fixed_table/T1/seed-1507.h5
+checked demonstrations/fixed_table/T1/seed-1508.h5
+checked demonstrations/fixed_table/T1/seed-1509.h5
+checked demonstrations/fixed_table/T1/seed-1510.h5
+checked demonstrations/fixed_table/T1/seed-1511.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/moving_table/T2/seed-1500.h5
+checked demonstrations/moving_table/T2/seed-1501.h5
+checked demonstrations/moving_table/T2/seed-1503.h5
+checked demonstrations/moving_table/T2/seed-1506.h5
+checked demonstrations/moving_table/T2/seed-1513.h5
+checked demonstrations/moving_table/T2/seed-1514.h5
+checked demonstrations/moving_table/T2/seed-1515.h5
+checked demonstrations/moving_table/T2/seed-1518.h5
+checked demonstrations/moving_table/T2/seed-1519.h5
+checked demonstrations/moving_table/T2/seed-1520.h5
+checked demonstrations/moving_table/T2/seed-1521.h5
+checked demonstrations/moving_table/T2/seed-1523.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/fixed_table/T2/seed-1500.h5
+checked demonstrations/fixed_table/T2/seed-1501.h5
+checked demonstrations/fixed_table/T2/seed-1503.h5
+checked demonstrations/fixed_table/T2/seed-1506.h5
+checked demonstrations/fixed_table/T2/seed-1513.h5
+checked demonstrations/fixed_table/T2/seed-1514.h5
+checked demonstrations/fixed_table/T2/seed-1515.h5
+checked demonstrations/fixed_table/T2/seed-1518.h5
+checked demonstrations/fixed_table/T2/seed-1519.h5
+checked demonstrations/fixed_table/T2/seed-1520.h5
+checked demonstrations/fixed_table/T2/seed-1521.h5
+checked demonstrations/fixed_table/T2/seed-1523.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/moving_table/T3/seed-1500.h5
+checked demonstrations/moving_table/T3/seed-1501.h5
+checked demonstrations/moving_table/T3/seed-1502.h5
+checked demonstrations/moving_table/T3/seed-1503.h5
+checked demonstrations/moving_table/T3/seed-1504.h5
+checked demonstrations/moving_table/T3/seed-1505.h5
+checked demonstrations/moving_table/T3/seed-1506.h5
+checked demonstrations/moving_table/T3/seed-1507.h5
+checked demonstrations/moving_table/T3/seed-1508.h5
+checked demonstrations/moving_table/T3/seed-1509.h5
+checked demonstrations/moving_table/T3/seed-1510.h5
+checked demonstrations/moving_table/T3/seed-1511.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/fixed_table/T3/seed-1500.h5
+checked demonstrations/fixed_table/T3/seed-1501.h5
+checked demonstrations/fixed_table/T3/seed-1502.h5
+checked demonstrations/fixed_table/T3/seed-1503.h5
+checked demonstrations/fixed_table/T3/seed-1504.h5
+checked demonstrations/fixed_table/T3/seed-1505.h5
+checked demonstrations/fixed_table/T3/seed-1506.h5
+checked demonstrations/fixed_table/T3/seed-1507.h5
+checked demonstrations/fixed_table/T3/seed-1508.h5
+checked demonstrations/fixed_table/T3/seed-1509.h5
+checked demonstrations/fixed_table/T3/seed-1510.h5
+checked demonstrations/fixed_table/T3/seed-1511.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/moving_table/T4/seed-1500.h5
+checked demonstrations/moving_table/T4/seed-1501.h5
+checked demonstrations/moving_table/T4/seed-1502.h5
+checked demonstrations/moving_table/T4/seed-1503.h5
+checked demonstrations/moving_table/T4/seed-1504.h5
+checked demonstrations/moving_table/T4/seed-1505.h5
+checked demonstrations/moving_table/T4/seed-1506.h5
+checked demonstrations/moving_table/T4/seed-1507.h5
+checked demonstrations/moving_table/T4/seed-1508.h5
+checked demonstrations/moving_table/T4/seed-1509.h5
+checked demonstrations/moving_table/T4/seed-1510.h5
+checked demonstrations/moving_table/T4/seed-1511.h5
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+checked demonstrations/fixed_table/T4/seed-1500.h5
+checked demonstrations/fixed_table/T4/seed-1501.h5
+checked demonstrations/fixed_table/T4/seed-1502.h5
+checked demonstrations/fixed_table/T4/seed-1503.h5
+checked demonstrations/fixed_table/T4/seed-1504.h5
+checked demonstrations/fixed_table/T4/seed-1505.h5
+checked demonstrations/fixed_table/T4/seed-1506.h5
+checked demonstrations/fixed_table/T4/seed-1507.h5
+checked demonstrations/fixed_table/T4/seed-1508.h5
+checked demonstrations/fixed_table/T4/seed-1509.h5
+checked demonstrations/fixed_table/T4/seed-1510.h5
+checked demonstrations/fixed_table/T4/seed-1511.h5

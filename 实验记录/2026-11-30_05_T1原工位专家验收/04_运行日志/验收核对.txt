@@ -1,0 +1,14 @@
+moving_table gate-prior: 0/20; close-near 0/20; median nearest 67.94 mm
+moving_table gate-recovery: 16/20; close-near 17/20; median nearest 14.72 mm
+moving_table scripted control: 20/20
+fixed_table gate-prior: 0/20; close-near 0/20; median nearest 78.23 mm
+fixed_table gate-recovery: 2/20; close-near 7/20; median nearest 15.51 mm
+fixed_table scripted control: 20/20
+Paired state hashes verified. Gate passed: False
+moving_table gate-followup-recovery: 15/20; close-near 17/20; median nearest 17.38 mm
+moving_table gate-student: 8/20; close-near 14/20; median nearest 13.90 mm
+moving_table scripted control: 20/20
+fixed_table gate-followup-recovery: 3/20; close-near 9/20; median nearest 17.52 mm
+fixed_table gate-student: 5/20; close-near 8/20; median nearest 18.38 mm
+fixed_table scripted control: 20/20
+Paired state hashes verified. Gate passed: False

@@ -1,0 +1,128 @@
+{
+  "step": 600,
+  "trained_from": "prior-expert-long",
+  "training_files": {
+    "moving_table": [
+      "seed-3000.h5",
+      "seed-3001.h5",
+      "seed-3002.h5",
+      "seed-3003.h5",
+      "seed-3004.h5",
+      "seed-3005.h5",
+      "seed-3006.h5",
+      "seed-3007.h5",
+      "seed-3008.h5",
+      "seed-3009.h5",
+      "seed-3010.h5",
+      "seed-3012.h5",
+      "seed-3013.h5",
+      "seed-3014.h5",
+      "seed-3015.h5",
+      "seed-3016.h5",
+      "seed-3017.h5",
+      "seed-3019.h5",
+      "seed-3020.h5",
+      "seed-3021.h5",
+      "seed-3023.h5",
+      "seed-3024.h5",
+      "seed-3025.h5",
+      "seed-3026.h5",
+      "seed-3027.h5",
+      "seed-3028.h5",
+      "seed-3029.h5",
+      "seed-3030.h5",
+      "seed-3031.h5",
+      "seed-3033.h5",
+      "seed-3034.h5",
+      "seed-3035.h5",
+      "seed-3036.h5",
+      "seed-3037.h5",
+      "seed-3038.h5",
+      "seed-3039.h5"
+    ],
+    "fixed_table": [
+      "seed-3000.h5",
+      "seed-3001.h5",
+      "seed-3002.h5",
+      "seed-3003.h5",
+      "seed-3004.h5",
+      "seed-3005.h5",
+      "seed-3006.h5",
+      "seed-3007.h5",
+      "seed-3008.h5",
+      "seed-3009.h5",
+      "seed-3010.h5",
+      "seed-3012.h5",
+      "seed-3013.h5",
+      "seed-3014.h5",
+      "seed-3015.h5",
+      "seed-3016.h5",
+      "seed-3017.h5",
+      "seed-3019.h5",
+      "seed-3020.h5",
+      "seed-3021.h5",
+      "seed-3022.h5",
+      "seed-3023.h5",
+      "seed-3024.h5",
+      "seed-3025.h5",
+      "seed-3026.h5",
+      "seed-3027.h5",
+      "seed-3028.h5",
+      "seed-3029.h5",
+      "seed-3030.h5",
+      "seed-3031.h5",
+      "seed-3033.h5",
+      "seed-3034.h5",
+      "seed-3035.h5",
+      "seed-3036.h5",
+      "seed-3037.h5",
+      "seed-3038.h5"
+    ]
+  },
+  "training_seed": 27,
+  "dev": {
+    "step": 600,
+    "score": [
+      0,
+      2
+    ],
+    "results": {
+      "moving_table": [
+        {
+          "seed": 4200,
+          "success": 1,
+          "steps": 211,
+          "peak_m": 0.14011444245340965,
+          "nearest_m": 0.01020318724009689,
+          "close_near": 64
+        },
+        {
+          "seed": 4201,
+          "success": 1,
+          "steps": 138,
+          "peak_m": 0.1417169124273337,
+          "nearest_m": 0.018725803972923383,
+          "close_near": 64
+        }
+      ],
+      "fixed_table": [
+        {
+          "seed": 4200,
+          "success": 0,
+          "steps": 300,
+          "peak_m": 0.0,
+          "nearest_m": 0.015934735696301237,
+          "close_near": null
+        },
+        {
+          "seed": 4201,
+          "success": 0,
+          "steps": 300,
+          "peak_m": 0.0,
+          "nearest_m": 0.016432238926119225,
+          "close_near": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+﻿test,layout,station,task,successes,total_episodes,success_rate
+public checkpoint diagnostic,moving_table,1,open drawer,0,2,0.0
+public checkpoint diagnostic,moving_table,1,push plate,0,2,0.0
+public checkpoint diagnostic,moving_table,1,bowl on plate,2,2,1.0
+public checkpoint diagnostic,moving_table,1,bottle on rack,0,2,0.0
+public checkpoint diagnostic,moving_table,2,open drawer,2,2,1.0
+public checkpoint diagnostic,moving_table,2,push plate,2,2,1.0
+public checkpoint diagnostic,moving_table,2,bowl on plate,2,2,1.0
+public checkpoint diagnostic,moving_table,2,bottle on rack,0,2,0.0
+public checkpoint diagnostic,moving_table,3,open drawer,2,2,1.0
+public checkpoint diagnostic,moving_table,3,push plate,2,2,1.0
+public checkpoint diagnostic,moving_table,3,bowl on plate,2,2,1.0
+public checkpoint diagnostic,moving_table,3,bottle on rack,2,2,1.0
+public checkpoint diagnostic,moving_table,4,open drawer,2,2,1.0
+public checkpoint diagnostic,moving_table,4,push plate,0,2,0.0
+public checkpoint diagnostic,moving_table,4,bowl on plate,2,2,1.0
+public checkpoint diagnostic,moving_table,4,bottle on rack,2,2,1.0
+public checkpoint diagnostic,fixed_table,1,open drawer,1,2,0.5
+public checkpoint diagnostic,fixed_table,1,push plate,0,2,0.0
+public checkpoint diagnostic,fixed_table,1,bowl on plate,1,2,0.5
+public checkpoint diagnostic,fixed_table,1,bottle on rack,1,2,0.5
+public checkpoint diagnostic,fixed_table,2,open drawer,2,2,1.0
+public checkpoint diagnostic,fixed_table,2,push plate,2,2,1.0
+public checkpoint diagnostic,fixed_table,2,bowl on plate,2,2,1.0
+public checkpoint diagnostic,fixed_table,2,bottle on rack,2,2,1.0
+public checkpoint diagnostic,fixed_table,3,open drawer,1,2,0.5
+public checkpoint diagnostic,fixed_table,3,push plate,2,2,1.0
+public checkpoint diagnostic,fixed_table,3,bowl on plate,2,2,1.0
+public checkpoint diagnostic,fixed_table,3,bottle on rack,1,2,0.5
+public checkpoint diagnostic,fixed_table,4,open drawer,1,2,0.5
+public checkpoint diagnostic,fixed_table,4,push plate,0,2,0.0
+public checkpoint diagnostic,fixed_table,4,bowl on plate,0,2,0.0
+public checkpoint diagnostic,fixed_table,4,bottle on rack,0,2,0.0
+scripted controller reachability,moving_table,1,open drawer,10,10,1.0
+scripted controller reachability,moving_table,1,push plate,3,10,0.3
+scripted controller reachability,moving_table,1,bowl on plate,10,10,1.0
+scripted controller reachability,moving_table,1,bottle on rack,10,10,1.0
+scripted controller reachability,moving_table,2,open drawer,10,10,1.0
+scripted controller reachability,moving_table,2,push plate,3,10,0.3
+scripted controller reachability,moving_table,2,bowl on plate,10,10,1.0
+scripted controller reachability,moving_table,2,bottle on rack,10,10,1.0
+scripted controller reachability,moving_table,3,open drawer,10,10,1.0
+scripted controller reachability,moving_table,3,push plate,3,10,0.3
+scripted controller reachability,moving_table,3,bowl on plate,10,10,1.0
+scripted controller reachability,moving_table,3,bottle on rack,10,10,1.0
+scripted controller reachability,moving_table,4,open drawer,10,10,1.0
+scripted controller reachability,moving_table,4,push plate,3,10,0.3
+scripted controller reachability,moving_table,4,bowl on plate,10,10,1.0
+scripted controller reachability,moving_table,4,bottle on rack,10,10,1.0
+scripted controller reachability,fixed_table,1,open drawer,10,10,1.0
+scripted controller reachability,fixed_table,1,push plate,4,10,0.4
+scripted controller reachability,fixed_table,1,bowl on plate,10,10,1.0
+scripted controller reachability,fixed_table,1,bottle on rack,10,10,1.0
+scripted controller reachability,fixed_table,2,open drawer,10,10,1.0
+scripted controller reachability,fixed_table,2,push plate,4,10,0.4
+scripted controller reachability,fixed_table,2,bowl on plate,10,10,1.0
+scripted controller reachability,fixed_table,2,bottle on rack,10,10,1.0
+scripted controller reachability,fixed_table,3,open drawer,10,10,1.0
+scripted controller reachability,fixed_table,3,push plate,3,10,0.3
+scripted controller reachability,fixed_table,3,bowl on plate,10,10,1.0
+scripted controller reachability,fixed_table,3,bottle on rack,10,10,1.0
+scripted controller reachability,fixed_table,4,open drawer,10,10,1.0
+scripted controller reachability,fixed_table,4,push plate,4,10,0.4
+scripted controller reachability,fixed_table,4,bowl on plate,10,10,1.0
+scripted controller reachability,fixed_table,4,bottle on rack,10,10,1.0

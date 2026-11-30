@@ -1,0 +1,214 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_spatial",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "video_paths": [
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_0.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_1.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_2.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_3.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_4.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_5.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_6.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_7.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_8.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 10,
+      "n_success": 8,
+      "pc_success": 80.0,
+      "pc_success_ci95": [
+        49.01624715366418,
+        94.33178485456247
+      ]
+    },
+    {
+      "task_group": "libero_object",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "video_paths": [
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_0.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_1.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_2.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_3.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_4.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_5.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_6.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_7.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_8.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 10,
+      "n_success": 8,
+      "pc_success": 80.0,
+      "pc_success_ci95": [
+        49.01624715366418,
+        94.33178485456247
+      ]
+    }
+  ],
+  "per_group": {
+    "libero_spatial": {
+      "avg_sum_reward": 0.8,
+      "avg_max_reward": 0.8,
+      "pc_success": 80.0,
+      "n_episodes": 10,
+      "n_success": 8,
+      "pc_success_ci95": [
+        49.01624715366418,
+        94.33178485456247
+      ],
+      "video_paths": [
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_0.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_1.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_2.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_3.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_4.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_5.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_6.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_7.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_8.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_9.mp4"
+      ],
+      "predicted_video_paths": []
+    },
+    "libero_object": {
+      "avg_sum_reward": 0.8,
+      "avg_max_reward": 0.8,
+      "pc_success": 80.0,
+      "n_episodes": 10,
+      "n_success": 8,
+      "pc_success_ci95": [
+        49.01624715366418,
+        94.33178485456247
+      ],
+      "video_paths": [
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_0.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_1.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_2.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_3.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_4.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_5.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_6.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_7.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_8.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_9.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 0.8,
+    "avg_max_reward": 0.8,
+    "pc_success": 80.0,
+    "n_episodes": 20,
+    "n_success": 16,
+    "pc_success_ci95": [
+      58.398256774810655,
+      91.93423374202018
+    ],
+    "eval_s": 83.56468558311462,
+    "eval_ep_s": 4.178234314918518,
+    "video_paths": [
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_0.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_1.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_2.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_3.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_4.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_5.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_6.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_7.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_8.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_spatial_0/eval_episode_9.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_0.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_1.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_2.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_3.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_4.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_5.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_6.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_7.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_8.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/baseline/videos/libero_object_0/eval_episode_9.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

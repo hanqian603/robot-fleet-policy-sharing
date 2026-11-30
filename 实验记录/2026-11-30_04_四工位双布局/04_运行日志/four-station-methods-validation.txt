@@ -1,0 +1,53 @@
+paired_validation_passed=True
+OK independent/fixed_table/T1: stations share the same 2 initial states (paired across stations)
+OK independent/fixed_table/T2: stations share the same 2 initial states (paired across stations)
+OK independent/fixed_table/T3: stations share the same 2 initial states (paired across stations)
+OK independent/fixed_table/T4: stations share the same 2 initial states (paired across stations)
+INFO independent/fixed_table: rounds per cell min=2, max=2
+OK independent/moving_table/T1: stations share the same 2 initial states (paired across stations)
+OK independent/moving_table/T2: stations share the same 2 initial states (paired across stations)
+OK independent/moving_table/T3: stations share the same 2 initial states (paired across stations)
+OK independent/moving_table/T4: stations share the same 2 initial states (paired across stations)
+INFO independent/moving_table: rounds per cell min=2, max=2
+OK mean/fixed_table/T1: stations share the same 2 initial states (paired across stations)
+OK mean/fixed_table/T2: stations share the same 2 initial states (paired across stations)
+OK mean/fixed_table/T3: stations share the same 2 initial states (paired across stations)
+OK mean/fixed_table/T4: stations share the same 2 initial states (paired across stations)
+INFO mean/fixed_table: rounds per cell min=2, max=2
+OK mean/moving_table/T1: stations share the same 2 initial states (paired across stations)
+OK mean/moving_table/T2: stations share the same 2 initial states (paired across stations)
+OK mean/moving_table/T3: stations share the same 2 initial states (paired across stations)
+OK mean/moving_table/T4: stations share the same 2 initial states (paired across stations)
+INFO mean/moving_table: rounds per cell min=2, max=2
+OK merged/fixed_table/T1: stations share the same 2 initial states (paired across stations)
+OK merged/fixed_table/T2: stations share the same 2 initial states (paired across stations)
+OK merged/fixed_table/T3: stations share the same 2 initial states (paired across stations)
+OK merged/fixed_table/T4: stations share the same 2 initial states (paired across stations)
+INFO merged/fixed_table: rounds per cell min=2, max=2
+OK merged/moving_table/T1: stations share the same 2 initial states (paired across stations)
+OK merged/moving_table/T2: stations share the same 2 initial states (paired across stations)
+OK merged/moving_table/T3: stations share the same 2 initial states (paired across stations)
+OK merged/moving_table/T4: stations share the same 2 initial states (paired across stations)
+INFO merged/moving_table: rounds per cell min=2, max=2
+OK router/fixed_table/T1: stations share the same 2 initial states (paired across stations)
+OK router/fixed_table/T2: stations share the same 2 initial states (paired across stations)
+OK router/fixed_table/T3: stations share the same 2 initial states (paired across stations)
+OK router/fixed_table/T4: stations share the same 2 initial states (paired across stations)
+INFO router/fixed_table: rounds per cell min=2, max=2
+OK router/moving_table/T1: stations share the same 2 initial states (paired across stations)
+OK router/moving_table/T2: stations share the same 2 initial states (paired across stations)
+OK router/moving_table/T3: stations share the same 2 initial states (paired across stations)
+OK router/moving_table/T4: stations share the same 2 initial states (paired across stations)
+INFO router/moving_table: rounds per cell min=2, max=2
+OK wrist/merged/fixed_table/T1: stations share the same 2 initial states (paired across stations)
+OK wrist/merged/fixed_table/T2: stations share the same 2 initial states (paired across stations)
+OK wrist/merged/fixed_table/T3: stations share the same 2 initial states (paired across stations)
+OK wrist/merged/fixed_table/T4: stations share the same 2 initial states (paired across stations)
+INFO wrist/merged/fixed_table: rounds per cell min=2, max=2
+OK wrist/merged/moving_table/T1: stations share the same 2 initial states (paired across stations)
+OK wrist/merged/moving_table/T2: stations share the same 2 initial states (paired across stations)
+OK wrist/merged/moving_table/T3: stations share the same 2 initial states (paired across stations)
+OK wrist/merged/moving_table/T4: stations share the same 2 initial states (paired across stations)
+INFO wrist/merged/moving_table: rounds per cell min=2, max=2
+OK: every rollout in a cell uses a distinct initial state
+OK: all methods share identical initial states per layout/task

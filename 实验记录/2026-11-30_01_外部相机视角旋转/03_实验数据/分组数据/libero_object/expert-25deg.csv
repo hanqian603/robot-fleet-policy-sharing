@@ -1,0 +1,11 @@
+suite,task_index,policy,yaw_deg,state_index,state_sha256,success,policy_steps
+libero_object,0,expert,25,0,6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e,1,181
+libero_object,0,expert,25,1,2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc,1,171
+libero_object,0,expert,25,2,062dc4b945081bf31237b402969b8503a99fda3500b396d3fe98449c8872dfd4,1,184
+libero_object,0,expert,25,3,01cbc7824b55a08fadaa6fb0397f43a3baf0ebdb90f25ec7d1d3db51313c4e94,1,166
+libero_object,0,expert,25,4,ccf1b9956a832c5ba7e57eed974483435a70a1e7ab668b172a5555c75933abfe,1,191
+libero_object,0,expert,25,5,5c2dd7b336c4b24847a71bddd11564db8cf57a2b1f3df5a00089be4965bd04dd,1,185
+libero_object,0,expert,25,6,00807a6ba9dbbac9b3b21e413ce7301c65bd69a2bb392f87c45f5013a0cacfc7,1,182
+libero_object,0,expert,25,7,b547d4ec9158ada6e317f0271636f20c0b2ea8fd222d07e943cb49c98929ed0a,1,180
+libero_object,0,expert,25,8,706ad2dac4ccce35cf8f5ec117bcad7ba3ae44e8866bb359c8fdaef470ed1e65,1,180
+libero_object,0,expert,25,9,3668c3fb4286512ee868fdc5db8223e6fa7125484974299225c3a87b37759f40,1,179

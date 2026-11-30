@@ -1,0 +1,118 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_spatial",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true
+        ],
+        "video_paths": [
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_spatial_0/eval_episode_0.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_spatial_0/eval_episode_1.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 2,
+      "n_success": 2,
+      "pc_success": 100.0,
+      "pc_success_ci95": [
+        34.23802275066532,
+        100.0
+      ]
+    },
+    {
+      "task_group": "libero_object",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true
+        ],
+        "video_paths": [
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_object_0/eval_episode_0.mp4",
+          "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_object_0/eval_episode_1.mp4"
+        ],
+        "predicted_video_paths": []
+      },
+      "n_episodes": 2,
+      "n_success": 2,
+      "pc_success": 100.0,
+      "pc_success_ci95": [
+        34.23802275066532,
+        100.0
+      ]
+    }
+  ],
+  "per_group": {
+    "libero_spatial": {
+      "avg_sum_reward": 1.0,
+      "avg_max_reward": 1.0,
+      "pc_success": 100.0,
+      "n_episodes": 2,
+      "n_success": 2,
+      "pc_success_ci95": [
+        34.23802275066532,
+        100.0
+      ],
+      "video_paths": [
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_spatial_0/eval_episode_0.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_spatial_0/eval_episode_1.mp4"
+      ],
+      "predicted_video_paths": []
+    },
+    "libero_object": {
+      "avg_sum_reward": 1.0,
+      "avg_max_reward": 1.0,
+      "pc_success": 100.0,
+      "n_episodes": 2,
+      "n_success": 2,
+      "pc_success_ci95": [
+        34.23802275066532,
+        100.0
+      ],
+      "video_paths": [
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_object_0/eval_episode_0.mp4",
+        "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_object_0/eval_episode_1.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 1.0,
+    "avg_max_reward": 1.0,
+    "pc_success": 100.0,
+    "n_episodes": 4,
+    "n_success": 4,
+    "pc_success_ci95": [
+      51.01091635454027,
+      100.0
+    ],
+    "eval_s": 21.962404489517212,
+    "eval_ep_s": 5.4906012415885925,
+    "video_paths": [
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_spatial_0/eval_episode_0.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_spatial_0/eval_episode_1.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_object_0/eval_episode_0.mp4",
+      "/data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/vector-smoke/videos/libero_object_0/eval_episode_1.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

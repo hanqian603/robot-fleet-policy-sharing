@@ -1,0 +1,5 @@
+camera,method,layout,scope,success,trials
+dual,independent,fixed_table,cross-station,0,24
+dual,independent,fixed_table,seen,0,8
+dual,independent,moving_table,cross-station,0,24
+dual,independent,moving_table,seen,0,8

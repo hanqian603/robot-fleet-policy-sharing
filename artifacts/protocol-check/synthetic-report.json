@@ -1,0 +1,48 @@
+{
+  "scope": "offline_RX_transport_inspection",
+  "port": "SYNTHETIC_ONLY",
+  "source_records": [
+    {
+      "port": "SYNTHETIC_ONLY",
+      "host_received_ns": 100,
+      "raw_hex": "ffffff0e60010002",
+      "source": "synthetic"
+    },
+    {
+      "port": "SYNTHETIC_ONLY",
+      "host_received_ns": 200,
+      "raw_hex": "0003000400050006007d",
+      "source": "synthetic"
+    }
+  ],
+  "stream_bytes": 18,
+  "events": [
+    {
+      "kind": "frame",
+      "stream_start": 0,
+      "stream_end": 18,
+      "raw_hex": "ffffff0e600100020003000400050006007d",
+      "record_indices": [
+        0,
+        1
+      ],
+      "host_first_received_ns": 100,
+      "host_last_received_ns": 200,
+      "device_id": 255,
+      "command": 96,
+      "payload_hex": "010002000300040005000600",
+      "full_checksum_valid": true,
+      "reported_positions_raw": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "position_interpretation": "conditional_CMD96_int16_LE_not_freshness_proof"
+    }
+  ],
+  "sensor_freshness_verified": false,
+  "hardware_accessed": false
+}

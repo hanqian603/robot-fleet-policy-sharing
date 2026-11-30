@@ -1,0 +1,14 @@
+Run: smolvla-libero-20261130-160604
+2026-11-30T16:16:03+08:00
+ba83e4cf43737e2665be0aafcb5f513b83c7d0f3
+8f1084e3132a39270c3a13ebe37270a43ece2a01
+NVIDIA RTX 5880 Ada Generation, GPU-f607e405-ffb9-50ed-e019-99d0463dda3b, 595.71.05
+{'hf-libero': '0.1.5', 'mujoco': '3.2.7', 'robosuite': '1.4.0', 'gymnasium': '1.4.0', 'numpy': '2.2.6', 'torch': '2.11.0+cu128', 'lerobot': '0.6.2', 'transformers': '5.22.1'}
+libero-config/config.yaml:assets: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/./assets
+libero-config/config.yaml:bddl_files: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/./bddl_files
+libero-config/config.yaml:benchmark_root: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero
+libero-config/config.yaml:datasets: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/../datasets
+libero-config/config.yaml:init_states: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/./init_files
+VLM cached revision: 7b375e1b73b11138ff12fe22c8f2822d8fe03467
+Public benchmark assets were linked from the installed upstream LIBERO assets only.
+Baseline: task index 0 per suite, seed 7, two cameras, 8-D state, 7-D relative action, 20 Hz simulated control, hard reset.

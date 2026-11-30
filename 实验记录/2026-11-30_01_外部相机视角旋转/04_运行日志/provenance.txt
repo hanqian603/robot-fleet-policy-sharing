@@ -1,0 +1,13 @@
+2026-11-30T14:52:40+08:00
+user2
+MergeVLA commit and tracked status
+5ef0e0d09af166d6e6c7128e0189cc0c5896737c
+ M model_merging/mergy.py
+LIBERO commit and tracked status
+8f1084e3132a39270c3a13ebe37270a43ece2a01
+Container limits
+cpus=8000000000 memory_bytes=64424509440 device_requests=[{"Capabilities":[["gpu"]],"Count":0,"DeviceIDs":["1"],"Driver":"","Options":{}}] image=sha256:b449bb73c3e10e4842926a66456a07989ca8d996d1de92ef91600c3fe8269cef
+NVIDIA RTX 5880 Ada Generation, GPU-f607e405-ffb9-50ed-e019-99d0463dda3b, 595.71.05
+Runtime versions
+3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+{'torch': '2.2.0+cu121', 'transformers': '4.48.3', 'mujoco': '3.2.7', 'robosuite': '1.4.1', 'libero': '0.1.0', 'tensorflow': '2.15.0'}

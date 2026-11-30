@@ -1,0 +1,48 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+moving_table 3000 1 109 0
+moving_table 3001 1 109 1
+moving_table 3002 1 114 2
+moving_table 3003 1 107 1
+moving_table 3004 1 108 1
+moving_table 3005 1 108 0
+moving_table 3006 1 112 2
+moving_table 3007 1 106 0
+moving_table 3008 1 110 1
+moving_table 3009 1 112 2
+moving_table 3010 1 110 0
+moving_table 3011 0 146 1
+moving_table 3012 1 102 2
+moving_table 3013 1 112 2
+moving_table 3014 1 114 2
+moving_table 3015 1 106 0
+moving_table 3016 1 114 2
+moving_table 3017 1 111 2
+moving_table 3018 0 171 2
+moving_table 3019 1 115 2
+moving_table 3020 1 108 0
+moving_table 3021 1 123 2
+moving_table 3022 0 178 2
+moving_table 3023 1 111 2
+moving_table 3024 1 108 2
+moving_table 3025 1 106 0
+moving_table 3026 1 118 2
+moving_table 3027 1 113 2
+moving_table 3028 1 99 1
+moving_table 3029 1 116 2
+moving_table 3030 1 106 0
+moving_table 3031 1 107 1
+moving_table 3032 0 173 2
+moving_table 3033 1 116 2
+moving_table 3034 1 111 2
+moving_table 3035 1 108 0
+moving_table 3036 1 110 1
+moving_table 3037 1 112 2
+moving_table 3038 1 111 2
+moving_table 3039 1 114 1

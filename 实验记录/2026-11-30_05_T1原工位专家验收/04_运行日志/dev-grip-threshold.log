@@ -1,0 +1,59 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 20:55:01.675000: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 20:55:01.702575: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 20:55:01.702769: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 20:55:01.703653: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 20:55:01.708079: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 20:55:02.486182: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-recovery/checkpoint-600/config.json.back.20261130_205520
+Updated config.json at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-recovery/checkpoint-600/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+('recovery', 'moving_table', 4230, 1, 0.65, 1, 165, 0.14047361760854696, 0.0136568958359014, 64, 64, 0.008445102355627551, 5.107475638593011)
+('recovery', 'moving_table', 4230, 1, 0.8, 1, 157, 0.14163595017200012, 0.013814432067374888, 61, 61, 0.010837335827089461, 5.082687983094212)
+('recovery', 'moving_table', 4231, 1, 0.65, 1, 139, 0.14336509682498672, 0.017267246097744837, 64, 64, 0.009069309015016024, 7.126982383238676)
+('recovery', 'moving_table', 4231, 1, 0.8, 1, 140, 0.14249551792994447, 0.01840690615332069, 61, 61, 0.011129098677662087, 7.232378467661784)
+('recovery', 'fixed_table', 4230, 1, 0.65, 0, 300, 0.09776133659151294, 0.0009340528837470572, 256, 256, 0.011304897654051554, 32.36195424875981)
+('recovery', 'fixed_table', 4230, 1, 0.8, 0, 300, 0.10200037443049313, 0.004961193539945607, 235, 235, 0.03026157065433244, 31.87961688676978)
+('recovery', 'fixed_table', 4231, 1, 0.65, 0, 300, 0.002583026140906393, 0.016662676930656057, 268, None, None, None)
+('recovery', 'fixed_table', 4231, 1, 0.8, 0, 300, 0.0963233126923222, 0.014958167765664885, 248, 248, 0.02903844696396797, 32.918758450272115)
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480/config.json.back.20261130_205615
+Updated config.json at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+('student', 'moving_table', 4230, 1, 0.65, 1, 125, 0.1400741493393568, 0.010318960760777767, 72, 72, 0.0049326419179441736, 8.076870068643421)
+('student', 'moving_table', 4230, 1, 0.8, 1, 125, 0.1400741493393568, 0.010318960760777767, 72, 72, 0.0049326419179441736, 8.076870068643421)
+('student', 'moving_table', 4231, 1, 0.65, 1, 109, 0.14155556653687093, 0.010731606397657276, 72, 72, 0.005082722587422333, 7.872407704371906)
+('student', 'moving_table', 4231, 1, 0.8, 1, 109, 0.14155556653687093, 0.010731606397657276, 72, 72, 0.005082722587422333, 7.872407704371906)
+('student', 'fixed_table', 4230, 1, 0.65, 0, 300, 4.533088895541201e-05, 0.016846533482112222, 254, 254, 0.024481594585179487, 27.870894544893932)
+('student', 'fixed_table', 4230, 1, 0.8, 0, 300, 0.002893244304323164, 0.01494311528722624, 143, 143, 0.026669612068435395, 17.08519085719547)
+('student', 'fixed_table', 4231, 1, 0.65, 0, 300, 0.0, 0.017217393172075292, 271, 271, 0.02665299515544314, 29.92239031533311)
+('student', 'fixed_table', 4231, 1, 0.8, 0, 300, 0.02329947340340605, 0.01713676422961567, 86, 86, 0.0337629361539829, 2.379680165014541)

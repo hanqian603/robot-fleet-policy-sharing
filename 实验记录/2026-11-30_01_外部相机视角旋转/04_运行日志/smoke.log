@@ -1,0 +1,442 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 06:47:50.124230: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 06:47:50.150728: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 06:47:50.150743: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 06:47:50.151534: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 06:47:50.156031: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 06:47:50.935651: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+11/30 [06:48:06] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/pretrained_models/Pretrained-VLM/config.json.back.20261130_064807
+Updated config.json at: /workspace/pretrained_models/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/merged/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json.back.20261130_064819
+Updated config.json at: /workspace/outputs/merged/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+11/30 [06:48:34] INFO     | >> Logging to local log file: run_libero_eval.py:266
+                          /workspace/outputs/camera-shift                       
+                          -20261130-144747/smoke-eval/202                       
+                          6_11_30/2026_11_30-06_48_06-mer                       
+                          gevla-EVAL-libero_spatial-1--ca                       
+                          mera_baseline_smoke.txt                               
+Task suite: libero_spatial
+Task suite identity: libero_spatial
+Expert idx: 0
+num_images_in_input: 2
+Use MoE Version: True
+Num trials per task: 1
+Pretrained VLM checkpoint path: /workspace/pretrained_models/Pretrained-VLM
+Checkpoint path: /workspace/outputs/merged/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8
+
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+                 INFO     | >> 2026_11_30-06_48_34        run_libero_eval.py:302
+                          ---------------> Task suite:                          
+                          libero_spatial                                        
+  0%|          | 0/10 [00:00<?, ?it/s]                 INFO     | >> 2026_11_30-06_48_34        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A11/30 [06:48:35] INFO     | >> 2026_11_30-06_48_35        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl between the                            
+                          plate and the ramekin and place                       
+                          it on the plate [1 / 10]                              
+                 INFO     | >> 2026_11_30-06_48_35        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=0--episode=1--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4
+11/30 [06:48:39] INFO     | >> 2026_11_30-06_48_39        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_48_39        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 1                                   
+                 INFO     | >> 2026_11_30-06_48_39        run_libero_eval.py:302
+                          ---------------> # successes: 1                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:03<00:00,  3.37s/it][A100%|██████████| 1/1 [00:03<00:00,  3.37s/it]
+                 INFO     | >> 2026_11_30-06_48_39        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_48_39        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 10%|█         | 1/10 [00:04<00:44,  4.92s/it]                 INFO     | >> 2026_11_30-06_48_39        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A11/30 [06:48:40] INFO     | >> 2026_11_30-06_48_40        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl next to the                            
+                          ramekin and place it on the                           
+                          plate [2 / 10]                                        
+                 INFO     | >> 2026_11_30-06_48_40        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=1--episode=2--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4
+11/30 [06:48:44] INFO     | >> 2026_11_30-06_48_44        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_48_44        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 2                                   
+                 INFO     | >> 2026_11_30-06_48_44        run_libero_eval.py:302
+                          ---------------> # successes: 2                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:04<00:00,  4.11s/it][A100%|██████████| 1/1 [00:04<00:00,  4.11s/it]
+                 INFO     | >> 2026_11_30-06_48_44        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_48_44        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 20%|██        | 2/10 [00:09<00:39,  4.96s/it]                 INFO     | >> 2026_11_30-06_48_44        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A11/30 [06:48:45] INFO     | >> 2026_11_30-06_48_45        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl from table                             
+                          center and place it on the                            
+                          plate [3 / 10]                                        
+                 INFO     | >> 2026_11_30-06_48_45        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=2--episode=3--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4
+11/30 [06:48:48] INFO     | >> 2026_11_30-06_48_48        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_48_48        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 3                                   
+                 INFO     | >> 2026_11_30-06_48_48        run_libero_eval.py:302
+                          ---------------> # successes: 3                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:03<00:00,  3.78s/it][A100%|██████████| 1/1 [00:03<00:00,  3.78s/it]
+                 INFO     | >> 2026_11_30-06_48_48        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_48_48        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 30%|███       | 3/10 [00:14<00:33,  4.82s/it]11/30 [06:48:49] INFO     | >> 2026_11_30-06_48_49        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A                 INFO     | >> 2026_11_30-06_48_49        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl on the cookie                          
+                          box and place it on the plate                         
+                          [4 / 10]                                              
+                 INFO     | >> 2026_11_30-06_48_49        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=3--episode=4--success=True--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4
+11/30 [06:48:53] INFO     | >> 2026_11_30-06_48_53        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_48_53        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 4                                   
+                 INFO     | >> 2026_11_30-06_48_53        run_libero_eval.py:302
+                          ---------------> # successes: 4                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:03<00:00,  3.46s/it][A100%|██████████| 1/1 [00:03<00:00,  3.46s/it]
+                 INFO     | >> 2026_11_30-06_48_53        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_48_53        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 40%|████      | 4/10 [00:18<00:27,  4.63s/it]                 INFO     | >> 2026_11_30-06_48_53        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A11/30 [06:48:54] INFO     | >> 2026_11_30-06_48_54        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl in the top                             
+                          drawer of the wooden cabinet                          
+                          and place it on the plate [5 /                        
+                          10]                                                   
+                 INFO     | >> 2026_11_30-06_48_54        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=4--episode=5--success=True--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4
+11/30 [06:48:59] INFO     | >> 2026_11_30-06_48_59        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_48_59        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 5                                   
+                 INFO     | >> 2026_11_30-06_48_59        run_libero_eval.py:302
+                          ---------------> # successes: 5                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:05<00:00,  5.05s/it][A100%|██████████| 1/1 [00:05<00:00,  5.05s/it]
+                 INFO     | >> 2026_11_30-06_48_59        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_48_59        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 50%|█████     | 5/10 [00:24<00:25,  5.10s/it]                 INFO     | >> 2026_11_30-06_48_59        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A11/30 [06:49:00] INFO     | >> 2026_11_30-06_49_00        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl on the ramekin                         
+                          and place it on the plate [6 /                        
+                          10]                                                   
+                 INFO     | >> 2026_11_30-06_49_00        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=5--episode=6--success=True--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4
+11/30 [06:49:03] INFO     | >> 2026_11_30-06_49_03        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_49_03        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 6                                   
+                 INFO     | >> 2026_11_30-06_49_03        run_libero_eval.py:302
+                          ---------------> # successes: 6                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:03<00:00,  3.64s/it][A100%|██████████| 1/1 [00:03<00:00,  3.64s/it]
+                 INFO     | >> 2026_11_30-06_49_03        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_49_03        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 60%|██████    | 6/10 [00:29<00:19,  4.91s/it]11/30 [06:49:04] INFO     | >> 2026_11_30-06_49_04        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A                 INFO     | >> 2026_11_30-06_49_04        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl next to the                            
+                          cookie box and place it on the                        
+                          plate [7 / 10]                                        
+                 INFO     | >> 2026_11_30-06_49_04        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=6--episode=7--success=True--task=pick_up_the_black_bowl_next_to_the_cookie_box_and_.mp4
+11/30 [06:49:08] INFO     | >> 2026_11_30-06_49_08        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_49_08        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 7                                   
+                 INFO     | >> 2026_11_30-06_49_08        run_libero_eval.py:302
+                          ---------------> # successes: 7                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:04<00:00,  4.11s/it][A100%|██████████| 1/1 [00:04<00:00,  4.11s/it]
+                 INFO     | >> 2026_11_30-06_49_08        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_49_08        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 70%|███████   | 7/10 [00:34<00:14,  4.94s/it]11/30 [06:49:09] INFO     | >> 2026_11_30-06_49_09        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A                 INFO     | >> 2026_11_30-06_49_09        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl on the stove and                       
+                          place it on the plate [8 / 10]                        
+                 INFO     | >> 2026_11_30-06_49_09        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=7--episode=8--success=True--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4
+11/30 [06:49:14] INFO     | >> 2026_11_30-06_49_14        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_49_14        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 8                                   
+                 INFO     | >> 2026_11_30-06_49_14        run_libero_eval.py:302
+                          ---------------> # successes: 8                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:05<00:00,  5.09s/it][A100%|██████████| 1/1 [00:05<00:00,  5.09s/it]
+                 INFO     | >> 2026_11_30-06_49_14        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_49_14        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 80%|████████  | 8/10 [00:40<00:10,  5.28s/it]11/30 [06:49:15] INFO     | >> 2026_11_30-06_49_15        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A                 INFO     | >> 2026_11_30-06_49_15        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl next to the                            
+                          plate and place it on the plate                       
+                          [9 / 10]                                              
+                 INFO     | >> 2026_11_30-06_49_15        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=8--episode=9--success=True--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4
+11/30 [06:49:19] INFO     | >> 2026_11_30-06_49_19        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_49_19        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 9                                   
+                 INFO     | >> 2026_11_30-06_49_19        run_libero_eval.py:302
+                          ---------------> # successes: 9                       
+                          (100.0%)                                              
+                                                                                
+
+100%|██████████| 1/1 [00:03<00:00,  3.86s/it][A100%|██████████| 1/1 [00:03<00:00,  3.86s/it]
+                 INFO     | >> 2026_11_30-06_49_19        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_49_19        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+ 90%|█████████ | 9/10 [00:45<00:05,  5.11s/it]                 INFO     | >> 2026_11_30-06_49_19        run_libero_eval.py:302
+                          ---------------> Using default                        
+                          initial states                                        
+
+  0%|          | 0/1 [00:00<?, ?it/s][A11/30 [06:49:20] INFO     | >> 2026_11_30-06_49_20        run_libero_eval.py:302
+                          ---------------> Task: pick up                        
+                          the black bowl on the wooden                          
+                          cabinet and place it on the                           
+                          plate [10 / 10]                                       
+                 INFO     | >> 2026_11_30-06_49_20        run_libero_eval.py:302
+                          ---------------> Starting                             
+                          episode 1... (1 in total)                             
+Saved rollout MP4 at path ./rollouts/mergevla/2026_11_30/libero_spatial_2026_11_30-06_48_06/2026_11_30-06_48_06--task_id=9--episode=10--success=True--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4
+11/30 [06:49:24] INFO     | >> 2026_11_30-06_49_24        run_libero_eval.py:302
+                          ---------------> Success: True                        
+                 INFO     | >> 2026_11_30-06_49_24        run_libero_eval.py:302
+                          ---------------> # episodes                           
+                          completed so far: 10                                  
+                 INFO     | >> 2026_11_30-06_49_24        run_libero_eval.py:302
+                          ---------------> # successes:                         
+                          10 (100.0%)                                           
+                                                                                
+
+100%|██████████| 1/1 [00:04<00:00,  4.43s/it][A100%|██████████| 1/1 [00:04<00:00,  4.43s/it]
+                 INFO     | >> 2026_11_30-06_49_24        run_libero_eval.py:302
+                          ---------------> Current task                         
+                          success rate: 1.0                                     
+                 INFO     | >> 2026_11_30-06_49_24        run_libero_eval.py:302
+                          ---------------> Current total                        
+                          success rate: 1.0                                     
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                
+100%|██████████| 10/10 [00:50<00:00,  5.17s/it]100%|██████████| 10/10 [00:50<00:00,  5.04s/it]
+11/30 [06:49:25] INFO     | >> 2026_11_30-06_49_25        run_libero_eval.py:302
+                          ---------------> Final results:                       
+                 INFO     | >> 2026_11_30-06_49_25        run_libero_eval.py:302
+                          ---------------> Total                                
+                          episodes: 10                                          
+                 INFO     | >> 2026_11_30-06_49_25        run_libero_eval.py:302
+                          ---------------> Total                                
+                          successes: 10                                         
+                 INFO     | >> 2026_11_30-06_49_25        run_libero_eval.py:302
+                          ---------------> Overall                              
+                          success rate: 1.0000 (100.0%)                         
+                                                                                
+                          -------------------------------                       
+                          -------------------------------                       
+                          -------------------------------                       
+                          ---------------------------                           
+                                                                                

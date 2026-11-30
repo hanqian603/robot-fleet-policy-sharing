@@ -1,0 +1,60 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{TeX Gyre Termes}
+    {\setmainfont{TeX Gyre Termes}}
+    {\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Latin Modern Roman}}}
+\fi
+
+\title{\LARGE\bf Sensitivity of MergeVLA to Robot Base Translation}
+\author{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+We measured how relocating a robot base affects a pretrained MergeVLA policy with a fixed external camera. Across two LIBERO manipulation tasks, we reused ten initial states per task at three base positions, for 60 closed-loop rollouts. Pooled success was 20/20 (100\%) at the nominal position, 7/20 (35\%) at a +10~cm lateral offset, and 11/20 (55\%) at a -10~cm offset. The size of the drop depended on the task and direction of translation.
+\end{abstract}
+
+\section{Experimental Setup}
+We evaluated an existing merged MergeVLA checkpoint~\cite{mergevla} on a simulated Panda arm in LIBERO~\cite{libero}. The task suite selected the expert during evaluation. The policy received RGB observations from a fixed external front camera and a wrist-mounted camera, together with proprioception. Policy weights were held fixed.
+
+We translated only the robot base along the simulator's world \emph{Y} axis by 0, $+10$, or -10~cm. The base orientation, external camera pose, scene geometry, and initial object poses were held fixed. The wrist camera moved with the arm. At each paired reset, we verified the base, end-effector, and wrist translations and the agreement of the initial joint configuration, external camera pose, and object poses.
+
+We used one task from each of two suites. The Spatial task placed a black bowl on a plate, and the Object task placed an alphabet soup can in a basket. For each task, the same ten LIBERO initial states were used at all three base positions. Success was the benchmark's binary task-completion outcome.
+
+\section{Results}
+Fig.~\ref{fig:success} shows success by task and offset. In Spatial, success fell from 10/10 at the nominal position to 6/10 at +10~cm and 4/10 at -10~cm. In Object, the corresponding counts were 10/10, 1/10, and 7/10. Pooling the two tasks, the +10~cm and -10~cm offsets reduced success by 65 and 45 percentage points, respectively.
+
+\newpage
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{success_by_base_shift.pdf}
+  \caption{Observed success by robot-base offset. Bars report successful rollouts divided by total rollouts. Ten matched initial states per task were reused across the three offsets.}
+  \label{fig:success}
+\end{figure}
+
+\section{Discussion}
+The direction with the larger loss differed between the bowl and can tasks. A base translation changes both the robot's appearance in the fixed front view and its physical relation to the target objects. The measured decrease therefore reflects the combined effect of relocating the robot.
+
+These are descriptive results for one merged checkpoint, two LIBERO tasks, and two offsets along one axis. The rollout CSV and plotting script accompany the report. All plotted values were computed from the 60 recorded simulator outcomes.
+
+\begin{thebibliography}{2}
+\bibitem{mergevla}
+Y. Fu, Z. Zhang, Y. Zhang, Z. Wang, Z. Huang, and Y. Luo,
+\textquotedblleft MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent,\textquotedblright{}
+arXiv:2511.18810, 2025.
+
+\bibitem{libero}
+B. Liu \emph{et al.},
+\textquotedblleft LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning,\textquotedblright{}
+arXiv:2306.03310, 2023.
+\end{thebibliography}
+
+\end{document}

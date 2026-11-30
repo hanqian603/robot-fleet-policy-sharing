@@ -1,0 +1,51 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 20:57:35.214787: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 20:57:35.241993: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 20:57:35.242110: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 20:57:35.242972: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 20:57:35.247415: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 20:57:35.938328: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-recovery/checkpoint-600/config.json.back.20261130_205753
+Updated config.json at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-recovery/checkpoint-600/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+('recovery', 'moving_table', 4230, 0, 0.5, 0, 300, 0.0016609552712651733, 0.018508814023970418, 60, 60, 0.011520009637374302, 7.175090814976782)
+('recovery', 'moving_table', 4231, 0, 0.5, 1, 214, 0.14221552752347535, 0.02083586057759969, 56, 56, 0.0179725933895921, 9.615747080237284)
+('recovery', 'fixed_table', 4230, 0, 0.5, 0, 300, 0.029483595717206365, 0.01820762092943128, 227, 227, 0.024495263225379964, 18.936321020335285)
+('recovery', 'fixed_table', 4231, 0, 0.5, 0, 300, 0.0, 0.02149478397646115, None, None, None, None)
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480/config.json.back.20261130_205840
+Updated config.json at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+('student', 'moving_table', 4230, 0, 0.5, 1, 120, 0.14009322264999266, 0.007757816398580431, 82, 82, 0.01091857385448492, 5.603493678247801)
+('student', 'moving_table', 4231, 0, 0.5, 1, 116, 0.143006390047726, 0.012215367267129039, 68, 68, 0.006459409309719756, 7.351097935067567)
+('student', 'fixed_table', 4230, 0, 0.5, 0, 300, 0.0, 0.01954315347871271, None, None, None, None)
+('student', 'fixed_table', 4231, 0, 0.5, 0, 300, 0.0, 0.018544388460115566, None, None, None, None)

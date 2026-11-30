@@ -1,0 +1,8 @@
+Run: four-stations-t1-20261130-v2
+Host: ubuntu-Precision-7960-Tower
+5ef0e0d09af166d6e6c7128e0189cc0c5896737c
+8f1084e3132a39270c3a13ebe37270a43ece2a01
+image=sha256:b449bb73c3e10e4842926a66456a07989ca8d996d1de92ef91600c3fe8269cef memory=64424509440 cpu=8000000000
+NVIDIA RTX 5880 Ada Generation, GPU-f607e405-ffb9-50ed-e019-99d0463dda3b, 595.71.05
+932d37586b5414ce3fb07bc1720e7ea2f9c72320f83086c4f9071f47a18f2a35  drawer-recovery/checkpoint-600/action_head--checkpoint.pt
+86e4b8cff1f089b000da8363c97d414217e5911dd86f5b2ef8bc7be27d5e86e8  drawer-student/checkpoint-480/action_head--checkpoint.pt

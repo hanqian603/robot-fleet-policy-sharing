@@ -1,0 +1,19 @@
+Four-Station MergeVLA Pilot
+
+The included CSV files are the recorded LIBERO simulator outcomes.
+
+- new-experts-rollouts.csv contains 320 closed-loop policy evaluation trials.
+- reachability-paired.csv contains 64 scripted-controller rollouts.
+- public-paired-T2.csv contains 16 public-checkpoint rollouts for T2.
+- new-experts-totals.csv contains the archived policy summary.
+
+In the source directory, run:
+
+  python make_table.py
+  python make_figure.py
+  tectonic four_station_pilot.tex
+
+The table generator checks coverage, matches the original task-state hashes
+across both layouts and controls, and produces policy_rows.tex. Matplotlib is
+required for the figure. The source also compiles with two pdfLaTeX passes.
+The IEEE conference class is identical to the project template.

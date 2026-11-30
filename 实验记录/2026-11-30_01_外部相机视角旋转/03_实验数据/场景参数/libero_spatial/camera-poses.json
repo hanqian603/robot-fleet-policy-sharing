@@ -1,0 +1,66 @@
+{
+  "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "yaw_deg": 25,
+  "nominal": {
+    "agentview_pos": [
+      0.6586131746834771,
+      0.0,
+      1.6103500240372424
+    ],
+    "agentview_quat_wxyz": [
+      0.6380177212293417,
+      0.30484971880648903,
+      0.30484983801576876,
+      0.6380177212293417
+    ],
+    "agentview_fovy_deg": 45.0,
+    "orbit_target": [
+      -0.22103123541052816,
+      -1.719892615385608e-07,
+      0.9
+    ],
+    "wrist_relative_pos": [
+      0.05,
+      0.0,
+      0.0
+    ],
+    "wrist_relative_quat_wxyz": [
+      0.0,
+      0.7071067811865475,
+      0.7071067811865475,
+      0.0
+    ]
+  },
+  "shifted": {
+    "agentview_pos": [
+      0.5761972705951264,
+      0.371753775429797,
+      1.6103500240372424
+    ],
+    "agentview_quat_wxyz": [
+      0.4848018444394182,
+      0.23164198199318348,
+      0.3636052350735692,
+      0.760986462976512
+    ],
+    "agentview_fovy_deg": 45.0,
+    "orbit_target": [
+      -0.22103123541052816,
+      -1.719892615385608e-07,
+      0.9
+    ],
+    "wrist_relative_pos": [
+      0.05,
+      0.0,
+      0.0
+    ],
+    "wrist_relative_quat_wxyz": [
+      0.0,
+      0.7071067811865475,
+      0.7071067811865475,
+      0.0
+    ]
+  },
+  "same_physics_state": true,
+  "same_wrist_image": true
+}

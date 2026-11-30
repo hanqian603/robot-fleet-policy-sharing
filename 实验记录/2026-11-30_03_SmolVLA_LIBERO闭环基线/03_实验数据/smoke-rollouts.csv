@@ -1,0 +1,3 @@
+phase,suite,task_id,episode,success,reward,video
+smoke,libero_spatial,0,0,1,1.0,videos/libero_spatial_0/eval_episode_0.mp4
+smoke,libero_object,0,0,1,1.0,videos/libero_object_0/eval_episode_0.mp4

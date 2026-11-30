@@ -1,0 +1,90 @@
+{
+  "policy": "MergeVLA",
+  "expert_selection": "fixed_by_task_suite",
+  "base_translation_axis": "world_y",
+  "task_index": 0,
+  "base_positions_cm": [
+    0,
+    10,
+    -10
+  ],
+  "trials_per_task_position": 10,
+  "total_rollouts": 60,
+  "tasks": {
+    "libero_spatial": {
+      "description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "positions": {
+        "0": {
+          "successes": 10,
+          "trials": 10,
+          "change_percentage_points": 0.0,
+          "success_to_failure": 0,
+          "failure_to_success": 0
+        },
+        "10": {
+          "successes": 6,
+          "trials": 10,
+          "change_percentage_points": -40.0,
+          "success_to_failure": 4,
+          "failure_to_success": 0
+        },
+        "-10": {
+          "successes": 4,
+          "trials": 10,
+          "change_percentage_points": -60.0,
+          "success_to_failure": 6,
+          "failure_to_success": 0
+        }
+      }
+    },
+    "libero_object": {
+      "description": "pick up the alphabet soup and place it in the basket",
+      "positions": {
+        "0": {
+          "successes": 10,
+          "trials": 10,
+          "change_percentage_points": 0.0,
+          "success_to_failure": 0,
+          "failure_to_success": 0
+        },
+        "10": {
+          "successes": 1,
+          "trials": 10,
+          "change_percentage_points": -90.0,
+          "success_to_failure": 9,
+          "failure_to_success": 0
+        },
+        "-10": {
+          "successes": 7,
+          "trials": 10,
+          "change_percentage_points": -30.0,
+          "success_to_failure": 3,
+          "failure_to_success": 0
+        }
+      }
+    }
+  },
+  "pooled": {
+    "0": {
+      "successes": 20,
+      "trials": 20,
+      "change_percentage_points": 0.0,
+      "success_to_failure": 0,
+      "failure_to_success": 0
+    },
+    "10": {
+      "successes": 7,
+      "trials": 20,
+      "change_percentage_points": -65.0,
+      "success_to_failure": 13,
+      "failure_to_success": 0
+    },
+    "-10": {
+      "successes": 11,
+      "trials": 20,
+      "change_percentage_points": -45.0,
+      "success_to_failure": 9,
+      "failure_to_success": 0
+    }
+  }
+}

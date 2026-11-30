@@ -1,0 +1,25 @@
+# Local dependencies and temporary files.
+/.cache/
+/.venv/
+/tools/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+
+# Local workstation notes and hardware service records.
+/docs/audits/
+/docs/*跨对话交接.md
+/docs/*起步记录.md
+/docs/*服务器*.md
+/artifacts/leader-query/
+/artifacts/passive-rx/
+/artifacts/nexarm-follower-recovery-*/
+/artifacts/vendor-review/
+
+# Generated copies and the unused upstream thesis template.
+/artifacts/mergevla-base-shift-*/
+/artifacts/mergevla-camera-shift-*/
+/ieeeconf/
+/ieeeconf.zip

@@ -1,0 +1,113 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 08:30:09.375518: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 08:30:09.402306: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 08:30:09.402785: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 08:30:09.405884: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 08:30:09.411781: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 08:30:10.162245: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+11/30 [08:30:25] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-20261130-v1/checkpoint-links/Pretrained-VLM/config.json.back.20261130_083026
+Updated config.json at: /workspace/outputs/four-stations-20261130-v1/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-20261130-v1/checkpoint-links/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json.back.20261130_083038
+Updated config.json at: /workspace/outputs/four-stations-20261130-v1/checkpoint-links/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 125}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 1, 'steps': 124}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 131}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 1, 'steps': 134}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 130}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 1, 'steps': 122}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 116}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 121}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 1, 'steps': 125}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 132}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 0, 'state_sha256': '5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4', 'success': 1, 'steps': 146}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 1, 'state_sha256': '7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655', 'success': 0, 'steps': 300}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 1, 'steps': 121}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 1, 'steps': 163}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 1, 'steps': 110}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 1, 'steps': 125}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 1, 'steps': 116}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 1, 'steps': 116}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 1, 'steps': 123}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 1, 'steps': 109}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 0, 'state_sha256': 'cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 1, 'state_sha256': '5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf', 'success': 0, 'steps': 300}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 81}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 1, 'steps': 81}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 77}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 1, 'steps': 80}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 82}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 1, 'steps': 78}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 86}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 1, 'steps': 81}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 81}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 82}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 1, 'steps': 79}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 1, 'steps': 77}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 1, 'steps': 87}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 0, 'state_sha256': '66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 1, 'state_sha256': '458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb', 'success': 0, 'steps': 300}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 1, 'steps': 160}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 1, 'steps': 142}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 1, 'steps': 145}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 1, 'steps': 133}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 1, 'steps': 144}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 1, 'steps': 139}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 1, 'steps': 169}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 1, 'steps': 158}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 0, 'state_sha256': 'c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654', 'success': 0, 'steps': 300}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 1, 'state_sha256': 'f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483', 'success': 0, 'steps': 300}

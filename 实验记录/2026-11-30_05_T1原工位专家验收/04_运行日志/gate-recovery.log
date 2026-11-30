@@ -1,0 +1,74 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 13:23:31.784622: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 13:23:31.811445: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 13:23:31.811705: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 13:23:31.812602: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 13:23:31.816937: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 13:23:32.579628: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-recovery/checkpoint-600/config.json.back.20261130_132349
+Updated config.json at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-recovery/checkpoint-600/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+('moving_table', 30, 'e42a034bff1fcc979e27e1bd129d5d3a7f7b69fea03a4ee4e9a7131a18c9e95f', 1, 284, 0.1406034869580339, 0.010729988218895078, 157, 157, 0.021659732952306755, 8.391663318663662)
+('moving_table', 31, '64c5b3252c946b3b0663e42081106df0114f6666a493ae8cbd409979c34902c0', 1, 157, 0.14182233386799933, 0.01297783557450273, 61, 61, 0.02161465456748997, 8.154520148312006)
+('moving_table', 32, 'e44d600461e926ff4bd4376670c1df9d49b56b582f0f829e02426ccb4a2b9f7e', 1, 181, 0.1403605735213609, 0.005936129809015423, 68, 68, 0.012079154169326223, 7.878616694040581)
+('moving_table', 33, '0fce3f4805df2c34ada874935ed3153b74f09bea2010097a15a787c2d02229fc', 0, 300, 0.0, 0.017163226760534885, None, None, None, None)
+('moving_table', 34, 'e4ca1267d03a18a28c8c715fa74bb932502ae0e70eeed5c8a254abab8343aa3c', 1, 151, 0.14040086143570477, 0.017877772314122287, 64, 64, 0.010365715613945331, 10.25404266369747)
+('moving_table', 35, '6b092d870792ad893e7eb13a81504c2661a4bfe23fc7b843bcf36895a22a8004', 1, 168, 0.14036788567062225, 0.012735729378386037, 63, 63, 0.02152999998249208, 7.2169415228623945)
+('moving_table', 36, '2b8bad126c14ef31adb5972e2ee44a1d87fe0023e88de99439fd606b3c10d9f7', 0, 300, 0.0, 0.01427440062973726, None, None, None, None)
+('moving_table', 37, 'd2bf180ff65bf50a7ccee3100f2b63bcd41a5253dddd2316c0c2d7e253e7f71d', 1, 187, 0.14216353314737054, 0.007991656012655958, 69, 69, 0.00885569038006455, 6.297176915138723)
+('moving_table', 38, 'fc48b43bf32d16e1268363dc39335d0d347b871706dee466c1d547c8abea3045', 1, 166, 0.14141915380915168, 0.0180287011252873, 92, 101, 0.026840492862004725, 7.127688056358629)
+('moving_table', 39, '88f6b1e71360ec9c97e5dfa515265456f4848cd02884959cf6ff5577c1092895', 1, 159, 0.14122140580468914, 0.018175571622580072, 64, 64, 0.010655393850626181, 12.060876034248054)
+('moving_table', 40, '8e6c9c52d925a562d4051ea1653bc83b6370881f70f6a7ea31ede911cfa62218', 1, 153, 0.14031212318139524, 0.0098627802510209, 63, 63, 0.011226861087451355, 7.831295931818009)
+('moving_table', 41, '9dc05b7a8d0f6e1912d202fd2e3b38ee650b88850994613d3f10a2db820bc4f3', 1, 148, 0.14082478689519642, 0.017455925567706636, 64, 64, 0.00950121429134874, 7.5585299401283566)
+('moving_table', 42, 'e6d377957e2ff67fcda1b4b151a78f46e4d3b171c3ba66b14638e3649bb69822', 1, 168, 0.14164031789025522, 0.009371152196751715, 71, 71, 0.00863043239919275, 6.888012428413853)
+('moving_table', 43, '2c62b251f8030e5ff81c0d1210d431b087e3ca068bc02abd7c0745a76c448482', 1, 147, 0.14252967367756716, 0.018598173747847824, 70, 70, 0.011906077912888443, 10.521630133146026)
+('moving_table', 44, 'a1f858496e771a5a2d810bac0c9564d4dcc57c5c134c97f15366d70fed814b0d', 0, 300, 0.0016798432606327947, 0.012450435413665733, 247, 247, 0.025898914405409323, 5.068102816399372)
+('moving_table', 45, '1146b3f92ea2bce35d1ee8eab14bb729332ca853ca88b1652bcfeeb69ee174e4', 1, 147, 0.14013907471478965, 0.01697338413440017, 56, 56, 0.021161212716770243, 8.673696035688732)
+('moving_table', 46, '3989671e17adebee5b0052e593bce22289fedba7383f5a75e3aef00b5e66c8f2', 1, 208, 0.14029986900879596, 0.01657091141625437, 127, 127, 0.027093644993185947, 5.430671288798775)
+('moving_table', 47, 'b64c1f8895f6165cb7f36e78f195daa1a282fe170d7c266d5ae3b8a21a96f1e8', 1, 132, 0.14200599325793567, 0.014723005792798923, 56, 56, 0.009682630249200791, 9.224367787524187)
+('moving_table', 48, 'dcb0001488b75725eced918d06140317f90f6d8b7bc644c1c2b5d6ef42b5d180', 1, 154, 0.14170463912895861, 0.014719678401127593, 64, 64, 0.007720342244890092, 10.027979713481418)
+('moving_table', 49, '21ed4d39cb2f6113b94a988ce150a0deeffb09ad2efd436eabfe7c2639984ae7', 0, 300, 0.0, 0.01953542320371336, None, None, None, None)
+('fixed_table', 30, 'e42a034bff1fcc979e27e1bd129d5d3a7f7b69fea03a4ee4e9a7131a18c9e95f', 0, 300, 0.0, 0.01748665884593061, 295, None, None, None)
+('fixed_table', 31, '64c5b3252c946b3b0663e42081106df0114f6666a493ae8cbd409979c34902c0', 0, 300, 0.0, 0.0036592922593096534, None, None, None, None)
+('fixed_table', 32, 'e44d600461e926ff4bd4376670c1df9d49b56b582f0f829e02426ccb4a2b9f7e', 1, 262, 0.14365571669818922, 0.0053864199808102324, 48, 48, 0.00897061506660992, 4.673277127114322)
+('fixed_table', 33, '0fce3f4805df2c34ada874935ed3153b74f09bea2010097a15a787c2d02229fc', 0, 300, 0.0016607152860741699, 0.04430199546633306, None, None, None, None)
+('fixed_table', 34, 'e4ca1267d03a18a28c8c715fa74bb932502ae0e70eeed5c8a254abab8343aa3c', 0, 300, 0.0, 0.02349898096856063, None, None, None, None)
+('fixed_table', 35, '6b092d870792ad893e7eb13a81504c2661a4bfe23fc7b843bcf36895a22a8004', 0, 300, 0.0016848309887639754, 0.005850691743441371, 48, 48, 0.016179744442006892, 4.478087394481378)
+('fixed_table', 36, '2b8bad126c14ef31adb5972e2ee44a1d87fe0023e88de99439fd606b3c10d9f7', 0, 300, 0.0016602478662185044, 0.018564132953230072, 286, None, None, None)
+('fixed_table', 37, 'd2bf180ff65bf50a7ccee3100f2b63bcd41a5253dddd2316c0c2d7e253e7f71d', 0, 300, 0.0, 0.016959210510534593, None, None, None, None)
+('fixed_table', 38, 'fc48b43bf32d16e1268363dc39335d0d347b871706dee466c1d547c8abea3045', 0, 300, 0.0, 0.001518040042387684, None, None, None, None)
+('fixed_table', 39, '88f6b1e71360ec9c97e5dfa515265456f4848cd02884959cf6ff5577c1092895', 0, 300, 0.0, 0.02253463690969598, None, None, None, None)
+('fixed_table', 40, '8e6c9c52d925a562d4051ea1653bc83b6370881f70f6a7ea31ede911cfa62218', 0, 300, 0.0, 0.020392655053905202, None, None, None, None)
+('fixed_table', 41, '9dc05b7a8d0f6e1912d202fd2e3b38ee650b88850994613d3f10a2db820bc4f3', 0, 300, 0.014184626693119809, 0.0013950443075183697, 267, 267, 0.011727711263919733, 32.0304189569951)
+('fixed_table', 42, 'e6d377957e2ff67fcda1b4b151a78f46e4d3b171c3ba66b14638e3649bb69822', 0, 300, 0.0016669427689900303, 0.0070971690765206825, 48, 48, 0.01398735618470697, 6.158119042437175)
+('fixed_table', 43, '2c62b251f8030e5ff81c0d1210d431b087e3ca068bc02abd7c0745a76c448482', 0, 300, 0.0, 0.0188580197908626, None, None, None, None)
+('fixed_table', 44, 'a1f858496e771a5a2d810bac0c9564d4dcc57c5c134c97f15366d70fed814b0d', 1, 154, 0.14015681483497283, 0.004266353569203533, 48, 48, 0.00579983906406819, 5.728124330475826)
+('fixed_table', 45, '1146b3f92ea2bce35d1ee8eab14bb729332ca853ca88b1652bcfeeb69ee174e4', 0, 300, 0.0, 0.02352099564146, None, None, None, None)
+('fixed_table', 46, '3989671e17adebee5b0052e593bce22289fedba7383f5a75e3aef00b5e66c8f2', 0, 300, 0.0008841077978020183, 0.005289263068544473, 96, 96, 0.007366304768695143, 5.30434481942027)
+('fixed_table', 47, 'b64c1f8895f6165cb7f36e78f195daa1a282fe170d7c266d5ae3b8a21a96f1e8', 0, 300, 0.0, 0.014060160346682638, None, None, None, None)
+('fixed_table', 48, 'dcb0001488b75725eced918d06140317f90f6d8b7bc644c1c2b5d6ef42b5d180', 0, 300, 0.0016695801496741935, 0.006191478703432171, 48, 48, 0.013322913070487752, 5.482426567545859)
+('fixed_table', 49, '21ed4d39cb2f6113b94a988ce150a0deeffb09ad2efd436eabfe7c2639984ae7', 0, 300, 0.0016651162854339626, 0.04430052465997495, None, None, None, None)

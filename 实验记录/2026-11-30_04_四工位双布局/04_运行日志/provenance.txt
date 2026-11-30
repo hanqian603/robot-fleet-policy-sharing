@@ -1,0 +1,10 @@
+Run: four-stations-20261130-v1
+Host: ubuntu-Precision-7960-Tower
+5ef0e0d09af166d6e6c7128e0189cc0c5896737c
+8f1084e3132a39270c3a13ebe37270a43ece2a01
+ M model_merging/mergy.py
+image=sha256:b449bb73c3e10e4842926a66456a07989ca8d996d1de92ef91600c3fe8269cef memory=64424509440 cpu=8000000000
+NVIDIA RTX 5880 Ada Generation, GPU-f607e405-ffb9-50ed-e019-99d0463dda3b, 595.71.05
+21c316f15c525eba9b6a6a03458d405888076d83104c2688cb94de5cde9219d6  /data/user2/mergevla/pretrained_models/Pretrained-VLM/model.safetensors
+2fe9ba8fdcab319c209b0f2b3d092340d339a96cb4794d6eb13fefe880468dd9  /data/user2/mergevla/MergeVLA/model_merging/mergy.py
+6082613d18ed8a76f9577ec0e5c201058ecc041da5a5a756da5b35ae796d2b40  /data/user2/mergevla/MergeVLA/vla-scripts/finetune.py

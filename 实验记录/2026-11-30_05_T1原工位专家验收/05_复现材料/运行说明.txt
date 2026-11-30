@@ -1,0 +1,38 @@
+T1 原工位验收复现说明
+
+运行目录
+  工作站 /data/user2/mergevla/outputs/four-stations-t1-20261130-v2
+  容器 user2-mergevla 中对应 /workspace/outputs/four-stations-t1-20261130-v2
+  python-env.sh 固定运行环境。prior-expert-long 来自四工位 v1 的 T1、960 步模型。
+  prior-demonstrations 引用上一轮的示教。recovery-data 和 student-recovery 保存在工作站；本地有哈希清单与采集日志。
+
+诊断与第一次训练
+  bash python-env.sh drawer_probe.py
+  bash python-env.sh collect_drawer.py --layout moving_table --count 36 --record
+  bash python-env.sh collect_drawer.py --layout fixed_table --count 36 --record
+  bash python-env.sh verify_recovery.py
+  bash python-env.sh train_drawer.py
+  bash python-env.sh drawer_gate.py prior-expert-long gate-prior
+  bash python-env.sh drawer_gate.py drawer-recovery/checkpoint-600 gate-recovery
+  bash python-env.sh gate_reference.py moving_table
+  bash python-env.sh gate_reference.py fixed_table
+
+第二次训练及同初态对照
+  bash python-env.sh collect_student_recovery.py moving_table drawer-recovery/checkpoint-600
+  bash python-env.sh collect_student_recovery.py fixed_table drawer-recovery/checkpoint-600
+  bash python-env.sh verify_student_data.py
+  bash python-env.sh train_drawer.py --name drawer-student --base drawer-recovery/checkpoint-600 --extra student-recovery --steps 960 --interval 480 --seed 37 --dev-seed 4202
+  bash python-env.sh drawer_gate.py drawer-student/checkpoint-480 gate-student --followup-states
+  bash python-env.sh drawer_gate.py drawer-recovery/checkpoint-600 gate-followup-recovery --followup-states
+  bash python-env.sh gate_reference.py moving_table --followup-states
+  bash python-env.sh gate_reference.py fixed_table --followup-states
+  python3 verify_gate_results.py .
+  python3 verify_gate_results.py . --followup
+
+输入与夹爪对照
+  bash python-env.sh check_drawer_paths.py
+  bash python-env.sh check_drawer_pixels.py
+  bash python-env.sh check_drawer_pixels.py --thresholds .65 .80 --output dev-grip-threshold.csv
+  bash python-env.sh check_drawer_pixels.py --horizon 4 --hold-steps 12 --jpeg-only --output dev-grip-hold-repeat.csv
+
+输出目录及 CSV 用独占模式创建。复现时从新的工作目录开始，复制脚本和上述现有数据与权重的链接。实验模型用 selection.json 记录的检查点。

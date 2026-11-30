@@ -1,0 +1,30 @@
+[
+  {
+    "camera": "front",
+    "index": 0,
+    "pid": "0x9221",
+    "path": "\\\\?\\usb#vid_32e6&pid_9221&mi_00#7&7551382&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+    "opened": true,
+    "frame_read": true,
+    "shape": [
+      480,
+      640,
+      3
+    ],
+    "image_written": true
+  },
+  {
+    "camera": "wrist",
+    "index": 1,
+    "pid": "0x9005",
+    "path": "\\\\?\\usb#vid_32e6&pid_9005&mi_00#7&2eacdeeb&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+    "opened": true,
+    "frame_read": true,
+    "shape": [
+      480,
+      640,
+      3
+    ],
+    "image_written": true
+  }
+]

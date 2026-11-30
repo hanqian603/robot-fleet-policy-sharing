@@ -1,0 +1,47 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+fixed_table 3000 1 137 0
+fixed_table 3001 1 120 1
+fixed_table 3002 1 148 2
+fixed_table 3003 1 147 1
+fixed_table 3004 1 119 1
+fixed_table 3005 1 136 0
+fixed_table 3006 1 116 2
+fixed_table 3007 1 118 0
+fixed_table 3008 1 115 1
+fixed_table 3009 1 119 2
+fixed_table 3010 1 132 0
+fixed_table 3011 0 150 1
+fixed_table 3012 1 109 2
+fixed_table 3013 1 146 2
+fixed_table 3014 1 130 2
+fixed_table 3015 1 117 0
+fixed_table 3016 1 134 2
+fixed_table 3017 1 131 2
+fixed_table 3018 0 150 2
+fixed_table 3019 1 148 2
+fixed_table 3020 1 126 0
+fixed_table 3021 1 128 2
+fixed_table 3022 1 120 2
+fixed_table 3023 1 133 2
+fixed_table 3024 1 122 2
+fixed_table 3025 1 118 0
+fixed_table 3026 1 144 2
+fixed_table 3027 1 129 2
+fixed_table 3028 1 105 1
+fixed_table 3029 1 139 2
+fixed_table 3030 1 119 0
+fixed_table 3031 1 124 1
+fixed_table 3032 0 170 2
+fixed_table 3033 1 126 2
+fixed_table 3034 1 147 2
+fixed_table 3035 1 142 0
+fixed_table 3036 1 146 1
+fixed_table 3037 1 133 2
+fixed_table 3038 1 148 2

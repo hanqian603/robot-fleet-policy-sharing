@@ -1,0 +1,156 @@
+
+2026-11-30T07:20:35+00:00 eval libero_spatial
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 07:20:37.754742: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 07:20:37.781868: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 07:20:37.781882: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 07:20:37.782658: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 07:20:37.787039: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 07:20:38.539016: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+11/30 [07:20:55] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/Pretrained-VLM/config.json.back.20261130_072056
+Updated config.json at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json.back.20261130_072108
+Updated config.json at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 0, "state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed", "success": 1, "policy_steps": 68}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 1, "state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8", "success": 1, "policy_steps": 68}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 2, "state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0", "success": 1, "policy_steps": 80}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 3, "state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588", "success": 1, "policy_steps": 68}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 4, "state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536", "success": 1, "policy_steps": 73}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 5, "state_sha256": "c9c2f8022034e9a0705daab34a7f5bf9947ac939dfc5cf5a0ab493a377028a02", "success": 1, "policy_steps": 67}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 6, "state_sha256": "784dba596f01025199c62c3e262748c68f1f3b6ff92df2fd36aab8b5263bc0ce", "success": 1, "policy_steps": 69}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 7, "state_sha256": "d297dd693cb3e13a607d16f211730e28c50b463f597f066ef2a424a8a036186c", "success": 1, "policy_steps": 79}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 8, "state_sha256": "3f628d77bb395ff9ff2b248e18e5dea19d9b1103ed48b55df4eafa29188bd9f0", "success": 1, "policy_steps": 71}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 0, "state_index": 9, "state_sha256": "6ccefe4bd69954c98ddc32f1acdcff81b5a66ed4304391089bbc027172b66d64", "success": 1, "policy_steps": 68}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 0, "state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed", "success": 1, "policy_steps": 71}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 1, "state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8", "success": 1, "policy_steps": 62}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 2, "state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0", "success": 1, "policy_steps": 74}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 3, "state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 4, "state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 5, "state_sha256": "c9c2f8022034e9a0705daab34a7f5bf9947ac939dfc5cf5a0ab493a377028a02", "success": 1, "policy_steps": 66}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 6, "state_sha256": "784dba596f01025199c62c3e262748c68f1f3b6ff92df2fd36aab8b5263bc0ce", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 7, "state_sha256": "d297dd693cb3e13a607d16f211730e28c50b463f597f066ef2a424a8a036186c", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 8, "state_sha256": "3f628d77bb395ff9ff2b248e18e5dea19d9b1103ed48b55df4eafa29188bd9f0", "success": 1, "policy_steps": 104}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": 10, "state_index": 9, "state_sha256": "6ccefe4bd69954c98ddc32f1acdcff81b5a66ed4304391089bbc027172b66d64", "success": 1, "policy_steps": 69}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 0, "state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 1, "state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 2, "state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 3, "state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 4, "state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536", "success": 1, "policy_steps": 78}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 5, "state_sha256": "c9c2f8022034e9a0705daab34a7f5bf9947ac939dfc5cf5a0ab493a377028a02", "success": 0, "policy_steps": 220}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 6, "state_sha256": "784dba596f01025199c62c3e262748c68f1f3b6ff92df2fd36aab8b5263bc0ce", "success": 1, "policy_steps": 78}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 7, "state_sha256": "d297dd693cb3e13a607d16f211730e28c50b463f597f066ef2a424a8a036186c", "success": 1, "policy_steps": 84}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 8, "state_sha256": "3f628d77bb395ff9ff2b248e18e5dea19d9b1103ed48b55df4eafa29188bd9f0", "success": 1, "policy_steps": 84}
+RESULT {"suite": "libero_spatial", "task_index": 0, "base_y_cm": -10, "state_index": 9, "state_sha256": "6ccefe4bd69954c98ddc32f1acdcff81b5a66ed4304391089bbc027172b66d64", "success": 0, "policy_steps": 220}
+
+2026-11-30T07:23:41+00:00 eval libero_object
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 07:23:43.319531: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 07:23:43.345936: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 07:23:43.345951: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 07:23:43.346723: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 07:23:43.351012: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 07:23:44.105639: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+11/30 [07:24:01] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/Pretrained-VLM/config.json.back.20261130_072402
+Updated config.json at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json.back.20261130_072414
+Updated config.json at: /workspace/outputs/base-shift-20261130-151931/checkpoint-links/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL_AHnum_1_k_8/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 0, "state_sha256": "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e", "success": 1, "policy_steps": 156}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 1, "state_sha256": "2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc", "success": 1, "policy_steps": 164}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 2, "state_sha256": "062dc4b945081bf31237b402969b8503a99fda3500b396d3fe98449c8872dfd4", "success": 1, "policy_steps": 192}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 3, "state_sha256": "01cbc7824b55a08fadaa6fb0397f43a3baf0ebdb90f25ec7d1d3db51313c4e94", "success": 1, "policy_steps": 164}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 4, "state_sha256": "ccf1b9956a832c5ba7e57eed974483435a70a1e7ab668b172a5555c75933abfe", "success": 1, "policy_steps": 162}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 5, "state_sha256": "5c2dd7b336c4b24847a71bddd11564db8cf57a2b1f3df5a00089be4965bd04dd", "success": 1, "policy_steps": 177}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 6, "state_sha256": "00807a6ba9dbbac9b3b21e413ce7301c65bd69a2bb392f87c45f5013a0cacfc7", "success": 1, "policy_steps": 195}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 7, "state_sha256": "b547d4ec9158ada6e317f0271636f20c0b2ea8fd222d07e943cb49c98929ed0a", "success": 1, "policy_steps": 164}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 8, "state_sha256": "706ad2dac4ccce35cf8f5ec117bcad7ba3ae44e8866bb359c8fdaef470ed1e65", "success": 1, "policy_steps": 199}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 0, "state_index": 9, "state_sha256": "3668c3fb4286512ee868fdc5db8223e6fa7125484974299225c3a87b37759f40", "success": 1, "policy_steps": 153}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 0, "state_sha256": "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 1, "state_sha256": "2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 2, "state_sha256": "062dc4b945081bf31237b402969b8503a99fda3500b396d3fe98449c8872dfd4", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 3, "state_sha256": "01cbc7824b55a08fadaa6fb0397f43a3baf0ebdb90f25ec7d1d3db51313c4e94", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 4, "state_sha256": "ccf1b9956a832c5ba7e57eed974483435a70a1e7ab668b172a5555c75933abfe", "success": 1, "policy_steps": 230}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 5, "state_sha256": "5c2dd7b336c4b24847a71bddd11564db8cf57a2b1f3df5a00089be4965bd04dd", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 6, "state_sha256": "00807a6ba9dbbac9b3b21e413ce7301c65bd69a2bb392f87c45f5013a0cacfc7", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 7, "state_sha256": "b547d4ec9158ada6e317f0271636f20c0b2ea8fd222d07e943cb49c98929ed0a", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 8, "state_sha256": "706ad2dac4ccce35cf8f5ec117bcad7ba3ae44e8866bb359c8fdaef470ed1e65", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": 10, "state_index": 9, "state_sha256": "3668c3fb4286512ee868fdc5db8223e6fa7125484974299225c3a87b37759f40", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 0, "state_sha256": "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e", "success": 1, "policy_steps": 232}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 1, "state_sha256": "2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc", "success": 1, "policy_steps": 236}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 2, "state_sha256": "062dc4b945081bf31237b402969b8503a99fda3500b396d3fe98449c8872dfd4", "success": 1, "policy_steps": 227}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 3, "state_sha256": "01cbc7824b55a08fadaa6fb0397f43a3baf0ebdb90f25ec7d1d3db51313c4e94", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 4, "state_sha256": "ccf1b9956a832c5ba7e57eed974483435a70a1e7ab668b172a5555c75933abfe", "success": 1, "policy_steps": 224}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 5, "state_sha256": "5c2dd7b336c4b24847a71bddd11564db8cf57a2b1f3df5a00089be4965bd04dd", "success": 1, "policy_steps": 226}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 6, "state_sha256": "00807a6ba9dbbac9b3b21e413ce7301c65bd69a2bb392f87c45f5013a0cacfc7", "success": 1, "policy_steps": 224}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 7, "state_sha256": "b547d4ec9158ada6e317f0271636f20c0b2ea8fd222d07e943cb49c98929ed0a", "success": 0, "policy_steps": 280}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 8, "state_sha256": "706ad2dac4ccce35cf8f5ec117bcad7ba3ae44e8866bb359c8fdaef470ed1e65", "success": 1, "policy_steps": 272}
+RESULT {"suite": "libero_object", "task_index": 0, "base_y_cm": -10, "state_index": 9, "state_sha256": "3668c3fb4286512ee868fdc5db8223e6fa7125484974299225c3a87b37759f40", "success": 0, "policy_steps": 280}

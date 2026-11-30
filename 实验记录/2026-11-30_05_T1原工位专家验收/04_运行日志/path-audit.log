@@ -1,0 +1,58 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 20:52:15.044833: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 20:52:15.072403: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 20:52:15.072515: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 20:52:15.073399: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 20:52:15.078394: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 20:52:15.849928: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480/config.json.back.20261130_205232
+Updated config.json at: /workspace/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+('moving_table', 3000, 0, 0, 1, 1, 0.01966431923210621, 4.482129378295212e-09, 0.006526947477575947, 0.006526947054119106, 0, 0, 0, 0)
+('moving_table', 3000, 64, 1, 1, 1, 0.016059743240475655, 4.86811634059503e-09, 0.006741841943998325, 0.006741841667823783, 0, 0, 0, 0)
+('moving_table', 3000, 67, 2, 1, 1, 0.01575428806245327, 5.009212461493107e-09, 0.002479554238783511, 0.0024795532350540134, 1, 1, 1, 1)
+('moving_table', 3000, 72, 2, 1, 1, 0.015619787387549877, 5.026855434224024e-09, 0.0020001716959953467, 0.0020001729429435697, 1, 1, 1, 1)
+('moving_table', 3000, 84, 2, 1, 1, 0.015509533695876598, 5.286386777399639e-09, 0.002854029265201887, 0.002854029351835254, 1, 1, 1, 1)
+('moving_table', 3000, 90, 3, 1, 1, 0.015717199072241783, 5.732650726804807e-09, 0.0047187785394986635, 0.004718780541172025, 1, 1, 1, 1)
+('moving_table', 3001, 0, 0, 1, 1, 0.01950988359749317, 4.546076408836382e-09, 0.008216857158737193, 0.008216857951240539, 0, 0, 0, 0)
+('moving_table', 3001, 64, 1, 1, 1, 0.015331861563026905, 4.96455506796926e-09, 0.002888997970472968, 0.0028889974102783225, 0, 1, 1, 1)
+('moving_table', 3001, 67, 2, 1, 1, 0.015063928440213203, 4.9681218097785695e-09, 0.004910785971336371, 0.004910786971168525, 1, 1, 1, 1)
+('moving_table', 3001, 72, 2, 1, 1, 0.015253488905727863, 5.003712946298015e-09, 0.0016250591719436797, 0.0016250610432815675, 1, 1, 1, 1)
+('moving_table', 3001, 84, 2, 1, 1, 0.015500558540225029, 5.237592010561472e-09, 0.0018602994548861176, 0.0018603007091713003, 1, 1, 1, 1)
+('moving_table', 3001, 90, 3, 1, 1, 0.015274187549948692, 5.595372489416069e-09, 0.006225587638346341, 0.006225585968627931, 1, 1, 1, 1)
+('fixed_table', 3000, 0, 0, 1, 1, 0.020418062806129456, 4.594993561572262e-09, 0.005198160725428271, 0.005198160833282474, 0, 0, 0, 0)
+('fixed_table', 3000, 93, 1, 1, 1, 0.015453701838850975, 4.8173785007395624e-09, 0.005828222635546519, 0.005828221668138495, 0, 0, 0, 0)
+('fixed_table', 3000, 96, 2, 1, 1, 0.015392650850117207, 4.992116252785135e-09, 0.002126058141657524, 0.002126057953338622, 1, 1, 1, 1)
+('fixed_table', 3000, 101, 2, 1, 1, 0.01566612720489502, 5.036392185242544e-09, 0.0022557595472589773, 0.002255757661018353, 1, 1, 1, 1)
+('fixed_table', 3000, 113, 2, 1, 1, 0.015757862478494644, 5.4666773191547335e-09, 0.0036125167532157776, 0.003612518328609445, 1, 1, 1, 1)
+('fixed_table', 3000, 119, 3, 1, 1, 0.01571555621922016, 5.736026720733663e-09, 0.0036443067127927276, 0.003644307472648626, 1, 1, 1, 1)
+('fixed_table', 3001, 0, 0, 1, 1, 0.020321274176239967, 4.64626946407772e-09, 0.003954571423969257, 0.003954569518470764, 0, 0, 0, 0)
+('fixed_table', 3001, 76, 1, 1, 1, 0.015385126695036888, 4.804312355351688e-09, 0.007150650550909024, 0.007150650060167294, 0, 0, 0, 0)
+('fixed_table', 3001, 79, 2, 1, 1, 0.015439119189977646, 4.930292731945378e-09, 0.0029703763544972803, 0.0029703776190185527, 1, 1, 1, 1)
+('fixed_table', 3001, 84, 2, 1, 1, 0.01554859895259142, 4.988403289977554e-09, 0.0025838209800720193, 0.0025838216275024368, 1, 1, 1, 1)
+('fixed_table', 3001, 96, 2, 1, 1, 0.015584551729261875, 5.5100122728357626e-09, 0.06115976785209657, 0.06115976999980929, 1, 1, 1, 1)
+('fixed_table', 3001, 102, 3, 1, 1, 0.015528993681073189, 5.681610064367515e-09, 0.002662659119885752, 0.0026626587047195427, 1, 1, 1, 1)

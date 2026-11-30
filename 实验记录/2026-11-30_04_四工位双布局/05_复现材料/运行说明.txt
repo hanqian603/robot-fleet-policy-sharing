@@ -1,0 +1,32 @@
+运行目录与环境
+  工作站容器 user2-mergevla，容器内运行目录 /workspace/outputs/four-stations-20261130-v1。
+  python-env.sh 固定 EGL、容器内设备 0 和 MergeVLA/LIBERO 模块路径。设备 0 对应工作站的 RTX 5880 Ada 物理设备 1。
+  先按 provenance.txt 核对基座哈希、固定的两套代码版本及本地合并路径改动，再将本目录中的仿真与训练程序放入运行目录。stage-checkpoints.sh 为当前目录准备引用，运行一次即可。先导公开基座诊断需要原有公开合并 checkpoint。
+
+先导控制
+  bash python-env.sh pilot.py geometry
+  bash python-env.sh pilot.py public-control --trials 2
+  for i in 0 1 2 3; do bash python-env.sh reachability.py "$i"; done
+  bash python-env.sh reachability_paired.py
+
+新示教及训练
+  bash python-env.sh reference.py --record --attempts 60 --count 12
+  bash python-env.sh verify_demos.py
+  bash python-env.sh train_station.py 1 dual --steps 2 --batch 2 --run training-smoke
+  source <(head -n 5 python-env.sh)
+  export PATH=/workspace/venvs/mergevla/bin:$PATH
+  bash train-all.sh
+
+合并与评估
+  bash python-env.sh merge_stations.py dual native
+  bash python-env.sh merge_stations.py wrist native
+  bash python-env.sh merge_stations.py dual mean
+  bash python-env.sh eval_stations.py independent
+  bash python-env.sh eval_stations.py merged
+  bash python-env.sh eval_stations.py merged --camera wrist
+  bash python-env.sh eval_stations.py mean
+  bash python-env.sh eval_stations.py router
+  bash python-env.sh summarize_results.py
+
+本机图表
+  在此目录运行 camera_contact_sheet.py 按现有快照生成概览。plot_pilot_heatmaps.py 读取同级实验目录的真实 CSV。所有回放都是模拟器直接记录。

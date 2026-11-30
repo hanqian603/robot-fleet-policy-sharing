@@ -1,0 +1,11 @@
+suite,task_index,policy,yaw_deg,state_index,state_sha256,success,policy_steps
+libero_spatial,0,merged,0,0,4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed,1,68
+libero_spatial,0,merged,0,1,6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8,1,68
+libero_spatial,0,merged,0,2,a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0,1,80
+libero_spatial,0,merged,0,3,c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588,1,68
+libero_spatial,0,merged,0,4,63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536,1,73
+libero_spatial,0,merged,0,5,c9c2f8022034e9a0705daab34a7f5bf9947ac939dfc5cf5a0ab493a377028a02,1,67
+libero_spatial,0,merged,0,6,784dba596f01025199c62c3e262748c68f1f3b6ff92df2fd36aab8b5263bc0ce,1,69
+libero_spatial,0,merged,0,7,d297dd693cb3e13a607d16f211730e28c50b463f597f066ef2a424a8a036186c,1,79
+libero_spatial,0,merged,0,8,3f628d77bb395ff9ff2b248e18e5dea19d9b1103ed48b55df4eafa29188bd9f0,1,71
+libero_spatial,0,merged,0,9,6ccefe4bd69954c98ddc32f1acdcff81b5a66ed4304391089bbc027172b66d64,1,68

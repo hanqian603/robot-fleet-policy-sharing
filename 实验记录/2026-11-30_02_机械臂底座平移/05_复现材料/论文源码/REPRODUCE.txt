@@ -1,0 +1,13 @@
+MergeVLA robot-base translation experiment
+
+The included paired-rollouts.csv is the raw 60-rollout table from the recorded
+MergeVLA evaluation on LIBERO. The plot uses binary task-completion outcomes.
+
+To regenerate the vector PDF and preview PNG, install Matplotlib and run:
+  python make_figure.py
+
+To compile the one-page report using the included IEEE conference class:
+  tectonic mergevla_base_translation.tex
+
+Both commands assume this directory is the working directory. The report source
+also supports pdfLaTeX; run it twice to resolve the figure reference.

@@ -1,0 +1,5 @@
+assets: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/./assets
+bddl_files: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/./bddl_files
+benchmark_root: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero
+datasets: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/../datasets
+init_states: /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/libero/libero/./init_files

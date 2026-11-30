@@ -1,0 +1,17 @@
+layout,station,base_y_cm,task,name,state_index,state_sha256,success,steps,selected_task,router_scores
+moving_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+moving_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+moving_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+moving_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+moving_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+moving_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+moving_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+moving_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+fixed_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+fixed_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+fixed_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+fixed_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+fixed_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+fixed_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+fixed_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+fixed_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}

@@ -1,0 +1,34 @@
+{
+  "repo": "lerobot/smolvla_libero",
+  "revision": "a24f1f380461b665158d52acd140152c79e8b36d",
+  "files": {
+    "model.safetensors": {
+      "size": 906712520,
+      "sha256": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8"
+    },
+    "config.json": {
+      "size": 2241,
+      "sha256": "3ed3ed80ee077d94ff22942130642bb60e255443ee65da676bc88ab1684a7efe"
+    },
+    "policy_preprocessor.json": {
+      "size": 1866,
+      "sha256": "7beef33479fc22c9a45670154b3c7b909fb6d51dac3cd6db6f23376638b4ac11"
+    },
+    "policy_postprocessor.json": {
+      "size": 660,
+      "sha256": "3b51f092c70c710ce0213ee1b63bf51b4878ec67828dd2d67daf9ef51081a41a"
+    },
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": {
+      "size": 5676,
+      "sha256": "b0cdde6e8a6f49a8e19eefb376728e47c09d3b3cc20ce3a97c45619fe7a732d9"
+    },
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+      "size": 5676,
+      "sha256": "b0cdde6e8a6f49a8e19eefb376728e47c09d3b3cc20ce3a97c45619fe7a732d9"
+    },
+    "train_config.json": {
+      "size": 9421,
+      "sha256": "88a2c5529157b24a1b3c870e7652311d2aaef2fc0126c9cdb179dd7d879a33b5"
+    }
+  }
+}

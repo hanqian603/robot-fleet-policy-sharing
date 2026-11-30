@@ -1,0 +1,74 @@
+{
+  "baseline": {
+    "suite": "libero_spatial",
+    "successes": 10,
+    "trials": 10
+  },
+  "task_index": 0,
+  "nominal_yaw_deg": 0,
+  "shifted_yaw_deg": 25,
+  "seed": 7,
+  "tasks": {
+    "libero_spatial": {
+      "description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "policies": {
+        "expert": {
+          "original": 10,
+          "shifted": 10,
+          "trials_per_view": 10,
+          "failed_after_shift": 0,
+          "succeeded_after_shift": 0,
+          "drop_percentage_points": 0.0
+        },
+        "merged": {
+          "original": 10,
+          "shifted": 10,
+          "trials_per_view": 10,
+          "failed_after_shift": 0,
+          "succeeded_after_shift": 0,
+          "drop_percentage_points": 0.0
+        }
+      }
+    },
+    "libero_object": {
+      "description": "pick up the alphabet soup and place it in the basket",
+      "policies": {
+        "expert": {
+          "original": 8,
+          "shifted": 10,
+          "trials_per_view": 10,
+          "failed_after_shift": 0,
+          "succeeded_after_shift": 2,
+          "drop_percentage_points": -20.0
+        },
+        "merged": {
+          "original": 10,
+          "shifted": 10,
+          "trials_per_view": 10,
+          "failed_after_shift": 0,
+          "succeeded_after_shift": 0,
+          "drop_percentage_points": 0.0
+        }
+      }
+    }
+  },
+  "pooled": {
+    "expert": {
+      "original": 18,
+      "shifted": 20,
+      "trials_per_view": 20,
+      "failed_after_shift": 0,
+      "succeeded_after_shift": 2,
+      "drop_percentage_points": -10.0
+    },
+    "merged": {
+      "original": 20,
+      "shifted": 20,
+      "trials_per_view": 20,
+      "failed_after_shift": 0,
+      "succeeded_after_shift": 0,
+      "drop_percentage_points": 0.0
+    },
+    "drop_difference_merged_minus_expert_percentage_points": 10.0
+  }
+}

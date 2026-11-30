@@ -1,0 +1,38 @@
+\begin{abstract}
+We evaluated whether \mbox{MergeVLA} preserves task performance when the robot moves relative to a fixed front camera. We trained four experts and tested five policy configurations across four simulated stations and two layouts. All 320 rollouts failed, including at the training stations. Matched controls completed each task on some of the same initial states. The pilot establishes an evaluation protocol and leaves the effect of merging on position sensitivity unresolved.
+\end{abstract}
+
+\section{Introduction}
+Moving a robot can change its image under a fixed front camera and the motions needed to reach a target. We test every task at every station to study both effects.
+
+\section{Experimental Design}
+We simulated a LIBERO Panda~\cite{liu2023libero} at four lateral offsets along world~$Y$ ($-9$, $-3$, $+3$, and $+9$~cm). The front camera stayed fixed and the wrist camera followed the arm. In layout A, the arm and table scene translated together, preserving arm-relative task geometry. In layout B, only the arm translated.
+
+The tasks were drawer opening (T1), pushing a plate toward the stove (T2), bowl-on-plate placement (T3), and bottle-on-rack placement (T4). We collected 96 successful demonstrations. Each expert saw its assigned task and station in both layouts, with ten training and two development trajectories per layout. We fine-tuned the same backbone for 180 updates using rank-8 LoRA (batch size 2, seed 7).
+
+We compared independent dual-camera experts, task-selected MergeVLA~\cite{fu2026mergevla}, parameter averaging, MergeVLA with wrist-only retraining, and MergeVLA with automatic routing. Each configuration reused two held-out initial states per task across stations and layouts. Success was the simulator's binary task outcome.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.96\columnwidth]{paired_controls.pdf}
+  \caption{Controls on the policy test states. The scripted controller used simulator state. The public MergeVLA checkpoint was evaluated separately on T2. Each bar pools four stations and two initial states.}
+  \label{fig:paired-controls}
+\end{figure}
+
+\newpage
+
+\section{Results}
+Table~\ref{tab:policy-results} reports 0/32 for each configuration in each layout. Independent experts scored 0/8 at their training stations and 0/24 elsewhere per layout. The automatic router selected T3 for all 64 trials, matching the requested task in 16/64.
+
+\begin{table}[!ht]
+\centering
+\caption{Policy successes per layout. Two paired initial states per station--task cell.}
+\label{tab:policy-results}
+\setlength{\tabcolsep}{4pt}
+\input{policy_rows}
+\end{table}
+
+In the paired controls (Fig.~\ref{fig:paired-controls}), the scripted controller completed T1, T3, and T4 in 8/8 trials per task in each layout. It completed T2 in 0/8 per layout, and the public checkpoint completed T2 in 4/8 per layout. These outcomes confirm that some of the same starting conditions supported successful execution.
+
+\section{Discussion}
+Extending drawer-expert training to 960 updates reduced the mean absolute error of the six normalized motion commands on 32 development frames from 0.1605 to 0.0747. The resulting expert completed 0/4 development rollouts at its training station. This pilot used one seed, two test states per task, and one arm in the scene at a time. The station offsets are simulation settings. Reliable closed-loop success at the training stations is needed before the two layouts can distinguish an effect of merging on position sensitivity.
