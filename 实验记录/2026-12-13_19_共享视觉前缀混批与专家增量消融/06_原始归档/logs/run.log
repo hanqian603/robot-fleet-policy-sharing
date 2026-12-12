@@ -1,0 +1,476 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-12 21:18:59.082448: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-12 21:18:59.107764: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-12 21:18:59.107866: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-12 21:18:59.108831: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-12 21:18:59.113201: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-12 21:18:59.777437: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp19-prefix-20261213/goal_19/config.json.back.20261212_211916
+Updated config.json at: /workspace/outputs/exp19-prefix-20261213/goal_19/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+LOCKED e20187a89011d7ac7c05e3e34047796a017aad7f88b4a7f6995171d3a0d1870a
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+READY ['open the middle drawer of the cabinet', 'push the plate to the front of the stove', 'put the bowl on the plate', 'put the wine bottle on the rack']
+WEIGHTS A {'resident': 11434141696, 'shared': False}
+BATCH A 0 [1, 1, 1, 1] 16 4.581
+BATCH A 1 [1, 1, 1, 1] 38 8.286
+BATCH A 2 [1, 1, 1, 1] 31 7.329
+BATCH A 3 [1, 1, 1, 0] 38 8.072
+BATCH A 4 [1, 1, 1, 1] 17 4.949
+BATCH A 5 [1, 1, 1, 1] 15 4.507
+BATCH A 6 [1, 1, 1, 1] 28 6.964
+BATCH A 7 [1, 1, 1, 1] 15 4.536
+BATCH A 8 [1, 1, 1, 1] 17 4.882
+BATCH A 9 [1, 1, 1, 1] 16 4.658
+BATCH A 10 [1, 1, 1, 0] 38 8.434
+BATCH A 11 [1, 1, 1, 1] 16 4.776
+BATCH A 12 [1, 1, 1, 1] 16 4.817
+BATCH A 13 [1, 1, 1, 1] 16 4.645
+BATCH A 14 [1, 1, 1, 0] 38 8.341
+BATCH A 15 [1, 1, 1, 1] 21 5.481
+BATCH A 16 [1, 1, 1, 0] 38 8.5
+BATCH A 17 [1, 0, 1, 1] 38 7.996
+BATCH A 18 [1, 1, 1, 1] 17 4.889
+BATCH A 19 [1, 1, 1, 1] 28 6.84
+BATCH A 20 [1, 0, 1, 1] 38 8.288
+BATCH A 21 [1, 1, 1, 1] 19 5.216
+BATCH A 22 [1, 1, 1, 1] 17 4.633
+BATCH A 23 [1, 0, 1, 1] 38 8.223
+BATCH A 24 [1, 1, 1, 1] 25 6.274
+BATCH A 25 [1, 1, 1, 1] 19 5.215
+BATCH A 26 [1, 1, 1, 1] 20 5.243
+BATCH A 27 [1, 1, 1, 1] 19 5.215
+BATCH A 28 [1, 1, 1, 1] 33 7.35
+BATCH A 29 [1, 0, 1, 1] 38 8.097
+BATCH A 30 [1, 1, 1, 1] 35 7.813
+BATCH A 31 [1, 1, 1, 1] 23 5.822
+BATCH A 32 [1, 1, 1, 1] 28 6.587
+BATCH A 33 [1, 1, 1, 1] 17 4.925
+BATCH A 34 [1, 1, 1, 0] 38 9.437
+BATCH A 35 [1, 1, 1, 1] 16 4.727
+BATCH A 36 [1, 1, 1, 1] 18 5.208
+BATCH A 37 [1, 1, 1, 1] 16 4.752
+BATCH A 38 [1, 0, 1, 0] 38 9.627
+BATCH A 39 [1, 1, 1, 1] 15 4.475
+BATCH A 40 [1, 1, 1, 1] 34 7.563
+BATCH A 41 [1, 1, 1, 0] 38 8.469
+BATCH A 42 [1, 1, 1, 1] 17 4.965
+BATCH A 43 [1, 1, 1, 1] 16 4.772
+BATCH A 44 [1, 1, 1, 1] 17 5.007
+BATCH A 45 [1, 1, 1, 0] 38 7.977
+BATCH A 46 [1, 1, 1, 1] 18 5.219
+BATCH A 47 [1, 1, 1, 0] 38 8.058
+BATCH A 48 [1, 1, 1, 1] 17 4.745
+BATCH A 49 [1, 1, 1, 1] 16 4.797
+WEIGHTS S {'hash': 'd517967028d41e0bd407ebfb5bbf667b68feb1b1950511ac078d4fbe270e73fa', 'changed_keys': 0, 'elements': 477165088, 'resident': 11442661376, 'shared': False}
+BATCH S 0 [1, 0, 1, 0] 38 9.449
+BATCH S 1 [1, 1, 1, 1] 19 5.32
+BATCH S 2 [1, 1, 1, 1] 18 5.11
+BATCH S 3 [1, 1, 1, 1] 17 4.928
+BATCH S 4 [1, 1, 1, 0] 38 8.543
+BATCH S 5 [1, 1, 1, 1] 18 4.986
+BATCH S 6 [1, 1, 1, 1] 19 5.325
+BATCH S 7 [1, 0, 1, 1] 38 9.175
+BATCH S 8 [1, 0, 1, 1] 38 8.575
+BATCH S 9 [1, 1, 1, 1] 18 5.103
+BATCH S 10 [1, 1, 1, 1] 17 4.965
+BATCH S 11 [1, 0, 1, 1] 38 8.648
+BATCH S 12 [1, 0, 1, 1] 38 8.658
+BATCH S 13 [1, 1, 1, 1] 35 8.192
+BATCH S 14 [1, 1, 1, 1] 24 6.207
+BATCH S 15 [1, 1, 1, 1] 29 7.001
+BATCH S 16 [1, 1, 1, 0] 38 9.392
+BATCH S 17 [1, 0, 1, 1] 38 8.212
+BATCH S 18 [1, 1, 1, 1] 21 5.697
+BATCH S 19 [1, 1, 1, 1] 33 7.777
+BATCH S 20 [1, 0, 1, 0] 38 9.665
+BATCH S 21 [1, 1, 1, 1] 33 8.033
+BATCH S 22 [1, 1, 1, 1] 17 4.862
+BATCH S 23 [1, 1, 1, 1] 38 8.305
+BATCH S 24 [1, 1, 1, 1] 24 6.138
+BATCH S 25 [0, 1, 1, 1] 38 8.55
+BATCH S 26 [1, 0, 1, 1] 38 8.497
+BATCH S 27 [1, 1, 1, 1] 18 4.981
+BATCH S 28 [1, 1, 1, 1] 17 4.877
+BATCH S 29 [1, 1, 1, 1] 30 7.321
+BATCH S 30 [1, 0, 1, 0] 38 9.328
+BATCH S 31 [1, 1, 1, 1] 30 7.386
+BATCH S 32 [1, 0, 1, 0] 38 9.777
+BATCH S 33 [1, 1, 1, 0] 38 9.294
+BATCH S 34 [1, 1, 1, 1] 22 5.683
+BATCH S 35 [0, 0, 1, 0] 38 11.01
+BATCH S 36 [1, 0, 1, 1] 38 8.456
+BATCH S 37 [1, 1, 1, 1] 20 5.483
+BATCH S 38 [1, 0, 1, 1] 38 8.148
+BATCH S 39 [1, 1, 1, 1] 19 5.281
+BATCH S 40 [1, 1, 1, 1] 22 5.822
+BATCH S 41 [1, 0, 1, 1] 38 8.488
+BATCH S 42 [1, 1, 1, 1] 35 8.125
+BATCH S 43 [1, 0, 1, 1] 38 8.726
+BATCH S 44 [1, 1, 1, 1] 28 6.847
+BATCH S 45 [1, 1, 1, 1] 36 8.202
+BATCH S 46 [1, 1, 1, 1] 20 5.662
+BATCH S 47 [1, 1, 1, 0] 38 8.867
+BATCH S 48 [1, 1, 1, 1] 18 5.114
+BATCH S 49 [1, 0, 1, 0] 38 9.996
+WEIGHTS M {'hash': 'd517967028d41e0bd407ebfb5bbf667b68feb1b1950511ac078d4fbe270e73fa', 'changed_keys': 0, 'elements': 477165088, 'resident': 8389528064, 'shared': True}
+BATCH M 0 [1, 1, 1, 0] 38 8.85
+BATCH M 1 [1, 1, 1, 1] 17 4.536
+BATCH M 2 [1, 1, 1, 1] 20 5.21
+BATCH M 3 [1, 1, 1, 1] 18 4.831
+BATCH M 4 [1, 1, 1, 1] 20 5.217
+BATCH M 5 [1, 1, 1, 1] 17 4.6
+BATCH M 6 [1, 1, 1, 1] 18 4.666
+BATCH M 7 [1, 0, 1, 1] 38 8.062
+BATCH M 8 [1, 0, 1, 1] 38 8.233
+BATCH M 9 [1, 1, 1, 0] 38 7.6
+BATCH M 10 [1, 1, 1, 1] 17 4.68
+BATCH M 11 [1, 0, 1, 1] 38 8.456
+BATCH M 12 [1, 0, 1, 1] 38 8.385
+BATCH M 13 [1, 1, 1, 1] 26 6.144
+BATCH M 14 [1, 1, 1, 0] 38 9.295
+BATCH M 15 [1, 1, 1, 1] 30 7.297
+BATCH M 16 [1, 0, 1, 0] 38 9.15
+BATCH M 17 [1, 0, 1, 1] 38 7.684
+BATCH M 18 [1, 1, 1, 1] 17 4.561
+BATCH M 19 [1, 1, 1, 1] 33 7.245
+BATCH M 20 [1, 0, 1, 0] 38 9.064
+BATCH M 21 [1, 1, 1, 1] 27 6.482
+BATCH M 22 [1, 1, 1, 1] 17 4.556
+BATCH M 23 [1, 0, 1, 1] 38 7.97
+BATCH M 24 [1, 1, 1, 1] 19 4.962
+BATCH M 25 [1, 1, 1, 1] 20 5.147
+BATCH M 26 [1, 0, 1, 1] 38 8.251
+BATCH M 27 [1, 1, 1, 1] 18 4.717
+BATCH M 28 [1, 1, 1, 1] 17 4.559
+BATCH M 29 [1, 1, 1, 1] 21 5.283
+BATCH M 30 [1, 0, 1, 0] 38 8.797
+BATCH M 31 [1, 1, 1, 1] 33 7.455
+BATCH M 32 [1, 1, 1, 1] 38 7.993
+BATCH M 33 [1, 1, 1, 0] 38 8.87
+BATCH M 34 [1, 1, 1, 0] 38 9.078
+BATCH M 35 [0, 0, 1, 1] 38 9.673
+BATCH M 36 [1, 0, 1, 1] 38 8.178
+BATCH M 37 [1, 1, 1, 1] 20 5.224
+BATCH M 38 [1, 0, 1, 1] 38 7.74
+BATCH M 39 [1, 1, 1, 1] 19 4.869
+BATCH M 40 [1, 1, 1, 1] 21 5.267
+BATCH M 41 [1, 0, 1, 1] 38 8.174
+BATCH M 42 [1, 0, 1, 1] 38 8.262
+BATCH M 43 [1, 0, 1, 1] 38 8.308
+BATCH M 44 [1, 1, 1, 1] 28 6.565
+BATCH M 45 [1, 0, 1, 1] 38 8.168
+BATCH M 46 [1, 1, 1, 1] 22 5.53
+BATCH M 47 [1, 0, 1, 0] 38 9.247
+BATCH M 48 [1, 1, 1, 1] 19 4.805
+BATCH M 49 [1, 0, 1, 1] 38 8.193
+WEIGHTS B {'hash': 'e82f5206e6ad6952d71066f89eeefe823dc7fddbc511abfb27caed422455c344', 'changed_keys': 138, 'elements': 477165088, 'resident': 8389528064, 'shared': True}
+BATCH B 0 [1, 1, 1, 1] 20 5.138
+BATCH B 1 [1, 1, 1, 1] 32 7.215
+BATCH B 2 [1, 1, 1, 1] 21 5.402
+BATCH B 3 [1, 1, 1, 1] 30 6.799
+BATCH B 4 [1, 1, 1, 1] 20 5.104
+BATCH B 5 [1, 1, 1, 1] 20 5.125
+BATCH B 6 [1, 0, 1, 0] 38 9.08
+BATCH B 7 [1, 0, 1, 1] 38 8.26
+BATCH B 8 [1, 1, 1, 1] 32 7.345
+BATCH B 9 [1, 1, 1, 1] 20 5.06
+BATCH B 10 [1, 1, 1, 1] 23 5.691
+BATCH B 11 [1, 0, 1, 1] 38 8.053
+BATCH B 12 [1, 0, 1, 1] 38 8.257
+BATCH B 13 [1, 1, 1, 1] 31 7.0
+BATCH B 14 [0, 1, 1, 0] 38 9.829
+BATCH B 15 [1, 0, 1, 1] 38 8.093
+BATCH B 16 [1, 1, 1, 0] 38 8.781
+BATCH B 17 [1, 1, 1, 1] 28 6.511
+BATCH B 18 [0, 1, 1, 1] 38 8.239
+BATCH B 19 [1, 0, 1, 1] 38 8.373
+BATCH B 20 [1, 0, 1, 1] 38 8.24
+BATCH B 21 [1, 1, 1, 1] 29 7.114
+BATCH B 22 [1, 1, 1, 1] 19 4.92
+BATCH B 23 [0, 1, 1, 1] 38 8.267
+BATCH B 24 [1, 0, 1, 1] 38 8.212
+BATCH B 25 [1, 1, 1, 0] 38 8.321
+BATCH B 26 [1, 0, 1, 1] 38 8.219
+BATCH B 27 [1, 1, 1, 1] 26 6.226
+BATCH B 28 [1, 1, 1, 1] 18 4.629
+BATCH B 29 [1, 0, 1, 1] 38 8.394
+BATCH B 30 [1, 0, 1, 0] 38 9.024
+BATCH B 31 [1, 1, 1, 1] 34 7.638
+BATCH B 32 [1, 0, 1, 0] 38 9.163
+BATCH B 33 [1, 1, 1, 1] 33 7.383
+BATCH B 34 [1, 0, 1, 1] 38 8.167
+BATCH B 35 [1, 1, 1, 1] 26 6.351
+BATCH B 36 [1, 0, 1, 1] 38 8.44
+BATCH B 37 [1, 1, 1, 1] 20 5.127
+BATCH B 38 [1, 0, 1, 1] 38 7.751
+BATCH B 39 [1, 1, 1, 0] 38 8.764
+BATCH B 40 [1, 1, 1, 1] 38 8.213
+BATCH B 41 [1, 1, 1, 1] 29 6.563
+BATCH B 42 [1, 0, 1, 1] 38 8.304
+BATCH B 43 [1, 1, 1, 0] 38 8.84
+BATCH B 44 [1, 1, 1, 1] 26 6.225
+BATCH B 45 [1, 1, 1, 1] 29 6.667
+BATCH B 46 [1, 1, 1, 1] 31 7.132
+BATCH B 47 [1, 1, 1, 0] 38 8.893
+BATCH B 48 [1, 1, 1, 1] 20 5.121
+BATCH B 49 [1, 0, 1, 0] 38 9.329
+WEIGHTS D1 {'hash': 'f1a7359d43a7abfcd2c79023bab8d7e3ea8e39d1bf8353c2ba7c2500a5e23c6e', 'changed_keys': 138, 'elements': 477165088, 'resident': 8389528064, 'shared': True}
+BATCH D1 0 [1, 0, 1, 1] 38 7.771
+BATCH D1 1 [1, 1, 1, 1] 17 4.596
+BATCH D1 2 [1, 1, 1, 1] 18 4.885
+BATCH D1 3 [1, 1, 1, 0] 38 8.258
+BATCH D1 4 [1, 1, 1, 1] 20 5.097
+BATCH D1 5 [1, 1, 1, 1] 18 4.854
+BATCH D1 6 [1, 1, 1, 1] 18 4.707
+BATCH D1 7 [1, 0, 1, 1] 38 8.195
+BATCH D1 8 [1, 1, 1, 1] 28 6.47
+BATCH D1 9 [1, 1, 1, 0] 38 7.622
+BATCH D1 10 [1, 1, 1, 1] 19 4.913
+BATCH D1 11 [1, 1, 1, 1] 22 5.553
+BATCH D1 12 [1, 0, 1, 1] 38 8.342
+BATCH D1 13 [1, 1, 1, 1] 21 5.301
+BATCH D1 14 [1, 1, 1, 1] 28 6.844
+BATCH D1 15 [1, 1, 1, 1] 29 6.694
+BATCH D1 16 [1, 1, 1, 0] 38 9.047
+BATCH D1 17 [1, 0, 1, 1] 38 7.915
+BATCH D1 18 [0, 1, 1, 1] 38 8.253
+BATCH D1 19 [1, 1, 1, 1] 33 7.538
+BATCH D1 20 [1, 0, 1, 1] 38 8.254
+BATCH D1 21 [1, 1, 1, 1] 20 5.24
+BATCH D1 22 [1, 1, 1, 1] 18 4.675
+BATCH D1 23 [1, 1, 1, 1] 21 5.401
+BATCH D1 24 [1, 1, 1, 1] 18 4.824
+BATCH D1 25 [1, 1, 1, 1] 22 5.361
+BATCH D1 26 [1, 1, 1, 1] 37 8.093
+BATCH D1 27 [1, 1, 1, 1] 18 4.718
+BATCH D1 28 [1, 1, 1, 1] 17 4.445
+BATCH D1 29 [1, 1, 1, 1] 27 6.568
+BATCH D1 30 [1, 0, 1, 0] 38 8.735
+BATCH D1 31 [1, 1, 1, 1] 30 7.229
+BATCH D1 32 [1, 0, 1, 0] 38 9.314
+BATCH D1 33 [1, 0, 1, 1] 38 8.897
+BATCH D1 34 [1, 1, 1, 1] 38 8.451
+BATCH D1 35 [1, 0, 1, 1] 38 8.799
+BATCH D1 36 [1, 0, 1, 1] 38 8.137
+BATCH D1 37 [1, 1, 1, 1] 22 5.66
+BATCH D1 38 [1, 0, 1, 1] 38 7.718
+BATCH D1 39 [1, 1, 1, 1] 19 4.737
+BATCH D1 40 [1, 1, 1, 1] 27 6.401
+BATCH D1 41 [1, 0, 1, 1] 38 8.259
+BATCH D1 42 [1, 0, 1, 1] 38 8.418
+BATCH D1 43 [1, 0, 1, 1] 38 8.551
+BATCH D1 44 [1, 1, 1, 1] 28 6.564
+BATCH D1 45 [1, 1, 1, 1] 36 7.922
+BATCH D1 46 [1, 1, 1, 1] 19 4.936
+BATCH D1 47 [1, 0, 1, 1] 38 8.275
+BATCH D1 48 [1, 1, 1, 1] 23 5.601
+BATCH D1 49 [1, 0, 1, 1] 38 8.476
+WEIGHTS D2 {'hash': 'f923831484c8a11a0c48523e4d00809f6a87ff0c3cf606f87df2395745c9ffe3', 'changed_keys': 138, 'elements': 477165088, 'resident': 8389528064, 'shared': True}
+BATCH D2 0 [1, 1, 1, 0] 38 9.11
+BATCH D2 1 [1, 0, 1, 1] 38 8.298
+BATCH D2 2 [1, 1, 1, 1] 18 4.95
+BATCH D2 3 [1, 1, 1, 1] 33 7.403
+BATCH D2 4 [1, 0, 1, 0] 38 9.33
+BATCH D2 5 [1, 1, 1, 1] 20 5.115
+BATCH D2 6 [1, 0, 1, 1] 38 8.744
+BATCH D2 7 [1, 0, 1, 0] 38 9.23
+BATCH D2 8 [1, 1, 1, 1] 32 7.272
+BATCH D2 9 [1, 1, 1, 1] 19 4.919
+BATCH D2 10 [1, 1, 1, 0] 38 8.242
+BATCH D2 11 [1, 0, 1, 1] 38 8.111
+BATCH D2 12 [1, 0, 1, 1] 38 8.422
+BATCH D2 13 [1, 1, 1, 1] 35 7.839
+BATCH D2 14 [1, 1, 1, 0] 38 9.371
+BATCH D2 15 [1, 0, 1, 1] 38 8.468
+BATCH D2 16 [1, 1, 1, 1] 30 6.88
+BATCH D2 17 [1, 0, 1, 1] 38 7.853
+BATCH D2 18 [1, 1, 1, 1] 34 7.752
+BATCH D2 19 [1, 0, 1, 1] 38 8.403
+BATCH D2 20 [1, 0, 1, 0] 38 9.282
+BATCH D2 21 [1, 1, 1, 1] 34 7.515
+BATCH D2 22 [1, 1, 1, 1] 18 4.809
+BATCH D2 23 [1, 0, 1, 1] 38 8.049
+BATCH D2 24 [1, 0, 1, 1] 38 8.149
+BATCH D2 25 [1, 1, 1, 0] 38 9.828
+BATCH D2 26 [1, 0, 1, 1] 38 8.359
+BATCH D2 27 [1, 1, 1, 1] 30 6.951
+BATCH D2 28 [1, 1, 1, 1] 20 5.106
+BATCH D2 29 [1, 0, 1, 1] 38 8.58
+BATCH D2 30 [1, 0, 1, 0] 38 8.83
+BATCH D2 31 [1, 1, 1, 1] 34 7.823
+BATCH D2 32 [1, 0, 1, 0] 38 9.17
+BATCH D2 33 [1, 0, 1, 1] 38 8.897
+BATCH D2 34 [1, 0, 1, 1] 38 8.672
+BATCH D2 35 [1, 0, 1, 1] 38 8.547
+BATCH D2 36 [1, 1, 1, 1] 28 7.077
+BATCH D2 37 [1, 1, 1, 1] 22 5.944
+BATCH D2 38 [1, 0, 1, 1] 38 8.0
+BATCH D2 39 [1, 1, 1, 1] 21 5.243
+BATCH D2 40 [1, 0, 1, 1] 38 8.312
+BATCH D2 41 [1, 1, 1, 1] 31 7.111
+BATCH D2 42 [1, 0, 1, 1] 38 8.468
+BATCH D2 43 [1, 0, 1, 1] 38 8.37
+BATCH D2 44 [1, 1, 1, 1] 30 6.895
+BATCH D2 45 [1, 0, 1, 1] 38 8.432
+BATCH D2 46 [1, 0, 1, 1] 38 8.217
+BATCH D2 47 [1, 0, 1, 0] 38 9.534
+BATCH D2 48 [1, 1, 1, 1] 23 5.728
+BATCH D2 49 [1, 0, 1, 1] 38 8.478
+WEIGHTS D3 {'hash': '8b2f8d8d95e4a8337f02062bdd199c64a11828a9a5d33f2dfadf245bd4b6e2e1', 'changed_keys': 138, 'elements': 477165088, 'resident': 8389528064, 'shared': True}
+BATCH D3 0 [1, 1, 1, 0] 38 9.101
+BATCH D3 1 [1, 1, 1, 1] 17 4.594
+BATCH D3 2 [1, 1, 1, 1] 18 4.881
+BATCH D3 3 [1, 1, 1, 1] 17 4.581
+BATCH D3 4 [1, 1, 1, 1] 19 4.941
+BATCH D3 5 [1, 1, 1, 1] 20 5.095
+BATCH D3 6 [1, 1, 1, 0] 38 7.932
+BATCH D3 7 [1, 0, 1, 1] 38 8.302
+BATCH D3 8 [1, 1, 1, 1] 30 6.855
+BATCH D3 9 [1, 1, 1, 1] 17 4.632
+BATCH D3 10 [1, 1, 1, 1] 18 4.837
+BATCH D3 11 [1, 1, 1, 1] 31 7.129
+BATCH D3 12 [1, 0, 1, 1] 38 8.414
+BATCH D3 13 [1, 1, 1, 1] 20 5.2
+BATCH D3 14 [1, 1, 1, 1] 23 6.162
+BATCH D3 15 [1, 1, 1, 1] 30 7.336
+BATCH D3 16 [1, 0, 1, 1] 38 8.612
+BATCH D3 17 [1, 0, 1, 1] 38 7.926
+BATCH D3 18 [1, 1, 1, 1] 17 4.677
+BATCH D3 19 [1, 1, 1, 1] 32 7.305
+BATCH D3 20 [1, 0, 1, 0] 38 9.066
+BATCH D3 21 [1, 1, 1, 1] 34 7.831
+BATCH D3 22 [1, 1, 1, 1] 17 4.664
+BATCH D3 23 [1, 1, 1, 1] 19 5.061
+BATCH D3 24 [1, 1, 1, 1] 38 8.139
+BATCH D3 25 [1, 1, 1, 0] 38 8.376
+BATCH D3 26 [1, 0, 1, 1] 38 8.303
+BATCH D3 27 [1, 1, 1, 1] 20 5.071
+BATCH D3 28 [1, 1, 1, 1] 17 4.593
+BATCH D3 29 [1, 1, 1, 1] 26 6.352
+BATCH D3 30 [1, 0, 1, 0] 38 8.958
+BATCH D3 31 [1, 1, 1, 1] 33 7.552
+BATCH D3 32 [1, 0, 1, 1] 38 8.002
+BATCH D3 33 [1, 1, 1, 1] 31 7.328
+BATCH D3 34 [1, 1, 1, 1] 33 7.602
+BATCH D3 35 [0, 1, 1, 1] 38 8.769
+BATCH D3 36 [1, 0, 1, 1] 38 8.378
+BATCH D3 37 [1, 1, 1, 1] 20 5.119
+BATCH D3 38 [1, 0, 1, 1] 38 7.89
+BATCH D3 39 [1, 1, 1, 1] 18 4.774
+BATCH D3 40 [1, 1, 1, 1] 23 5.592
+BATCH D3 41 [1, 0, 1, 1] 38 8.413
+BATCH D3 42 [1, 0, 1, 1] 38 8.532
+BATCH D3 43 [1, 0, 1, 1] 38 8.576
+BATCH D3 44 [1, 0, 1, 1] 38 8.206
+BATCH D3 45 [1, 1, 1, 1] 27 6.583
+BATCH D3 46 [1, 1, 1, 1] 19 4.989
+BATCH D3 47 [1, 1, 1, 1] 18 4.907
+BATCH D3 48 [1, 1, 1, 1] 36 8.116
+BATCH D3 49 [1, 0, 1, 1] 38 8.342
+WEIGHTS D4 {'hash': 'af88bb97831d9107c5ee5b953fb5a58375013eaf05f2124bbcd77781f80b76a0', 'changed_keys': 138, 'elements': 477165088, 'resident': 8389528064, 'shared': True}
+BATCH D4 0 [1, 1, 1, 0] 38 8.264
+BATCH D4 1 [1, 1, 1, 1] 18 4.924
+BATCH D4 2 [1, 1, 1, 1] 18 4.932
+BATCH D4 3 [1, 1, 1, 0] 38 8.111
+BATCH D4 4 [1, 1, 1, 1] 23 5.781
+BATCH D4 5 [1, 1, 1, 1] 17 4.677
+BATCH D4 6 [1, 1, 1, 1] 22 5.589
+BATCH D4 7 [1, 1, 1, 0] 38 9.225
+BATCH D4 8 [1, 0, 1, 1] 38 8.448
+BATCH D4 9 [1, 1, 1, 1] 17 4.508
+BATCH D4 10 [1, 1, 1, 0] 38 8.157
+BATCH D4 11 [1, 0, 1, 1] 38 8.611
+BATCH D4 12 [1, 0, 1, 1] 38 8.537
+BATCH D4 13 [1, 1, 1, 1] 20 5.294
+BATCH D4 14 [1, 1, 1, 0] 38 8.824
+BATCH D4 15 [1, 1, 1, 1] 30 7.268
+BATCH D4 16 [1, 0, 1, 1] 38 8.643
+BATCH D4 17 [1, 0, 1, 1] 38 7.989
+BATCH D4 18 [0, 1, 1, 1] 38 8.345
+BATCH D4 19 [1, 0, 1, 1] 38 8.465
+BATCH D4 20 [1, 0, 1, 0] 38 9.13
+BATCH D4 21 [1, 1, 1, 1] 21 5.593
+BATCH D4 22 [1, 1, 1, 1] 20 5.101
+BATCH D4 23 [1, 1, 1, 1] 23 5.737
+BATCH D4 24 [1, 1, 1, 1] 19 5.081
+BATCH D4 25 [0, 1, 1, 0] 38 9.309
+BATCH D4 26 [1, 0, 1, 1] 38 8.723
+BATCH D4 27 [1, 1, 1, 1] 28 6.704
+BATCH D4 28 [1, 1, 1, 1] 17 4.659
+BATCH D4 29 [1, 1, 1, 1] 30 7.112
+BATCH D4 30 [1, 0, 1, 1] 38 8.144
+BATCH D4 31 [1, 1, 1, 1] 19 5.122
+BATCH D4 32 [1, 0, 1, 1] 38 8.309
+BATCH D4 33 [1, 1, 1, 1] 28 6.848
+BATCH D4 34 [1, 1, 1, 1] 38 8.311
+BATCH D4 35 [1, 0, 1, 0] 38 10.049
+BATCH D4 36 [1, 0, 1, 1] 38 8.429
+BATCH D4 37 [1, 1, 1, 1] 19 5.126
+BATCH D4 38 [1, 1, 1, 1] 28 6.315
+BATCH D4 39 [1, 1, 1, 1] 19 4.967
+BATCH D4 40 [1, 1, 1, 1] 20 5.266
+BATCH D4 41 [1, 0, 1, 1] 38 8.408
+BATCH D4 42 [1, 0, 1, 1] 38 8.457
+BATCH D4 43 [1, 1, 1, 1] 20 5.284
+BATCH D4 44 [1, 1, 1, 1] 27 6.698
+BATCH D4 45 [1, 0, 1, 1] 38 8.582
+BATCH D4 46 [1, 1, 1, 1] 19 5.023
+BATCH D4 47 [1, 1, 1, 0] 38 8.706
+BATCH D4 48 [1, 1, 1, 1] 17 4.705
+BATCH D4 49 [1, 0, 1, 0] 38 9.458
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+COMPLETE e20187a89011d7ac7c05e3e34047796a017aad7f88b4a7f6995171d3a0d1870a

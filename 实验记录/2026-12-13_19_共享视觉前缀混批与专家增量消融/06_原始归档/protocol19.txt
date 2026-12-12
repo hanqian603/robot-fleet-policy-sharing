@@ -1,0 +1,10 @@
+Exp19. Fixed before evaluation. Seeds 190120..190169. T1-T4 at V1-V4. All 8 conditions use these same starts.
+A: full folded independent experts, serve serially. S: Exp18 V2L0 served serially. M: same weights, one batched visual prefix.
+B: M with just the visual prefix replaced by Goal. Dj: M prefix computed with expert j replaced by Goal in four-way FP32 mean.
+Only visual patch embedding and blocks 0..15/0..17 are intervened on. Projection and action query stay averaged except in A.
+Fixed private vision suffix, language, head, state projector, normalization. No demonstration access, calibration or training.
+Each cohort starts four distinct tasks together. At each inference, use only active requests. No padding. Stop at success or 300 steps.
+Report every task separately. Paired two-sided exact McNemar M vs each alternative per task, one Holm family of 28 at .05.
+No noninferiority margin, no tuning or selection. Paired data are not proof of equivalence.
+Time from ready observations to processed action chunks, GPU synchronized; also report model-only and simulated execution.
+Report throughput with four active tasks separately from all active requests. Record allocated and peak CUDA tensor memory.

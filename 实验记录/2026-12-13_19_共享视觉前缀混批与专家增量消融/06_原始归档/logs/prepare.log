@@ -1,0 +1,19 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+POOL 1 50 50 (50, 79) open the middle drawer of the cabinet
+CHECK 1 1 ['151dfd2296', '8f47aed272', 'bfc3944cea', 'bd98c844fb']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+POOL 2 50 50 (50, 79) push the plate to the front of the stove
+CHECK 2 2 ['151dfd2296', '8f47aed272', 'bfc3944cea', 'aece669500']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+POOL 3 50 50 (50, 79) put the bowl on the plate
+CHECK 3 3 ['151dfd2296', '8f47aed272', 'bfc3944cea', 'b2a640932e']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+POOL 4 50 50 (50, 79) put the wine bottle on the rack
+CHECK 4 4 ['151dfd2296', '8f47aed272', 'bfc3944cea', 'aa35924a98']

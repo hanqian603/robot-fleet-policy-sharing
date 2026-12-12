@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验 19 · 共享视觉前缀与混批闭环</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f3;color:#16343e;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:1120px;padding:24px 18px 40px}h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,34px);margin:5px 0}h2{font-size:19px;margin-bottom:6px}p,small{color:#42616a}small{font-size:13px}header b{color:#09695d;font-size:13px;letter-spacing:1px}
+section,.card{background:white;padding:18px 20px;margin-top:15px;border-radius:13px;border:1px solid #d6e2de;min-width:0}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{font-size:14px;color:#49666b}.card strong{display:block;color:#126659;font-size:26px}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #bbcdc9;border-radius:7px;padding:5px 9px;background:white}
+button:hover,button:focus-visible,select:focus-visible{outline:2px solid #193c47}select{max-width:100%}.scroll{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;white-space:nowrap}th,td{padding:6px 9px;border-bottom:1px solid #e0e8e4}th{background:#eff5f2}th:first-child,td:first-child{text-align:left}td button{padding:0 8px}.chosen{background:#e4f4ee;font-weight:650}#panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}#panel>div{min-width:0}#pick{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#delta{font-size:20px;font-weight:700;margin-bottom:6px}
+#seeds{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-bottom:8px}
+#seeds button{padding:4px 1px;border:none;font-size:13px;font-weight:650}#seeds button.on{outline:2px solid #bd6c10;outline-offset:0}
+.win{background:#0c6b60;color:white}.loss{background:#a14c32;color:white}.both{background:#c5e2d9}.none{background:#e7eceb}
+#legend{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0}#legend b{padding:2px 7px;border-radius:5px;font-size:13px}#detail{font-size:14px}
+footer{margin-top:18px;font-size:13px;color:#456269}#tests td strong{color:#126659}
+@media(max-width:850px){#cards{grid-template-columns:repeat(2,1fr);gap:0 12px}#panel{grid-template-columns:1fr}}
+@media(max-width:560px){main{padding:15px 10px}section,.card{padding:13px}.card strong{font-size:21px}.card{font-size:13px}#seeds{grid-template-columns:repeat(5,1fr)}}
+@media print{section,.card{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main><header><b>LIBERO GOAL　 /　 实验 19　 /　 1,600 个闭环回合</b>
+<h1>共享视觉前缀后，四个任务能同时完成吗？</h1>
+<p>同一批 50 个新布局。每个布局启动四个不同任务，完成的任务退出批次。M 共享两条视觉分支的前 16 和 18 块，语言层与动作头各自保留。</p></header>
+<div id="cards"></div>
+<section><h2>每个任务成功了几次？</h2>
+<p>每列分母为 50。每行最后一列是同一布局上四任务都成功的次数。点击配置可与 M 逐布局比较。</p>
+<div class="scroll"><table><thead><tr><th>配置</th><th>开抽屉</th><th>推盘子</th><th>碗放盘上</th><th>放酒瓶</th><th>合计 / 200</th><th>全成 / 50</th></tr></thead><tbody id="scores"></tbody></table></div>
+<small>S 与 M 的权重相同。B 仅将共享视觉前缀换为 Goal。D1–D4 仅移除对应专家对该前缀的微调增量，保留其余专家各 1/4 的系数。除 A 外，视觉投影器与动作查询均取四专家平均。</small></section>
+<section id="panel"><div><h2>混批 M 对照其他配置</h2><div id="pick"><select id="task" aria-label="任务"></select><select id="ref" aria-label="参照组"></select></div>
+<div id="delta"></div><div id="legend"></div><p id="stat"></p>
+<small>按任务进行双侧精确 McNemar 检验，全部 28 项一起做 Holm 校正。未检出差异不证明等效。</small></div>
+<div><div id="seeds"></div><p id="detail" aria-live="polite"></p>
+<small>编号为种子末三位。点击布局查看成功与否和控制步数。</small></div></section>
+<section><h2>移除专家增量后，哪些任务受到影响？</h2>
+<p>下表为 M 减移除组的成功率差，单位为百分点。正数表示保留该专家增量时成功率较高。点击表格可查看相应检验与布局。</p>
+<div class="scroll"><table><thead><tr><th>移除来源</th><th>开抽屉</th><th>推盘子</th><th>碗放盘上</th><th>放酒瓶</th></tr></thead><tbody id="tests"></tbody></table></div></section>
+<section><h2>四路同时活跃时的服务性能</h2>
+<p>对照 S 与 M 可观察相同权重下的执行差异。模型前向仅计 GPU 输入到动作输出，服务另含图像处理、数据传输和动作后处理。两者均不含模拟器步进。</p>
+<div class="scroll"><table><thead><tr><th>配置</th><th>四路调用数</th><th>前向块/秒</th><th>服务块/秒</th><th>服务中位 ms</th><th>服务 P95 ms</th><th>峰值 GiB</th></tr></thead><tbody id="perf"></tbody></table></div>
+<small>四路服务时延为生成四个动作块的整批时间。每个动作块最多执行 8 步。峰值为各组全程 PyTorch 分配的 CUDA 张量最大值。分组顺序固定，轨迹和调用次数可变。完整动态批次与含仿真吞吐见 timing.csv。</small></section>
+<footer>各组固定原动作头、状态投影、归一化和任务视角，合并只用权重。条件间按任务和初态配对。数据来自单张 RTX 5880 Ada 的 LIBERO 仿真，未验证真实机械臂。页面可离线查看。</footer></main>
+<script>
+const {scores,times,tests,episodes}=__DATA__;
+const $=id=>document.getElementById(id),tasks=['T1','T2','T3','T4'],labels=['开抽屉','推盘子','碗放盘上','放酒瓶'];
+const labelsM={A:'独立专家串行',S:'合并权重串行',M:'共享前缀混批',B:'Goal 前缀',D1:'移除开抽屉',D2:'移除推盘子',D3:'移除碗放盘上',D4:'移除放酒瓶'};
+const nameOf=m=>m+'　'+labelsM[m],fmt=x=>x.toFixed(2),signed=x=>x>0?'+'+x:x;
+const summary=Object.fromEntries(scores.map(r=>[r.method,r])),speed=Object.fromEntries(times.map(r=>[r.method,r]));
+const both=m=>episodes[m].filter(l=>l.every(r=>r[0])).length;
+function row(id,cells){$(id).insertAdjacentHTML('beforeend','<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>');return $(id).lastElementChild}
+function select(m,i){$('ref').value=m;$('task').value=tasks[i];update();$('panel').scrollIntoView({block:'center'})}
+$('task').innerHTML=tasks.map((t,i)=>'<option value="'+t+'">'+t+' '+labels[i]+'</option>').join('');
+$('ref').innerHTML=scores.filter(x=>x.method!=='M').map(x=>'<option value="'+x.method+'">'+nameOf(x.method)+'</option>').join('');
+$('cards').innerHTML=[['M 闭环成功',summary.M.total+'/200'],['A 独立专家',summary.A.total+'/200'],['M 对 S 四路服务速度',fmt(speed.M.four_service_chunks_s/speed.S.four_service_chunks_s)+'×'],['M 峰值显存',fmt(speed.M.peak_gib)+' GiB']].map(([k,x])=>'<div class="card">'+k+'<strong>'+x+'</strong></div>').join('');
+scores.forEach(r=>{
+ const m=r.method,line=row('scores',[m==='M'?nameOf(m):'<button>'+nameOf(m)+'</button>',...tasks.map(t=>r[t]),r.total,both(m)]);
+ if(m==='M')line.className='chosen';else line.querySelector('button').onclick=()=>select(m,tasks.indexOf($('task').value));
+});
+for(const m of ['D1','D2','D3','D4']){
+ const line=row('tests',[nameOf(m),...tasks.map(t=>'<button>'+signed(2*(summary.M[t]-summary[m][t]))+'</button>')]);
+ line.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>select(m,i));
+}
+times.slice(0,3).forEach(x=>{
+ const line=row('perf',[nameOf(x.method),x.four_calls,...[x.four_model_chunks_s,x.four_service_chunks_s,x.four_service_p50_ms,x.four_service_p95_ms,x.peak_gib].map(fmt)]);
+ if(x.method==='M')line.className='chosen';
+});
+function update(){
+ const m=$('ref').value,t=$('task').value,i=tasks.indexOf(t);
+ const d=tests.find(r=>r.ref===m&&r.task===t);
+ $('delta').textContent='M '+summary.M[t]+'/50 对 '+m+' '+summary[m][t]+'/50';
+ $('stat').textContent='差值 '+signed(d.delta_pp)+' 个百分点，校正后 p = '+Number(d.holm.toPrecision(4));
+ const classes=['none','loss','win','both'],count=[0,0,0,0];
+ $('seeds').replaceChildren();
+ episodes.M.forEach((group,j)=>{
+  const x=group[i],y=episodes[m][j][i],k=2*x[0]+y[0];
+  count[k]++;
+  const b=document.createElement('button');b.className=classes[k];b.textContent=j+120;
+  const txt=z=>(z[0]?'成功':'失败')+' '+z[1]+' 步';
+  b.title=t+' · '+(190120+j)+'　M '+txt(x)+'　'+m+' '+txt(y);
+  b.onclick=()=>{document.querySelectorAll('#seeds button').forEach(e=>e.classList.toggle('on',e===b));$('detail').textContent=b.title};
+  $('seeds').append(b);
+ });
+ $('legend').innerHTML=[2,1,3,0].map(k=>'<b class="'+classes[k]+'">'+['均失败','仅 '+m,'仅 M','均成功'][k]+' '+count[k]+'</b>').join('');
+ ($('seeds').querySelector('.loss,.win')||$('seeds').querySelector('button')).click();
+}
+$('task').onchange=$('ref').onchange=update;
+$('task').value='T2';$('ref').value='A';update();
+</script></html>
