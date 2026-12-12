@@ -1,0 +1,119 @@
+{
+  "sources": {
+    "model.safetensors": "cfa351dc4ceb19bacee57418c5343983067b7fdd968611b14273716d3919857a",
+    "action_head--checkpoint.pt": "ba89fba6dca689fcd876f82378d7732841014f5b91351ca6491d075d59d65a40",
+    "proprio_projector--checkpoint.pt": "963d096efe6a6c1b1674c2f05b2290f743135974b6ca81c1aa25977540332c11",
+    "dataset_statistics.json": "52529713ffa976577526fb925099dff2814146188bc97b9a81514b8df0ebbeed"
+  },
+  "C": "1129e5eb3a73accbfbeff2dd2b3307038e4a44ab9ebd8c358b6a44ea887b2973",
+  "weights16": "18fc9eaf5c9070a3a51c0b2fd0e7352f02a625ccb9f8e69d61d57998aee58b81",
+  "env16": "ae6ca5d88113cd322059ab7dee0cdafaedd034dcfded3407a6f2309c0dc693d1",
+  "hashes": {
+    "env.sh": "b671b02336ed9498d861ff3782ce4b5d7615bcfe890541fb5fa27774b17f13a4",
+    "merge16.py": "1db3cc96f4e48f777e992e158f155ea2e5065ba2c335df6ec2c81e40abf34aca",
+    "evaluate16.py": "d028c879beced68e288e97374c15c1ef4f229dc4c842fc95456a36ff4380ccf4",
+    "sim18.py": "bbd5fc37d31695ce624096afed8ce3ed5f15b07a7b363fbd14b42c567cb069ea",
+    "evaluate18.py": "988fdc85eda6ade7f44b1539045f3ffae739df591c3081f2e11b3434d5f7dd71",
+    "protocol18.txt": "4fd479c14c06d5f3fd3b5efe9471449e01e88e17fe71fab6fec379d04b828fdf",
+    "inputs/T2.npy": "10d57a857c4b9b544da4f65acef1a68e3ad0f6408963c308c6866d8756be6801",
+    "inputs/T2_official.json": "a26ce82424008b982c45422d28047318f7154d7646c55ba606553940e6dae358"
+  },
+  "counts": {
+    "V0L0": [
+      7,
+      27609344
+    ],
+    "V0L1": [
+      103,
+      146908416
+    ],
+    "V0L2": [
+      199,
+      266207488
+    ],
+    "V0L3": [
+      297,
+      521642112
+    ],
+    "V1L0": [
+      231,
+      266832720
+    ],
+    "V1L1": [
+      327,
+      386131792
+    ],
+    "V1L2": [
+      423,
+      505430864
+    ],
+    "V1L3": [
+      521,
+      760865488
+    ],
+    "V2L0": [
+      451,
+      504774432
+    ],
+    "V2L1": [
+      547,
+      624073504
+    ],
+    "V2L2": [
+      643,
+      743372576
+    ],
+    "V2L3": [
+      741,
+      998807200
+    ],
+    "V3L0": [
+      692,
+      758521024
+    ],
+    "V3L1": [
+      788,
+      877820096
+    ],
+    "V3L2": [
+      884,
+      997119168
+    ],
+    "V3L3": [
+      982,
+      1252553792
+    ]
+  },
+  "methods": [
+    "A",
+    "B",
+    "V0L0",
+    "V0L1",
+    "V0L2",
+    "V0L3",
+    "V1L0",
+    "V1L1",
+    "V1L2",
+    "V1L3",
+    "V2L0",
+    "V2L1",
+    "V2L2",
+    "V2L3",
+    "V3L0",
+    "V3L1",
+    "V3L2",
+    "V3L3"
+  ],
+  "seeds": [
+    180120,
+    180121,
+    180122,
+    180123,
+    180124,
+    180125,
+    180126,
+    180127
+  ],
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "torch": "2.2.0+cu121"
+}

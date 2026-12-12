@@ -1,0 +1,102 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实验 18 · 四任务主干分层合并</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:#142f38;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;padding:28px 20px 44px;max-width:1190px}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,34px);margin:4px 0}h2{font-size:19px;margin-bottom:6px}
+p,small{color:#456269}small{font-size:13px}header b{color:#02695b;font-size:13px;letter-spacing:1px}
+section{background:white;padding:20px;margin-top:16px;border-radius:14px;border:1px solid #d9e2df;min-width:0}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #cbd9d4;border-radius:7px;padding:5px 10px;background:white}
+button:hover,button:focus-visible,select:focus-visible{outline:2px solid #183e49}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:white;border-radius:10px;border:1px solid #dce5e1;padding:12px;min-width:0;margin-top:14px}
+.card h2{font-size:16px}.card img{width:48px;height:48px;float:right;border-radius:7px}
+.grid{display:grid;grid-template-columns:1fr repeat(4,1fr);align-items:center;text-align:center;gap:5px;clear:both;margin-top:12px;font:600 13px system-ui}
+.grid button{border:none;padding:9px 0;font-size:16px;border-radius:6px}.grid .active{outline:2px solid #be670d;outline-offset:1px}
+#panel{display:grid;grid-template-columns:.84fr 1.16fr;gap:20px}#panel>div{min-width:0}
+#pick{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+#delta{background:#ebf5f1;padding:10px 12px;border-radius:7px;margin:12px 0;font-size:16px;font-weight:bold}
+#seeds{display:grid;grid-template-columns:26px repeat(8,1fr);gap:5px;align-items:center;text-align:center;font-size:13px}#seeds button{padding:5px 0;border:0;font-size:15px;font-weight:650}
+.win{background:#0c6b60;color:white}.loss{background:#a14c32;color:white}.both{background:#c5e2d9}.none{background:#e7eceb}
+.legend{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.legend b{border-radius:5px;padding:2px 6px;font-size:13px}
+#detail{font-size:13px;color:#32505a;min-height:24px}
+.scroller{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;white-space:nowrap}
+th,td{padding:6px 10px;border-bottom:1px solid #e0e8e4}th{background:#eff5f2}th:first-child,td:first-child{text-align:left}td button{padding:0 8px}
+footer{font-size:13px;margin-top:16px;color:#456269}
+@media(max-width:940px){#cards{grid-template-columns:repeat(2,1fr)}#panel{grid-template-columns:1fr}}
+@media(max-width:560px){main{padding:16px 10px}#cards{grid-template-columns:1fr;gap:0}section{padding:14px}.grid button{padding:5px 0}#seeds{gap:3px}}
+@media print{section,.card{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main><header><b>LIBERO GOAL　 /　 实验 18　 /　 576 回合</b>
+<h1>主干平均到哪一层，四个任务还能完成？</h1>
+<p>每格为同一任务在 8 个新布局上的成功次数。横向增加平均的语言层，纵向增加平均的视觉块。点选格子可查看四个任务的配对结果。</p>
+</header><div id="cards"></div>
+<section id="panel"><div><h2>逐布局对照</h2>
+<div id="pick"><label>观察组 <select id="a"></select></label><label>参照组 <select id="b"></select></label></div>
+<p id="depth"></p><div id="delta"></div>
+<small>V0–V3 对应两条视觉分支的前 0/0、8/9、16/18、24/27 个块。L0–L3 对应前 0、8、16、24 层。网格内均对视觉投影器和动作查询取四专家平均，各任务留用自己的动作头和状态投影。</small></div>
+<div><div id="seeds"></div><div class="legend"></div><div id="detail" aria-live="polite"></div>
+<small>列号为种子最后两位。选取任一格可查看控制步数。四个任务共享 8 个物理布局，视角各异。</small></div></section>
+<section><h2>四个任务混批，视觉前缀能节省多少时间？</h2>
+<p>相同权重下，每个任务各发一个请求。将视觉前段合批，再按任务串行执行其余部分。中位耗时覆盖四个动作块。</p>
+<div class="scroller"><table><thead><tr><th>配置</th><th>串行 ms</th><th>混批 ms</th><th>加速比</th><th>混批块/秒</th><th>动作平均绝对差</th><th>夹爪分歧 / 256</th></tr></thead><tbody id="timing"></tbody></table></div>
+<small>RTX 5880 Ada，预处理后的双相机首帧输入，8 个布局各重复 4 次。仅测模型前向，保留四套驻留权重。上面的成功率来自同任务四布局闭环，混批测量不包含环境和通信，也未测混批闭环成功率。</small></section>
+<section><h2>全部 18 组结果</h2>
+<p>均值占比按从平均检查点取用的张量元素数计算，含权重相同的元素。最大下降取各任务相对 A 的最大成功率损失。</p>
+<div class="scroller"><table><thead><tr><th>配置</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>总计 / 32</th><th>最大下降（百分点）</th><th>均值占比</th><th>对 A 胜 / 负</th></tr></thead><tbody id="all"></tbody></table></div>
+<small>A 为折叠后的独立专家，B 为原始 Goal 主干，V0L0 对应实验 17 的 1010，V3L3 为整个主干平均。仅使用权重构建组合。布局数量有限，结果用于探索候选边界，不证明非劣效或跨任务知识迁移。</small></section>
+<footer>每任务固定原训练视角。每个布局核对初态、静置后状态和双相机首帧。可直接离线浏览。</footer></main>
+<script>
+const {rows,bench,episodes,images}=__DATA__;
+const names=['开抽屉','推盘子','碗放盘上','放酒瓶'],tasks=['T1','T2','T3','T4'];
+const $=id=>document.getElementById(id), by=Object.fromEntries(rows.map(r=>[r.method,r]));
+const score=n=>Number(n.toFixed(2)), desc=m=>m==='A'?'独立专家':m==='B'?'Goal 主干':m;
+const opts=rows.map(r=>'<option value="'+r.method+'">'+desc(r.method)+'</option>').join('');
+$('a').innerHTML=$('b').innerHTML=opts;
+function pick(m){$('a').value=m;update();if(innerWidth<941)$('panel').scrollIntoView()}
+tasks.forEach((t,i)=>{
+ const panel=document.createElement('div');panel.className='card';
+ panel.innerHTML='<img src="data:image/png;base64,'+images[i]+'" alt="'+t+' 首帧"><h2>'+t+'　'+names[i]+'</h2><small>专家 '+by.A[t]+'/8　Goal '+by.B[t]+'/8</small><div class="grid"><span>V↓ L→</span><span>L0</span><span>L1</span><span>L2</span><span>L3</span></div>';
+ const grid=panel.querySelector('.grid');
+ for(let v=0;v<4;v++){
+  grid.insertAdjacentHTML('beforeend','<span>V'+v+'</span>');
+  for(let l=0;l<4;l++){
+   const m='V'+v+'L'+l,n=by[m][t],btn=document.createElement('button');
+   btn.dataset.m=m;btn.title=m+' · '+names[i]+' '+n+'/8';btn.textContent=n;
+   btn.style.background='hsl(169 46% '+(96-n*9)+'%)';btn.style.color=n>4?'white':'#0a3b3b';
+   btn.onclick=()=>pick(m);grid.append(btn);
+  }
+ }
+ $('cards').append(panel);
+});
+function update(){
+ const a=$('a').value,b=$('b').value,delta=by[a].total-by[b].total;
+ document.querySelectorAll('.grid button').forEach(btn=>btn.classList.toggle('active',btn.dataset.m===a));
+ $('depth').textContent=a.startsWith('V')?'观察组平均视觉前 '+['0 / 0','8 / 9','16 / 18','24 / 27'][a[1]]+' 个块、语言前 '+(a[3]*8)+' 层。':desc(a);
+ $('delta').textContent=by[a].total+'/32 对 '+by[b].total+'/32　净变化 '+(delta>0?'+':'')+delta+' 回合';
+ const types=['none','loss','win','both'],count=[0,0,0,0];
+ $('seeds').innerHTML='<span></span>'+Array.from({length:8},(_,i)=>'<span>'+(20+i)+'</span>').join('');
+ tasks.forEach(t=>{
+  $('seeds').insertAdjacentHTML('beforeend','<span>'+t+'</span>');
+  for(let j=0;j<8;j++){
+   const x=episodes[a][t][j],y=episodes[b][t][j],c=2*x[0]+y[0],btn=document.createElement('button');
+   count[c]++;btn.className=types[c];btn.textContent=['×','−','+','✓'][c];
+   const txt=z=>(z[0]?'成功':'失败')+' '+z[1]+' 步';
+   btn.title=t+' · '+(180120+j)+'　'+a+' '+txt(x)+'　'+b+' '+txt(y);
+   btn.onclick=()=>$('detail').textContent=btn.title;$('seeds').append(btn);
+  }
+ });
+ document.querySelector('.legend').innerHTML=[2,1,3,0].map(k=>'<b class="'+types[k]+'">'+['均失败','仅参照','仅观察','均成功'][k]+' '+count[k]+'</b>').join('');
+ ($('seeds').querySelector('.loss,.win')||$('seeds').querySelector('button')).click();
+}
+function row(id,cells){$(id).insertAdjacentHTML('beforeend','<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>')}
+bench.forEach(x=>row('timing',[x.method,score(x.serial_ms),score(x.mixed_ms),x.speedup.toFixed(3)+'×',score(x.mixed_chunks_s),x.mae.toFixed(6),x.flips]));
+rows.forEach(x=>{
+ row('all',['<button>'+desc(x.method)+'</button>',...tasks.map(t=>x[t]),x.total,x.worst_loss_pp,x.mean_elements_pct===null?'—':score(x.mean_elements_pct)+'%',x.wins+' / '+x.losses]);
+ $('all').lastElementChild.querySelector('button').onclick=()=>{pick(x.method);$('panel').scrollIntoView({block:'center'})};
+});
+$('a').onchange=$('b').onchange=update;
+$('b').value='A';pick('V2L0');scrollTo(0,0);
+</script></html>

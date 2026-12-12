@@ -1,0 +1,236 @@
+{
+  "A": {
+    "counts": [
+      8,
+      6,
+      8,
+      7
+    ],
+    "total": 29,
+    "worst_loss_pp": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+  },
+  "B": {
+    "counts": [
+      6,
+      0,
+      7,
+      5
+    ],
+    "total": 18,
+    "worst_loss_pp": 75.0,
+    "wins": 1,
+    "losses": 12,
+    "p": 0.015625
+  },
+  "V0L0": {
+    "counts": [
+      8,
+      6,
+      8,
+      6
+    ],
+    "total": 28,
+    "worst_loss_pp": 12.5,
+    "wins": 2,
+    "losses": 3,
+    "p": 1.0
+  },
+  "V0L1": {
+    "counts": [
+      8,
+      3,
+      8,
+      8
+    ],
+    "total": 27,
+    "worst_loss_pp": 37.5,
+    "wins": 1,
+    "losses": 3,
+    "p": 0.625
+  },
+  "V0L2": {
+    "counts": [
+      8,
+      1,
+      7,
+      8
+    ],
+    "total": 24,
+    "worst_loss_pp": 62.5,
+    "wins": 1,
+    "losses": 6,
+    "p": 0.0625
+  },
+  "V0L3": {
+    "counts": [
+      8,
+      1,
+      8,
+      8
+    ],
+    "total": 25,
+    "worst_loss_pp": 62.5,
+    "wins": 1,
+    "losses": 5,
+    "p": 0.21875
+  },
+  "V1L0": {
+    "counts": [
+      8,
+      4,
+      8,
+      6
+    ],
+    "total": 26,
+    "worst_loss_pp": 25.0,
+    "wins": 0,
+    "losses": 3,
+    "p": 0.25
+  },
+  "V1L1": {
+    "counts": [
+      8,
+      2,
+      7,
+      7
+    ],
+    "total": 24,
+    "worst_loss_pp": 50.0,
+    "wins": 1,
+    "losses": 6,
+    "p": 0.1875
+  },
+  "V1L2": {
+    "counts": [
+      8,
+      1,
+      8,
+      6
+    ],
+    "total": 23,
+    "worst_loss_pp": 62.5,
+    "wins": 1,
+    "losses": 7,
+    "p": 0.0625
+  },
+  "V1L3": {
+    "counts": [
+      8,
+      2,
+      8,
+      8
+    ],
+    "total": 26,
+    "worst_loss_pp": 50.0,
+    "wins": 1,
+    "losses": 4,
+    "p": 0.375
+  },
+  "V2L0": {
+    "counts": [
+      8,
+      7,
+      8,
+      6
+    ],
+    "total": 29,
+    "worst_loss_pp": 12.5,
+    "wins": 2,
+    "losses": 2,
+    "p": 1.0
+  },
+  "V2L1": {
+    "counts": [
+      8,
+      2,
+      8,
+      7
+    ],
+    "total": 25,
+    "worst_loss_pp": 50.0,
+    "wins": 2,
+    "losses": 6,
+    "p": 0.21875
+  },
+  "V2L2": {
+    "counts": [
+      8,
+      1,
+      8,
+      7
+    ],
+    "total": 24,
+    "worst_loss_pp": 62.5,
+    "wins": 1,
+    "losses": 6,
+    "p": 0.125
+  },
+  "V2L3": {
+    "counts": [
+      8,
+      0,
+      8,
+      6
+    ],
+    "total": 22,
+    "worst_loss_pp": 75.0,
+    "wins": 1,
+    "losses": 8,
+    "p": 0.03125
+  },
+  "V3L0": {
+    "counts": [
+      8,
+      2,
+      8,
+      6
+    ],
+    "total": 24,
+    "worst_loss_pp": 50.0,
+    "wins": 1,
+    "losses": 6,
+    "p": 0.125
+  },
+  "V3L1": {
+    "counts": [
+      8,
+      1,
+      8,
+      8
+    ],
+    "total": 25,
+    "worst_loss_pp": 62.5,
+    "wins": 2,
+    "losses": 6,
+    "p": 0.21875
+  },
+  "V3L2": {
+    "counts": [
+      8,
+      0,
+      7,
+      6
+    ],
+    "total": 21,
+    "worst_loss_pp": 75.0,
+    "wins": 1,
+    "losses": 9,
+    "p": 0.03125
+  },
+  "V3L3": {
+    "counts": [
+      8,
+      1,
+      8,
+      8
+    ],
+    "total": 25,
+    "worst_loss_pp": 62.5,
+    "wins": 1,
+    "losses": 5,
+    "p": 0.21875
+  }
+}

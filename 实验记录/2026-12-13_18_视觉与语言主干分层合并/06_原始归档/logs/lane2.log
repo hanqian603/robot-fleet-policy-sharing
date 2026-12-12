@@ -1,0 +1,177 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-12 20:45:39.857941: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-12 20:45:39.883045: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-12 20:45:39.883089: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-12 20:45:39.884119: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-12 20:45:39.888539: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-12 20:45:40.639149: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp18-depth-20261213/goal_4/config.json.back.20261212_204557
+Updated config.json at: /workspace/outputs/exp18-depth-20261213/goal_4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+LOCKED 4 803b70473e634b336895d87a7faf11e58f16bd5033095da55f809c7d473416da
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+READY put the wine bottle on the rack
+NATIVE T4 [{'mae': 0.001061575757261001, 'maximum': 0.0078125, 'flips': 0}, {'mae': 0.0007280622246224591, 'maximum': 0.0039062500195312655, 'flips': 0}, {'mae': 0.0008373260539913287, 'maximum': 0.0032958984539794844, 'flips': 0}, {'mae': 0.0009307861367688848, 'maximum': 0.0078125, 'flips': 0}]
+BATCH T4 A 0 [1, 1, 0, 1] 11.68
+BATCH T4 A 4 [1, 1, 1, 1] 6.28
+BATCH T4 B 0 [1, 1, 1, 1] 6.57
+BATCH T4 B 4 [0, 0, 1, 0] 10.99
+BATCH T4 V0L0 0 [1, 1, 1, 1] 5.55
+BATCH T4 V0L0 4 [1, 0, 0, 1] 11.17
+BATCH T4 V0L1 0 [1, 1, 1, 1] 5.65
+BATCH T4 V0L1 4 [1, 1, 1, 1] 8.56
+BATCH T4 V0L2 0 [1, 1, 1, 1] 8.36
+BATCH T4 V0L2 4 [1, 1, 1, 1] 5.56
+BATCH T4 V0L3 0 [1, 1, 1, 1] 8.01
+BATCH T4 V0L3 4 [1, 1, 1, 1] 5.98
+BATCH T4 V1L0 0 [1, 1, 0, 1] 10.79
+BATCH T4 V1L0 4 [1, 1, 1, 0] 10.77
+BATCH T4 V1L1 0 [1, 1, 1, 1] 7.95
+BATCH T4 V1L1 4 [1, 1, 1, 0] 10.73
+BATCH T4 V1L2 0 [1, 1, 1, 0] 10.94
+BATCH T4 V1L2 4 [1, 1, 0, 1] 10.82
+BATCH T4 V1L3 0 [1, 1, 1, 1] 7.01
+BATCH T4 V1L3 4 [1, 1, 1, 1] 6.32
+BATCH T4 V2L0 0 [1, 1, 1, 0] 11.09
+BATCH T4 V2L0 4 [1, 1, 1, 0] 10.75
+BATCH T4 V2L1 0 [1, 1, 1, 0] 10.96
+BATCH T4 V2L1 4 [1, 1, 1, 1] 6.01
+BATCH T4 V2L2 0 [1, 1, 1, 0] 10.96
+BATCH T4 V2L2 4 [1, 1, 1, 1] 7.38
+BATCH T4 V2L3 0 [0, 1, 1, 0] 11.01
+BATCH T4 V2L3 4 [1, 1, 1, 1] 5.75
+BATCH T4 V3L0 0 [1, 1, 1, 0] 10.72
+BATCH T4 V3L0 4 [1, 1, 1, 0] 11.04
+BATCH T4 V3L1 0 [1, 1, 1, 1] 6.38
+BATCH T4 V3L1 4 [1, 1, 1, 1] 6.54
+BATCH T4 V3L2 0 [0, 1, 1, 0] 11.25
+BATCH T4 V3L2 4 [1, 1, 1, 1] 5.86
+BATCH T4 V3L3 0 [1, 1, 1, 1] 6.82
+BATCH T4 V3L3 4 [1, 1, 1, 1] 8.36
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+COMPLETE 4 803b70473e634b336895d87a7faf11e58f16bd5033095da55f809c7d473416da
+LOCKED 1 72d441902db22e8fbe66d12eeef3f51b84f7159eebdf9cd566a1671457a1df5f
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+READY open the middle drawer of the cabinet
+NATIVE T1 [{'mae': 0.0008637564559091787, 'maximum': 0.0078125, 'flips': 0}, {'mae': 0.0009073529963057246, 'maximum': 0.0078125, 'flips': 0}, {'mae': 0.0007280622239249079, 'maximum': 0.0078125, 'flips': 0}, {'mae': 0.0009144374341201843, 'maximum': 0.0078125, 'flips': 0}]
+BATCH T1 A 0 [1, 1, 1, 1] 5.59
+BATCH T1 A 4 [1, 1, 1, 1] 5.9
+BATCH T1 B 0 [0, 1, 1, 1] 10.8
+BATCH T1 B 4 [1, 0, 1, 1] 11.48
+BATCH T1 V0L0 0 [1, 1, 1, 1] 5.27
+BATCH T1 V0L0 4 [1, 1, 1, 1] 5.4
+BATCH T1 V0L1 0 [1, 1, 1, 1] 5.33
+BATCH T1 V0L1 4 [1, 1, 1, 1] 5.85
+BATCH T1 V0L2 0 [1, 1, 1, 1] 5.36
+BATCH T1 V0L2 4 [1, 1, 1, 1] 5.43
+BATCH T1 V0L3 0 [1, 1, 1, 1] 5.25
+BATCH T1 V0L3 4 [1, 1, 1, 1] 6.43
+BATCH T1 V1L0 0 [1, 1, 1, 1] 5.37
+BATCH T1 V1L0 4 [1, 1, 1, 1] 5.91
+BATCH T1 V1L1 0 [1, 1, 1, 1] 5.27
+BATCH T1 V1L1 4 [1, 1, 1, 1] 5.69
+BATCH T1 V1L2 0 [1, 1, 1, 1] 5.44
+BATCH T1 V1L2 4 [1, 1, 1, 1] 6.49
+BATCH T1 V1L3 0 [1, 1, 1, 1] 5.53
+BATCH T1 V1L3 4 [1, 1, 1, 1] 5.43
+BATCH T1 V2L0 0 [1, 1, 1, 1] 5.4
+BATCH T1 V2L0 4 [1, 1, 1, 1] 6.49
+BATCH T1 V2L1 0 [1, 1, 1, 1] 5.31
+BATCH T1 V2L1 4 [1, 1, 1, 1] 9.82
+BATCH T1 V2L2 0 [1, 1, 1, 1] 5.48
+BATCH T1 V2L2 4 [1, 1, 1, 1] 8.35
+BATCH T1 V2L3 0 [1, 1, 1, 1] 5.46
+BATCH T1 V2L3 4 [1, 1, 1, 1] 5.81
+BATCH T1 V3L0 0 [1, 1, 1, 1] 5.41
+BATCH T1 V3L0 4 [1, 1, 1, 1] 9.14
+BATCH T1 V3L1 0 [1, 1, 1, 1] 5.54
+BATCH T1 V3L1 4 [1, 1, 1, 1] 6.72
+BATCH T1 V3L2 0 [1, 1, 1, 1] 7.02
+BATCH T1 V3L2 4 [1, 1, 1, 1] 9.66
+BATCH T1 V3L3 0 [1, 1, 1, 1] 9.38
+BATCH T1 V3L3 4 [1, 1, 1, 1] 8.11
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+COMPLETE 1 72d441902db22e8fbe66d12eeef3f51b84f7159eebdf9cd566a1671457a1df5f

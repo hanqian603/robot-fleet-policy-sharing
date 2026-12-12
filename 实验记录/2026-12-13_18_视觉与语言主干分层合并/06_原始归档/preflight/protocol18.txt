@@ -1,0 +1,9 @@
+Experiment 18. Post-hoc weight assembly without training, demonstrations, calibration or optimization.
+Shared seed IDs 180120..180127, 4 tasks at original views. Fixed private action head, state projector and normalization.
+A = folded expert. B = original Goal. Grid uses four-expert arithmetic mean for projector and action queries.
+V0..3 mean the first 0/8/16/24 and 0/9/18/27 vision blocks in the two towers. L0..3 mean the first 0/8/16/24 language layers.
+Non-block weights inside each tower remain private until fully merged. Check all invariant weights. Both full = Exp16 C.
+Run all 18 methods, 8 layouts x 4 tasks. Descriptive screen only. Report per-task counts, worst loss in percentage points vs A.
+Exploratory two-sided sign flip of total paired differences with layout as unit. No equivalence or depth selection on these observations.
+System probe V1L0 and V2L0: batch vision prefixes across four tasks, run remaining layers separately. Compare serial execution on like weights.
+Measure model forward only on preprocessed real inputs. Check numerical discrepancies; no inference of mixed-batch SR from homogeneous runs.
