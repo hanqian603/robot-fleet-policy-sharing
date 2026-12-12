@@ -1,0 +1,58 @@
+[
+  {
+    "method": "goal",
+    "task": "T1",
+    "view": "V4",
+    "seed": 150123,
+    "state_sha": "f2323f3c404343f7cef5b166b87034ba718a05ab634cde85040f362ddca26924",
+    "settled_sha": "98c97d5a8094eb5bf9b101ced178fa7b1f2dbb5fe3b615282d30c4e7bc7287a8",
+    "wrist_sha": "572c022b39a7aaefdb4aacffd5a69c67a92eaa9ad5fe95b89ab5b279403c6d02",
+    "front_sha": "fab3805ae4f626478930db89fe301bf2dfab4df15b1b8082c4429250b0faacca",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 0,
+    "steps": 300
+  },
+  {
+    "method": "goal",
+    "task": "T2",
+    "view": "V4",
+    "seed": 150123,
+    "state_sha": "f2323f3c404343f7cef5b166b87034ba718a05ab634cde85040f362ddca26924",
+    "settled_sha": "98c97d5a8094eb5bf9b101ced178fa7b1f2dbb5fe3b615282d30c4e7bc7287a8",
+    "wrist_sha": "572c022b39a7aaefdb4aacffd5a69c67a92eaa9ad5fe95b89ab5b279403c6d02",
+    "front_sha": "fab3805ae4f626478930db89fe301bf2dfab4df15b1b8082c4429250b0faacca",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 0,
+    "steps": 300
+  },
+  {
+    "method": "goal",
+    "task": "T3",
+    "view": "V4",
+    "seed": 150123,
+    "state_sha": "f2323f3c404343f7cef5b166b87034ba718a05ab634cde85040f362ddca26924",
+    "settled_sha": "98c97d5a8094eb5bf9b101ced178fa7b1f2dbb5fe3b615282d30c4e7bc7287a8",
+    "wrist_sha": "572c022b39a7aaefdb4aacffd5a69c67a92eaa9ad5fe95b89ab5b279403c6d02",
+    "front_sha": "fab3805ae4f626478930db89fe301bf2dfab4df15b1b8082c4429250b0faacca",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 1,
+    "steps": 74
+  },
+  {
+    "method": "goal",
+    "task": "T4",
+    "view": "V4",
+    "seed": 150123,
+    "state_sha": "f2323f3c404343f7cef5b166b87034ba718a05ab634cde85040f362ddca26924",
+    "settled_sha": "98c97d5a8094eb5bf9b101ced178fa7b1f2dbb5fe3b615282d30c4e7bc7287a8",
+    "wrist_sha": "572c022b39a7aaefdb4aacffd5a69c67a92eaa9ad5fe95b89ab5b279403c6d02",
+    "front_sha": "fab3805ae4f626478930db89fe301bf2dfab4df15b1b8082c4429250b0faacca",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 0,
+    "steps": 300
+  }
+]

@@ -1,0 +1,164 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+2026-12-12 08:28:07.576577: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-12 08:28:07.603539: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-12 08:28:07.603668: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-12 08:28:07.604657: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-12 08:28:07.609402: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-12 08:28:08.939434: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp15-crossed-20261212/goal/config.json.back.20261212_082825
+Updated config.json at: /workspace/outputs/exp15-crossed-20261212/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+LOADED libero_goal_no_noops NVIDIA RTX 5880 Ada Generation
+['open the middle drawer of the cabinet', 'push the plate to the front of the stove', 'put the bowl on the plate', 'put the wine bottle on the rack']
+4/384 150120 V1 task [1, 0, 0, 0] 10.6s
+8/384 150120 V1 compose [1, 0, 1, 0] 19.6s
+12/384 150120 V1 goal [1, 0, 1, 0] 28.4s
+16/384 150120 V2 compose [1, 0, 1, 0] 37.7s
+20/384 150120 V2 goal [1, 0, 0, 0] 47.0s
+24/384 150120 V2 task [1, 0, 1, 0] 56.0s
+28/384 150120 V3 goal [1, 0, 1, 0] 64.9s
+32/384 150120 V3 task [1, 0, 1, 0] 74.1s
+36/384 150120 V3 compose [1, 0, 1, 0] 83.1s
+40/384 150120 V4 task [1, 0, 1, 1] 93.1s
+44/384 150120 V4 compose [1, 0, 1, 0] 102.3s
+48/384 150120 V4 goal [0, 0, 1, 0] 111.5s
+52/384 150121 V1 compose [1, 0, 1, 0] 120.6s
+56/384 150121 V1 goal [0, 0, 1, 0] 130.4s
+60/384 150121 V1 task [1, 0, 1, 0] 139.6s
+64/384 150121 V2 goal [1, 0, 1, 0] 148.9s
+68/384 150121 V2 task [1, 1, 1, 0] 158.2s
+72/384 150121 V2 compose [1, 0, 0, 0] 169.5s
+76/384 150121 V3 task [1, 0, 1, 0] 180.3s
+80/384 150121 V3 compose [1, 0, 1, 0] 190.5s
+84/384 150121 V3 goal [0, 0, 1, 0] 201.3s
+88/384 150121 V4 compose [1, 0, 1, 1] 211.7s
+92/384 150121 V4 goal [0, 0, 0, 0] 223.2s
+96/384 150121 V4 task [0, 0, 1, 1] 233.6s
+100/384 150122 V1 goal [0, 0, 1, 0] 244.7s
+104/384 150122 V1 task [1, 0, 1, 0] 255.4s
+108/384 150122 V1 compose [1, 0, 1, 0] 266.0s
+112/384 150122 V2 task [1, 0, 0, 0] 277.5s
+116/384 150122 V2 compose [1, 0, 1, 0] 288.3s
+120/384 150122 V2 goal [1, 0, 0, 0] 299.6s
+124/384 150122 V3 compose [1, 0, 1, 0] 310.0s
+128/384 150122 V3 goal [0, 0, 1, 0] 321.4s
+132/384 150122 V3 task [1, 0, 1, 0] 331.9s
+136/384 150122 V4 goal [0, 0, 1, 0] 342.5s
+140/384 150122 V4 task [1, 0, 0, 1] 352.9s
+144/384 150122 V4 compose [1, 0, 1, 1] 362.5s
+148/384 150123 V1 task [1, 0, 1, 0] 373.3s
+152/384 150123 V1 compose [1, 0, 0, 0] 384.4s
+156/384 150123 V1 goal [0, 0, 1, 0] 397.0s
+160/384 150123 V2 compose [1, 0, 1, 0] 407.3s
+164/384 150123 V2 goal [1, 0, 0, 0] 418.4s
+168/384 150123 V2 task [1, 1, 1, 0] 427.7s
+172/384 150123 V3 goal [0, 0, 1, 0] 439.0s
+176/384 150123 V3 task [1, 0, 1, 0] 449.8s
+180/384 150123 V3 compose [1, 0, 1, 0] 459.8s
+184/384 150123 V4 task [1, 0, 1, 1] 469.4s
+188/384 150123 V4 compose [1, 0, 1, 1] 479.7s
+192/384 150123 V4 goal [0, 0, 1, 0] 489.4s
+196/384 150124 V1 compose [1, 0, 1, 0] 498.6s
+200/384 150124 V1 goal [0, 0, 1, 0] 507.8s
+204/384 150124 V1 task [1, 0, 0, 0] 517.5s
+208/384 150124 V2 goal [1, 0, 1, 0] 525.9s
+212/384 150124 V2 task [1, 1, 1, 1] 532.9s
+216/384 150124 V2 compose [1, 0, 0, 0] 543.1s
+220/384 150124 V3 task [1, 0, 1, 0] 552.3s
+224/384 150124 V3 compose [1, 0, 1, 0] 561.4s
+228/384 150124 V3 goal [1, 0, 1, 0] 570.8s
+232/384 150124 V4 compose [1, 0, 1, 1] 580.1s
+236/384 150124 V4 goal [0, 0, 1, 0] 589.5s
+240/384 150124 V4 task [1, 0, 1, 1] 598.1s
+244/384 150125 V1 goal [1, 0, 1, 0] 606.9s
+248/384 150125 V1 task [1, 0, 0, 0] 616.8s
+252/384 150125 V1 compose [1, 0, 1, 0] 626.4s
+256/384 150125 V2 task [1, 0, 1, 0] 635.6s
+260/384 150125 V2 compose [1, 0, 1, 0] 645.0s
+264/384 150125 V2 goal [1, 0, 0, 1] 654.6s
+268/384 150125 V3 compose [1, 0, 1, 0] 663.8s
+272/384 150125 V3 goal [0, 0, 1, 0] 673.6s
+276/384 150125 V3 task [1, 0, 1, 0] 684.5s
+280/384 150125 V4 goal [0, 0, 1, 0] 695.1s
+284/384 150125 V4 task [0, 0, 1, 1] 705.0s
+288/384 150125 V4 compose [1, 0, 1, 1] 714.0s
+292/384 150126 V1 task [1, 0, 1, 0] 723.1s
+296/384 150126 V1 compose [1, 0, 1, 0] 732.0s
+300/384 150126 V1 goal [0, 0, 1, 0] 741.2s
+304/384 150126 V2 compose [1, 0, 1, 0] 750.5s
+308/384 150126 V2 goal [1, 0, 1, 1] 759.1s
+312/384 150126 V2 task [1, 1, 1, 0] 768.1s
+316/384 150126 V3 goal [0, 0, 1, 0] 777.7s
+320/384 150126 V3 task [1, 0, 1, 0] 787.0s
+324/384 150126 V3 compose [1, 0, 1, 0] 795.7s
+328/384 150126 V4 task [0, 0, 1, 1] 804.8s
+332/384 150126 V4 compose [1, 0, 1, 1] 813.9s
+336/384 150126 V4 goal [0, 0, 1, 0] 822.9s
+340/384 150127 V1 compose [1, 0, 1, 0] 831.9s
+344/384 150127 V1 goal [0, 0, 1, 0] 841.9s
+348/384 150127 V1 task [1, 0, 1, 0] 851.0s
+352/384 150127 V2 goal [1, 0, 0, 0] 860.7s
+356/384 150127 V2 task [1, 1, 1, 0] 869.2s
+360/384 150127 V2 compose [1, 0, 0, 0] 879.6s
+364/384 150127 V3 task [1, 0, 1, 0] 889.0s
+368/384 150127 V3 compose [1, 0, 1, 0] 899.0s
+372/384 150127 V3 goal [0, 0, 1, 0] 908.8s
+376/384 150127 V4 compose [1, 0, 1, 0] 918.3s
+380/384 150127 V4 goal [0, 0, 1, 0] 927.5s
+384/384 150127 V4 task [0, 0, 1, 1] 936.7s
+COMPLETE 384
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]

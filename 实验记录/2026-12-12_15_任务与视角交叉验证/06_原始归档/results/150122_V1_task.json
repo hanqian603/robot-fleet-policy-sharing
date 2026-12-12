@@ -1,0 +1,58 @@
+[
+  {
+    "method": "task",
+    "task": "T1",
+    "view": "V1",
+    "seed": 150122,
+    "state_sha": "83a9f29e65f20addbf14dd83c2009a5e8e1e67a75a7f3bce97b0f86b3487a95a",
+    "settled_sha": "c2fe8a71f0113b22c907965581f55e5f70188ff7a30cc065cd697631b4c29254",
+    "wrist_sha": "40b79d6534bedb4f2e091f507a0621bf60607f8172432a0401111de5e8044c18",
+    "front_sha": "5ec8096f1888a8c04b51985e148ea3079d4f06218dc539e664e4831fda07496a",
+    "visual_source": "T1V1",
+    "motor_source": "T1V1",
+    "success": 1,
+    "steps": 136
+  },
+  {
+    "method": "task",
+    "task": "T2",
+    "view": "V1",
+    "seed": 150122,
+    "state_sha": "83a9f29e65f20addbf14dd83c2009a5e8e1e67a75a7f3bce97b0f86b3487a95a",
+    "settled_sha": "c2fe8a71f0113b22c907965581f55e5f70188ff7a30cc065cd697631b4c29254",
+    "wrist_sha": "40b79d6534bedb4f2e091f507a0621bf60607f8172432a0401111de5e8044c18",
+    "front_sha": "5ec8096f1888a8c04b51985e148ea3079d4f06218dc539e664e4831fda07496a",
+    "visual_source": "T2V2",
+    "motor_source": "T2V2",
+    "success": 0,
+    "steps": 300
+  },
+  {
+    "method": "task",
+    "task": "T3",
+    "view": "V1",
+    "seed": 150122,
+    "state_sha": "83a9f29e65f20addbf14dd83c2009a5e8e1e67a75a7f3bce97b0f86b3487a95a",
+    "settled_sha": "c2fe8a71f0113b22c907965581f55e5f70188ff7a30cc065cd697631b4c29254",
+    "wrist_sha": "40b79d6534bedb4f2e091f507a0621bf60607f8172432a0401111de5e8044c18",
+    "front_sha": "5ec8096f1888a8c04b51985e148ea3079d4f06218dc539e664e4831fda07496a",
+    "visual_source": "T3V3",
+    "motor_source": "T3V3",
+    "success": 1,
+    "steps": 140
+  },
+  {
+    "method": "task",
+    "task": "T4",
+    "view": "V1",
+    "seed": 150122,
+    "state_sha": "83a9f29e65f20addbf14dd83c2009a5e8e1e67a75a7f3bce97b0f86b3487a95a",
+    "settled_sha": "c2fe8a71f0113b22c907965581f55e5f70188ff7a30cc065cd697631b4c29254",
+    "wrist_sha": "40b79d6534bedb4f2e091f507a0621bf60607f8172432a0401111de5e8044c18",
+    "front_sha": "5ec8096f1888a8c04b51985e148ea3079d4f06218dc539e664e4831fda07496a",
+    "visual_source": "T4V4",
+    "motor_source": "T4V4",
+    "success": 0,
+    "steps": 300
+  }
+]

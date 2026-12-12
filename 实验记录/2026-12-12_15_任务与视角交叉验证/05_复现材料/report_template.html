@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验 15 · 任务与视角交叉验证</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eaf0f1;font:15px/1.62 "Microsoft YaHei","PingFang SC",sans-serif;color:#172e38;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:24px auto}section{background:white;padding:38px 44px;margin-bottom:20px;position:relative}
+:root{--green:#006854;--slate:#4d6470;--orange:#a44628;--line:#d4dfe0}h1,h2,h3,p,figure{margin:0}
+h1{font-size:33px;line-height:1.3;letter-spacing:-.8px}h2{font-size:21px;line-height:1.5;margin:20px 0 7px}
+h3{font-size:16px}p{margin:6px 0}b,strong{font-weight:700}
+small,.note{font-size:13px;line-height:1.65;color:var(--slate)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--green);font:700 12px Arial,sans-serif;letter-spacing:1.4px}
+header{border-bottom:2px solid var(--green);padding-bottom:10px;margin-bottom:20px}footer{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+.lead{color:#405962;margin:8px 0 15px;font-size:15px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.metric{padding:12px 15px;background:#f1f5f6}.metric:last-child{background:#e4f2eb;color:#005c4d}
+.value{font:700 35px/1.2 Arial;display:block;letter-spacing:-.9px;margin:5px 0}
+.value span{font:400 17px Arial;color:var(--slate);letter-spacing:0}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.photos img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+.photos figcaption{margin-top:4px;font-size:12px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px;margin:10px 0 8px}
+table{border-collapse:collapse;width:100%;text-align:right;line-height:1.4;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line)}th{text-align:right;color:#47606a;font-size:13px;font-weight:500}td:first-child,th:first-child{text-align:left}
+.matrix h3{display:flex;justify-content:space-between;align-items:baseline}
+.matrix table{border-collapse:separate;border-spacing:3px;table-layout:fixed}
+.matrix td,.matrix th{border:none;text-align:center;padding:3px;font-size:13px}.matrix th:first-child{width:27%;text-align:left}.matrix td{height:27px;font:bold 14px Arial}
+.matrix td.diag{outline:1.5px solid #b66b31;outline-offset:1px}
+.banner{background:#f3f7f5;border-left:3px solid var(--green);padding:11px 15px;margin:14px 0 10px}
+.pos{color:var(--green);font-weight:bold}.neg{color:var(--orange);font-weight:bold}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.two p{margin:3px 0}
+.condensed td,.condensed th{padding:5px}
+.controls{display:flex;gap:15px;align-items:center;flex-wrap:wrap;margin:15px 0}
+label{font-size:13px;font-weight:600}select,button{background:#f3f7f6;border:1px solid #b0c6c4;padding:7px 10px;color:#102d38;border-radius:4px;cursor:pointer;font:inherit}
+button{background:var(--green);color:white;border-color:var(--green);font-size:14px}
+#ledger{max-height:520px;overflow:auto}#ledger th{background:#eef5f3;position:sticky;top:0;white-space:nowrap}
+#ledger td{white-space:nowrap}.result{font-size:14px;color:#37515d}
+@media(max-width:690px){main{margin:0}section{padding:20px 15px}.grid,.two{grid-template-columns:1fr;gap:12px}.photos{grid-template-columns:repeat(2,1fr)}.metric{padding:7px}.value{font-size:23px}.value span{font-size:13px}h1{font-size:26px}table{font-size:12px}td,th{padding:5px 2px}.metric,small,.note{font-size:12px}.scroll{overflow:auto}}
+@page{size:A4;margin:12mm 14mm}
+@media print{body{background:white;font-size:13px;line-height:1.52;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main,section{margin:0;padding:0}.screen{display:none}section:first-child{break-after:page}h1{font-size:27px}h2{font-size:17px;margin:12px 0 5px}
+h3{font-size:14px}.lead{font-size:13px}.value{font-size:30px}.metrics{margin:9px 0}.metric{padding:9px 12px}.photos{margin-top:8px}
+.photos figcaption{font-size:11px}small,.note{font-size:12px}header{margin-bottom:14px}footer{margin-top:15px}
+.grid{gap:10px 20px}.matrix td{height:25px;font-size:13px}.matrix th{font-size:12px}.matrix th:first-child{width:30%}
+td,th{padding:5px;font-size:12px}.condensed td,.condensed th{padding:4px 5px}.banner{padding:9px 12px}.two{gap:18px}}
+</style></head>
+<body><main>
+<section>
+<header><span>MERGEVLA &nbsp; / &nbsp; LIBERO–GOAL</span><span>EXP. 15 &nbsp; · &nbsp; __VERSION__</span></header>
+<h1>视觉投影能跨任务复用吗？</h1>
+<p class="lead">保留目标任务的动作模块，分别使用原投影、开抽屉任务在原训练视角下的投影，以及与当前相机匹配的投影。主比较只看 T2–T4 未在训练中搭配过的 9 个任务与视角组合。</p>
+<div class="metrics" id="metrics"></div>
+<div id="takeaway" class="banner"></div>
+<h2>同一物理场景，四种相机设置</h2>
+<div class="photos" id="photos"></div>
+<p class="note">首个场景的仿真首帧。角度依次为偏航和俯仰，倍数为相机到目标的相对距离。腕部相机保持不变。</p>
+<h2>各任务在四种视角下的成功次数</h2>
+<div class="grid" id="grid"></div>
+<p class="note" id="key"></p>
+<footer><span>01 &nbsp; / &nbsp; CROSSED EVALUATION</span><span>MERGEVLA &nbsp;·&nbsp; SIMULATION</span></footer>
+</section>
+<section>
+<header><span>MERGEVLA &nbsp; / &nbsp; LIBERO–GOAL</span><span>EXP. 15 &nbsp; · &nbsp; __VERSION__</span></header>
+<h1>配对结果与适用范围</h1>
+<h2>同一批初态下，哪些结果发生了变化？</h2>
+<div class="scroll" id="compare"></div>
+<p class="note">胜和负表示只有前者成功或只有后者成功。持平包括两者都成功和两者都失败。差值以百分点计。主比较为匹配投影与原适配器，其余为补充对照。</p>
+<h2>每个物理场景中的成功数</h2>
+<div class="scroll condensed" id="clusters"></div>
+<p class="note" id="clusterNote"></p>
+<div id="interpret" class="banner"></div>
+<div class="two">
+<div><h2>怎么分开任务与视角？</h2>
+<p><b>原始 Goal</b>　直接使用共享基座，按目标任务提供语言指令。</p>
+<p><b>原适配器</b>　Ti 在所有视角使用实验 14 的 Ti@Vi 适配器。</p>
+<p><b>固定投影</b>　把视觉投影换成 T1@Vi。任务变化，训练视角固定。此组在主实验开始后追加。</p>
+<p><b>匹配投影</b>　目标视角为 Vj 时，改用 T1@Vj。与固定投影相比，供体任务相同，投影的训练视角不同。</p></div>
+<div><h2>哪些问题仍待验证？</h2>
+<p>主比较排除供体任务 T1 和目标任务原训练视角。任务与视角做了交叉评测，训练覆盖仍限于七套既有权重。每套投影各自训练，随机性可能影响结果。</p>
+<p>所有组均使用实验 14 的批量推理路径。统一使用短提示词。每回合先执行 10 个稳定步，最多执行 300 个任务步。动作块为 8 步。未复用实验 14 的库存初态。</p>
+<p id="check"></p></div></div>
+<footer><span>02 &nbsp; / &nbsp; MATCHED OUTCOMES</span><span>MERGEVLA &nbsp;·&nbsp; SIMULATION</span></footer>
+</section>
+<section class="screen">
+<header><span>MERGEVLA &nbsp; / &nbsp; DATA</span><span>逐回合记录</span></header>
+<h1>查询具体回合</h1>
+<p class="note">每行对应一组相同初态，显示成功与否及执行步数。可以筛选主比较中的独有成功和独有失败。</p>
+<div class="controls">
+<label>任务 <select id="t"><option value="">全部</option></select></label>
+<label>视角 <select id="v"><option value="">全部</option></select></label>
+<label>种子 <select id="s"><option value="">全部</option></select></label>
+<label>样本 <select id="f"><option value="all">全部组合</option><option value="main">主比较</option><option value="win">匹配胜原适配器</option><option value="loss">匹配负于原适配器</option><option value="lost">匹配与固定不一致</option></select></label>
+<button id="reset">重置</button><button id="export">导出筛选 CSV</button></div>
+<p id="count" class="result" aria-live="polite"></p><div id="ledger"></div>
+</section>
+</main><script>
+const records=/*__EPISODES__*/, frames=/*__FRAMES__*/;
+const $=id=>document.getElementById(id), set=(id,x)=>$(id).innerHTML=x;
+const names={goal:"原始 Goal",task:"原适配器",anchor:"固定投影",compose:"匹配投影"}, methods=Object.keys(names),
+tasks=["T1","T2","T3","T4"], views=["V1","V2","V3","V4"], taskNames=["开抽屉","推盘子","放碗","放酒瓶"],
+poses=["+60° / 0° · 1.00×","−90° / 0° · 1.00×","+45° / +20° · 0.85×","−45° / −12° · 1.20×"],
+seeds=[...new Set(records.map(r=>r[3]))].sort();
+const lookup={};
+for(const [m,t,v,s,y,n,vis,motor] of records){
+ const k=t+v+s;
+ if(!lookup[k])lookup[k]={t,v,s,main:t!=="T1"&&t[1]!==v[1]};
+ lookup[k][m]={y,n,vis,motor};
+}
+const all=Object.values(lookup).sort((a,b)=>a.s-b.s||a.t.localeCompare(b.t)||a.v.localeCompare(b.v));
+const primary=all.filter(r=>r.main);
+const sum=(data,m)=>data.reduce((n,r)=>n+r[m].y,0);
+const diff=(data,a,b)=>sum(data,a)-sum(data,b);
+const pp=d=>(d>0?"+":"")+d.toFixed(1);
+const change=d=>d===0?"持平":(d>0?"多 ":"少 ")+Math.abs(d)+" 次成功";
+const signed=d=>'<span class="'+(d>0?"pos":d<0?"neg":"")+'">'+(d>0?"+":"")+d+'</span>';
+function table(headers,rows){
+ return "<table><thead><tr>"+headers.map(c=>"<th>"+c+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(c=>"<td>"+c+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+}
+set("metrics",methods.slice(1).map(m=>'<div class="metric"><b>'+names[m]+'</b><div class="value">'+sum(primary,m)+'<span> / '+primary.length+'</span></div><small>成功率 '+(100*sum(primary,m)/primary.length).toFixed(1)+'%</small></div>').join(""));
+const d=diff(primary,"compose","task"), a=diff(primary,"compose","anchor");
+const gap=(x,reference)=>x===0?"与"+reference+"成功数相同":"比"+reference+change(x);
+set("takeaway","匹配投影"+gap(d,"原适配器")+"（"+pp(100*d/primary.length)+" 个百分点），"+gap(a,"固定投影")+"。后一个比较固定了投影的来源任务，便于判断视角匹配是否有帮助。");
+set("photos",frames.map((src,i)=>'<figure><img alt="视角 V'+(i+1)+'" src="data:image/png;base64,'+src+'"><figcaption><b>V'+(i+1)+'</b>　'+poses[i]+'</figcaption></figure>').join(""));
+const colors=["#eef1f2","#e0eeea","#c9e7de","#abdacc","#7cc6b3","#51ae96","#298e79","#0b7461","#005542"];
+set("grid",methods.map(m=>'<div class="matrix"><h3>'+names[m]+'<small>全部 '+sum(all,m)+' / '+all.length+'</small></h3><table><tr><th></th>'+views.map(v=>"<th>"+v+"</th>").join("")+"</tr>"+tasks.map((t,i)=>'<tr><th>'+t+' '+taskNames[i]+'</th>'+views.map((v,j)=>{
+ let n=sum(all.filter(r=>r.t===t&&r.v===v),m),q=Math.round(n*8/seeds.length);
+ return '<td class="'+(i===j?"diag":"")+'" style="background:'+colors[q]+';color:'+(q>=6?"white":"#132e37")+'">'+n+'</td>';
+}).join("")+"</tr>").join("")+"</table></div>").join(""));
+set("key","每格 "+seeds.length+" 次。绿色越深表示成功次数越多，橙框标明实验 14 的任务与视角配对。排除首行和橙框后为主比较区域。");
+let pairs=[["compose","task"],["compose","anchor"],["anchor","task"],["compose","goal"]];
+set("compare",table(["比较","胜","负","持平","成功率差"],pairs.map(([a,b])=>{
+ const w=primary.filter(x=>x[a].y>x[b].y).length,l=primary.filter(x=>x[a].y<x[b].y).length;
+ return [names[a]+" 对 "+names[b],w,l,primary.length-w-l,pp(100*(w-l)/primary.length)];
+})));
+const deltas=[];
+set("clusters",table(["种子","原始 Goal","原适配器","固定投影","匹配投影","匹配 − 原适配器"],seeds.map(s=>{
+ let rows=primary.filter(x=>x.s===s);
+ let d=diff(rows,"compose","task");deltas.push(d);
+ return [s,...methods.map(m=>sum(rows,m)+" / "+rows.length),signed(d)];
+})));
+let extreme=0;
+for(let mask=0;mask<2**seeds.length;mask++){
+ const z=deltas.reduce((n,v,i)=>n+(mask>>i&1?1:-1)*v,0);
+ if(Math.abs(z)>=Math.abs(d))extreme++;
+}
+set("clusterNote","同一种子下的任务和视角共享场景，共 "+seeds.length+" 组。在场景间独立且差值符号对称的假设下，主比较逐场景同时翻转符号，枚举 "+(2**seeds.length)+" 种组合，双侧参考 p = "+(extreme/2**seeds.length).toFixed(3)+"。小样本结果不能证明等效。");
+const counts=tasks.slice(1).map((t,i)=>{
+ let sub=primary.filter(r=>r.t===t);
+ return taskNames[i+1]+" "+sum(sub,"task")+" → "+sum(sub,"compose")+" / "+sub.length;
+});
+set("interpret","<strong>分任务看原适配器到匹配投影的变化</strong><br>"+counts.join("　 · 　"));
+let checks=all.filter(x=>x.t==="T1").map(x=>x.task.y===x.anchor.y).concat(all.filter(x=>x.t[1]===x.v[1]).map(x=>x.compose.y===x.anchor.y));
+set("check","在 "+checks.length+" 对同权重重复调用中，"+checks.filter(Boolean).length+" 对成功标记一致。其他任务提前结束会改变后续批次大小，闭环轨迹可能分化。未测试真实机械臂。");
+for(let [id,vals] of [["s",seeds],["t",tasks],["v",views]]){
+ for(const v of vals)$(id).add(new Option(v,v));
+}
+let visible=[];
+function update(){
+ let f=$("f").value;
+ visible=all.filter(r=>["s","t","v"].every(k=>!$(k).value||$(k).value===String(r[k]))&&(
+ f==="all"||r.main&&(f==="main"||f==="win"&&r.compose.y>r.task.y||f==="loss"&&r.compose.y<r.task.y||f==="lost"&&r.compose.y!==r.anchor.y)));
+ set("count",visible.length+" 组配对初态，合计 "+(visible.length*4)+" 个回合");
+ set("ledger",table(["种子","任务","视角",...Object.values(names)],visible.map(r=>[r.s,r.t,r.v,...methods.map(m=>'<span class="'+(r[m].y?"pos":"neg")+'">'+(r[m].y?"成功":"失败")+'</span> · '+r[m].n+" 步")])));
+}
+for(const id of ["t","v","s","f"])$(id).onchange=update;
+$("reset").onclick=()=>{for(let id of ["t","v","s","f"])$(id).selectedIndex=0;update()};
+$("export").onclick=()=>{
+ const lines=["seed,task,view,method,success,steps,visual_source,motor_source"];
+ for(const r of visible)for(const m of methods)lines.push([r.s,r.t,r.v,m,r[m].y,r[m].n,r[m].vis,r[m].motor].join(","));
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([lines.join("\r\n")],{type:"text/csv;charset=utf-8"}));a.download="exp15_filtered.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+update();
+</script></body></html>

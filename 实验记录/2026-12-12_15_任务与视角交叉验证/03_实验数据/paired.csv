@@ -1,0 +1,10 @@
+subset,method,reference,n,wins,losses,ties,delta_pp,scene_signflip_p,s150120,s150121,s150122,s150123,s150124,s150125,s150126,s150127
+target_cross,compose,task,72,5,5,62,0.0,1.0,1,-1,2,-1,-1,1,0,-1
+target_cross,compose,anchor,72,0,5,67,-6.944,0.125,0,-1,0,-2,-1,0,0,-1
+target_cross,anchor,task,72,6,1,65,6.944,0.125,1,0,2,1,0,1,0,0
+target_cross,compose,goal,72,5,5,62,0.0,1.0,1,0,1,0,-1,0,-1,0
+target_cross,task,goal,72,6,6,60,0.0,1.0,0,1,-1,1,0,-1,-1,1
+target_diag,compose,task,24,0,7,17,-29.167,0.03125,-1,-1,0,-1,-1,0,-1,-2
+donor_T1,compose,task,32,4,0,28,12.5,0.125,0,1,0,0,0,1,1,1
+donor_T1,anchor,task,32,0,0,32,0.0,1.0,0,0,0,0,0,0,0,0
+diagonal,anchor,compose,32,0,1,31,-3.125,1.0,0,0,0,0,0,-1,0,0

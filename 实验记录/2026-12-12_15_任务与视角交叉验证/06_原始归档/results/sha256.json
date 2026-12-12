@@ -1,0 +1,18 @@
+{
+  "light_proj_headtail_T1_V1_n16.pt": "127944dcebd2e2ba7d2a303bf013a6ce6ae69670d0223423d6e78fd582cdbc94",
+  "light_proj_headtail_T2_V2_n16.pt": "8ed59e8dcbedba5a0017f214a7e64c73239e8ff04a467acbd4eaf8d28b3eb3bb",
+  "light_proj_headtail_T3_V3_n16.pt": "24af4005a29ce970c30a3891c6bcf92060552a162f504a30014bafe7099f8f58",
+  "light_proj_headtail_T4_V4_n16.pt": "b5418b070f068b231a485b2052c2e1dbb07e408fab43348830ada1353c4189fd",
+  "ablation_proj_headtail_T1_V2_n16.pt": "bc009ce39f60b3cae6fe1a24c81ec4cf3b29a47b278ca728d3742954755ce91e",
+  "ablation_proj_headtail_T1_V3_n16.pt": "d845cb535579c229daf29e46d666bf9f74602f40e932e4cc4f1c6ae82b7ee930",
+  "ablation_proj_headtail_T1_V4_n16.pt": "03a3dc6778d506e5c463706ac2ab6049ab6d6c773a69fd187b65cdc6d5ee76d6",
+  "exp14_a_viewpoint_boundary.py": "a52732cf2467763dfd204f9d11b732c136800de6f3ebd709d61d76012e4342ed",
+  "exp14_b1_demos_and_fullft.py": "45e1f3bb8cec6cd997bdab008f5dac35e3f0b372098c943f9cebaf0c6ec554d4",
+  "exp14_b2_lightweight_and_holdout.py": "73ee5934c2eb0c6986090a56b70095cda7403dc49e5df51b4038f6bcc4718a80",
+  "exp14_c_multiview_serving.py": "803d8fe2b388b4fa1a29cd43a7b4c3572ffe12e6c6a32ff193be58d8ea8fa1a0",
+  "exp14_a_selected_views.json": "931f9f84e456cede7aa2e2e006e2405d20243a8df92339a7952b1012f3f318d5",
+  "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+  "action_head--checkpoint.pt": "10a8b74a8cf871500e01ebc5185e443f0beb79819104397044c18fa50ab96dec",
+  "proprio_projector--checkpoint.pt": "11ab0dd5cb7e56ce53d24446a4667f73e3cb35212e171459280f29d6cfe85acc",
+  "dataset_statistics.json": "f3982088ba86d7ec086992182205663e29825a0bd2c23fec40d3bae78e7f91f1"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "method": "goal",
+    "task": "T1",
+    "view": "V1",
+    "seed": 150121,
+    "state_sha": "d283077db546b34c5797128e9e47b0670ccb55cda09128cae180615df0bc7cdc",
+    "settled_sha": "4a1e4d651e7c6b4082faedc3d1ee819a35811a3876df7bf6aaf796c997517a70",
+    "wrist_sha": "db154d9df4a570d795fdb5c28576ee93ef555c98f937a0b198633c5ec29e7cc5",
+    "front_sha": "4a7820e6dd5d69826e8bbc517707e9d5188ea94fab252d5f8adcca8f649b098a",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 0,
+    "steps": 300
+  },
+  {
+    "method": "goal",
+    "task": "T2",
+    "view": "V1",
+    "seed": 150121,
+    "state_sha": "d283077db546b34c5797128e9e47b0670ccb55cda09128cae180615df0bc7cdc",
+    "settled_sha": "4a1e4d651e7c6b4082faedc3d1ee819a35811a3876df7bf6aaf796c997517a70",
+    "wrist_sha": "db154d9df4a570d795fdb5c28576ee93ef555c98f937a0b198633c5ec29e7cc5",
+    "front_sha": "4a7820e6dd5d69826e8bbc517707e9d5188ea94fab252d5f8adcca8f649b098a",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 0,
+    "steps": 300
+  },
+  {
+    "method": "goal",
+    "task": "T3",
+    "view": "V1",
+    "seed": 150121,
+    "state_sha": "d283077db546b34c5797128e9e47b0670ccb55cda09128cae180615df0bc7cdc",
+    "settled_sha": "4a1e4d651e7c6b4082faedc3d1ee819a35811a3876df7bf6aaf796c997517a70",
+    "wrist_sha": "db154d9df4a570d795fdb5c28576ee93ef555c98f937a0b198633c5ec29e7cc5",
+    "front_sha": "4a7820e6dd5d69826e8bbc517707e9d5188ea94fab252d5f8adcca8f649b098a",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 1,
+    "steps": 83
+  },
+  {
+    "method": "goal",
+    "task": "T4",
+    "view": "V1",
+    "seed": 150121,
+    "state_sha": "d283077db546b34c5797128e9e47b0670ccb55cda09128cae180615df0bc7cdc",
+    "settled_sha": "4a1e4d651e7c6b4082faedc3d1ee819a35811a3876df7bf6aaf796c997517a70",
+    "wrist_sha": "db154d9df4a570d795fdb5c28576ee93ef555c98f937a0b198633c5ec29e7cc5",
+    "front_sha": "4a7820e6dd5d69826e8bbc517707e9d5188ea94fab252d5f8adcca8f649b098a",
+    "visual_source": "goal",
+    "motor_source": "goal",
+    "success": 0,
+    "steps": 300
+  }
+]

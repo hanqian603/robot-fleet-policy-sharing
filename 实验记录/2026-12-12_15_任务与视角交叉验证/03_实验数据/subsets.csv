@@ -1,0 +1,6 @@
+subset,n,goal,task,anchor,compose
+all,128,40,69,66,66
+diagonal,32,10,29,21,22
+donor_T1,32,12,28,28,32
+target_diag,24,8,21,13,14
+target_cross,72,20,20,25,20
