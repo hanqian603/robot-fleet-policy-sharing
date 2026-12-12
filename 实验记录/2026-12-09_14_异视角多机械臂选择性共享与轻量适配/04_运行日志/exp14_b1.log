@@ -1,0 +1,471 @@
+2026-12-09 08:14:37.228043: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-09 08:14:37.254968: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-09 08:14:37.255064: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-09 08:14:37.256096: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-09 08:14:37.260563: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-09 08:14:38.016600: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_081454
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[DEMO] T1 train: 1/16 (init=34, steps=123)
+[DEMO] T1 train: 2/16 (init=35, steps=109)
+[DEMO] T1 train: 3/16 (init=36, steps=116)
+[DEMO] T1 train: 4/16 (init=37, steps=130)
+[DEMO] T1 train: 5/16 (init=38, steps=134)
+[DEMO] T1 train: 6/16 (init=39, steps=152)
+[DEMO] T1 train: 7/16 (init=40, steps=127)
+[DEMO] T1 train: 8/16 (init=41, steps=119)
+[DEMO] T1 train: 9/16 (init=42, steps=126)
+[DEMO] T1 train: 10/16 (init=43, steps=131)
+[DEMO] T1 train: 11/16 (init=44, steps=155)
+[DEMO] T1 train: 12/16 (init=45, steps=120)
+[DEMO] T1 train: 13/16 (init=46, steps=127)
+[DEMO] T1 train: 14/16 (init=47, steps=142)
+[DEMO] T1 train: 15/16 (init=48, steps=124)
+[DEMO] T1 train: 16/16 (init=49, steps=122)
+[DEMO] T1 calib: 1/4 (init=30, steps=128)
+[DEMO] T1 calib: 2/4 (init=31, steps=108)
+[DEMO] T1 calib: 3/4 (init=32, steps=119)
+[DEMO] T1 calib: 4/4 (init=33, steps=134)
+[DEMO] T2 train: 1/16 (init=34, steps=111)
+[DEMO] T2 train: 2/16 (init=35, steps=108)
+[DEMO] T2 train: 3/16 (init=36, steps=120)
+[DEMO] T2 train: 4/16 (init=38, steps=111)
+[DEMO] T2 train: 5/16 (init=39, steps=115)
+[DEMO] T2 train: 6/16 (init=40, steps=114)
+[DEMO] T2 train: 7/16 (init=41, steps=110)
+[DEMO] T2 train: 8/16 (init=43, steps=232)
+[DEMO] T2 train: 9/16 (init=44, steps=128)
+[DEMO] T2 train: 10/16 (init=45, steps=125)
+[DEMO] T2 train: 11/16 (init=46, steps=120)
+[DEMO] T2 train: 12/16 (init=47, steps=116)
+[DEMO] T2 train: 13/16 (init=48, steps=143)
+[DEMO] T2 train: 14/16 (init=49, steps=103)
+[DEMO] T2 train: 15/16 (init=34, steps=150)
+[DEMO] T2 train: 16/16 (init=35, steps=110)
+[DEMO] T2 calib: 1/4 (init=30, steps=106)
+[DEMO] T2 calib: 2/4 (init=31, steps=118)
+[DEMO] T2 calib: 3/4 (init=32, steps=127)
+[DEMO] T2 calib: 4/4 (init=33, steps=118)
+[DEMO] T3 train: 1/16 (init=34, steps=79)
+[DEMO] T3 train: 2/16 (init=35, steps=77)
+[DEMO] T3 train: 3/16 (init=36, steps=75)
+[DEMO] T3 train: 4/16 (init=37, steps=85)
+[DEMO] T3 train: 5/16 (init=38, steps=85)
+[DEMO] T3 train: 6/16 (init=39, steps=75)
+[DEMO] T3 train: 7/16 (init=41, steps=77)
+[DEMO] T3 train: 8/16 (init=42, steps=80)
+[DEMO] T3 train: 9/16 (init=43, steps=76)
+[DEMO] T3 train: 10/16 (init=44, steps=78)
+[DEMO] T3 train: 11/16 (init=45, steps=89)
+[DEMO] T3 train: 12/16 (init=46, steps=79)
+[DEMO] T3 train: 13/16 (init=47, steps=81)
+[DEMO] T3 train: 14/16 (init=48, steps=72)
+[DEMO] T3 train: 15/16 (init=49, steps=78)
+[DEMO] T3 train: 16/16 (init=34, steps=80)
+[DEMO] T3 calib: 1/4 (init=30, steps=86)
+[DEMO] T3 calib: 2/4 (init=31, steps=75)
+[DEMO] T3 calib: 3/4 (init=32, steps=77)
+[DEMO] T3 calib: 4/4 (init=33, steps=85)
+[DEMO] T4 train: 1/16 (init=34, steps=193)
+[DEMO] T4 train: 2/16 (init=37, steps=129)
+[DEMO] T4 train: 3/16 (init=38, steps=130)
+[DEMO] T4 train: 4/16 (init=39, steps=128)
+[DEMO] T4 train: 5/16 (init=40, steps=167)
+[DEMO] T4 train: 6/16 (init=41, steps=169)
+[DEMO] T4 train: 7/16 (init=42, steps=141)
+[DEMO] T4 train: 8/16 (init=43, steps=129)
+[DEMO] T4 train: 9/16 (init=44, steps=178)
+[DEMO] T4 train: 10/16 (init=45, steps=124)
+[DEMO] T4 train: 11/16 (init=46, steps=123)
+[DEMO] T4 train: 12/16 (init=47, steps=181)
+[DEMO] T4 train: 13/16 (init=48, steps=126)
+[DEMO] T4 train: 14/16 (init=49, steps=132)
+[DEMO] T4 train: 15/16 (init=35, steps=139)
+[DEMO] T4 train: 16/16 (init=36, steps=152)
+[DEMO] T4 calib: 1/4 (init=30, steps=121)
+[DEMO] T4 calib: 2/4 (init=31, steps=130)
+[DEMO] T4 calib: 3/4 (init=32, steps=131)
+[DEMO] T4 calib: 4/4 (init=33, steps=124)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_082325
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[FULLFT T1@V1] step   1/480 l1=0.0534 bce=0.1269 (0.7s)
+[FULLFT T1@V1] step  80/480 l1=0.0665 bce=0.1295 (23.9s)
+[FULLFT T1@V1] step 160/480 l1=0.0513 bce=0.0980 (47.7s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T1@V1] step=160 dev=1/10
+/workspace/venvs/mergevla/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+[FULLFT T1@V1] step 240/480 l1=0.0343 bce=0.1194 (149.3s)
+[FULLFT T1@V1] step 320/480 l1=0.0328 bce=0.1238 (172.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T1@V1] step=320 dev=8/10
+[FULLFT T1@V1] step 400/480 l1=0.0300 bce=0.1214 (250.9s)
+[FULLFT T1@V1] step 480/480 l1=0.0296 bce=0.1225 (274.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T1@V1] step=480 dev=10/10
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_082904
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json.back.20261209_082942
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT EXPORTED] T1@V1: dev=10/10 in 316.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_083030
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[FULLFT T2@V2] step   1/480 l1=0.1707 bce=0.1290 (0.4s)
+[FULLFT T2@V2] step  80/480 l1=0.0381 bce=0.1171 (23.9s)
+[FULLFT T2@V2] step 160/480 l1=0.0534 bce=0.1243 (48.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T2@V2] step=160 dev=10/10
+/workspace/venvs/mergevla/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_083226
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json.back.20261209_083301
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT EXPORTED] T2@V2: dev=10/10 in 93.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_083354
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[FULLFT T3@V3] step   1/480 l1=0.0597 bce=0.1949 (0.4s)
+[FULLFT T3@V3] step  80/480 l1=0.0536 bce=0.1232 (23.8s)
+[FULLFT T3@V3] step 160/480 l1=0.0499 bce=0.0591 (48.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T3@V3] step=160 dev=6/10
+/workspace/venvs/mergevla/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+[FULLFT T3@V3] step 240/480 l1=0.0301 bce=0.2115 (130.4s)
+[FULLFT T3@V3] step 320/480 l1=0.0285 bce=0.1550 (154.4s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T3@V3] step=320 dev=6/10
+[FULLFT T3@V3] step 400/480 l1=0.0210 bce=0.1138 (228.0s)
+[FULLFT T3@V3] step 480/480 l1=0.0278 bce=0.1235 (252.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T3@V3] step=480 dev=10/10
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_083858
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json.back.20261209_083933
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT EXPORTED] T3@V3: dev=10/10 in 281.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_084013
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[FULLFT T4@V4] step   1/480 l1=0.0817 bce=0.3187 (0.4s)
+[FULLFT T4@V4] step  80/480 l1=0.0440 bce=0.3430 (24.0s)
+[FULLFT T4@V4] step 160/480 l1=0.0587 bce=0.1020 (48.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T4@V4] step=160 dev=0/10
+/workspace/venvs/mergevla/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+[FULLFT T4@V4] step 240/480 l1=0.0292 bce=0.1115 (154.2s)
+[FULLFT T4@V4] step 320/480 l1=0.0267 bce=0.1015 (178.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT-DEV T4@V4] step=320 dev=10/10
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_084416
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json.back.20261209_084453
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[FULLFT EXPORTED] T4@V4: dev=9/10 in 220.4s
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_084549
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json.back.20261209_084608
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json.back.20261209_084634
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json.back.20261209_084700
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json.back.20261209_084727
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[AUDIT] vision_featurizer    mib=578.37 relF_base=0.00482 swap_base_mae6=0.00153 swap_mean_mae6=0.00138
+[AUDIT] vision_fused         mib=815.74 relF_base=0.00544 swap_base_mae6=0.01993 swap_mean_mae6=0.01516
+[AUDIT] vision_projector     mib= 52.55 relF_base=0.02761 swap_base_mae6=0.00213 swap_mean_mae6=0.00171
+[AUDIT] lm_early             mib=227.54 relF_base=0.00617 swap_base_mae6=0.00661 swap_mean_mae6=0.00494
+[AUDIT] lm_mid               mib=227.54 relF_base=0.00831 swap_base_mae6=0.00568 swap_mean_mae6=0.00420
+[AUDIT] lm_late              mib=746.86 relF_base=0.00750 swap_base_mae6=0.00907 swap_mean_mae6=0.00655
+[AUDIT] action_queries       mib=  0.11 relF_base=0.01182 swap_base_mae6=0.00069 swap_mean_mae6=0.00068
+[AUDIT] proprio_projector    mib=  1.55 relF_base=0.00471 swap_base_mae6=0.00050 swap_mean_mae6=0.00052
+[AUDIT] head_0_19            mib=256.09 relF_base=0.00121 swap_base_mae6=0.00051 swap_mean_mae6=0.00055
+[AUDIT] head_20_23           mib= 49.07 relF_base=0.02381 swap_base_mae6=0.02688 swap_mean_mae6=0.03298
+[AUDIT] head_ln2_fc2         mib=  0.01 relF_base=0.00106 swap_base_mae6=0.01401 swap_mean_mae6=0.01249
+DONE EXP14_B1: {
+  "elapsed_s": 2124.24,
+  "selected_views": [
+    {
+      "view_id": "V1",
+      "pose": "yaw_p60",
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 3,
+      "n": 20,
+      "rate": 0.15,
+      "tasks": {
+        "T1": 1,
+        "T2": 0,
+        "T3": 2,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.362507,
+      "vision_cos_dist": 0.155716,
+      "proj_cos_dist": 0.415978,
+      "openloop_mae_6d": 0.045159
+    },
+    {
+      "view_id": "V2",
+      "pose": "yaw_m90",
+      "yaw_deg": -90.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 6,
+      "n": 20,
+      "rate": 0.3,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 3,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.371869,
+      "vision_cos_dist": 0.158977,
+      "proj_cos_dist": 0.425518,
+      "openloop_mae_6d": 0.044304
+    },
+    {
+      "view_id": "V3",
+      "pose": "comp_p45_up",
+      "yaw_deg": 45.0,
+      "pitch_deg": 20.0,
+      "dist_scale": 0.85,
+      "ext_only": false,
+      "successes": 4,
+      "n": 20,
+      "rate": 0.2,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 4,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.363777,
+      "vision_cos_dist": 0.156619,
+      "proj_cos_dist": 0.437157,
+      "openloop_mae_6d": 0.041361
+    },
+    {
+      "view_id": "V4",
+      "pose": "comp_m45_dn",
+      "yaw_deg": -45.0,
+      "pitch_deg": -12.0,
+      "dist_scale": 1.2,
+      "ext_only": false,
+      "successes": 5,
+      "n": 20,
+      "rate": 0.25,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 5,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.332434,
+      "vision_cos_dist": 0.141067,
+      "proj_cos_dist": 0.369144,
+      "openloop_mae_6d": 0.044915
+    }
+  ],
+  "fullft_dev_summary": {
+    "T1": {
+      "view_id": "V1",
+      "best_step": 480,
+      "train_sec": 316.3,
+      "dev_successes": 10,
+      "dev_episodes": 10,
+      "dev_rate": 1.0
+    },
+    "T2": {
+      "view_id": "V2",
+      "best_step": 160,
+      "train_sec": 93.3,
+      "dev_successes": 10,
+      "dev_episodes": 10,
+      "dev_rate": 1.0
+    },
+    "T3": {
+      "view_id": "V3",
+      "best_step": 480,
+      "train_sec": 281.9,
+      "dev_successes": 10,
+      "dev_episodes": 10,
+      "dev_rate": 1.0
+    },
+    "T4": {
+      "view_id": "V4",
+      "best_step": 320,
+      "train_sec": 220.4,
+      "dev_successes": 9,
+      "dev_episodes": 10,
+      "dev_rate": 0.9
+    }
+  },
+  "overall_fullft_dev_rate": 0.975,
+  "pearson_r_relF_vs_mae6_mean": 0.3465,
+  "pearson_r_relF_vs_mae6_base": 0.2354
+}

@@ -1,0 +1,7 @@
+{
+  "steady_b4_p95_ms": 421.83,
+  "register_only_ms": 51.52,
+  "first_service_b4_ms": 415.41,
+  "register_to_first_service_ms": 466.98,
+  "dropped_requests": 0
+}

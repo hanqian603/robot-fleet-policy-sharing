@@ -1,0 +1,457 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-09 09:07:06.945444: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-09 09:07:06.972794: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-09 09:07:06.972862: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-09 09:07:06.973809: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-09 09:07:06.978241: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-09 09:07:07.787310: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_090724
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V1 n=16] step   1/480 l1=0.0842 bce=0.1270 (0.4s)
+[proj_headtail T1@V1 n=16] step 120/480 l1=0.0873 bce=0.0674 (18.4s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=16] step=160 dev=1/10
+[proj_headtail T1@V1 n=16] step 240/480 l1=0.0380 bce=0.1158 (111.8s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=16] step=320 dev=2/10
+[proj_headtail T1@V1 n=16] step 360/480 l1=0.0311 bce=0.1192 (191.9s)
+[proj_headtail T1@V1 n=16] step 480/480 l1=0.0308 bce=0.1237 (210.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=16] step=480 dev=10/10
+[LIGHT SAVED] light_proj_headtail_T1_V1_n16.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 244.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_091151
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T2@V2 n=16] step   1/480 l1=0.2756 bce=0.1408 (0.2s)
+[proj_headtail T2@V2 n=16] step 120/480 l1=0.0567 bce=0.1095 (18.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T2@V2 n=16] step=160 dev=4/10
+[proj_headtail T2@V2 n=16] step 240/480 l1=0.0477 bce=0.1163 (100.6s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T2@V2 n=16] step=320 dev=9/10
+[proj_headtail T2@V2 n=16] step 360/480 l1=0.0235 bce=0.1232 (155.9s)
+[proj_headtail T2@V2 n=16] step 480/480 l1=0.0303 bce=0.1223 (175.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T2@V2 n=16] step=480 dev=10/10
+[LIGHT SAVED] light_proj_headtail_T2_V2_n16.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 208.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_091543
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T3@V3 n=16] step   1/480 l1=0.0468 bce=0.2552 (0.2s)
+[proj_headtail T3@V3 n=16] step 120/480 l1=0.0571 bce=0.1258 (19.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T3@V3 n=16] step=160 dev=7/10
+[proj_headtail T3@V3 n=16] step 240/480 l1=0.0509 bce=0.0865 (82.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T3@V3 n=16] step=320 dev=10/10
+[LIGHT SAVED] light_proj_headtail_T3_V3_n16.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 120.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_091804
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T4@V4 n=16] step   1/480 l1=0.0473 bce=0.1722 (0.2s)
+[proj_headtail T4@V4 n=16] step 120/480 l1=0.0599 bce=0.1580 (19.0s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T4@V4 n=16] step=160 dev=1/10
+[proj_headtail T4@V4 n=16] step 240/480 l1=0.0298 bce=0.1690 (108.8s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T4@V4 n=16] step=320 dev=6/10
+[proj_headtail T4@V4 n=16] step 360/480 l1=0.0309 bce=0.3743 (176.1s)
+[proj_headtail T4@V4 n=16] step 480/480 l1=0.0214 bce=0.1042 (195.4s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T4@V4 n=16] step=480 dev=9/10
+[LIGHT SAVED] light_proj_headtail_T4_V4_n16.pt: dev=9/10, params=54.0978M, disk=103.214 MiB, 232.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_092219
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[vislora_proj_headtail T1@V1 n=16] step   1/480 l1=0.0561 bce=0.1278 (0.3s)
+[vislora_proj_headtail T1@V1 n=16] step 120/480 l1=0.0582 bce=0.0966 (30.7s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T1@V1 n=16] step=160 dev=0/10
+[vislora_proj_headtail T1@V1 n=16] step 240/480 l1=0.0549 bce=0.1195 (151.0s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T1@V1 n=16] step=320 dev=6/10
+[vislora_proj_headtail T1@V1 n=16] step 360/480 l1=0.0276 bce=0.1202 (235.4s)
+[vislora_proj_headtail T1@V1 n=16] step 480/480 l1=0.0232 bce=0.1234 (266.5s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T1@V1 n=16] step=480 dev=9/10
+[LIGHT SAVED] light_vislora_proj_headtail_T1_V1_n16.pt: dev=9/10, params=61.2453M, disk=116.983 MiB, 308.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_092750
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[vislora_proj_headtail T2@V2 n=16] step   1/480 l1=0.2731 bce=0.1259 (0.3s)
+[vislora_proj_headtail T2@V2 n=16] step 120/480 l1=0.0646 bce=0.1172 (30.8s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T2@V2 n=16] step=160 dev=3/10
+[vislora_proj_headtail T2@V2 n=16] step 240/480 l1=0.0494 bce=0.1205 (128.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T2@V2 n=16] step=320 dev=10/10
+[LIGHT SAVED] light_vislora_proj_headtail_T2_V2_n16.pt: dev=10/10, params=61.2453M, disk=116.983 MiB, 194.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_093127
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[vislora_proj_headtail T3@V3 n=16] step   1/480 l1=0.0581 bce=0.2497 (0.3s)
+[vislora_proj_headtail T3@V3 n=16] step 120/480 l1=0.0450 bce=0.1956 (30.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T3@V3 n=16] step=160 dev=10/10
+[LIGHT SAVED] light_vislora_proj_headtail_T3_V3_n16.pt: dev=10/10, params=61.2453M, disk=116.983 MiB, 79.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_093307
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[vislora_proj_headtail T4@V4 n=16] step   1/480 l1=0.0328 bce=0.1832 (0.3s)
+[vislora_proj_headtail T4@V4 n=16] step 120/480 l1=0.0400 bce=0.3784 (30.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T4@V4 n=16] step=160 dev=6/10
+[vislora_proj_headtail T4@V4 n=16] step 240/480 l1=0.0412 bce=0.3484 (122.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T4@V4 n=16] step=320 dev=2/10
+[vislora_proj_headtail T4@V4 n=16] step 360/480 l1=0.0179 bce=0.1790 (227.0s)
+[vislora_proj_headtail T4@V4 n=16] step 480/480 l1=0.0223 bce=0.2246 (258.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[vislora_proj_headtail-DEV T4@V4 n=16] step=480 dev=6/10
+[LIGHT SAVED] light_vislora_proj_headtail_T4_V4_n16.pt: dev=6/10, params=61.2453M, disk=116.983 MiB, 315.9s
+[LIGHT DEV TOTAL] proj_headtail=39/40 vs vislora_proj_headtail=35/40 -> best=proj_headtail
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_093847
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V1 n=4] step   1/480 l1=0.0596 bce=0.1274 (0.2s)
+[proj_headtail T1@V1 n=4] step 120/480 l1=0.0491 bce=0.0946 (19.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=4] step=160 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V1_n4.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 61.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_094009
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V1 n=8] step   1/480 l1=0.0631 bce=0.1253 (0.2s)
+[proj_headtail T1@V1 n=8] step 120/480 l1=0.0536 bce=0.1157 (19.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=8] step=160 dev=2/10
+[proj_headtail T1@V1 n=8] step 240/480 l1=0.0400 bce=0.1228 (99.6s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=8] step=320 dev=9/10
+[proj_headtail T1@V1 n=8] step 360/480 l1=0.0196 bce=0.1297 (159.2s)
+[proj_headtail T1@V1 n=8] step 480/480 l1=0.0198 bce=0.1242 (178.3s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V1 n=8] step=480 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V1_n8.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 211.0s
+[LIGHT CACHE] proj_headtail T1@V1 (n=16) exists: dev=10/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_094400
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V2 n=4] step   1/480 l1=0.0709 bce=0.1270 (0.2s)
+[proj_headtail T1@V2 n=4] step 120/480 l1=0.0448 bce=0.1301 (19.0s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=4] step=160 dev=0/10
+[proj_headtail T1@V2 n=4] step 240/480 l1=0.0216 bce=0.1047 (105.4s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=4] step=320 dev=0/10
+[proj_headtail T1@V2 n=4] step 360/480 l1=0.0233 bce=0.1253 (200.4s)
+[proj_headtail T1@V2 n=4] step 480/480 l1=0.0302 bce=0.1256 (219.5s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=4] step=480 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V2_n4.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 251.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_094831
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V2 n=8] step   1/480 l1=0.0684 bce=0.1278 (0.2s)
+[proj_headtail T1@V2 n=8] step 120/480 l1=0.0442 bce=0.1011 (19.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=8] step=160 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V2_n8.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 57.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_094949
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V2 n=16] step   1/480 l1=0.0900 bce=0.1307 (0.2s)
+[proj_headtail T1@V2 n=16] step 120/480 l1=0.0429 bce=0.1003 (19.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=16] step=160 dev=3/10
+[proj_headtail T1@V2 n=16] step 240/480 l1=0.0516 bce=0.1074 (104.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=16] step=320 dev=0/10
+[proj_headtail T1@V2 n=16] step 360/480 l1=0.0277 bce=0.1100 (191.3s)
+[proj_headtail T1@V2 n=16] step 480/480 l1=0.0278 bce=0.1209 (210.5s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V2 n=16] step=480 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V2_n16.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 250.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_095421
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V3 n=4] step   1/480 l1=0.0832 bce=0.1269 (0.2s)
+[proj_headtail T1@V3 n=4] step 120/480 l1=0.0450 bce=0.0919 (19.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V3 n=4] step=160 dev=0/10
+[proj_headtail T1@V3 n=4] step 240/480 l1=0.0280 bce=0.1255 (111.7s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V3 n=4] step=320 dev=8/10
+[proj_headtail T1@V3 n=4] step 360/480 l1=0.0186 bce=0.1220 (171.0s)
+[proj_headtail T1@V3 n=4] step 480/480 l1=0.0302 bce=0.1246 (190.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V3 n=4] step=480 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V3_n4.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 222.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_095823
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V3 n=8] step   1/480 l1=0.0689 bce=0.1244 (0.2s)
+[proj_headtail T1@V3 n=8] step 120/480 l1=0.0503 bce=0.1301 (18.9s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V3 n=8] step=160 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V3_n8.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 57.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_095940
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V3 n=16] step   1/480 l1=0.0913 bce=0.1239 (0.2s)
+[proj_headtail T1@V3 n=16] step 120/480 l1=0.0505 bce=0.1233 (19.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V3 n=16] step=160 dev=6/10
+[proj_headtail T1@V3 n=16] step 240/480 l1=0.0380 bce=0.1192 (90.8s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V3 n=16] step=320 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V3_n16.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 135.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_100218
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V4 n=4] step   1/480 l1=0.0673 bce=0.1276 (0.2s)
+[proj_headtail T1@V4 n=4] step 120/480 l1=0.0339 bce=0.1158 (19.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=4] step=160 dev=0/10
+[proj_headtail T1@V4 n=4] step 240/480 l1=0.0265 bce=0.1264 (104.1s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=4] step=320 dev=8/10
+[proj_headtail T1@V4 n=4] step 360/480 l1=0.0199 bce=0.1240 (166.2s)
+[proj_headtail T1@V4 n=4] step 480/480 l1=0.0267 bce=0.1290 (185.4s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=4] step=480 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V4_n4.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 218.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_100615
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V4 n=8] step   1/480 l1=0.0746 bce=0.1285 (0.2s)
+[proj_headtail T1@V4 n=8] step 120/480 l1=0.0594 bce=0.1232 (19.2s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=8] step=160 dev=3/10
+[proj_headtail T1@V4 n=8] step 240/480 l1=0.0333 bce=0.1189 (100.5s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=8] step=320 dev=10/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V4_n8.pt: dev=10/10, params=54.0978M, disk=103.214 MiB, 147.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_100902
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[proj_headtail T1@V4 n=16] step   1/480 l1=0.0984 bce=0.1346 (0.2s)
+[proj_headtail T1@V4 n=16] step 120/480 l1=0.0462 bce=0.1273 (19.0s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=16] step=160 dev=0/10
+[proj_headtail T1@V4 n=16] step 240/480 l1=0.0472 bce=0.1151 (113.4s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=16] step=320 dev=7/10
+[proj_headtail T1@V4 n=16] step 360/480 l1=0.0222 bce=0.1198 (180.1s)
+[proj_headtail T1@V4 n=16] step 480/480 l1=0.0348 bce=0.1213 (199.3s)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[proj_headtail-DEV T1@V4 n=16] step=480 dev=8/10
+[LIGHT SAVED] ablation_proj_headtail_T1_V4_n16.pt: dev=8/10, params=54.0978M, disk=103.214 MiB, 240.4s
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_101325
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_101343
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[HOLDOUT zero_shot                   ] T1@V1: 10/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[HOLDOUT zero_shot                   ] T2@V2: 0/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[HOLDOUT zero_shot                   ] T3@V3: 15/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[HOLDOUT zero_shot                   ] T4@V4: 1/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json.back.20261209_102141
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[HOLDOUT fullft_indep                ] T1@V1: 19/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json.back.20261209_102308
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Traceback (most recent call last):
+  File "/workspace/outputs/exp14-viewpoint-20261209/scripts/exp14_b2_lightweight_and_holdout.py", line 676, in <module>
+    main()
+  File "/workspace/outputs/exp14-viewpoint-20261209/scripts/exp14_b2_lightweight_and_holdout.py", line 529, in main
+    rows_fullft, sec_fullft = eval_holdout_arm("fullft_indep", load_sp, selected_views)
+  File "/workspace/outputs/exp14-viewpoint-20261209/scripts/exp14_b2_lightweight_and_holdout.py", line 399, in eval_holdout_arm
+    pol = policy_loader(tidx, t_lbl, v_lbl)
+  File "/workspace/outputs/exp14-viewpoint-20261209/scripts/exp14_b2_lightweight_and_holdout.py", line 526, in load_sp
+    cached_sp[0] = public_policy(sp_paths[t_lbl], expert_name=t_lbl, horizon=8, center_crop=True)
+IndexError: list assignment index out of range

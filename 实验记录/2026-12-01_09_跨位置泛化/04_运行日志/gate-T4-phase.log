@@ -1,0 +1,74 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 18:30:59.092989: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 18:30:59.120719: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 18:30:59.120891: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 18:30:59.121768: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 18:30:59.126170: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 18:30:59.830978: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/phase-experts/T4/config.json.back.20261201_183115
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/phase-experts/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63670 456e25dcd56351a26dd846e3e3ecabbea719391c9f6792b2d67079dbd90b4998 1 148
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63671 f795c8e3ec78434a36b33192f6f2d8da1ad43fe24e8713f016734e266e66307e 1 254
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63672 5e6757a8c28b3f48b4be212e1592c06939711ad3d6f5e49cfd9ee838e2925bd8 1 213
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63673 fd5c20d3f221cbf13c1f3239ba20a87436d993c91b5d80236df20d2db8015307 1 159
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63674 20baccef557b4893471a7d8e056df78ba463b816b9df718ad065216fffe6e915 1 136
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63675 07ea0153bfd875ceb6a087f695c90c181a07a623d0448228486c30b9a3133ec9 0 300
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63676 3a7c46b0072d4812713f8a7c6b57b9c1a5a42c0139363cee12fd32875aa85c15 1 159
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63677 86e7efe1da5c362b2e01843c50f49d0ddd02f1928b9ce1fc519df373c84ddc63 1 168
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63678 b2a6db449aa329af3f88343527abffc77bf65d96bae7a09c9061f42557a35d43 1 171
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63679 fb197a54f0e920c0953f866d3e2db8157bf9c66857c66d3afc8fb022e3ec6572 1 151
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63680 55bb69996a652e0c3e8d708517cc1b96a8143890953b5bdc9e654b88f78b757b 1 168
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63681 8a80713c44b87319f80624d13f6076cb93c092965d2fa2ca4739bbe20ccc4076 1 152
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63682 461fec55642656671af38616973274a37bce3bf968f011f9fbd9fad02f34670c 1 143
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63683 ecb6a4540ea58063584af5d9b145f3768f9839442d0a4c5f5775ef528fb53068 1 158
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63684 4fd86b21f7c3a2751939636f2bd3206b3dd50ef408dafbfb7ee924ae75c3ed41 1 160
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63685 e3e6ecf8a7588e12c0df77743b89247438c2edd4fd497d581f87e496edc547bd 1 163
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63686 828e9e428e648a49d335cf190b0aaf4f71b3346c459f59f9e034d4b5c41d80c8 1 146
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63687 44d7a0c678bbe125d93a3acdb980101c250b39aa166a16782f0b221ac4959ae9 1 143
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63688 5ac9ce7d951df2f94aed5c33dfa7997c768a4f07cf19526feb1f47189ede730e 1 153
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63689 59b2132cbefe2aaf662060a9d04662ce79f71d3245d258c591deb8a262145585 1 157
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63670 c206ba715d4cf87488a2df1e07954b714954f4b0a9bb42f72adb9bf1ffd88bab 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63671 3173aa7a24816d1f6fabcf22e2da5eb5d5c332621f0cbac172c3cf26affcf8f5 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63672 278fc7ff61c87f8f9c876fa6a54c70e73b53d63c7bb729dd47203557ad2af4fa 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63673 20539d8f39deb3af726e7dbcfc708f6f2c82bd3bdb343aea94d95dfb4305aa7e 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63674 220086567efc77c1cd34245d7fb1f9bf97e533d82141faa8d29e10c68f834f27 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63675 d9b119eaca147ff6e120a762f9cce99fd937f12418f9b841360e303da3fe2ecb 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63676 c0e35f869dc2c8120ca1ae0b6c23a6216322304fc01758ba12344a2e4e641034 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63677 fc0ad63ca7aad82dda20571873d63cb79df49841988b2350540e416a379fc315 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63678 9149c5202f81e23f5bfcaa34f7e8736a0fb455c0fd641de4db06179ab14a1dc2 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63679 6a7a5a97de5a43167e6733e61a4d58790d7fbf1f320ae8ac37d43bcedb8bb7b6 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63680 75e5e947537927d969e9cf847e9bde07dbdcc8a63c679a7c5ba0d97dfa851f98 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63681 cb7ebf5507700164b33bfeac62670c9ac2944898b6c84534ba5d8d1db2813039 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63682 ac36639ceef70d137fe0ca327b089ee2e1a02ee0f43de8e4ff2b507a7b52d227 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63683 8da40d0fadeee91648483a4b6b9d920290122734487257ad103039dae9e986ac 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63684 17606ffe640a485e50571fa788c4fed99e8c549f03f6a21adad58f54be3171f9 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63685 4cb5eefabd63d41f59ae69d2937be95ade18c0ab7d7daa16accfe5c6f6327dbd 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63686 fc7b894a594a9a634e4ede342d58197602e88ff8a073434ebe494b374dc279e9 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63687 b67e1dbb39e4bdab59bced02288c37bac434e8e82c443bf0ef32a6a36725d772 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63688 9d2cc759ca869a7f58679c27a8f7e4dec8997084bc7de54a56774f321eac1356 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63689 17bb28ee03befad75b8005a1a2c7506fd72bd4f5ebb09b6da01dd731efb2ab1a 0 300

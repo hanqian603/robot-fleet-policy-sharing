@@ -1,0 +1,317 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-06 10:43:35.929800: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 10:43:35.962975: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 10:43:35.963075: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 10:43:35.964417: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 10:43:35.970370: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 10:43:36.789262: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json.back.20261206_104352
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T1][moving_table][independent] 17/20
+[T1][moving_table][shared_vlm_zero_retrain] 18/20
+[T1][moving_table][selective_shared_head_0_15] 18/20
+[T1][fixed_table][independent] 12/20
+[T1][fixed_table][shared_vlm_zero_retrain] 19/20
+[T1][fixed_table][selective_shared_head_0_15] 19/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json.back.20261206_105127
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T2][moving_table][independent] 20/20
+[T2][moving_table][shared_vlm_zero_retrain] 16/20
+[T2][moving_table][selective_shared_head_0_15] 16/20
+[T2][fixed_table][independent] 18/20
+[T2][fixed_table][shared_vlm_zero_retrain] 20/20
+[T2][fixed_table][selective_shared_head_0_15] 20/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json.back.20261206_105858
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T3][moving_table][independent] 19/20
+[T3][moving_table][shared_vlm_zero_retrain] 19/20
+[T3][moving_table][selective_shared_head_0_15] 17/20
+[T3][fixed_table][independent] 20/20
+[T3][fixed_table][shared_vlm_zero_retrain] 19/20
+[T3][fixed_table][selective_shared_head_0_15] 20/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json.back.20261206_110447
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T4][moving_table][independent] 20/20
+[T4][moving_table][shared_vlm_zero_retrain] 18/20
+[T4][moving_table][selective_shared_head_0_15] 19/20
+[T4][fixed_table][independent] 16/20
+[T4][fixed_table][shared_vlm_zero_retrain] 20/20
+[T4][fixed_table][selective_shared_head_0_15] 17/20
+{
+  "seeds": [
+    82000,
+    82001,
+    82002,
+    82003,
+    82004,
+    82005,
+    82006,
+    82007,
+    82008,
+    82009,
+    82010,
+    82011,
+    82012,
+    82013,
+    82014,
+    82015,
+    82016,
+    82017,
+    82018,
+    82019
+  ],
+  "paired_keys": 160,
+  "methods": {
+    "independent": {
+      "successes": 142,
+      "n": 160,
+      "rate": 0.8875,
+      "ci_95": [
+        0.8292,
+        0.9276
+      ],
+      "worst_task_drop_vs_ind_pp": 0.0,
+      "paired_vs_ind": {
+        "both": 142,
+        "only_ind": 0,
+        "only_method": 0,
+        "neither": 18,
+        "mcnemar_p": 1.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 29,
+          "n": 40,
+          "rate": 0.725,
+          "ci_95": [
+            0.5717,
+            0.8389
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 17,
+          "fixed_table": 12
+        },
+        "T2": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "ci_95": [
+            0.835,
+            0.9862
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 20,
+          "fixed_table": 18
+        },
+        "T3": {
+          "successes": 39,
+          "n": 40,
+          "rate": 0.975,
+          "ci_95": [
+            0.8712,
+            0.9956
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 19,
+          "fixed_table": 20
+        },
+        "T4": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 20,
+          "fixed_table": 16
+        }
+      }
+    },
+    "shared_vlm_zero_retrain": {
+      "successes": 149,
+      "n": 160,
+      "rate": 0.9313,
+      "ci_95": [
+        0.8811,
+        0.9612
+      ],
+      "worst_task_drop_vs_ind_pp": 5.0,
+      "paired_vs_ind": {
+        "both": 134,
+        "only_ind": 8,
+        "only_method": 15,
+        "neither": 3,
+        "mcnemar_p": 0.21
+      },
+      "tasks": {
+        "T1": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "ci_95": [
+            0.8014,
+            0.9742
+          ],
+          "drop_vs_ind_pp": -20.0,
+          "moving_table": 18,
+          "fixed_table": 19
+        },
+        "T2": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 5.0,
+          "moving_table": 16,
+          "fixed_table": 20
+        },
+        "T3": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "ci_95": [
+            0.835,
+            0.9862
+          ],
+          "drop_vs_ind_pp": 2.5,
+          "moving_table": 19,
+          "fixed_table": 19
+        },
+        "T4": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "ci_95": [
+            0.835,
+            0.9862
+          ],
+          "drop_vs_ind_pp": -5.0,
+          "moving_table": 18,
+          "fixed_table": 20
+        }
+      }
+    },
+    "selective_shared_head_0_15": {
+      "successes": 146,
+      "n": 160,
+      "rate": 0.9125,
+      "ci_95": [
+        0.8585,
+        0.9472
+      ],
+      "worst_task_drop_vs_ind_pp": 5.0,
+      "paired_vs_ind": {
+        "both": 133,
+        "only_ind": 9,
+        "only_method": 13,
+        "neither": 5,
+        "mcnemar_p": 0.5235
+      },
+      "tasks": {
+        "T1": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "ci_95": [
+            0.8014,
+            0.9742
+          ],
+          "drop_vs_ind_pp": -20.0,
+          "moving_table": 18,
+          "fixed_table": 19
+        },
+        "T2": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 5.0,
+          "moving_table": 16,
+          "fixed_table": 20
+        },
+        "T3": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "ci_95": [
+            0.8014,
+            0.9742
+          ],
+          "drop_vs_ind_pp": 5.0,
+          "moving_table": 17,
+          "fixed_table": 20
+        },
+        "T4": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 19,
+          "fixed_table": 17
+        }
+      }
+    }
+  },
+  "elapsed_sec": 1750.2
+}

@@ -1,0 +1,99 @@
+2026-12-02 17:02:31.053891: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 17:02:31.081497: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 17:02:31.081617: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 17:02:31.082578: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 17:02:31.086908: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 17:02:31.829787: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+12/02 [17:02:47] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /workspace/venvs/mergevla/lib/python3.10/             
+                          site-packages/robosuite/scripts/setup_mac             
+                          ros.py                                                
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Instantiating pretrained VLA policy...
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+CACHED moving_anchor 168
+CACHED fixed_anchor 168
+CACHED grasp 56
+CACHED release 4
+CACHED placement 96
+CACHED replay 112
+CACHED approach 112
+TRAIN 1 {'moving_anchor': 6.878716521896422e-05, 'fixed_anchor': 3.52311872120481e-05, 'grasp': 0.07588373869657516, 'release': 0.06767068058252335, 'placement': 0.019522104412317276, 'replay': 0.004672022070735693, 'approach': 0.011233104392886162}
+TRAIN 30 {'moving_anchor': 0.003633063519373536, 'fixed_anchor': 0.0025553370360285044, 'grasp': 0.04497494176030159, 'release': 0.015043755993247032, 'placement': 0.021488677710294724, 'replay': 0.005935887340456247, 'approach': 0.01316305622458458}
+TRAIN 60 {'moving_anchor': 0.003586486214771867, 'fixed_anchor': 0.0019074412994086742, 'grasp': 0.020692920312285423, 'release': 0.009655224159359932, 'placement': 0.016505280509591103, 'replay': 0.007304919883608818, 'approach': 0.006970828864723444}
+TRAIN 90 {'moving_anchor': 0.0021222084760665894, 'fixed_anchor': 0.0023619337007403374, 'grasp': 0.02777356095612049, 'release': 0.0071704392321407795, 'placement': 0.018858112394809723, 'replay': 0.012049799785017967, 'approach': 0.009616379626095295}
+screen moving_table 65442 1 133
+screen moving_table 65443 1 136
+screen moving_table 65445 1 139
+screen moving_table 65448 1 161
+screen moving_table 65449 1 144
+screen moving_table 65450 1 135
+screen moving_table 65457 1 140
+screen moving_table 65459 1 129
+screen fixed_table 65442 1 161
+screen fixed_table 65443 1 156
+screen fixed_table 65445 1 169
+screen fixed_table 65448 0 300
+screen fixed_table 65449 1 163
+screen fixed_table 65450 0 300
+screen fixed_table 65457 1 172
+screen fixed_table 65459 1 158
+development-rest moving_table 65440 1 135
+development-rest moving_table 65441 1 143
+development-rest moving_table 65444 1 136
+development-rest moving_table 65446 1 143
+development-rest moving_table 65447 1 133
+development-rest moving_table 65451 1 136
+development-rest moving_table 65452 1 138
+development-rest moving_table 65453 1 131
+development-rest moving_table 65454 1 133
+development-rest moving_table 65455 1 153
+development-rest moving_table 65456 1 140
+development-rest moving_table 65458 1 130
+development-rest fixed_table 65440 1 158
+development-rest fixed_table 65441 1 171
+development-rest fixed_table 65444 1 173
+development-rest fixed_table 65446 1 162
+development-rest fixed_table 65447 1 157
+development-rest fixed_table 65451 1 166
+development-rest fixed_table 65452 1 173
+development-rest fixed_table 65453 1 163
+development-rest fixed_table 65454 1 160
+development-rest fixed_table 65455 1 163
+development-rest fixed_table 65456 1 165
+development-rest fixed_table 65458 1 159
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/qualification-68340.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/qualification-check-68340.log
+T4_NATIVE_DISTILL_OUTCOME {"task": 4, "status": "passed", "candidates": [{"step": 90, "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4", "screen": {"moving_table": 8, "fixed_table": 6}, "development": {"moving_table": 20, "fixed_table": 18}, "passed": true, "misses": {"moving_table": [], "fixed_table": [65448, 65450]}}], "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4", "sha256": {"model.safetensors": "3a084b3d063026cae3d00324abc8d3a2f276b875184991e35492d8607b393ce5", "action_head--checkpoint.pt": "76fa7ea3ec03b6ea55e1a6f14038fc46fd33e5c875bb1fa76b0a499055bdd243", "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9", "dataset_statistics.json": "37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112", "config.json": "7387925a3af81516ba9879e1ef45c575cefae28df9210e78b5e91531322fc177"}, "gate_seed_start": 68340, "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/gate-68340", "moving_table": 20, "fixed_table": 19}

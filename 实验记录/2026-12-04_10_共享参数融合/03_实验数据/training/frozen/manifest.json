@@ -1,0 +1,1703 @@
+{
+  "variant": "frozen",
+  "goal_path": "/workspace/outputs/expert-qualification-20261201/weights/goal",
+  "goal_backbone_sha256": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+  "qualified_sources": {
+    "T1": {
+      "task": 1,
+      "status": "passed",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-360/checkpoint/T1",
+      "sha256": {
+        "model.safetensors": "1c47eeab272c05b9a0243dd9df138998178feb1a1599d7b6b47468a45842b3c8",
+        "action_head--checkpoint.pt": "90b400651d456623044cb0a772036f177a4e940a995fe7b3bdf747765f372593",
+        "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+        "dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34",
+        "config.json": "ee721e3d59c99c0f903814569bc5d37e5bb908fb5c13cc02b006950d0d75cc25"
+      },
+      "gate_seed_start": 65700,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/gate-65700",
+      "moving_table": 18,
+      "fixed_table": 18
+    },
+    "T2": {
+      "task": 2,
+      "status": "passed",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T2",
+      "sha256": {
+        "model.safetensors": "93229379c48466326455783e91c11f9e441b5a4a8bc8e983ae7d74aaa75ac52a",
+        "action_head--checkpoint.pt": "852054861c094ce0255f320edb6961b4745ac542dbb97cfac1180828527e57a7",
+        "proprio_projector--checkpoint.pt": "5c97898de13ec46d0c0f3212e862f5b7eaaac4610c2aee8b30124a60caacce5e",
+        "dataset_statistics.json": "52529713ffa976577526fb925099dff2814146188bc97b9a81514b8df0ebbeed",
+        "config.json": "feccd0797d682f3144267b5dd675179791330a6e0ddadf0a957eedf05e2e0132"
+      },
+      "gate_seed_start": 63330,
+      "moving_table": 20,
+      "fixed_table": 19,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/gate-63330"
+    },
+    "T3": {
+      "task": 3,
+      "status": "passed",
+      "checkpoint": "/workspace/outputs/expert-qualification-20261201/specialists-corrective/T3",
+      "sha256": {
+        "model.safetensors": "6889755b6a7e5a591b97276aad3b50d24941e817a1fe5253ec52573318e95f4d",
+        "action_head--checkpoint.pt": "63c12348f79a3a8a2a961f66408c8a0b7a4e90500da09102d7d4a6f53238fc0a",
+        "proprio_projector--checkpoint.pt": "2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c",
+        "dataset_statistics.json": "d992c503468fb6bcfc1b7cc37d96231965f33927dff624c68b04884db52f3ea5",
+        "config.json": "186db3ac0c40a68cbc5b8b07edaa39a77095540e7f0b7c8831472f7cb49bf8ba"
+      },
+      "gate_seed_start": 63350,
+      "moving_table": 20,
+      "fixed_table": 20,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/gate-63350"
+    },
+    "T4": {
+      "task": 4,
+      "status": "passed",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4",
+      "sha256": {
+        "model.safetensors": "3a084b3d063026cae3d00324abc8d3a2f276b875184991e35492d8607b393ce5",
+        "action_head--checkpoint.pt": "76fa7ea3ec03b6ea55e1a6f14038fc46fd33e5c875bb1fa76b0a499055bdd243",
+        "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9",
+        "dataset_statistics.json": "37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112",
+        "config.json": "7387925a3af81516ba9879e1ef45c575cefae28df9210e78b5e91531322fc177"
+      },
+      "gate_seed_start": 68340,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/gate-68340",
+      "moving_table": 20,
+      "fixed_table": 19
+    }
+  },
+  "training_data": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/demos",
+  "demonstrations": {
+    "T1": {
+      "moving_table": [
+        {
+          "path": "moving_table/T1/teacher-77500.h5",
+          "seed": 77500,
+          "frames": 119,
+          "motion_values_saturated": 0,
+          "sha256": "7af9d24380c52e8603385552d625ef39d2f1acefee637c43bfd03ab022c021c8"
+        },
+        {
+          "path": "moving_table/T1/teacher-77501.h5",
+          "seed": 77501,
+          "frames": 115,
+          "motion_values_saturated": 0,
+          "sha256": "f6b89d2defbb0eadfa50cdef1a7b9b289e570abd135d9bc32df16ce0758fb6f8"
+        },
+        {
+          "path": "moving_table/T1/teacher-77503.h5",
+          "seed": 77503,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "26982a4b4585038b56f668fb5f9609c138b1477524679bfc92ea8143a2ee91a9"
+        },
+        {
+          "path": "moving_table/T1/teacher-77504.h5",
+          "seed": 77504,
+          "frames": 114,
+          "motion_values_saturated": 0,
+          "sha256": "ad6799ccd575a796b32eb6515a2389b57bcb89fab48f20cdb86f3004752018c2"
+        },
+        {
+          "path": "moving_table/T1/teacher-77505.h5",
+          "seed": 77505,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "5c6629998441df0413315d5109292fc341c24541a853bc68781c0366c48e4842"
+        },
+        {
+          "path": "moving_table/T1/teacher-77506.h5",
+          "seed": 77506,
+          "frames": 117,
+          "motion_values_saturated": 0,
+          "sha256": "cd79fa8275ea82540bcfded7e7dfd24962c578d56c420b6a531029c5df1dbaa0"
+        },
+        {
+          "path": "moving_table/T1/teacher-77507.h5",
+          "seed": 77507,
+          "frames": 124,
+          "motion_values_saturated": 0,
+          "sha256": "fb54f85b6eef7a114adc31fa6a27d518ea789a56c3e7fb5a467ce4e83566c5f1"
+        },
+        {
+          "path": "moving_table/T1/teacher-77509.h5",
+          "seed": 77509,
+          "frames": 172,
+          "motion_values_saturated": 0,
+          "sha256": "9794a7c505c62324608070cbc6e9cbad2b3bf623f8ca855548b55bea69d339ac"
+        },
+        {
+          "path": "moving_table/T1/teacher-77510.h5",
+          "seed": 77510,
+          "frames": 123,
+          "motion_values_saturated": 0,
+          "sha256": "561ecc1320f314c2dc4210f71580d024bd40971d92629bea4cde4116b6556b41"
+        },
+        {
+          "path": "moving_table/T1/teacher-77511.h5",
+          "seed": 77511,
+          "frames": 133,
+          "motion_values_saturated": 0,
+          "sha256": "45e0eac6b0208c442a651221fa86e6e3d15d02577c8077c414014777c0507c05"
+        },
+        {
+          "path": "moving_table/T1/teacher-77513.h5",
+          "seed": 77513,
+          "frames": 190,
+          "motion_values_saturated": 0,
+          "sha256": "3536206750388932e4d141abf96330f428f970227cd0a81572d27b30d98dda58"
+        },
+        {
+          "path": "moving_table/T1/teacher-77514.h5",
+          "seed": 77514,
+          "frames": 118,
+          "motion_values_saturated": 0,
+          "sha256": "a44b1c43ebef9bcb72fa58d3b1ad7dec11b05e27bf4aaf80c7d8a20144ca7362"
+        },
+        {
+          "path": "moving_table/T1/teacher-77515.h5",
+          "seed": 77515,
+          "frames": 140,
+          "motion_values_saturated": 0,
+          "sha256": "be3dc9f9136497a8cbf5817c2ddfe8cdcbc884affe6af73630ba0b6ba5a5ad9c"
+        },
+        {
+          "path": "moving_table/T1/teacher-77516.h5",
+          "seed": 77516,
+          "frames": 131,
+          "motion_values_saturated": 0,
+          "sha256": "0ef58800a666291b30ff97dc03527fe12de4eab9556ef6737627e5926eac5e16"
+        },
+        {
+          "path": "moving_table/T1/teacher-77520.h5",
+          "seed": 77520,
+          "frames": 124,
+          "motion_values_saturated": 0,
+          "sha256": "cae61179cb8afb11a06e357f1c258160acec240e098b05c41edaf02387258fda"
+        },
+        {
+          "path": "moving_table/T1/teacher-77521.h5",
+          "seed": 77521,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "3e8d8a831faea39ef5dbd2caecbd6f6db664ff02552571950221ed07b32e940c"
+        },
+        {
+          "path": "moving_table/T1/teacher-77522.h5",
+          "seed": 77522,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "61de5ea620543eb3bf9768f4f93f162882178fa05414f61094a77f25b5df0846"
+        },
+        {
+          "path": "moving_table/T1/teacher-77524.h5",
+          "seed": 77524,
+          "frames": 123,
+          "motion_values_saturated": 0,
+          "sha256": "337f39947234b1281e6df5de50a5a988aec0462d783f2d416a61603f5b4f8f3e"
+        },
+        {
+          "path": "moving_table/T1/teacher-77525.h5",
+          "seed": 77525,
+          "frames": 140,
+          "motion_values_saturated": 0,
+          "sha256": "27b90638c4b8263e31a3fe0350da232f3ce6be25d3dd4b0f9ddc5a1a1a660519"
+        },
+        {
+          "path": "moving_table/T1/teacher-77526.h5",
+          "seed": 77526,
+          "frames": 115,
+          "motion_values_saturated": 0,
+          "sha256": "ac0cfc185c7a55813b75a21c8a2b3dd8f702b18c0105c725d374110174f7b0d0"
+        },
+        {
+          "path": "moving_table/T1/teacher-77527.h5",
+          "seed": 77527,
+          "frames": 115,
+          "motion_values_saturated": 0,
+          "sha256": "4710edadc5ef3acbaa5a2210e1418993aeda148d80131307999f581efef38f56"
+        },
+        {
+          "path": "moving_table/T1/teacher-77528.h5",
+          "seed": 77528,
+          "frames": 118,
+          "motion_values_saturated": 0,
+          "sha256": "84adcbd9352b6eb431a55f88c57e383204da6c245d79bd3593ea08fbb797040e"
+        },
+        {
+          "path": "moving_table/T1/teacher-77529.h5",
+          "seed": 77529,
+          "frames": 124,
+          "motion_values_saturated": 0,
+          "sha256": "ca5889305fafd988001101c981568c24cbed95ef035f0d4cfe829ecdea90f460"
+        },
+        {
+          "path": "moving_table/T1/teacher-77531.h5",
+          "seed": 77531,
+          "frames": 149,
+          "motion_values_saturated": 0,
+          "sha256": "2f6ac9fd7f85bf4de0dbf7da39ca4f426648d3465eb895bc8e27f8985a89f2a2"
+        }
+      ],
+      "fixed_table": [
+        {
+          "path": "fixed_table/T1/teacher-77500.h5",
+          "seed": 77500,
+          "frames": 168,
+          "motion_values_saturated": 0,
+          "sha256": "339cfa3f8c78d4687257b2f9922d0ac72cfa1846c132604b5200fded98271a11"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77502.h5",
+          "seed": 77502,
+          "frames": 136,
+          "motion_values_saturated": 0,
+          "sha256": "03f333908bf8a84a789e9f4a4acabe4e76af8d8ccd3fab2d96ad90a6d4f58523"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77503.h5",
+          "seed": 77503,
+          "frames": 133,
+          "motion_values_saturated": 0,
+          "sha256": "910b085d53819c9f97e71513982e0a23c3ee828d0db6f4b6672dfd255952e56d"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77504.h5",
+          "seed": 77504,
+          "frames": 198,
+          "motion_values_saturated": 0,
+          "sha256": "4d37570be1de7a2aaab283adfd6d2551075a4cd9eb8f84af59061f54d3fa3a85"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77505.h5",
+          "seed": 77505,
+          "frames": 135,
+          "motion_values_saturated": 0,
+          "sha256": "708ac624821c20dbc4e025170f71a9b463c3806f626c0226c7576cbea1f2c797"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77506.h5",
+          "seed": 77506,
+          "frames": 139,
+          "motion_values_saturated": 0,
+          "sha256": "5da7647e2295814d2b84e24cde9062e8617e7053fb44c9033080de026fae221d"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77508.h5",
+          "seed": 77508,
+          "frames": 127,
+          "motion_values_saturated": 0,
+          "sha256": "91958bec2e0cdaef31230340ecf3a800312d6e7e76cdb3cee75632568f17eccb"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77509.h5",
+          "seed": 77509,
+          "frames": 131,
+          "motion_values_saturated": 0,
+          "sha256": "e82286b7b70c761070bb757ffe4e3aa7410abf63cb9a7fa14e04ad1405794a01"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77510.h5",
+          "seed": 77510,
+          "frames": 132,
+          "motion_values_saturated": 0,
+          "sha256": "9567d15a85d3592a0ea7c9544e6a7a554f874f0a4ffd046eccb065028ffed7cb"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77511.h5",
+          "seed": 77511,
+          "frames": 240,
+          "motion_values_saturated": 0,
+          "sha256": "c034186b45a4a1afe1de95d4eb83a1ca32afce9a52ce24a2cecd08175e5258a7"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77512.h5",
+          "seed": 77512,
+          "frames": 123,
+          "motion_values_saturated": 0,
+          "sha256": "9b83dcffd3c43415ec52b2fc493625443277bd0379cc478c1cbb00bb82564ed4"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77513.h5",
+          "seed": 77513,
+          "frames": 138,
+          "motion_values_saturated": 0,
+          "sha256": "ede09bc62d01a40ea9c5c41b6f6cf12d737eeb1def7d42ee00d58046775ad5ec"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77514.h5",
+          "seed": 77514,
+          "frames": 117,
+          "motion_values_saturated": 0,
+          "sha256": "ec290adc64a2756a2521c4c2239cdd6441a4c218c06823d9bf029d8c603c8a3c"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77517.h5",
+          "seed": 77517,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "c3fc8ee48ea88fd5e593d25a73406fb595c03f2f72f022d2ef8061b31d0a0504"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77518.h5",
+          "seed": 77518,
+          "frames": 155,
+          "motion_values_saturated": 0,
+          "sha256": "95780cae6acf7ee34b66b67ebe2f57d2e29d38e4ddb1d47f12cd819ee36d254e"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77519.h5",
+          "seed": 77519,
+          "frames": 123,
+          "motion_values_saturated": 0,
+          "sha256": "350b4204c41b2bbbfc53eba64c3356504a98528fcd543cdaae0d538f8b71c96d"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77520.h5",
+          "seed": 77520,
+          "frames": 190,
+          "motion_values_saturated": 0,
+          "sha256": "fafcdee316d160f07a0c63b3cab9e4d7d7f1b1a9c3cc61aef6e51d3dfe3fce64"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77521.h5",
+          "seed": 77521,
+          "frames": 129,
+          "motion_values_saturated": 0,
+          "sha256": "8d0e2fa6c1a8ae9fd03aa677de855fd270781c738e769ae1423cdd1d624d55ef"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77522.h5",
+          "seed": 77522,
+          "frames": 132,
+          "motion_values_saturated": 0,
+          "sha256": "c2a80aff8504b00093db812553005b7d37f94536960be34c7c71efa3afa071c7"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77523.h5",
+          "seed": 77523,
+          "frames": 252,
+          "motion_values_saturated": 0,
+          "sha256": "5e3a55c03989a85ff27347385409312d4f8bfedf17f71d1f469bb0a33b2e2147"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77524.h5",
+          "seed": 77524,
+          "frames": 141,
+          "motion_values_saturated": 0,
+          "sha256": "c7225bbb3d03d71260265587d0f79c684486f23d2303194ec467a30cced7fdda"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77526.h5",
+          "seed": 77526,
+          "frames": 171,
+          "motion_values_saturated": 0,
+          "sha256": "58ec4f070b98dc6226bd3bbdb1f5c59ef364a9b90a5cbf831eb148373b38fafc"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77527.h5",
+          "seed": 77527,
+          "frames": 205,
+          "motion_values_saturated": 0,
+          "sha256": "62392c5659f958069edaed6c592d564bdfde1cd7c7bcf821ce020ca98a267888"
+        },
+        {
+          "path": "fixed_table/T1/teacher-77528.h5",
+          "seed": 77528,
+          "frames": 118,
+          "motion_values_saturated": 0,
+          "sha256": "f2cad850813be039a0e472ac0f520d1dfed64d7805b40f7d40cb3ef047775e9f"
+        }
+      ]
+    },
+    "T2": {
+      "moving_table": [
+        {
+          "path": "moving_table/T2/teacher-77580.h5",
+          "seed": 77580,
+          "frames": 129,
+          "motion_values_saturated": 0,
+          "sha256": "89b9de97312d655c6bec816e75c1734fc9135188cdb853dfbd9084180e17088b"
+        },
+        {
+          "path": "moving_table/T2/teacher-77581.h5",
+          "seed": 77581,
+          "frames": 133,
+          "motion_values_saturated": 0,
+          "sha256": "0be710b4a29658856f236277bb70059e5ce6f3cc6f606db28ad8029b375ea110"
+        },
+        {
+          "path": "moving_table/T2/teacher-77582.h5",
+          "seed": 77582,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "7c42ce791858411a9966fd38c66486c58085503e59abd030d14f47ab203b82f8"
+        },
+        {
+          "path": "moving_table/T2/teacher-77583.h5",
+          "seed": 77583,
+          "frames": 126,
+          "motion_values_saturated": 0,
+          "sha256": "6acd18fcbce20b268a27c8dddd74856a9c775cacf5b64684e86e017ad248ba5a"
+        },
+        {
+          "path": "moving_table/T2/teacher-77584.h5",
+          "seed": 77584,
+          "frames": 136,
+          "motion_values_saturated": 0,
+          "sha256": "ddd9e86681c33810723b1db69e597139bb1587198973b261f865a5ab10a1be1a"
+        },
+        {
+          "path": "moving_table/T2/teacher-77585.h5",
+          "seed": 77585,
+          "frames": 138,
+          "motion_values_saturated": 0,
+          "sha256": "0c88933a638c1426a7ac4f4a8eb5c5baef89e362781cad6d8c9cc95ebc7e2629"
+        },
+        {
+          "path": "moving_table/T2/teacher-77586.h5",
+          "seed": 77586,
+          "frames": 132,
+          "motion_values_saturated": 0,
+          "sha256": "b5d5440774bb66ca297093c4c47c612d9bd0d4846a51ebee65ef2e6a0a6556e3"
+        },
+        {
+          "path": "moving_table/T2/teacher-77587.h5",
+          "seed": 77587,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "c1d776f53c39a0ed24c708b3d4aef6875ad0123d0dc316c96de4cebe6ca47b3f"
+        },
+        {
+          "path": "moving_table/T2/teacher-77588.h5",
+          "seed": 77588,
+          "frames": 123,
+          "motion_values_saturated": 0,
+          "sha256": "0e7669db4c420ae9fa0fddf87946d726b04e17552b35fd28bcb40222c8e95ca2"
+        },
+        {
+          "path": "moving_table/T2/teacher-77589.h5",
+          "seed": 77589,
+          "frames": 127,
+          "motion_values_saturated": 0,
+          "sha256": "cbb93b8ba1d53ec1522897184c325da0e6579261ec6e3ad4961dad119c71582e"
+        },
+        {
+          "path": "moving_table/T2/teacher-77590.h5",
+          "seed": 77590,
+          "frames": 127,
+          "motion_values_saturated": 0,
+          "sha256": "1732b61e04ebe33dcbff8a43d20faa6b4ca5b383f37e5b442fe07f1bff8161c2"
+        },
+        {
+          "path": "moving_table/T2/teacher-77591.h5",
+          "seed": 77591,
+          "frames": 128,
+          "motion_values_saturated": 0,
+          "sha256": "14a407fe42b080ac8c7141e3d8005a0a27a438d137b1981504646b4260845484"
+        },
+        {
+          "path": "moving_table/T2/teacher-77592.h5",
+          "seed": 77592,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "71109b8fe41893c6c71997b79522503c380181bd071fdd2326f4720a7013e53a"
+        },
+        {
+          "path": "moving_table/T2/teacher-77593.h5",
+          "seed": 77593,
+          "frames": 136,
+          "motion_values_saturated": 0,
+          "sha256": "b1e85b9ebff362fcdcca3c97bc1ed686315dcff94ba7688411f2384b1cbd7c5b"
+        },
+        {
+          "path": "moving_table/T2/teacher-77594.h5",
+          "seed": 77594,
+          "frames": 125,
+          "motion_values_saturated": 0,
+          "sha256": "a3f2bce5d7a0bbd64f7ad36b9f1ec4ac3ea9a84bd89483f9c69b914ec44053f4"
+        },
+        {
+          "path": "moving_table/T2/teacher-77595.h5",
+          "seed": 77595,
+          "frames": 128,
+          "motion_values_saturated": 0,
+          "sha256": "dc852db835631ee944605f65c3f9dc8959dcccc37fdab5f82c5b740b124a7ed7"
+        },
+        {
+          "path": "moving_table/T2/teacher-77596.h5",
+          "seed": 77596,
+          "frames": 141,
+          "motion_values_saturated": 0,
+          "sha256": "f21ca9b0c64bafe0f6e3480458e97c3bbbc7f4cc171f1e7ad7863ed4d40cea5b"
+        },
+        {
+          "path": "moving_table/T2/teacher-77597.h5",
+          "seed": 77597,
+          "frames": 133,
+          "motion_values_saturated": 0,
+          "sha256": "0983f51810daa1f42bb60ca94f78a7ba265c5a4bf025e0c978e18ce1c3467bbe"
+        },
+        {
+          "path": "moving_table/T2/teacher-77598.h5",
+          "seed": 77598,
+          "frames": 118,
+          "motion_values_saturated": 0,
+          "sha256": "824c49a2ebac6d6bd71eea6d76a6281ecf29a7b7132a67dc3a4be18dc88ebe0c"
+        },
+        {
+          "path": "moving_table/T2/teacher-77599.h5",
+          "seed": 77599,
+          "frames": 141,
+          "motion_values_saturated": 0,
+          "sha256": "c6195e9532ee5e9ea600b937400e7b3f8c9d42bfe5aa6fcae5167474bd01cbfc"
+        },
+        {
+          "path": "moving_table/T2/teacher-77600.h5",
+          "seed": 77600,
+          "frames": 124,
+          "motion_values_saturated": 0,
+          "sha256": "14520500dbba94b45a5fba6b5c3d994c93459c685d1857c8c09f827d6339b50d"
+        },
+        {
+          "path": "moving_table/T2/teacher-77601.h5",
+          "seed": 77601,
+          "frames": 172,
+          "motion_values_saturated": 0,
+          "sha256": "3d8ddcd84de16bcc1f10830201815c4c2a85d2207ccefe22da8fbb4257f4b3b6"
+        },
+        {
+          "path": "moving_table/T2/teacher-77602.h5",
+          "seed": 77602,
+          "frames": 144,
+          "motion_values_saturated": 0,
+          "sha256": "7d6643812a65006b00abe1a979629a0995e282d2e9fe08c524be4cad0147a994"
+        },
+        {
+          "path": "moving_table/T2/teacher-77603.h5",
+          "seed": 77603,
+          "frames": 120,
+          "motion_values_saturated": 0,
+          "sha256": "44f2be15c83bd69762f05f566570909f1c6507f2b8509be0510883e2109f7912"
+        }
+      ],
+      "fixed_table": [
+        {
+          "path": "fixed_table/T2/teacher-77580.h5",
+          "seed": 77580,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "9b68926383c3a5700ebfda45989f0c921d70d585b306cb444da1989382f5bd73"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77581.h5",
+          "seed": 77581,
+          "frames": 130,
+          "motion_values_saturated": 0,
+          "sha256": "f51ca437def845de168f7af13932076b5b30a813448389dbde6bc7c4491d632a"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77582.h5",
+          "seed": 77582,
+          "frames": 113,
+          "motion_values_saturated": 0,
+          "sha256": "79820eb23eed367040f286a9127d59ab5c435016b2d42b7a5577a6982301d16d"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77583.h5",
+          "seed": 77583,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "53e122568b35a4a598fa599238e99b74a678cff868121851edf77723c5117869"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77584.h5",
+          "seed": 77584,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "3ac9868ba90af0bb51c4c9329512410dc426488696e42aec5128d4fcc1a64c38"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77585.h5",
+          "seed": 77585,
+          "frames": 120,
+          "motion_values_saturated": 0,
+          "sha256": "354098869c24e4082364b4595d3400f38e0374848e7765a316f14b86d7fc99ef"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77586.h5",
+          "seed": 77586,
+          "frames": 119,
+          "motion_values_saturated": 0,
+          "sha256": "69277f4bb16c73b3aa81f18274216b77212b9346199a2e9441a824d3878e8390"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77587.h5",
+          "seed": 77587,
+          "frames": 117,
+          "motion_values_saturated": 0,
+          "sha256": "24bd6dbc900e707e734e2502ee308815927f5796dcb784d645d1830c16e8746a"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77588.h5",
+          "seed": 77588,
+          "frames": 118,
+          "motion_values_saturated": 0,
+          "sha256": "6d1fb19197cf46e5ddef355a87a504abd525407976b8a82c29cd3261f4dd095b"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77590.h5",
+          "seed": 77590,
+          "frames": 113,
+          "motion_values_saturated": 0,
+          "sha256": "f5122c1668d401537cb67e7642036d4d7a50127428e385472b34586699d68a32"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77591.h5",
+          "seed": 77591,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "96c25cd2b8329284ab049f5786261293621c7e6fcbf1e622174d7f7165607437"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77592.h5",
+          "seed": 77592,
+          "frames": 120,
+          "motion_values_saturated": 0,
+          "sha256": "2b855ad2508fadef747c871255b1f5ef110348a8a80330f8427c52b709149217"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77594.h5",
+          "seed": 77594,
+          "frames": 117,
+          "motion_values_saturated": 0,
+          "sha256": "36401e53f8285e39e27717d965fd00fe1829becab8b84c7a4cdd0f4024d10de9"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77596.h5",
+          "seed": 77596,
+          "frames": 124,
+          "motion_values_saturated": 0,
+          "sha256": "c7cff428074cd23c9b8eeb1aee608d0cd833b4f7b9ac8d7df80f254b6c92f0d7"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77597.h5",
+          "seed": 77597,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "437813e237da9730b9d41775bc82c2a31060b52fc32038f87372767df0e518d5"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77598.h5",
+          "seed": 77598,
+          "frames": 130,
+          "motion_values_saturated": 0,
+          "sha256": "25dd28f1956d23cdbca1e7b8c766748b82019513e8805bdc91c8291f6a37a83e"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77599.h5",
+          "seed": 77599,
+          "frames": 119,
+          "motion_values_saturated": 0,
+          "sha256": "5b0b972306bc5231047d40a39c5546b976d786c3428ae4d3f2ea36f95fbc84ff"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77600.h5",
+          "seed": 77600,
+          "frames": 115,
+          "motion_values_saturated": 0,
+          "sha256": "c732fdda0794fbb8212a8738dda0e16bf2b07eb43c7e4873da9dabd8d337124b"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77602.h5",
+          "seed": 77602,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "3370dc894d1cb887cd81ab99ce95a29450c7f52fa374f6ec1b70e12477fd39f9"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77603.h5",
+          "seed": 77603,
+          "frames": 116,
+          "motion_values_saturated": 0,
+          "sha256": "fbb1aae9cc82dbd7c7ac95a589c01ff65991283d7406cbfaced8b5d4f68fc4cb"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77604.h5",
+          "seed": 77604,
+          "frames": 122,
+          "motion_values_saturated": 0,
+          "sha256": "0053457ddf82a3755cc14354b5b6c438d5e0af54be2af508f978e4e54be2f511"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77605.h5",
+          "seed": 77605,
+          "frames": 121,
+          "motion_values_saturated": 0,
+          "sha256": "b93fe4510120ed74b3e4d48d6f37e1d5512171df72e5b397db7153eeabf2a780"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77606.h5",
+          "seed": 77606,
+          "frames": 115,
+          "motion_values_saturated": 0,
+          "sha256": "05f3bd65bfab9a26ae5198f0683b79ab81f66d5617ba72295937c68516aaa021"
+        },
+        {
+          "path": "fixed_table/T2/teacher-77607.h5",
+          "seed": 77607,
+          "frames": 123,
+          "motion_values_saturated": 0,
+          "sha256": "deafc4ec26dfbe9ac06c190388a16e0421a35240f612d4da20a030df7b4427ae"
+        }
+      ]
+    },
+    "T3": {
+      "moving_table": [
+        {
+          "path": "moving_table/T3/teacher-77661.h5",
+          "seed": 77661,
+          "frames": 85,
+          "motion_values_saturated": 5,
+          "sha256": "61522cc26503c271d0b727d3baf614ebbcb9ae7f0f1846ea4610cfce8ed8fe46"
+        },
+        {
+          "path": "moving_table/T3/teacher-77662.h5",
+          "seed": 77662,
+          "frames": 117,
+          "motion_values_saturated": 7,
+          "sha256": "03dccd00de264a27fae79d3ab0f5137f7e6e0835830c5806b3015e8e32fbcca3"
+        },
+        {
+          "path": "moving_table/T3/teacher-77663.h5",
+          "seed": 77663,
+          "frames": 88,
+          "motion_values_saturated": 0,
+          "sha256": "baf51065391cb1a4a81393f4ca096f154672dc4412fa6a999fd87f1e05e6721d"
+        },
+        {
+          "path": "moving_table/T3/teacher-77664.h5",
+          "seed": 77664,
+          "frames": 110,
+          "motion_values_saturated": 3,
+          "sha256": "8307efcb957aa230d28dd7059df4850eaba4b873fef071905de9a4a726b2ac22"
+        },
+        {
+          "path": "moving_table/T3/teacher-77665.h5",
+          "seed": 77665,
+          "frames": 128,
+          "motion_values_saturated": 4,
+          "sha256": "0ee6c25fb521bfa086a013deda9ce188053b6c87673327cedf00daf91cc07e2e"
+        },
+        {
+          "path": "moving_table/T3/teacher-77666.h5",
+          "seed": 77666,
+          "frames": 84,
+          "motion_values_saturated": 2,
+          "sha256": "d0b4c7cdd77060a5e66a2933341eac4c13dea05388cdf63915aec5fc5fef215c"
+        },
+        {
+          "path": "moving_table/T3/teacher-77667.h5",
+          "seed": 77667,
+          "frames": 88,
+          "motion_values_saturated": 0,
+          "sha256": "78c321d49bdf3c56433b7bed1337b3046b26186baa2272c865dbccc96252c079"
+        },
+        {
+          "path": "moving_table/T3/teacher-77668.h5",
+          "seed": 77668,
+          "frames": 78,
+          "motion_values_saturated": 9,
+          "sha256": "d6d1173a7f0837ba25e447bb8d493d4e1c82460112431c2adf6a4cd5c41ca28c"
+        },
+        {
+          "path": "moving_table/T3/teacher-77669.h5",
+          "seed": 77669,
+          "frames": 90,
+          "motion_values_saturated": 0,
+          "sha256": "9cf056d8c339ea199ee8d0213a7ce3b1f1adec3f8ecb0db53c4baf257a6cb1eb"
+        },
+        {
+          "path": "moving_table/T3/teacher-77672.h5",
+          "seed": 77672,
+          "frames": 81,
+          "motion_values_saturated": 3,
+          "sha256": "20ddac72690aaf846a02787e2799624c8966617fdeb9c5feff28294fa40cb909"
+        },
+        {
+          "path": "moving_table/T3/teacher-77673.h5",
+          "seed": 77673,
+          "frames": 73,
+          "motion_values_saturated": 0,
+          "sha256": "48d5f585940f1e484a3d0f9baac52b347ec0392d46ba2567dad5720aebd53c86"
+        },
+        {
+          "path": "moving_table/T3/teacher-77674.h5",
+          "seed": 77674,
+          "frames": 84,
+          "motion_values_saturated": 6,
+          "sha256": "e5c1ea9c2369604d1551cd63cd7c6dd786bea0a04955ed85fdfdae38bf0adcde"
+        },
+        {
+          "path": "moving_table/T3/teacher-77675.h5",
+          "seed": 77675,
+          "frames": 81,
+          "motion_values_saturated": 0,
+          "sha256": "8e294fdbb5d664fd4473c421b6214de58726a657ccab2b2a3a09c36cd8e664cb"
+        },
+        {
+          "path": "moving_table/T3/teacher-77676.h5",
+          "seed": 77676,
+          "frames": 79,
+          "motion_values_saturated": 4,
+          "sha256": "93bd3bbfe293dc325afc99471d05acb689ddf6a1a498c603be6c85038eccc54f"
+        },
+        {
+          "path": "moving_table/T3/teacher-77677.h5",
+          "seed": 77677,
+          "frames": 89,
+          "motion_values_saturated": 3,
+          "sha256": "fd69cdf17688b12b5b863c0a9d0bbf41cb297c0ea2c110f3aeb84ad71747fdc0"
+        },
+        {
+          "path": "moving_table/T3/teacher-77678.h5",
+          "seed": 77678,
+          "frames": 114,
+          "motion_values_saturated": 2,
+          "sha256": "3445d42f314f4bc9a5dd1b130a07046e00f2b91f3ac06f67d8d5b4e2547cb3e4"
+        },
+        {
+          "path": "moving_table/T3/teacher-77679.h5",
+          "seed": 77679,
+          "frames": 84,
+          "motion_values_saturated": 8,
+          "sha256": "71dd2d520eafbc4044c43dbe806858299ace320c3d92297bd3c34da54776d1d6"
+        },
+        {
+          "path": "moving_table/T3/teacher-77680.h5",
+          "seed": 77680,
+          "frames": 82,
+          "motion_values_saturated": 0,
+          "sha256": "f31344ecf58489e51f3e34ec10e6247cb7a269e4ffa33adefd9b2385b361b4fa"
+        },
+        {
+          "path": "moving_table/T3/teacher-77681.h5",
+          "seed": 77681,
+          "frames": 81,
+          "motion_values_saturated": 3,
+          "sha256": "f307aa7cace6e651f3b528ea3d4c75a17c8b8083d7cf70f76f1323ba412aed47"
+        },
+        {
+          "path": "moving_table/T3/teacher-77682.h5",
+          "seed": 77682,
+          "frames": 92,
+          "motion_values_saturated": 1,
+          "sha256": "dfee24561930c8bc83d45a36c7e75a7d983c14d2714f568584a7253d64cd3531"
+        },
+        {
+          "path": "moving_table/T3/teacher-77683.h5",
+          "seed": 77683,
+          "frames": 79,
+          "motion_values_saturated": 3,
+          "sha256": "190638d5267d26fdcbb73e626bb2daf5c397cd3aa6c2fc9dd07247bccce8ae84"
+        },
+        {
+          "path": "moving_table/T3/teacher-77684.h5",
+          "seed": 77684,
+          "frames": 84,
+          "motion_values_saturated": 0,
+          "sha256": "4e5fdad102c44867c2b9d8efe84f87c675f65e3e6f64d1594d627a344d37f1fd"
+        },
+        {
+          "path": "moving_table/T3/teacher-77685.h5",
+          "seed": 77685,
+          "frames": 80,
+          "motion_values_saturated": 11,
+          "sha256": "93852348412a1b5bdb1d1edb28021693901f6942d643acacef75a8927a1547d7"
+        },
+        {
+          "path": "moving_table/T3/teacher-77686.h5",
+          "seed": 77686,
+          "frames": 114,
+          "motion_values_saturated": 4,
+          "sha256": "a83cde9a1960212e759e3722972a80e6f782245fa1074d2306e57b65779ca9cf"
+        }
+      ],
+      "fixed_table": [
+        {
+          "path": "fixed_table/T3/teacher-77660.h5",
+          "seed": 77660,
+          "frames": 75,
+          "motion_values_saturated": 6,
+          "sha256": "d50e6b23df3b11794fc07f253a25be3a763ccb09d219ecf50a6b26e43d03367c"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77661.h5",
+          "seed": 77661,
+          "frames": 80,
+          "motion_values_saturated": 5,
+          "sha256": "62e0b0404a259285e92266ff83e941568e963fc8843acd895c4382422a2eb364"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77662.h5",
+          "seed": 77662,
+          "frames": 75,
+          "motion_values_saturated": 5,
+          "sha256": "83875fa095af53b247c369970ffb35511425fb91ec9a894e2401b3ea4f19291b"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77663.h5",
+          "seed": 77663,
+          "frames": 72,
+          "motion_values_saturated": 7,
+          "sha256": "7e30b800c83ca9948e70d249c4780df6085cecc8b673511bc63a08bde0e770c6"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77664.h5",
+          "seed": 77664,
+          "frames": 76,
+          "motion_values_saturated": 3,
+          "sha256": "44cfc974a136a5462ee38c37ec061e3b266e9515c9d19ddf10d7e892dce3e5ca"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77665.h5",
+          "seed": 77665,
+          "frames": 79,
+          "motion_values_saturated": 8,
+          "sha256": "c2e3c8938499857e01f23168681f9231859d49d766cbdced77d6f8a8f7bcd65b"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77666.h5",
+          "seed": 77666,
+          "frames": 77,
+          "motion_values_saturated": 7,
+          "sha256": "9614503f219a796aacc1e5aeb308be0a548242b1d6902032418ec28702a7d293"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77667.h5",
+          "seed": 77667,
+          "frames": 84,
+          "motion_values_saturated": 0,
+          "sha256": "5b23b8cdd962f5a7aad2bdc69748cf1038394ef26df39283af91fd329d0d94c6"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77668.h5",
+          "seed": 77668,
+          "frames": 72,
+          "motion_values_saturated": 6,
+          "sha256": "78f1aae87575847aab0f2ce87d0ca711b3752d25522de5a16a7b8973ece6a707"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77669.h5",
+          "seed": 77669,
+          "frames": 78,
+          "motion_values_saturated": 8,
+          "sha256": "d50bea4c35736c390ddf5947fa307a85e242782ec0e50eb542ab9a3b81b49f38"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77670.h5",
+          "seed": 77670,
+          "frames": 83,
+          "motion_values_saturated": 0,
+          "sha256": "fac6cd9f72e5e18eb11848d8691b0a287284ca23887f4c228fe56b1072264814"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77671.h5",
+          "seed": 77671,
+          "frames": 114,
+          "motion_values_saturated": 0,
+          "sha256": "a7b58c42a194aa6a58e624eed144e1a508aac13db509131b825789130c18f0ac"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77672.h5",
+          "seed": 77672,
+          "frames": 73,
+          "motion_values_saturated": 6,
+          "sha256": "06ea93d39216b9744be6861cdfb1db79a98579411c8b111f941b3c8b73eab0e8"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77673.h5",
+          "seed": 77673,
+          "frames": 85,
+          "motion_values_saturated": 0,
+          "sha256": "b4fcd8e76b256676e862d0c6346a28c8c5caf2d8552d34bff597bc360b9e8ab8"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77674.h5",
+          "seed": 77674,
+          "frames": 75,
+          "motion_values_saturated": 10,
+          "sha256": "057230b79cd18f6520edf91a992b12ddeb1c4c7c397e054fa2aaa8f3cc616926"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77675.h5",
+          "seed": 77675,
+          "frames": 81,
+          "motion_values_saturated": 6,
+          "sha256": "d55747fc75f1cdc3ebccffe023f5cec6f61096992aa19b04e36b46149ec64f80"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77676.h5",
+          "seed": 77676,
+          "frames": 85,
+          "motion_values_saturated": 8,
+          "sha256": "2cd3e87e62b16b7e67535db4fbc43e00124d59357dfc611e340acf4e71ed6e4b"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77677.h5",
+          "seed": 77677,
+          "frames": 87,
+          "motion_values_saturated": 0,
+          "sha256": "84765c7ffc046f6523196ec5d406cd8cdc805993b06a78244b2ed3caaa890db1"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77678.h5",
+          "seed": 77678,
+          "frames": 84,
+          "motion_values_saturated": 0,
+          "sha256": "712a8fd01ec728091cf2b0e1c16e9157190e32c9ba701ccea2cc0a35916c241b"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77679.h5",
+          "seed": 77679,
+          "frames": 76,
+          "motion_values_saturated": 5,
+          "sha256": "f895c28e6896b3f9cbbb895b27f2a2cdbd6e32a00a5f5418d1851d8752ca7ffd"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77680.h5",
+          "seed": 77680,
+          "frames": 84,
+          "motion_values_saturated": 0,
+          "sha256": "e3bee87591e508ce54dee22d4ab24220839f74489b0b3d733dbcaab4a3d7d1d2"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77681.h5",
+          "seed": 77681,
+          "frames": 111,
+          "motion_values_saturated": 2,
+          "sha256": "58012d5a82c59137e77fe06cb543040b832ada1cbbfbf908b3ed8224ecea528a"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77682.h5",
+          "seed": 77682,
+          "frames": 79,
+          "motion_values_saturated": 0,
+          "sha256": "649e079946fdde0a7e6d6f73309ac2ba9852950fb1500ad5b7bdbcdce5dc01d5"
+        },
+        {
+          "path": "fixed_table/T3/teacher-77683.h5",
+          "seed": 77683,
+          "frames": 80,
+          "motion_values_saturated": 1,
+          "sha256": "7be7d461ffe9815c4b0a890bdc3c75bef03b4e05668bbbfc63a9dc44a6162df1"
+        }
+      ]
+    },
+    "T4": {
+      "moving_table": [
+        {
+          "path": "moving_table/T4/teacher-77740.h5",
+          "seed": 77740,
+          "frames": 134,
+          "motion_values_saturated": 0,
+          "sha256": "1b17b1e9c05e813fa8558e8318164d703c042dd986eb829fae8baba3ba1ef77f"
+        },
+        {
+          "path": "moving_table/T4/teacher-77741.h5",
+          "seed": 77741,
+          "frames": 137,
+          "motion_values_saturated": 0,
+          "sha256": "f344646f635b2e330dd8f09561499332a382f1b09d36db4541bf8fc4b42b18ab"
+        },
+        {
+          "path": "moving_table/T4/teacher-77742.h5",
+          "seed": 77742,
+          "frames": 132,
+          "motion_values_saturated": 0,
+          "sha256": "bbcb8d119524a180213a1fec9a85bf0375196aad134019b4ea353ff8f7239050"
+        },
+        {
+          "path": "moving_table/T4/teacher-77743.h5",
+          "seed": 77743,
+          "frames": 132,
+          "motion_values_saturated": 0,
+          "sha256": "5fea91091598db0bf6405543273135f82a53f47bfd25ab5d6867b766af825011"
+        },
+        {
+          "path": "moving_table/T4/teacher-77744.h5",
+          "seed": 77744,
+          "frames": 135,
+          "motion_values_saturated": 0,
+          "sha256": "f126ec5f84adea112b9b100bc2e8b5da744371c5609f2217cad7fff93ce0f5c6"
+        },
+        {
+          "path": "moving_table/T4/teacher-77745.h5",
+          "seed": 77745,
+          "frames": 135,
+          "motion_values_saturated": 0,
+          "sha256": "666496f5a6a9c855f9b8af56b17bd54e6afa6b8bd9616edbe35a23713136fd21"
+        },
+        {
+          "path": "moving_table/T4/teacher-77746.h5",
+          "seed": 77746,
+          "frames": 129,
+          "motion_values_saturated": 0,
+          "sha256": "c1caa4d75918650260c2f3c23d942c1876b00e0df48c428a58446a557acefae6"
+        },
+        {
+          "path": "moving_table/T4/teacher-77747.h5",
+          "seed": 77747,
+          "frames": 236,
+          "motion_values_saturated": 0,
+          "sha256": "616008d661734bfdea0c1c98a5a8e67e9eeea731a6881f0c0b575e4eabe28d63"
+        },
+        {
+          "path": "moving_table/T4/teacher-77748.h5",
+          "seed": 77748,
+          "frames": 141,
+          "motion_values_saturated": 0,
+          "sha256": "085c3e8942a198f521b969b615ac92a4359806784f40e251143bd57e8f9ffb62"
+        },
+        {
+          "path": "moving_table/T4/teacher-77749.h5",
+          "seed": 77749,
+          "frames": 135,
+          "motion_values_saturated": 0,
+          "sha256": "a06108d4b9f73127c492af59ee1dc9612bde1a38d9e7d22893327165769e0bbe"
+        },
+        {
+          "path": "moving_table/T4/teacher-77750.h5",
+          "seed": 77750,
+          "frames": 129,
+          "motion_values_saturated": 0,
+          "sha256": "50062f47e7289fc01f477abd5effda8f80e3213173c66c4e5f0f1addec822d07"
+        },
+        {
+          "path": "moving_table/T4/teacher-77751.h5",
+          "seed": 77751,
+          "frames": 131,
+          "motion_values_saturated": 0,
+          "sha256": "01504bb562eb8069331597ab1090742569fdebcecae8ef84e1226fdc5ad1e019"
+        },
+        {
+          "path": "moving_table/T4/teacher-77752.h5",
+          "seed": 77752,
+          "frames": 146,
+          "motion_values_saturated": 0,
+          "sha256": "97e53732222fdcecd843f6e9a282e50987d9e819e57a60aac7cd5f7e5c8b914d"
+        },
+        {
+          "path": "moving_table/T4/teacher-77753.h5",
+          "seed": 77753,
+          "frames": 132,
+          "motion_values_saturated": 0,
+          "sha256": "2b9052f07613838f922fdeb3a6bd4c29277aea3861bcbf4e3ce9ea8f52d12cd3"
+        },
+        {
+          "path": "moving_table/T4/teacher-77754.h5",
+          "seed": 77754,
+          "frames": 131,
+          "motion_values_saturated": 0,
+          "sha256": "0f240200409dda7ea389ead289d2d0ffac8b73f59df9662faf34f14b8b1a81ba"
+        },
+        {
+          "path": "moving_table/T4/teacher-77755.h5",
+          "seed": 77755,
+          "frames": 163,
+          "motion_values_saturated": 0,
+          "sha256": "48672e9030bfb386316ba0c8b1059593b4bd1b1c11061d01b5e99519bf3d7cf4"
+        },
+        {
+          "path": "moving_table/T4/teacher-77756.h5",
+          "seed": 77756,
+          "frames": 140,
+          "motion_values_saturated": 0,
+          "sha256": "21dd88cbc6e4588751b02123875ee34dbe22a195c243f758a135ffa1123ef167"
+        },
+        {
+          "path": "moving_table/T4/teacher-77757.h5",
+          "seed": 77757,
+          "frames": 128,
+          "motion_values_saturated": 0,
+          "sha256": "81223d6540733e7f85a08b730aecaabed4c69382c18c68b5676ea85819c9a8b5"
+        },
+        {
+          "path": "moving_table/T4/teacher-77758.h5",
+          "seed": 77758,
+          "frames": 129,
+          "motion_values_saturated": 0,
+          "sha256": "7571a8714da9c360efb20590d11dfe80351fb1d13e186a557265b62cee66a4b0"
+        },
+        {
+          "path": "moving_table/T4/teacher-77759.h5",
+          "seed": 77759,
+          "frames": 138,
+          "motion_values_saturated": 0,
+          "sha256": "fb7ea13f6e57ed447f4a6c2b6d03fb1b10ea0899633e00ffc1664f539881dd4a"
+        },
+        {
+          "path": "moving_table/T4/teacher-77760.h5",
+          "seed": 77760,
+          "frames": 151,
+          "motion_values_saturated": 0,
+          "sha256": "95d40ab5f7c8f6bc24fadd18eed78734ed3f8c07670b41d1b322e440f53dc6da"
+        },
+        {
+          "path": "moving_table/T4/teacher-77761.h5",
+          "seed": 77761,
+          "frames": 148,
+          "motion_values_saturated": 0,
+          "sha256": "b05a2fbcd794ad4e4f37cac8df67fe7ce4f8c39b671e797622e9176b2b56c4e1"
+        },
+        {
+          "path": "moving_table/T4/teacher-77762.h5",
+          "seed": 77762,
+          "frames": 140,
+          "motion_values_saturated": 0,
+          "sha256": "d9d76de905613a95b3962b2ff389427e7ada034f0f27a626acd2c9a01d889d89"
+        },
+        {
+          "path": "moving_table/T4/teacher-77763.h5",
+          "seed": 77763,
+          "frames": 135,
+          "motion_values_saturated": 0,
+          "sha256": "ff7c1032dc354eeb1fa42ac1135046ceb6a300694050a2450bad1aa8ce3aed15"
+        }
+      ],
+      "fixed_table": [
+        {
+          "path": "fixed_table/T4/teacher-77740.h5",
+          "seed": 77740,
+          "frames": 152,
+          "motion_values_saturated": 0,
+          "sha256": "a2d123a30339974ccfc7ab64cdad6ac17c2c6d8992011ab15def137bf0728d2d"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77741.h5",
+          "seed": 77741,
+          "frames": 150,
+          "motion_values_saturated": 0,
+          "sha256": "01d135008d1197e9ee34f63ba1c91f60a24d7b173ac22f32c5fd2957a5c11db4"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77742.h5",
+          "seed": 77742,
+          "frames": 177,
+          "motion_values_saturated": 0,
+          "sha256": "85a341b966e6901bd192ad1b41f783d05cb8cb17e5e67cdf7ad3fbb96f32fdc9"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77743.h5",
+          "seed": 77743,
+          "frames": 163,
+          "motion_values_saturated": 4,
+          "sha256": "0d5fdfa6b3a2a8e6f35adde1f1eba126341491a608836438e4b1a4a30020fac7"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77744.h5",
+          "seed": 77744,
+          "frames": 165,
+          "motion_values_saturated": 0,
+          "sha256": "13acf644dbb21161d9158e2d97d0b42d8c5ab43550aecedf3360d4a8db3004f8"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77745.h5",
+          "seed": 77745,
+          "frames": 161,
+          "motion_values_saturated": 0,
+          "sha256": "0999fbfb7fb712d04cfd2dd299781bd982390666d7ea7b537489291e0328df74"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77746.h5",
+          "seed": 77746,
+          "frames": 169,
+          "motion_values_saturated": 0,
+          "sha256": "29f68dc0f6759b145b24be7602e22eceee0ad9a4cee65ccec9ee830d5f977df4"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77747.h5",
+          "seed": 77747,
+          "frames": 171,
+          "motion_values_saturated": 0,
+          "sha256": "bf8ab3870322ad160b8177cf19090c0f0e8ca12e055ce67f6d1f0c44ec6d5fed"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77748.h5",
+          "seed": 77748,
+          "frames": 151,
+          "motion_values_saturated": 0,
+          "sha256": "c7bf42d7d6bbfd37910ec02ce3186ca8c4a0f7b7da2c0ae2ae19e695ae036682"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77750.h5",
+          "seed": 77750,
+          "frames": 164,
+          "motion_values_saturated": 0,
+          "sha256": "91ace4eeb3af2343df5cf22d2c5d3d2b61f587fc2d0570e4d15a1bf385b09da3"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77752.h5",
+          "seed": 77752,
+          "frames": 146,
+          "motion_values_saturated": 0,
+          "sha256": "e6dbacb2c4f66ac41531bcd6ac85d094c3e58ebbbeb53a9d0d05bc1f532e62a9"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77753.h5",
+          "seed": 77753,
+          "frames": 203,
+          "motion_values_saturated": 0,
+          "sha256": "259a0112f885e899c490f4be9ab441f82143a5911131168fada647cfe37bb110"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77754.h5",
+          "seed": 77754,
+          "frames": 158,
+          "motion_values_saturated": 0,
+          "sha256": "b76c6bd05703b8a63c58f37ca0f3aaeaf5a27f65eeecb700c98a057c953958df"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77755.h5",
+          "seed": 77755,
+          "frames": 174,
+          "motion_values_saturated": 1,
+          "sha256": "11cb91c033acd4bc59e3ff7da8d1960ec3266f5f0df44ed1b92f6231ebf90994"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77756.h5",
+          "seed": 77756,
+          "frames": 163,
+          "motion_values_saturated": 3,
+          "sha256": "799ae5a2ebcf0e75dd87604a1a936944f637fba3309b9911dfabf603aab57613"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77757.h5",
+          "seed": 77757,
+          "frames": 153,
+          "motion_values_saturated": 4,
+          "sha256": "fcc8f8085143fe4909925e8f13f26830520358869c2cedfb152937e149f9046c"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77758.h5",
+          "seed": 77758,
+          "frames": 158,
+          "motion_values_saturated": 0,
+          "sha256": "81aea888d510bad815d1c0342d1f82ad7905bf681da1a8c945bc0b7b12cc0075"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77759.h5",
+          "seed": 77759,
+          "frames": 169,
+          "motion_values_saturated": 0,
+          "sha256": "1f8ce37f826cc8e63cb2a37072c4d8a8e97b09015dde0a589f949c23314c70c9"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77760.h5",
+          "seed": 77760,
+          "frames": 183,
+          "motion_values_saturated": 0,
+          "sha256": "7c0f41f1a01b079ee222d8c39e643b5776b8f0e6030e31bcc25b72e8abcc7a14"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77761.h5",
+          "seed": 77761,
+          "frames": 171,
+          "motion_values_saturated": 0,
+          "sha256": "b3482ab3242c502cea83b7a9bb996dd21f61de620f35585d7f8b81a4edf320c7"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77762.h5",
+          "seed": 77762,
+          "frames": 181,
+          "motion_values_saturated": 0,
+          "sha256": "855ff3fc9ce9cfd7c4dee08e5ead8be029a16a7d96cad7018313db4e97d6a3c1"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77763.h5",
+          "seed": 77763,
+          "frames": 169,
+          "motion_values_saturated": 2,
+          "sha256": "4627f738975fe26b3e87b8af04d187d54f2621b2ac8774225dafbaf8848b02b9"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77764.h5",
+          "seed": 77764,
+          "frames": 162,
+          "motion_values_saturated": 0,
+          "sha256": "05cd60e86f2b501b43ee4726a0f50c21a75d00a9877aba0ff6f5ca2d32e23fad"
+        },
+        {
+          "path": "fixed_table/T4/teacher-77765.h5",
+          "seed": 77765,
+          "frames": 181,
+          "motion_values_saturated": 0,
+          "sha256": "b22d566633b7fcf11824dde163fcc5edbe35a860c92b501c8d4954f95136b5af"
+        }
+      ]
+    }
+  },
+  "parameter_counts": {
+    "shared_backbone": 1252553792,
+    "shared_trainable": 0,
+    "action_heads": {
+      "T1": 159996959,
+      "T2": 159996959,
+      "T3": 159996959,
+      "T4": 159996959
+    },
+    "frozen_projectors": {
+      "T1": 811776,
+      "T2": 811776,
+      "T3": 811776,
+      "T4": 811776
+    }
+  },
+  "physical_action_stats": {
+    "q01": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      0.0
+    ],
+    "q99": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "task_examples_per_step": {
+    "T1": 1,
+    "T2": 1,
+    "T3": 1,
+    "T4": 1
+  },
+  "optimizer": "AdamW",
+  "horizon": 8,
+  "head_lr": 3e-05,
+  "lora_lr": null,
+  "lora_rank": 0,
+  "lora_alpha": null,
+  "lora_target_modules": null,
+  "random_seed": 20261204,
+  "match_policy_image_preprocess": true,
+  "action_queries_trainable": false,
+  "motion_target_clamp": [
+    -1.0,
+    1.0
+  ],
+  "sampling": "uniform layout then episode, with gripper transition weighting",
+  "development_offsets_cm": {
+    "T1": -9,
+    "T2": -3,
+    "T3": 3,
+    "T4": 9
+  },
+  "dev_seeds": [
+    78000,
+    78001
+  ],
+  "max_updates": 360,
+  "dev_interval": 180,
+  "selected": {
+    "step": 360,
+    "score": [
+      0,
+      12,
+      -2631
+    ],
+    "details": {
+      "T1": {
+        "moving_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": -9,
+            "success": 1,
+            "steps": 125
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": -9,
+            "success": 1,
+            "steps": 150
+          }
+        ],
+        "fixed_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": -9,
+            "success": 1,
+            "steps": 143
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": -9,
+            "success": 1,
+            "steps": 138
+          }
+        ]
+      },
+      "T2": {
+        "moving_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": -3,
+            "success": 1,
+            "steps": 112
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": -3,
+            "success": 1,
+            "steps": 112
+          }
+        ],
+        "fixed_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": -3,
+            "success": 1,
+            "steps": 145
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": -3,
+            "success": 1,
+            "steps": 153
+          }
+        ]
+      },
+      "T3": {
+        "moving_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": 3,
+            "success": 1,
+            "steps": 94
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": 3,
+            "success": 1,
+            "steps": 87
+          }
+        ],
+        "fixed_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": 3,
+            "success": 1,
+            "steps": 87
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": 3,
+            "success": 1,
+            "steps": 85
+          }
+        ]
+      },
+      "T4": {
+        "moving_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": 9,
+            "success": 0,
+            "steps": 300
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": 9,
+            "success": 0,
+            "steps": 300
+          }
+        ],
+        "fixed_table": [
+          {
+            "trial": 78000,
+            "seed": 78000,
+            "offset_cm": 9,
+            "success": 0,
+            "steps": 300
+          },
+          {
+            "trial": 78001,
+            "seed": 78001,
+            "offset_cm": 9,
+            "success": 0,
+            "steps": 300
+          }
+        ]
+      }
+    }
+  },
+  "exports": {
+    "T1": {
+      "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+      "action_head--checkpoint.pt": "356dd18cfd5599809a4cec30d510d2569dd4a797085af9b635aced4a747a05f4",
+      "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+      "dataset_statistics.json": "3370a05b4be271355ff0be9209e192c87407e7cafbaa0448dcc9b7548e25233f",
+      "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+    },
+    "T2": {
+      "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+      "action_head--checkpoint.pt": "e43b6d81548229652c1e4c4c51163b5a81a96779cf13af8582fa669a74e6b439",
+      "proprio_projector--checkpoint.pt": "5c97898de13ec46d0c0f3212e862f5b7eaaac4610c2aee8b30124a60caacce5e",
+      "dataset_statistics.json": "8f3316de4653af082cf083657b656ae730276467f8affe35eb6aeb479674a33e",
+      "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+    },
+    "T3": {
+      "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+      "action_head--checkpoint.pt": "c0a83927d7b1985eb619ef1dcb80193eec38fa3d2d0672e66f8b8a378410eec7",
+      "proprio_projector--checkpoint.pt": "2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c",
+      "dataset_statistics.json": "1638226ae6821c8fa019e1a004ae3c0b63bd664eb06c8044009da94e87cf031b",
+      "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+    },
+    "T4": {
+      "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+      "action_head--checkpoint.pt": "77c004e116432cda7b1220022efe614ce3c02a5d51fc0770564ea282984172bc",
+      "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9",
+      "dataset_statistics.json": "44fcf117fcbadd3833e6c8b5184d508e622858d937d107a8d4672110720bd74e",
+      "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+    }
+  },
+  "completed_optimizer_steps": 360,
+  "task_examples_seen": {
+    "T1": 360,
+    "T2": 360,
+    "T3": 360,
+    "T4": 360
+  }
+}

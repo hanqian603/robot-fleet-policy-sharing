@@ -1,0 +1,332 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-04 11:30:04.368680: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-04 11:30:04.395841: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-04 11:30:04.395973: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-04 11:30:04.396891: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-04 11:30:04.401295: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-04 11:30:05.184142: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+12/04 [11:30:21] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T1/config.json.back.20261204_113022
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T2/config.json.back.20261204_113036
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T3/config.json.back.20261204_113050
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T4/config.json.back.20261204_113103
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base/checkpoint-links/Pretrained-VLM/config.json.back.20261204_113118
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Saved identical keys of dual at /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/.merge-3tdm7wuv/fusion/dual/identity-cache/dual_identical_keys.pt.
+merge module: vlm_noAQ from models: ['T1', 'T2', 'T3', 'T4'] using algorithm: TATallMask
+num_excluded_keys: 984, algo_name: TATallMask, eval_task: None, return_all_masks: True, WA_weights: None
+Loading pretrained VLM for vlm_noAQ.
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base/checkpoint-links/Pretrained-VLM/config.json.back.20261204_113135
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+12/04 [11:31:48] INFO     | >> Compressing models using    task_arithmetic.py:50
+                          tall mask task arithmetic.                            
+Subtracting state dicts: 0it [00:00, ?it/s]Subtracting state dicts: 0it [00:00, ?it/s]
+Subtracting state dicts: 0it [00:00, ?it/s]Subtracting state dicts: 0it [00:00, ?it/s]
+Subtracting state dicts: 0it [00:00, ?it/s]Subtracting state dicts: 0it [00:00, ?it/s]
+Subtracting state dicts: 0it [00:00, ?it/s]Subtracting state dicts: 0it [00:00, ?it/s]
+Traceback (most recent call last):
+  File "/workspace/outputs/cross-station-generalization-20261201/merge_stations.py", line 91, in <module>
+    native_merge(inputs,output,a.camera)
+  File "/workspace/outputs/cross-station-generalization-20261201/merge_stations.py", line 39, in native_merge
+    original_merge(aliases,["TATallMask","weighted_average"],save_dir=str(destination))
+  File "/workspace/MergeVLA/model_merging/mergy.py", line 352, in merge
+    merged_vlm_TV_model, tall_masks = merge_module(model_dict, "vlm_noAQ", algo_name=algo_name[0], exclude_keys=VLM_exclude_keys, eval_task=eval_task, return_all_masks=return_all_masks)
+  File "/workspace/MergeVLA/model_merging/mergy.py", line 441, in merge_module
+    merged_model = algorithm.run(model_pool)
+  File "/workspace/venvs/mergevla/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/workspace/MergeVLA/fusion_bench/fusion_bench/method/tall_mask/task_arithmetic.py", line 72, in run
+    multi_task_vector = state_dict_sum(list(task_vectors.values()))
+  File "/workspace/MergeVLA/fusion_bench/fusion_bench/utils/state_dict_arithmetic.py", line 978, in state_dict_sum
+    _validate_state_dict_list_not_empty(state_dicts)
+  File "/workspace/MergeVLA/fusion_bench/fusion_bench/utils/state_dict_arithmetic.py", line 492, in _validate_state_dict_list_not_empty
+    raise ValueError(f"State dict at index {i} is empty")
+ValueError: State dict at index 0 is empty
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-04 11:35:24.795025: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-04 11:35:24.821989: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-04 11:35:24.822184: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-04 11:35:24.823027: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-04 11:35:24.827319: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-04 11:35:25.606816: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+12/04 [11:35:42] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T1/config.json.back.20261204_113550
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T2/config.json.back.20261204_113604
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T3/config.json.back.20261204_113618
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T4/config.json.back.20261204_113632
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/evaluation-inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base/checkpoint-links/Pretrained-VLM/config.json.back.20261204_113646
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Saved identical keys of dual at /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/.merge-8v84c4yv/fusion/dual/identity-cache/dual_identical_keys.pt.
+Retaining exact common weights for vlm_noAQ
+Retaining exact common weights for AQ
+merge module: proprio_projector from models: ['T1', 'T2', 'T3', 'T4'] using algorithm: weighted_average
+num_excluded_keys: 0, algo_name: weighted_average, eval_task: None, return_all_masks: True, WA_weights: [0.25, 0.25, 0.25, 0.25]
+12/04 [11:37:05] INFO     | >> Fusing models using        weighted_average.py:73
+                          weighted average.                                     
+weights: [0.250 0.250 0.250 0.250], normalized: False
+Profiler Report
+
+--------------------------------------------------------------------------------------------------------------------------
+|  Action       	|  Mean duration (s)	|  Num calls      	|  Total time (s) 	|  Percentage %   	|
+--------------------------------------------------------------------------------------------------------------------------
+|  Total        	|  -              	|  8              	|  0.0022325      	|  100 %          	|
+--------------------------------------------------------------------------------------------------------------------------
+|  merge weights	|  0.0004909      	|  4              	|  0.0019636      	|  87.955         	|
+|  load_model   	|  1.1209e-05     	|  4              	|  4.4835e-05     	|  2.0083         	|
+--------------------------------------------------------------------------------------------------------------------------
+
+merge module: action_head from models: ['T1', 'T2', 'T3', 'T4'] using algorithm: weighted_average
+num_excluded_keys: 23, algo_name: weighted_average, eval_task: None, return_all_masks: False, WA_weights: [0.25, 0.25, 0.25, 0.25]
+                 INFO     | >> Fusing models using        weighted_average.py:73
+                          weighted average.                                     
+weights: [0.250 0.250 0.250 0.250], normalized: False
+exclude keys: ['model.mlp_resnet_blocks.23.gating_factor', 'model.mlp_resnet_blocks.23.ffn.0.weight', 'model.mlp_resnet_blocks.23.ffn.0.bias', 'model.mlp_resnet_blocks.23.ffn.1.weight', 'model.mlp_resnet_blocks.23.ffn.1.bias', 'model.mlp_resnet_blocks.23.q_proj_adapter.weight', 'model.mlp_resnet_blocks.23.q_proj_adapter.bias', 'model.mlp_resnet_blocks.23.k_adapter.weight', 'model.mlp_resnet_blocks.23.k_adapter.bias', 'model.mlp_resnet_blocks.23.v_adapter.weight', 'model.mlp_resnet_blocks.23.v_adapter.bias', 'model.mlp_resnet_blocks.23.q_proj_task.weight', 'model.mlp_resnet_blocks.23.q_proj_task.bias', 'model.mlp_resnet_blocks.23.k_task.weight', 'model.mlp_resnet_blocks.23.k_task.bias', 'model.mlp_resnet_blocks.23.v_task.weight', 'model.mlp_resnet_blocks.23.v_task.bias', 'model.mlp_resnet_blocks.23.o_proj.weight', 'model.mlp_resnet_blocks.23.o_proj.bias', 'model.layer_norm2.weight', 'model.layer_norm2.bias', 'model.fc2.weight', 'model.fc2.bias']
+exclude keys: ['model.mlp_resnet_blocks.23.gating_factor', 'model.mlp_resnet_blocks.23.ffn.0.weight', 'model.mlp_resnet_blocks.23.ffn.0.bias', 'model.mlp_resnet_blocks.23.ffn.1.weight', 'model.mlp_resnet_blocks.23.ffn.1.bias', 'model.mlp_resnet_blocks.23.q_proj_adapter.weight', 'model.mlp_resnet_blocks.23.q_proj_adapter.bias', 'model.mlp_resnet_blocks.23.k_adapter.weight', 'model.mlp_resnet_blocks.23.k_adapter.bias', 'model.mlp_resnet_blocks.23.v_adapter.weight', 'model.mlp_resnet_blocks.23.v_adapter.bias', 'model.mlp_resnet_blocks.23.q_proj_task.weight', 'model.mlp_resnet_blocks.23.q_proj_task.bias', 'model.mlp_resnet_blocks.23.k_task.weight', 'model.mlp_resnet_blocks.23.k_task.bias', 'model.mlp_resnet_blocks.23.v_task.weight', 'model.mlp_resnet_blocks.23.v_task.bias', 'model.mlp_resnet_blocks.23.o_proj.weight', 'model.mlp_resnet_blocks.23.o_proj.bias', 'model.layer_norm2.weight', 'model.layer_norm2.bias', 'model.fc2.weight', 'model.fc2.bias']
+exclude keys: ['model.mlp_resnet_blocks.23.gating_factor', 'model.mlp_resnet_blocks.23.ffn.0.weight', 'model.mlp_resnet_blocks.23.ffn.0.bias', 'model.mlp_resnet_blocks.23.ffn.1.weight', 'model.mlp_resnet_blocks.23.ffn.1.bias', 'model.mlp_resnet_blocks.23.q_proj_adapter.weight', 'model.mlp_resnet_blocks.23.q_proj_adapter.bias', 'model.mlp_resnet_blocks.23.k_adapter.weight', 'model.mlp_resnet_blocks.23.k_adapter.bias', 'model.mlp_resnet_blocks.23.v_adapter.weight', 'model.mlp_resnet_blocks.23.v_adapter.bias', 'model.mlp_resnet_blocks.23.q_proj_task.weight', 'model.mlp_resnet_blocks.23.q_proj_task.bias', 'model.mlp_resnet_blocks.23.k_task.weight', 'model.mlp_resnet_blocks.23.k_task.bias', 'model.mlp_resnet_blocks.23.v_task.weight', 'model.mlp_resnet_blocks.23.v_task.bias', 'model.mlp_resnet_blocks.23.o_proj.weight', 'model.mlp_resnet_blocks.23.o_proj.bias', 'model.layer_norm2.weight', 'model.layer_norm2.bias', 'model.fc2.weight', 'model.fc2.bias']
+Profiler Report
+
+--------------------------------------------------------------------------------------------------------------------------
+|  Action       	|  Mean duration (s)	|  Num calls      	|  Total time (s) 	|  Percentage %   	|
+--------------------------------------------------------------------------------------------------------------------------
+|  Total        	|  -              	|  8              	|  0.16724        	|  100 %          	|
+--------------------------------------------------------------------------------------------------------------------------
+|  merge weights	|  0.03734        	|  4              	|  0.14936        	|  89.308         	|
+|  load_model   	|  1.512e-05      	|  4              	|  6.0478e-05     	|  0.036162       	|
+--------------------------------------------------------------------------------------------------------------------------
+
+  0%|          | 0/441 [00:00<?, ?it/s] 21%|██        | 93/441 [00:00<00:00, 922.45it/s] 43%|████▎     | 188/441 [00:00<00:00, 933.53it/s] 65%|██████▌   | 287/441 [00:00<00:00, 957.44it/s] 91%|█████████ | 400/441 [00:00<00:00, 1022.62it/s]100%|██████████| 441/441 [00:00<00:00, 999.89it/s] 
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.router_layer_idx -> 22
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.gating_factor -> model.mlp_resnet_moe_blocks.0.gating_factor
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.weight [T1] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.weight [T2] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.weight [T3] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.weight [T4] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.bias [T1] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.bias [T2] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.bias [T3] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.0.bias [T4] -> model.mlp_resnet_moe_blocks.0.ffn.0.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.weight [T1] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.weight [T2] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.weight [T3] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.weight [T4] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.bias [T1] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.bias [T2] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.bias [T3] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.ffn.1.bias [T4] -> model.mlp_resnet_moe_blocks.0.ffn.1.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.weight [T1] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.weight [T2] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.weight [T3] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.weight [T4] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.bias [T1] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.bias [T2] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.bias [T3] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_adapter.bias [T4] -> model.mlp_resnet_moe_blocks.0.q_proj_adapter.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.weight [T1] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.weight [T2] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.weight [T3] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.weight [T4] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.bias [T1] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.bias [T2] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.bias [T3] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_adapter.bias [T4] -> model.mlp_resnet_moe_blocks.0.k_adapter.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.weight [T1] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.weight [T2] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.weight [T3] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.weight [T4] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.bias [T1] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.bias [T2] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.bias [T3] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_adapter.bias [T4] -> model.mlp_resnet_moe_blocks.0.v_adapter.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.weight [T1] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.weight [T2] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.weight [T3] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.weight [T4] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.bias [T1] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.bias [T2] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.bias [T3] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.q_proj_task.bias [T4] -> model.mlp_resnet_moe_blocks.0.q_proj_task.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.weight [T1] -> model.mlp_resnet_moe_blocks.0.k_task.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.weight [T2] -> model.mlp_resnet_moe_blocks.0.k_task.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.weight [T3] -> model.mlp_resnet_moe_blocks.0.k_task.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.weight [T4] -> model.mlp_resnet_moe_blocks.0.k_task.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.bias [T1] -> model.mlp_resnet_moe_blocks.0.k_task.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.bias [T2] -> model.mlp_resnet_moe_blocks.0.k_task.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.bias [T3] -> model.mlp_resnet_moe_blocks.0.k_task.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.k_task.bias [T4] -> model.mlp_resnet_moe_blocks.0.k_task.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.weight [T1] -> model.mlp_resnet_moe_blocks.0.v_task.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.weight [T2] -> model.mlp_resnet_moe_blocks.0.v_task.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.weight [T3] -> model.mlp_resnet_moe_blocks.0.v_task.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.weight [T4] -> model.mlp_resnet_moe_blocks.0.v_task.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.bias [T1] -> model.mlp_resnet_moe_blocks.0.v_task.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.bias [T2] -> model.mlp_resnet_moe_blocks.0.v_task.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.bias [T3] -> model.mlp_resnet_moe_blocks.0.v_task.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.v_task.bias [T4] -> model.mlp_resnet_moe_blocks.0.v_task.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.weight [T1] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.weight [T2] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.weight [T3] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.weight [T4] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.bias [T1] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.bias [T2] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.bias [T3] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.mlp_resnet_blocks.23.o_proj.bias [T4] -> model.mlp_resnet_moe_blocks.0.o_proj.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.weight [T1] -> model.layer_norm2.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.weight [T2] -> model.layer_norm2.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.weight [T3] -> model.layer_norm2.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.weight [T4] -> model.layer_norm2.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.bias [T1] -> model.layer_norm2.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.bias [T2] -> model.layer_norm2.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.bias [T3] -> model.layer_norm2.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.layer_norm2.bias [T4] -> model.layer_norm2.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.weight [T1] -> model.fc2.experts.0.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.weight [T2] -> model.fc2.experts.1.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.weight [T3] -> model.fc2.experts.2.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.weight [T4] -> model.fc2.experts.3.weight
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.bias [T1] -> model.fc2.experts.0.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.bias [T2] -> model.fc2.experts.1.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.bias [T3] -> model.fc2.experts.2.bias
+  0%|          | 0/98 [00:00<?, ?it/s]                                      model.fc2.bias [T4] -> model.fc2.experts.3.bias
+  0%|          | 0/98 [00:00<?, ?it/s]💡 Temporarily skip key model.gate.gate.0.routers.0
+💡 Temporarily skip key model.gate.gate.0.routers.1
+💡 Temporarily skip key model.gate.gate.0.routers.2
+💡 Temporarily skip key model.gate.gate.0.routers.3
+💡 Temporarily skip key model.gate.gate.1.routers.0
+💡 Temporarily skip key model.gate.gate.1.routers.1
+💡 Temporarily skip key model.gate.gate.1.routers.2
+💡 Temporarily skip key model.gate.gate.1.routers.3
+100%|██████████| 98/98 [00:00<00:00, 4177.89it/s]
+model.mlp_resnet_blocks.23.v_adapter.weight [T1] -> model.gate.gate.0.routers.0
+model.mlp_resnet_blocks.23.v_adapter.weight [T2] -> model.gate.gate.0.routers.1
+model.mlp_resnet_blocks.23.v_adapter.weight [T3] -> model.gate.gate.0.routers.2
+model.mlp_resnet_blocks.23.v_adapter.weight [T4] -> model.gate.gate.0.routers.3
+model.mlp_resnet_blocks.23.v_task.weight [T1] -> model.gate.gate.1.routers.0
+model.mlp_resnet_blocks.23.v_task.weight [T2] -> model.gate.gate.1.routers.1
+model.mlp_resnet_blocks.23.v_task.weight [T3] -> model.gate.gate.1.routers.2
+model.mlp_resnet_blocks.23.v_task.weight [T4] -> model.gate.gate.1.routers.3
+MoE action head loaded.
+Saved task2idx dict.
+Saved processor.
+Saved VLA.
+Saved proprio projector.
+Saved action head.
+Saved merged checkpoint to /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/.merge-8v84c4yv/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL
+done
+Verified exact common backbone and four task modules in /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/.merge-8v84c4yv/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL

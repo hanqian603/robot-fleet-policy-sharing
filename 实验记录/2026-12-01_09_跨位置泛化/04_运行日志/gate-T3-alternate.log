@@ -1,0 +1,74 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 14:42:56.509567: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 14:42:56.536899: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 14:42:56.537024: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 14:42:56.537874: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 14:42:56.542281: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 14:42:57.247047: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/alternate-expert/T3/config.json.back.20261201_144315
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/alternate-expert/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63350 97b7cc2dac12a970a2ad24ca046e13f09a4db643415f9181ca249af88cb5fbbe 1 84
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63351 7e950c500573dd00bb4d509e70a48afe9a06166db2bbc7d257be3c8e8e09c762 1 83
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63352 4ce6bf7232c70c6ad86d4ad36ecca79531d7c9f917e383271fc21036926db011 1 80
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63353 97f978724e4747a6c527b340e6e90f7fe73890ddff9b134590e6af1f745f2929 1 90
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63354 6e0cec7ef82fb2ae8cf8d62f0f7778dc4c5925f3be3af558ab161ac69afaed14 1 83
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63355 0e95c49920cafeb782b5b197903724afc574d44fb220ed0f1e09087695e67605 1 83
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63356 0f566ed78ba301fffde9efecb1ce1bfb1579a12942e638fbad289a1118e71f62 1 82
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63357 d04961a43911bb14299276d2edaab9aeafeda032139f20154a6c55b66e900511 1 79
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63358 9bd8efd1dc773eb3b80b2229be5a50f85d3b2f8d36d1c4a279ff7175febc1365 1 89
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63359 3b2df6f6bc004bf6d02798ab292c747bafb7b053c2b392e1bba9b09e4d37b2bc 1 82
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63360 d4c1e619dff1fe31b95c49fd14700fc3a4648c04bd0c7b8fa1fca711225b306f 1 90
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63361 712c5fff900e567c79103badb8211672092db39561272850040cd6ad593a068f 1 98
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63362 d006e4b764735338ddc37d2979016f7aaf309c6a7aefbf0e8360b7f26057d544 1 96
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63363 4d102dd4840d4dd493e13d92038cba48a3ab63d95ad96bb359825bc6be1a6c88 1 96
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63364 3f9887865c4923014f25925465bf16862426e2d207cc30a4f4136b83b3e2a2e6 1 82
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63365 4ee999a50df3c15a7e1598a23ed42c79f2c8dc97546d044795ef40b9386d35a1 1 89
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63366 5e5440ded65dee4e680eb48beda8ff5abffddeefb77630d4ed6ca969e01a80b4 1 84
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63367 cfbf5fd78011d9461cd555bee5a681807bf359aa6784fdc96904e81e25809af1 1 77
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63368 5c93d8e594d661ec50bc72255643a785bf3a53a6fc893ebe98a3e467a817f484 1 82
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63369 38a048579ff13d0a725863bd5b4761966df57da73d295c59cc54b320cae9ed26 1 85
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63350 87e9827780f406aa4a467d1f8e35416c529d5330e92a932f30cd724dc244965d 1 99
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63351 74d111efaedd72bbb52e315d2b69ba5f3aafcdda601733eaf99c3138c3b6a794 1 125
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63352 de81a105db8354d1532d4b81a71d506ca8990d59df32bbf43a9e9acd9b87c1e8 1 77
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63353 db8c31308f810a796903c0daaff30faad213cafde1de45d4e6d057c95ceb9131 1 80
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63354 4dd96fa8e2a7827c6e5f7b9b972d3dd0e00775346919693470892560759d1f09 1 79
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63355 510a68fbbaf5264e21e3b8c1a73cd3e77b9734bc47386e4158a87c4c31e0e789 1 76
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63356 1af52ea6568c4fce3c8a0eb0a79eaabac4abc560d7251f9cd5bece27ab7f8fee 1 86
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63357 f35a627d7894ce211816afccf654c5fd3ae03ce7d5845ceb1028d3e1695ff4af 1 77
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63358 ce904f006e5fdba938c4f432dde31e02786cd8a58c7c7f24b4945863b32f0724 1 92
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63359 b800a83f36911291054f293cd29a96a14c71fb41decbee3cbfa89049f3fcb1f8 1 84
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63360 7be40766d5908a1fdd47bdcc27de7cf6431c9d24378d094aecae38d2e638454a 1 79
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63361 fc1a36f3c4775cafc79c08934842c20b457e58255b9616da10d04df58e18a676 1 131
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63362 4cd9138edc552fcc7b4a983da8d8aea83a676a221520f61d751f5a4fe88fcd60 1 82
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63363 c73fbc0f463d5533905bfb22d956c96f9b5afd791ba0e3d805591ae99cbff656 1 77
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63364 e4ff3f4d891309df1056835261320854c1c95342ab81cd6889b154293713a846 1 83
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63365 7010593c18777a3a09298ed28e4644086be29c8275419239a7da97effd7cd85d 1 83
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63366 6ecca07a664ff2c0fbc5590623b50cfa965526a7a90c03f09f31410bde9df206 1 74
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63367 d5e373842436bb5fb1d76d42c8745d6f6dd2f1f20942afe52d69e1bc19319bb1 1 79
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63368 7db39ed4321037151f8d7e0882fa5c1e1b456b70c7561d538264b47d321f6800 1 78
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63369 dbeb25076cc80820c4b7cf89ae6a76a6a6995638a2f998ea2291709bb05946ce 1 89

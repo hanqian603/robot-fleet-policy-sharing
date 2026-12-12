@@ -1,0 +1,17 @@
+layout,station,base_y_cm,task,name,state_index,state_sha256,success,steps,selected_task,router_scores
+moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,152,T1,{}
+moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,138,T1,{}
+moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,139,T1,{}
+moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,128,T1,{}
+moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,127,T1,{}
+moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,135,T1,{}
+moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,117,T1,{}
+fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,136,T1,{}
+fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,135,T1,{}
+fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,128,T1,{}
+fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,135,T1,{}
+fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,135,T1,{}
+fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,141,T1,{}

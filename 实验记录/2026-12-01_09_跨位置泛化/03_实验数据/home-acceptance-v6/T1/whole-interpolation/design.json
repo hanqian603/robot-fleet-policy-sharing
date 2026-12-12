@@ -1,0 +1,57 @@
+{
+  "base": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T1/round-1/checkpoint/T1",
+  "base_sha256": {
+    "model.safetensors": "1c47eeab272c05b9a0243dd9df138998178feb1a1599d7b6b47468a45842b3c8",
+    "action_head--checkpoint.pt": "0e6e08491e754b9810f9b3fcc68d1029f663ef6fd596527caee83bf94ebb9ae4",
+    "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+    "dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34",
+    "config.json": "ee721e3d59c99c0f903814569bc5d37e5bb908fb5c13cc02b006950d0d75cc25"
+  },
+  "second": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T1",
+  "second_sha256": {
+    "model.safetensors": "eb43b470ad6e025ac055f818b4f7f7b5550ccf62ef68097125884e1a8f3fa5c8",
+    "action_head--checkpoint.pt": "2c7aa89abf6af31dbefe07e613f1ffb10a7320af6c51b705bbdc8ec9ed3942a6",
+    "proprio_projector--checkpoint.pt": "ceeb2d42237aa187a5f3be803085789b1b3b7d445708a288dca2c132bd2b00a3",
+    "dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34",
+    "config.json": "513ee7f61e6ca6dd4fcbbb63560aee120b123d94603dd3c03fac9e8c39c7d2bd"
+  },
+  "second_weight": [
+    0.25,
+    0.5
+  ],
+  "whole_checkpoint": true,
+  "horizon": 8,
+  "screen": [
+    65400,
+    65401,
+    65404,
+    65406,
+    65408,
+    65410,
+    65413,
+    65418
+  ],
+  "development": [
+    65400,
+    65401,
+    65402,
+    65403,
+    65404,
+    65405,
+    65406,
+    65407,
+    65408,
+    65409,
+    65410,
+    65411,
+    65412,
+    65413,
+    65414,
+    65415,
+    65416,
+    65417,
+    65418,
+    65419
+  ],
+  "holdout_start": 65700
+}

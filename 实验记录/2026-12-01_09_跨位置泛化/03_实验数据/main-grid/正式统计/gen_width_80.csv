@@ -1,0 +1,41 @@
+task,layout,method,home_rate,threshold_80,width_neg_cm,width_pos_cm,width_total_cm,note
+T1,fixed_table,independent,0.875,0.7,3.0,1.4,4.4,neg side >= 3 cm (out of observed range)
+T1,fixed_table,merged_goal_base,0.75,0.6,3.0,3.6,6.6,neg side >= 3 cm (out of observed range)
+T1,fixed_table,mean,0.625,0.5,1.5,11.4,12.9,
+T1,fixed_table,original_base,0.0,,,,,zero baseline: width undefined
+T1,fixed_table,multistation,0.125,0.1,3.0,0.6,3.6,neg side >= 3 cm (out of observed range)
+T1,moving_table,independent,1.0,0.8,1.6,21.0,22.6,pos side >= 21 cm (out of observed range)
+T1,moving_table,merged_goal_base,0.75,0.6,1.2,21.0,22.2,pos side >= 21 cm (out of observed range)
+T1,moving_table,mean,0.375,0.3,3.0,21.0,24.0,neg side >= 3 cm (out of observed range); pos side >= 21 cm (out of observed range)
+T1,moving_table,original_base,0.0,,,,,zero baseline: width undefined
+T1,moving_table,multistation,0.0,,,,,zero baseline: width undefined
+T2,fixed_table,independent,0.875,0.7,0.6,11.4,12.0,
+T2,fixed_table,merged_goal_base,0.875,0.7,0.6,10.8,11.4,
+T2,fixed_table,mean,1.0,0.8,0.6,10.2,10.8,
+T2,fixed_table,original_base,0.0,,,,,zero baseline: width undefined
+T2,fixed_table,multistation,0.0,,,,,zero baseline: width undefined
+T2,moving_table,independent,1.0,0.8,1.2,7.6,8.8,
+T2,moving_table,merged_goal_base,1.0,0.8,1.2,7.2,8.4,
+T2,moving_table,mean,0.875,0.7,0.84,9.3,10.14,
+T2,moving_table,original_base,0.0,,,,,zero baseline: width undefined
+T2,moving_table,multistation,0.0,,,,,zero baseline: width undefined
+T3,fixed_table,independent,1.0,0.8,9.9,3.6,13.5,
+T3,fixed_table,merged_goal_base,1.0,0.8,6.9,3.36,10.26,
+T3,fixed_table,mean,1.0,0.8,9.26,3.36,12.62,
+T3,fixed_table,original_base,0.0,,,,,zero baseline: width undefined
+T3,fixed_table,multistation,0.375,0.3,0.6,9.0,9.6,pos side >= 9 cm (out of observed range)
+T3,moving_table,independent,0.875,0.7,15.0,9.0,24.0,neg side >= 15 cm (out of observed range); pos side >= 9 cm (out of observed range)
+T3,moving_table,merged_goal_base,0.875,0.7,15.0,9.0,24.0,neg side >= 15 cm (out of observed range); pos side >= 9 cm (out of observed range)
+T3,moving_table,mean,1.0,0.8,15.0,9.0,24.0,neg side >= 15 cm (out of observed range); pos side >= 9 cm (out of observed range)
+T3,moving_table,original_base,0.0,,,,,zero baseline: width undefined
+T3,moving_table,multistation,0.0,,,,,zero baseline: width undefined
+T4,fixed_table,independent,1.0,0.8,11.4,3.0,14.4,pos side >= 3 cm (out of observed range)
+T4,fixed_table,merged_goal_base,1.0,0.8,12.8,2.4,15.2,
+T4,fixed_table,mean,0.125,0.1,20.52,0.6,21.12,
+T4,fixed_table,original_base,0.0,,,,,zero baseline: width undefined
+T4,fixed_table,multistation,0.0,,,,,zero baseline: width undefined
+T4,moving_table,independent,1.0,0.8,11.4,3.0,14.4,pos side >= 3 cm (out of observed range)
+T4,moving_table,merged_goal_base,0.875,0.7,14.4,3.0,17.4,pos side >= 3 cm (out of observed range)
+T4,moving_table,mean,0.75,0.6,18.6,3.0,21.6,pos side >= 3 cm (out of observed range)
+T4,moving_table,original_base,0.0,,,,,zero baseline: width undefined
+T4,moving_table,multistation,0.0,,,,,zero baseline: width undefined

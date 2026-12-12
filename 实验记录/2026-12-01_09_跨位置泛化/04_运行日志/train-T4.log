@@ -1,0 +1,81 @@
+2026-12-01 14:37:17.851309: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 14:37:17.878593: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 14:37:17.878785: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 14:37:17.879799: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 14:37:17.884719: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 14:37:18.675883: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+12/01 [14:37:33] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /workspace/venvs/mergevla/lib/python3.10/             
+                          site-packages/robosuite/scripts/setup_mac             
+                          ros.py                                                
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json.back.20261201_143733
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+{"step": 1, "motion_l1": 0.06075046584010124, "gripper_bce": 0.11695487797260284, "seconds": 2.1}
+{"step": 60, "motion_l1": 0.028322391211986542, "gripper_bce": 0.251617431640625, "seconds": 28.9}
+{"step": 120, "motion_l1": 0.05895400792360306, "gripper_bce": 0.11157011240720749, "seconds": 58.0}
+{"step": 180, "motion_l1": 0.03203959763050079, "gripper_bce": 0.13850638270378113, "seconds": 86.9}
+{"step": 180, "score": [0, 5, -2759], "details": {"moving_table": [{"trial": 63140, "seed": 63140, "success": 0, "steps": 300}, {"trial": 63141, "seed": 63141, "success": 1, "steps": 130}, {"trial": 63142, "seed": 63142, "success": 1, "steps": 128}, {"trial": 63143, "seed": 63143, "success": 1, "steps": 125}, {"trial": 63144, "seed": 63144, "success": 1, "steps": 141}, {"trial": 63145, "seed": 63145, "success": 1, "steps": 135}], "fixed_table": [{"trial": 63140, "seed": 63140, "success": 0, "steps": 300}, {"trial": 63141, "seed": 63141, "success": 0, "steps": 300}, {"trial": 63142, "seed": 63142, "success": 0, "steps": 300}, {"trial": 63143, "seed": 63143, "success": 0, "steps": 300}, {"trial": 63144, "seed": 63144, "success": 0, "steps": 300}, {"trial": 63145, "seed": 63145, "success": 0, "steps": 300}]}}
+/workspace/venvs/mergevla/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+{"step": 240, "motion_l1": 0.024825459346175194, "gripper_bce": 0.22947752475738525, "seconds": 202.7}
+{"step": 300, "motion_l1": 0.09147347509860992, "gripper_bce": 0.1850016713142395, "seconds": 230.5}
+{"step": 360, "motion_l1": 0.03096689283847809, "gripper_bce": 0.2332959622144699, "seconds": 257.9}
+{"step": 360, "score": [2, 8, -2374], "details": {"moving_table": [{"trial": 63140, "seed": 63140, "success": 1, "steps": 126}, {"trial": 63141, "seed": 63141, "success": 1, "steps": 140}, {"trial": 63142, "seed": 63142, "success": 1, "steps": 124}, {"trial": 63143, "seed": 63143, "success": 1, "steps": 147}, {"trial": 63144, "seed": 63144, "success": 1, "steps": 128}, {"trial": 63145, "seed": 63145, "success": 1, "steps": 130}], "fixed_table": [{"trial": 63140, "seed": 63140, "success": 0, "steps": 300}, {"trial": 63141, "seed": 63141, "success": 1, "steps": 158}, {"trial": 63142, "seed": 63142, "success": 1, "steps": 221}, {"trial": 63143, "seed": 63143, "success": 0, "steps": 300}, {"trial": 63144, "seed": 63144, "success": 0, "steps": 300}, {"trial": 63145, "seed": 63145, "success": 0, "steps": 300}]}}
+{"step": 420, "motion_l1": 0.018632959574460983, "gripper_bce": 0.15249687433242798, "seconds": 363.0}
+{"step": 480, "motion_l1": 0.043850310146808624, "gripper_bce": 0.22018158435821533, "seconds": 393.4}
+{"step": 540, "motion_l1": 0.0376301109790802, "gripper_bce": 0.35076600313186646, "seconds": 424.4}
+{"step": 540, "score": [1, 7, -2516], "details": {"moving_table": [{"trial": 63140, "seed": 63140, "success": 1, "steps": 139}, {"trial": 63141, "seed": 63141, "success": 1, "steps": 133}, {"trial": 63142, "seed": 63142, "success": 1, "steps": 133}, {"trial": 63143, "seed": 63143, "success": 1, "steps": 125}, {"trial": 63144, "seed": 63144, "success": 1, "steps": 131}, {"trial": 63145, "seed": 63145, "success": 1, "steps": 176}], "fixed_table": [{"trial": 63140, "seed": 63140, "success": 0, "steps": 300}, {"trial": 63141, "seed": 63141, "success": 0, "steps": 300}, {"trial": 63142, "seed": 63142, "success": 1, "steps": 179}, {"trial": 63143, "seed": 63143, "success": 0, "steps": 300}, {"trial": 63144, "seed": 63144, "success": 0, "steps": 300}, {"trial": 63145, "seed": 63145, "success": 0, "steps": 300}]}}
+{"step": 600, "motion_l1": 0.030816350132226944, "gripper_bce": 0.12356775999069214, "seconds": 523.7}
+{"step": 660, "motion_l1": 0.07635390758514404, "gripper_bce": 0.09802575409412384, "seconds": 547.4}
+{"step": 720, "motion_l1": 0.03132735937833786, "gripper_bce": 0.3027750849723816, "seconds": 569.4}
+{"step": 720, "score": [0, 6, -2637], "details": {"moving_table": [{"trial": 63140, "seed": 63140, "success": 1, "steps": 147}, {"trial": 63141, "seed": 63141, "success": 1, "steps": 147}, {"trial": 63142, "seed": 63142, "success": 1, "steps": 140}, {"trial": 63143, "seed": 63143, "success": 1, "steps": 143}, {"trial": 63144, "seed": 63144, "success": 1, "steps": 124}, {"trial": 63145, "seed": 63145, "success": 1, "steps": 136}], "fixed_table": [{"trial": 63140, "seed": 63140, "success": 0, "steps": 300}, {"trial": 63141, "seed": 63141, "success": 0, "steps": 300}, {"trial": 63142, "seed": 63142, "success": 0, "steps": 300}, {"trial": 63143, "seed": 63143, "success": 0, "steps": 300}, {"trial": 63144, "seed": 63144, "success": 0, "steps": 300}, {"trial": 63145, "seed": 63145, "success": 0, "steps": 300}]}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json.back.20261201_144829
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+EXPORTED repaired-experts/T4 360 (2, 8, -2374)

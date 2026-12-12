@@ -1,0 +1,164 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-11 05:51:15.274726: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-11 05:51:15.301928: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-11 05:51:15.302051: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-11 05:51:15.303036: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-11 05:51:15.307618: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-11 05:51:16.060626: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[EXP14-C] Serving best lightweight variant: proj_headtail (use_vislora=False)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261211_055136
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[PARITY GATE PASSED] {"variant": "proj_headtail", "batches_tested": 8, "tasks": {"T1": {"motion_mae": 0.000863, "motion_max": 0.005859, "gripper_flips": 0}, "T2": {"motion_mae": 0.000809, "motion_max": 0.007813, "gripper_flips": 0}, "T3": {"motion_mae": 0.000836, "motion_max": 0.009766, "gripper_flips": 0}, "T4": {"motion_mae": 0.001005, "motion_max": 0.006348, "gripper_flips": 0}}}
+[SERVING multiview_light][B=1] e2e_p50=50.832ms p95=57.431ms tput=19.23c/s alloc=3.2777G
+[SERVING multiview_light][B=2] e2e_p50=92.067ms p95=101.751ms tput=23.13c/s alloc=3.5278G
+[SERVING multiview_light][B=4] e2e_p50=132.123ms p95=191.06ms tput=27.32c/s alloc=4.0281G
+[SERVING multiview_light][B=8] e2e_p50=299.303ms p95=309.867ms tput=26.39c/s alloc=5.0284G
+[SERVING multiview_light][B=16] e2e_p50=699.887ms p95=708.021ms tput=22.86c/s alloc=7.0295G
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIVE ONBOARDING] {"e5_endpoint": "T1@V4 (comp_m45_dn)", "e5_dev_successes": 8, "e5_disk_mib": 103.214, "steady_b4_p95_ms": 185.31, "register_only_ms": 296.89, "register_to_first_service_ms": 457.64, "first_service_b4_ms": 160.75, "t1_to_t4_output_delta_after_e5": 0.0, "dropped_requests": 0}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIVE CONCURRENT FLEET] {"episodes_total": 80, "fleet_successes": 69, "fleet_rate": 0.8625, "holdout_ref_successes": 72, "holdout_ref_rate": 0.9, "per_task": {"T1": {"fleet_successes": 20, "holdout_ref_successes": 19, "episodes": 20}, "T2": {"fleet_successes": 15, "holdout_ref_successes": 15, "episodes": 20}, "T3": {"fleet_successes": 18, "holdout_ref_successes": 20, "episodes": 20}, "T4": {"fleet_successes": 16, "holdout_ref_successes": 18, "episodes": 20}}, "wall_clock_s": 276.7, "total_sim_steps_across_4_arms": 11344, "inference_chunks": 1455, "effective_fleet_control_hz": 41.0}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261211_055739
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json.back.20261211_055756
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json.back.20261211_055813
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json.back.20261211_055830
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json.back.20261211_055847
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[SERVING fullft_view_sel][B=1] e2e_p50=53.049ms p95=57.691ms tput=18.57c/s alloc=8.7648G
+[SERVING fullft_view_sel][B=2] e2e_p50=88.444ms p95=99.985ms tput=22.2c/s alloc=9.013G
+[SERVING fullft_view_sel][B=4] e2e_p50=200.123ms p95=203.287ms tput=19.99c/s alloc=9.5084G
+[SERVING fullft_view_sel][B=8] e2e_p50=302.038ms p95=383.742ms tput=25.54c/s alloc=10.5037G
+[SERVING fullft_view_sel][B=16] e2e_p50=703.152ms p95=777.182ms tput=22.33c/s alloc=12.4893G
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json.back.20261211_060000
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T1_V1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json.back.20261211_060017
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T2_V2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json.back.20261211_060033
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T3_V3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json.back.20261211_060050
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/models/fullft_T4_V4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[SERVING independent_fullft][B=1] e2e_p50=51.893ms p95=54.366ms tput=19.18c/s alloc=12.276G
+[SERVING independent_fullft][B=2] e2e_p50=101.137ms p95=106.989ms tput=19.6c/s alloc=12.3015G
+[SERVING independent_fullft][B=4] e2e_p50=202.49ms p95=273.813ms tput=19.04c/s alloc=12.3044G
+[SERVING independent_fullft][B=8] e2e_p50=380.553ms p95=406.386ms tput=21.61c/s alloc=12.5755G
+[SERVING independent_fullft][B=16] e2e_p50=701.834ms p95=779.609ms tput=22.13c/s alloc=13.1274G
+[SCALING] {'mode': 'independent_fullft', 'K': 1, 'status': 'ok', 'static_alloc_gib': 2.6608, 'peak_alloc_gib': 2.9437, 'peak_reserved_gib': 2.9883, 'nvml_used_gib': 6.5771}
+[SCALING] {'mode': 'independent_fullft', 'K': 2, 'status': 'ok', 'static_alloc_gib': 5.3239, 'peak_alloc_gib': 5.6061, 'peak_reserved_gib': 5.6523, 'nvml_used_gib': 9.2412}
+[SCALING] {'mode': 'independent_fullft', 'K': 4, 'status': 'ok', 'static_alloc_gib': 10.6489, 'peak_alloc_gib': 10.9311, 'peak_reserved_gib': 11.0195, 'nvml_used_gib': 14.6084}
+[SCALING] {'mode': 'independent_fullft', 'K': 8, 'status': 'ok', 'static_alloc_gib': 21.2976, 'peak_alloc_gib': 21.5798, 'peak_reserved_gib': 21.7461, 'nvml_used_gib': 25.335}
+[SCALING] {'mode': 'independent_fullft', 'K': 16, 'status': 'ok', 'static_alloc_gib': 42.5949, 'peak_alloc_gib': 42.8772, 'peak_reserved_gib': 43.1992, 'nvml_used_gib': 46.7881}
+[SCALING] {'mode': 'independent_fullft', 'K': 32, 'status': 'oom', 'error': 'CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 26.19 MiB is free. Pro'}
+[SCALING] {'mode': 'fullft_view_selective', 'K': 1, 'status': 'error', 'error': '/nn/modules/conv.py", line 456, in _conv_forward\n    return F.conv2d(input, weight, bias, self.stride,\nRuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same\n'}
+[SCALING] {'mode': 'fullft_view_selective', 'K': 2, 'status': 'error', 'error': '/nn/modules/conv.py", line 456, in _conv_forward\n    return F.conv2d(input, weight, bias, self.stride,\nRuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same\n'}
+[SCALING] {'mode': 'fullft_view_selective', 'K': 4, 'status': 'error', 'error': '/nn/modules/conv.py", line 456, in _conv_forward\n    return F.conv2d(input, weight, bias, self.stride,\nRuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same\n'}
+[SCALING] {'mode': 'fullft_view_selective', 'K': 8, 'status': 'error', 'error': '/nn/modules/conv.py", line 456, in _conv_forward\n    return F.conv2d(input, weight, bias, self.stride,\nRuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same\n'}
+[SCALING] {'mode': 'fullft_view_selective', 'K': 16, 'status': 'error', 'error': '/nn/modules/conv.py", line 456, in _conv_forward\n    return F.conv2d(input, weight, bias, self.stride,\nRuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same\n'}
+[SCALING] {'mode': 'fullft_view_selective', 'K': 32, 'status': 'oom', 'error': 'CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 26.19 MiB is free. Pro'}
+[SCALING] {'mode': 'multiview_selective_light', 'K': 1, 'status': 'ok', 'static_alloc_gib': 2.7122, 'peak_alloc_gib': 2.9734, 'peak_reserved_gib': 3.0, 'nvml_used_gib': 6.5889}
+[SCALING] {'mode': 'multiview_selective_light', 'K': 2, 'status': 'ok', 'static_alloc_gib': 2.8138, 'peak_alloc_gib': 3.074, 'peak_reserved_gib': 3.1133, 'nvml_used_gib': 6.7021}
+[SCALING] {'mode': 'multiview_selective_light', 'K': 4, 'status': 'ok', 'static_alloc_gib': 3.0169, 'peak_alloc_gib': 3.2777, 'peak_reserved_gib': 3.3359, 'nvml_used_gib': 6.9248}
+[SCALING] {'mode': 'multiview_selective_light', 'K': 8, 'status': 'ok', 'static_alloc_gib': 3.4236, 'peak_alloc_gib': 3.6847, 'peak_reserved_gib': 3.75, 'nvml_used_gib': 7.3389}
+[SCALING] {'mode': 'multiview_selective_light', 'K': 16, 'status': 'ok', 'static_alloc_gib': 4.2367, 'peak_alloc_gib': 4.4969, 'peak_reserved_gib': 4.5801, 'nvml_used_gib': 8.1689}
+[SCALING] {'mode': 'multiview_selective_light', 'K': 32, 'status': 'ok', 'static_alloc_gib': 5.8633, 'peak_alloc_gib': 6.1236, 'peak_reserved_gib': 6.2891, 'nvml_used_gib': 9.8779}
+DONE EXP14_C!

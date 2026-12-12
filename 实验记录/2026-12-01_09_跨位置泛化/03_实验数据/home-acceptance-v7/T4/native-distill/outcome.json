@@ -1,0 +1,38 @@
+{
+  "task": 4,
+  "status": "passed",
+  "candidates": [
+    {
+      "step": 90,
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4",
+      "screen": {
+        "moving_table": 8,
+        "fixed_table": 6
+      },
+      "development": {
+        "moving_table": 20,
+        "fixed_table": 18
+      },
+      "passed": true,
+      "misses": {
+        "moving_table": [],
+        "fixed_table": [
+          65448,
+          65450
+        ]
+      }
+    }
+  ],
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4",
+  "sha256": {
+    "model.safetensors": "3a084b3d063026cae3d00324abc8d3a2f276b875184991e35492d8607b393ce5",
+    "action_head--checkpoint.pt": "76fa7ea3ec03b6ea55e1a6f14038fc46fd33e5c875bb1fa76b0a499055bdd243",
+    "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9",
+    "dataset_statistics.json": "37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112",
+    "config.json": "7387925a3af81516ba9879e1ef45c575cefae28df9210e78b5e91531322fc177"
+  },
+  "gate_seed_start": 68340,
+  "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/gate-68340",
+  "moving_table": 20,
+  "fixed_table": 19
+}

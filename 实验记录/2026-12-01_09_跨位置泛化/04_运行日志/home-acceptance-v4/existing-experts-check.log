@@ -1,0 +1,14 @@
+repaired-experts/T2/model.safetensors: OK
+repaired-experts/T2/action_head--checkpoint.pt: OK
+repaired-experts/T2/proprio_projector--checkpoint.pt: OK
+repaired-experts/T2/dataset_statistics.json: OK
+repaired-experts/T2/training.json: OK
+specialists-corrective/T3/model.safetensors: OK
+specialists-corrective/T3/action_head--checkpoint.pt: OK
+specialists-corrective/T3/proprio_projector--checkpoint.pt: OK
+specialists-corrective/T3/dataset_statistics.json: OK
+specialists-corrective/T3/training.json: OK
+T2 moving_table: 20/20 PASS
+T2 fixed_table: 19/20 PASS
+T3 moving_table: 20/20 PASS
+T3 fixed_table: 20/20 PASS

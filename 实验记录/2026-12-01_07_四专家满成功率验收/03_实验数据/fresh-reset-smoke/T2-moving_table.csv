@@ -1,0 +1,3 @@
+task,name,station,layout,mode,state_index,state_sha256,reset_seed,rendered_state_sha256,success,steps
+2,push_the_plate_to_the_front_of_the_stove,2,moving_table,goal,,,4700,14b3c2c89a7b2d7cc668b3a0a40538c8e0f2e114ff16cc62f4c04513243aff66,0,300
+2,push_the_plate_to_the_front_of_the_stove,2,moving_table,goal,,,4701,6afdf1c2c42f950bf616cf192b2642de3d1d4c2dd8fcb1da9529433f6afd40db,1,119

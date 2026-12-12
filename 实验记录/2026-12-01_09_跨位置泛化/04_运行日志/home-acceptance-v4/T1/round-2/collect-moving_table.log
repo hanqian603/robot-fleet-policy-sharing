@@ -1,0 +1,79 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 06:57:36.019280: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 06:57:36.046917: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 06:57:36.047124: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 06:57:36.047995: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 06:57:36.052382: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 06:57:36.878196: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T1/round-1/checkpoint/T1/config.json.back.20261202_065752
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T1/round-1/checkpoint/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+T1 moving_table seed=66000 policy_success - policy=122 teacher=0 saved=0/24
+T1 moving_table seed=66001 recovered drawer_stalled_approach policy=102 teacher=96 saved=1/24
+T1 moving_table seed=66002 recovered drawer_stalled_approach policy=98 teacher=88 saved=2/24
+T1 moving_table seed=66003 recovered drawer_stalled_approach policy=59 teacher=90 saved=3/24
+T1 moving_table seed=66004 teacher_failed drawer_stalled_approach policy=101 teacher=190 saved=3/24
+T1 moving_table seed=66005 recovered drawer_stalled_approach policy=104 teacher=89 saved=4/24
+T1 moving_table seed=66006 policy_success - policy=121 teacher=0 saved=4/24
+T1 moving_table seed=66007 recovered drawer_stalled_approach policy=94 teacher=91 saved=5/24
+T1 moving_table seed=66008 teacher_failed drawer_stalled_approach policy=98 teacher=190 saved=5/24
+T1 moving_table seed=66009 recovered drawer_stalled_approach policy=105 teacher=91 saved=6/24
+T1 moving_table seed=66010 recovered drawer_stalled_approach policy=98 teacher=89 saved=7/24
+T1 moving_table seed=66011 policy_success - policy=119 teacher=0 saved=7/24
+T1 moving_table seed=66012 policy_success - policy=113 teacher=0 saved=7/24
+T1 moving_table seed=66013 policy_success - policy=119 teacher=0 saved=7/24
+T1 moving_table seed=66014 recovered drawer_stalled_approach policy=63 teacher=87 saved=8/24
+T1 moving_table seed=66015 recovered drawer_stalled_approach policy=100 teacher=93 saved=9/24
+T1 moving_table seed=66016 teacher_failed drawer_stalled_approach policy=107 teacher=190 saved=9/24
+T1 moving_table seed=66017 teacher_failed drawer_stalled_approach policy=107 teacher=190 saved=9/24
+T1 moving_table seed=66018 teacher_failed drawer_stalled_approach policy=109 teacher=190 saved=9/24
+T1 moving_table seed=66019 teacher_failed drawer_stalled_approach policy=96 teacher=190 saved=9/24
+T1 moving_table seed=66020 recovered drawer_stalled_approach policy=100 teacher=88 saved=10/24
+T1 moving_table seed=66021 teacher_failed drawer_stalled_approach policy=98 teacher=190 saved=10/24
+T1 moving_table seed=66022 recovered drawer_stalled_approach policy=61 teacher=88 saved=11/24
+T1 moving_table seed=66023 teacher_failed drawer_stalled_approach policy=105 teacher=190 saved=11/24
+T1 moving_table seed=66024 recovered drawer_stalled_approach policy=95 teacher=85 saved=12/24
+T1 moving_table seed=66025 policy_success - policy=120 teacher=0 saved=12/24
+T1 moving_table seed=66026 recovered drawer_stalled_approach policy=107 teacher=91 saved=13/24
+T1 moving_table seed=66027 recovered drawer_stalled_approach policy=106 teacher=88 saved=14/24
+T1 moving_table seed=66028 teacher_failed drawer_stalled_approach policy=109 teacher=190 saved=14/24
+T1 moving_table seed=66029 recovered drawer_stalled_approach policy=100 teacher=93 saved=15/24
+T1 moving_table seed=66030 teacher_failed drawer_stalled_approach policy=96 teacher=190 saved=15/24
+T1 moving_table seed=66031 recovered drawer_stalled_approach policy=100 teacher=95 saved=16/24
+T1 moving_table seed=66032 teacher_failed drawer_stalled_approach policy=107 teacher=190 saved=16/24
+T1 moving_table seed=66033 teacher_failed drawer_stalled_approach policy=109 teacher=190 saved=16/24
+T1 moving_table seed=66034 recovered drawer_stalled_approach policy=98 teacher=91 saved=17/24
+T1 moving_table seed=66035 recovered drawer_stalled_approach policy=106 teacher=93 saved=18/24
+T1 moving_table seed=66036 recovered drawer_stalled_approach policy=93 teacher=92 saved=19/24
+T1 moving_table seed=66037 recovered drawer_stalled_approach policy=109 teacher=93 saved=20/24
+T1 moving_table seed=66038 teacher_failed drawer_stalled_approach policy=108 teacher=190 saved=20/24
+T1 moving_table seed=66039 recovered drawer_stalled_approach policy=102 teacher=88 saved=21/24
+T1 moving_table seed=66040 recovered drawer_stalled_approach policy=98 teacher=90 saved=22/24
+T1 moving_table seed=66041 recovered drawer_stalled_approach policy=100 teacher=90 saved=23/24
+T1 moving_table seed=66042 policy_success - policy=120 teacher=0 saved=23/24
+T1 moving_table seed=66043 recovered drawer_stalled_approach policy=102 teacher=95 saved=24/24
+Saved 24/24 corrections after 44 attempts in /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T1/round-2/moving_table

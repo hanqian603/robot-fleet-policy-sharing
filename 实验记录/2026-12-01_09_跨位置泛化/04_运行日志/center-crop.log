@@ -1,0 +1,46 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 14:43:09.894914: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 14:43:09.925863: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 14:43:09.925967: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 14:43:09.926792: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 14:43:09.931189: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 14:43:10.635658: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json.back.20261201_144328
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63190 221dda960528abd30a6210c509093333c02cd2e02202851eb6a5033c8b8a1d1b 1 154
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63191 a73bc205f88a948cd04ecab4c63d0cea53c595677afdb5b681ef02b82f382b67 1 143
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63192 622dd016b5582b12be4371ca414c45279c6f44ac8d9edc14d114afcddae0e03e 1 275
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63193 cd5fef7874d0ec0298e6ac8960c0f3321b4cb94ea82dd4d41c807da54a6d7fdc 1 134
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63194 d99a835d4c9feba343092334aa8f3064b5c9b5f61256fbd6c7dbfbb6264479c3 1 159
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63195 0ca648cae26b9cc2b3be87e4f0b597cacc2b08d33ae00d53f28dff8f3a8d6ddb 1 160
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63190 e1f90ba7da01009bf00bf0175ce6003fa1931ccbbf94a17aa7a7e27cbb40367b 1 151
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63191 7ad6ccb8758459150d56a9386a847e042b89c3332255a50177f34ce9a23d366d 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63192 e38a77bcc139b05a1572848c40b0db519b764403d4f00c5e376ca24750050b7e 1 151
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63193 942a418144673363d2e672803198543d8772bdc44f66e46921786e18341000ae 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63194 b8d79a08ec253cb465901c994fdad5007797555a9432e79a6ecdddeba49fa28d 1 157
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63195 494aab5f9db159fcb7221454d9ff1e8b2eaedaa4660f11f901e96d53e12649ff 0 300

@@ -1,0 +1,17 @@
+model,layout,station,updated_success,prior_success,runs_per_cell
+Independent expert (updated),Table moves with arm,S1,1,0,2
+Independent expert (updated),Table moves with arm,S2,1,0,2
+Independent expert (updated),Table moves with arm,S3,1,0,2
+Independent expert (updated),Table moves with arm,S4,0,0,2
+Independent expert (updated),Fixed table,S1,0,0,2
+Independent expert (updated),Fixed table,S2,0,0,2
+Independent expert (updated),Fixed table,S3,1,0,2
+Independent expert (updated),Fixed table,S4,0,0,2
+MergeVLA merged (updated),Table moves with arm,S1,0,0,2
+MergeVLA merged (updated),Table moves with arm,S2,0,0,2
+MergeVLA merged (updated),Table moves with arm,S3,0,0,2
+MergeVLA merged (updated),Table moves with arm,S4,0,0,2
+MergeVLA merged (updated),Fixed table,S1,0,0,2
+MergeVLA merged (updated),Fixed table,S2,0,0,2
+MergeVLA merged (updated),Fixed table,S3,0,0,2
+MergeVLA merged (updated),Fixed table,S4,0,0,2

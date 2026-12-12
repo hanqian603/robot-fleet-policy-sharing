@@ -1,0 +1,13 @@
+{
+  "total_unique_params_M": 450.0462,
+  "all_modules": {
+    "n": 31,
+    "pearson_r_relF_vs_mae6d": 0.6531,
+    "spearman_rho_relF_vs_mae6d": 0.6423
+  },
+  "expert_modules_only": {
+    "n": 21,
+    "pearson_r_relF_vs_mae6d": 0.6995,
+    "spearman_rho_relF_vs_mae6d": 0.3649
+  }
+}

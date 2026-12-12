@@ -1,0 +1,12 @@
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T1/qualification-78500.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T1/qualification-check-78500.log
+T1 17 15
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T2/qualification-78520.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T2/qualification-check-78520.log
+T2 20 16
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T3/qualification-78540.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T3/qualification-check-78540.log
+T3 17 18
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T4/qualification-78560.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/baseline/home-holdout/T4/qualification-check-78560.log
+T4 20 19

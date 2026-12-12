@@ -1,0 +1,95 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-04 10:56:46.815506: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-04 10:56:46.841246: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-04 10:56:46.841547: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-04 10:56:46.842347: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-04 10:56:46.846360: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-04 10:56:47.585532: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/source-views/T1/config.json.back.20261204_105702
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/source-views/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "T1", "layout": "moving_table", "seed": 77500, "success": 1, "steps": 119}
+{"task": "T1", "layout": "moving_table", "seed": 77501, "success": 1, "steps": 115}
+{"task": "T1", "layout": "moving_table", "seed": 77502, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77503, "success": 1, "steps": 122}
+{"task": "T1", "layout": "moving_table", "seed": 77504, "success": 1, "steps": 114}
+{"task": "T1", "layout": "moving_table", "seed": 77505, "success": 1, "steps": 121}
+{"task": "T1", "layout": "moving_table", "seed": 77506, "success": 1, "steps": 117}
+{"task": "T1", "layout": "moving_table", "seed": 77507, "success": 1, "steps": 124}
+{"task": "T1", "layout": "moving_table", "seed": 77508, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77509, "success": 1, "steps": 172}
+{"task": "T1", "layout": "moving_table", "seed": 77510, "success": 1, "steps": 123}
+{"task": "T1", "layout": "moving_table", "seed": 77511, "success": 1, "steps": 133}
+{"task": "T1", "layout": "moving_table", "seed": 77512, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77513, "success": 1, "steps": 190}
+{"task": "T1", "layout": "moving_table", "seed": 77514, "success": 1, "steps": 118}
+{"task": "T1", "layout": "moving_table", "seed": 77515, "success": 1, "steps": 140}
+{"task": "T1", "layout": "moving_table", "seed": 77516, "success": 1, "steps": 131}
+{"task": "T1", "layout": "moving_table", "seed": 77517, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77518, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77519, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77520, "success": 1, "steps": 124}
+{"task": "T1", "layout": "moving_table", "seed": 77521, "success": 1, "steps": 122}
+{"task": "T1", "layout": "moving_table", "seed": 77522, "success": 1, "steps": 122}
+{"task": "T1", "layout": "moving_table", "seed": 77523, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77524, "success": 1, "steps": 123}
+{"task": "T1", "layout": "moving_table", "seed": 77525, "success": 1, "steps": 140}
+{"task": "T1", "layout": "moving_table", "seed": 77526, "success": 1, "steps": 115}
+{"task": "T1", "layout": "moving_table", "seed": 77527, "success": 1, "steps": 115}
+{"task": "T1", "layout": "moving_table", "seed": 77528, "success": 1, "steps": 118}
+{"task": "T1", "layout": "moving_table", "seed": 77529, "success": 1, "steps": 124}
+{"task": "T1", "layout": "moving_table", "seed": 77530, "success": 0, "steps": 300}
+{"task": "T1", "layout": "moving_table", "seed": 77531, "success": 1, "steps": 149}
+{"task": "T1", "layout": "fixed_table", "seed": 77500, "success": 1, "steps": 168}
+{"task": "T1", "layout": "fixed_table", "seed": 77501, "success": 0, "steps": 300}
+{"task": "T1", "layout": "fixed_table", "seed": 77502, "success": 1, "steps": 136}
+{"task": "T1", "layout": "fixed_table", "seed": 77503, "success": 1, "steps": 133}
+{"task": "T1", "layout": "fixed_table", "seed": 77504, "success": 1, "steps": 198}
+{"task": "T1", "layout": "fixed_table", "seed": 77505, "success": 1, "steps": 135}
+{"task": "T1", "layout": "fixed_table", "seed": 77506, "success": 1, "steps": 139}
+{"task": "T1", "layout": "fixed_table", "seed": 77507, "success": 0, "steps": 300}
+{"task": "T1", "layout": "fixed_table", "seed": 77508, "success": 1, "steps": 127}
+{"task": "T1", "layout": "fixed_table", "seed": 77509, "success": 1, "steps": 131}
+{"task": "T1", "layout": "fixed_table", "seed": 77510, "success": 1, "steps": 132}
+{"task": "T1", "layout": "fixed_table", "seed": 77511, "success": 1, "steps": 240}
+{"task": "T1", "layout": "fixed_table", "seed": 77512, "success": 1, "steps": 123}
+{"task": "T1", "layout": "fixed_table", "seed": 77513, "success": 1, "steps": 138}
+{"task": "T1", "layout": "fixed_table", "seed": 77514, "success": 1, "steps": 117}
+{"task": "T1", "layout": "fixed_table", "seed": 77515, "success": 0, "steps": 300}
+{"task": "T1", "layout": "fixed_table", "seed": 77516, "success": 0, "steps": 300}
+{"task": "T1", "layout": "fixed_table", "seed": 77517, "success": 1, "steps": 121}
+{"task": "T1", "layout": "fixed_table", "seed": 77518, "success": 1, "steps": 155}
+{"task": "T1", "layout": "fixed_table", "seed": 77519, "success": 1, "steps": 123}
+{"task": "T1", "layout": "fixed_table", "seed": 77520, "success": 1, "steps": 190}
+{"task": "T1", "layout": "fixed_table", "seed": 77521, "success": 1, "steps": 129}
+{"task": "T1", "layout": "fixed_table", "seed": 77522, "success": 1, "steps": 132}
+{"task": "T1", "layout": "fixed_table", "seed": 77523, "success": 1, "steps": 252}
+{"task": "T1", "layout": "fixed_table", "seed": 77524, "success": 1, "steps": 141}
+{"task": "T1", "layout": "fixed_table", "seed": 77525, "success": 0, "steps": 300}
+{"task": "T1", "layout": "fixed_table", "seed": 77526, "success": 1, "steps": 171}
+{"task": "T1", "layout": "fixed_table", "seed": 77527, "success": 1, "steps": 205}
+{"task": "T1", "layout": "fixed_table", "seed": 77528, "success": 1, "steps": 118}

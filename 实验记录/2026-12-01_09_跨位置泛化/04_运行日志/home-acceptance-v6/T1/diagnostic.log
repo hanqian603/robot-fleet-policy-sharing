@@ -1,0 +1,42 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 15:32:08.872809: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 15:32:08.949649: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 15:32:08.949839: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 15:32:08.951489: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 15:32:08.957847: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 15:32:09.906680: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/diagnostic/source-view/T1/config.json.back.20261202_153228
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/diagnostic/source-view/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"seed": 65401, "initial_state_sha256": "5c67fac0f1ba7522f1fb73daa53f32621c28693a7fd55267cb3b2e3fa4d244c1", "success": false, "steps": 300, "peak": 0.043952888571709904, "min_gap": 0.02436089346883368, "cuts": [80, 88], "recovery": [], "saved": 0}
+{"seed": 65406, "initial_state_sha256": "94bdc73506730cf6440ba9042d9150967de55f240d1c282e05cbdcf8be8d0e98", "success": false, "steps": 300, "peak": 0.042364165978877065, "min_gap": 0.018888854882596885, "cuts": [72, 104], "recovery": [], "saved": 0}
+{"seed": 65408, "initial_state_sha256": "494c5b3e99cbee00a747c212fe21edfcd44f1e6dfce9d2ec9be17603a14724b5", "success": false, "steps": 300, "peak": 0.0016885222348862162, "min_gap": 0.017017058712272267, "cuts": [72, 96], "recovery": [], "saved": 0}
+{"seed": 65410, "initial_state_sha256": "9adcff30a68fe320fafdabe8c53a0d071d395f5f150ade4008eba3755ff04598", "success": false, "steps": 300, "peak": 0.003443069392072607, "min_gap": 0.020797124499996242, "cuts": [72, 88], "recovery": [], "saved": 0}
+{"seed": 65413, "initial_state_sha256": "bff43548b02ecdb8d7d303a3a7f3c5cabecd4189c9cd67a30686917251dc8239", "success": false, "steps": 300, "peak": 0.0016906283216232196, "min_gap": 0.018811555757106704, "cuts": [160, 168, 184], "recovery": [], "saved": 0}
+{"seed": 65400, "initial_state_sha256": "3556104c01e8689bd3e4f32e53a7640b6f221ecac2390e5c5baedb8d70304bb1", "success": true, "steps": 130, "peak": 0.13399099590619684, "min_gap": 0.019516582317982853, "cuts": [], "recovery": [], "saved": 0}
+{"seed": 65404, "initial_state_sha256": "9868736a8b3c4712f2305aa4085219659ff47f3d6f2f44f291874a64a3aae433", "success": true, "steps": 104, "peak": 0.13258685639432247, "min_gap": 0.010984953249766808, "cuts": [], "recovery": [], "saved": 0}
+{"seed": 65418, "initial_state_sha256": "94b70a5a5586c96390bac323bb04badcbd15e8a862cecc23eb5759afd1a56ad5", "success": true, "steps": 126, "peak": 0.13535918543872852, "min_gap": 0.023467183576173643, "cuts": [], "recovery": [], "saved": 0}

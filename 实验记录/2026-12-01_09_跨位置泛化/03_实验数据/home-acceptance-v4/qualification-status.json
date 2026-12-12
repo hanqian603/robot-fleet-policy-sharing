@@ -1,0 +1,32 @@
+{
+  "T2": {
+    "task": 2,
+    "status": "passed",
+    "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T2",
+    "sha256": {
+      "model.safetensors": "93229379c48466326455783e91c11f9e441b5a4a8bc8e983ae7d74aaa75ac52a",
+      "action_head--checkpoint.pt": "852054861c094ce0255f320edb6961b4745ac542dbb97cfac1180828527e57a7",
+      "proprio_projector--checkpoint.pt": "5c97898de13ec46d0c0f3212e862f5b7eaaac4610c2aee8b30124a60caacce5e",
+      "dataset_statistics.json": "52529713ffa976577526fb925099dff2814146188bc97b9a81514b8df0ebbeed",
+      "config.json": "feccd0797d682f3144267b5dd675179791330a6e0ddadf0a957eedf05e2e0132"
+    },
+    "gate_seed_start": 63330,
+    "moving_table": 20,
+    "fixed_table": 19
+  },
+  "T3": {
+    "task": 3,
+    "status": "passed",
+    "checkpoint": "/workspace/outputs/expert-qualification-20261201/specialists-corrective/T3",
+    "sha256": {
+      "model.safetensors": "6889755b6a7e5a591b97276aad3b50d24941e817a1fe5253ec52573318e95f4d",
+      "action_head--checkpoint.pt": "63c12348f79a3a8a2a961f66408c8a0b7a4e90500da09102d7d4a6f53238fc0a",
+      "proprio_projector--checkpoint.pt": "2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c",
+      "dataset_statistics.json": "d992c503468fb6bcfc1b7cc37d96231965f33927dff624c68b04884db52f3ea5",
+      "config.json": "186db3ac0c40a68cbc5b8b07edaa39a77095540e7f0b7c8831472f7cb49bf8ba"
+    },
+    "gate_seed_start": 63350,
+    "moving_table": 20,
+    "fixed_table": 20
+  }
+}

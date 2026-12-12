@@ -1,0 +1,69 @@
+{
+  "qualified": false,
+  "specialists": {
+    "T1": {
+      "task": 1,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/evaluation-inputs/T1",
+      "sha256": {
+        "model.safetensors": "dcdeef7aad2872f8b2dcdf48be635b449e5e362227d2228f6258e7543062082a",
+        "action_head--checkpoint.pt": "b15ff0d60434d084dd26059b001a1c1eacbd748051dda47ee2f418ba5d4082ca",
+        "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+        "dataset_statistics.json": "3370a05b4be271355ff0be9209e192c87407e7cafbaa0448dcc9b7548e25233f",
+        "config.json": "7528c87c5c333b32b0462b7968261e72bd5743d7dc42898fd0adb1e45ea664a5"
+      },
+      "gate_seed_start": 78500,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/home-holdout/T1/gate-78500",
+      "moving_table": 0,
+      "fixed_table": 9
+    },
+    "T2": {
+      "task": 2,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/evaluation-inputs/T2",
+      "sha256": {
+        "model.safetensors": "dcdeef7aad2872f8b2dcdf48be635b449e5e362227d2228f6258e7543062082a",
+        "action_head--checkpoint.pt": "7a0b426889c3c192f8ab6e1ae87ce336c64c5ddcc69fd7f37599f86e7e28d515",
+        "proprio_projector--checkpoint.pt": "5c97898de13ec46d0c0f3212e862f5b7eaaac4610c2aee8b30124a60caacce5e",
+        "dataset_statistics.json": "8f3316de4653af082cf083657b656ae730276467f8affe35eb6aeb479674a33e",
+        "config.json": "7528c87c5c333b32b0462b7968261e72bd5743d7dc42898fd0adb1e45ea664a5"
+      },
+      "gate_seed_start": 78520,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/home-holdout/T2/gate-78520",
+      "moving_table": 13,
+      "fixed_table": 8
+    },
+    "T3": {
+      "task": 3,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/evaluation-inputs/T3",
+      "sha256": {
+        "model.safetensors": "dcdeef7aad2872f8b2dcdf48be635b449e5e362227d2228f6258e7543062082a",
+        "action_head--checkpoint.pt": "4f25abd7f00d063953a517d9ae449402620d693c02591997026d5666d287ce1a",
+        "proprio_projector--checkpoint.pt": "2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c",
+        "dataset_statistics.json": "1638226ae6821c8fa019e1a004ae3c0b63bd664eb06c8044009da94e87cf031b",
+        "config.json": "7528c87c5c333b32b0462b7968261e72bd5743d7dc42898fd0adb1e45ea664a5"
+      },
+      "gate_seed_start": 78540,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/home-holdout/T3/gate-78540",
+      "moving_table": 16,
+      "fixed_table": 8
+    },
+    "T4": {
+      "task": 4,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/evaluation-inputs/T4",
+      "sha256": {
+        "model.safetensors": "dcdeef7aad2872f8b2dcdf48be635b449e5e362227d2228f6258e7543062082a",
+        "action_head--checkpoint.pt": "408c077665ad4370d4b151010bb22301ddb102379be646a52e9280cf6fe04790",
+        "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9",
+        "dataset_statistics.json": "44fcf117fcbadd3833e6c8b5184d508e622858d937d107a8d4672110720bd74e",
+        "config.json": "7528c87c5c333b32b0462b7968261e72bd5743d7dc42898fd0adb1e45ea664a5"
+      },
+      "gate_seed_start": 78560,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/home-holdout/T4/gate-78560",
+      "moving_table": 16,
+      "fixed_table": 13
+    }
+  }
+}

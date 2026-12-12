@@ -1,0 +1,5 @@
+task,name,station,layout,mode,state_index,state_sha256,reset_seed,success,steps
+2,push_the_plate_to_the_front_of_the_stove,2,fixed_table,current,0,cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7,7,0,300
+2,push_the_plate_to_the_front_of_the_stove,2,fixed_table,current,1,5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf,7,0,300
+2,push_the_plate_to_the_front_of_the_stove,2,fixed_table,current,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,7,0,300
+2,push_the_plate_to_the_front_of_the_stove,2,fixed_table,current,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,7,0,300

@@ -1,0 +1,46 @@
+{
+  "shared_vlm_mixed_batch": {
+    "T1": {
+      "motion_max_abs": 0.003906,
+      "motion_mae": 0.001085,
+      "gripper_flips": 0
+    },
+    "T2": {
+      "motion_max_abs": 0.003906,
+      "motion_mae": 0.000983,
+      "gripper_flips": 0
+    },
+    "T3": {
+      "motion_max_abs": 0.005859,
+      "motion_mae": 0.00102,
+      "gripper_flips": 0
+    },
+    "T4": {
+      "motion_max_abs": 0.006348,
+      "motion_mae": 0.000755,
+      "gripper_flips": 0
+    }
+  },
+  "selective_head_0_15_mixed_batch": {
+    "T1": {
+      "motion_max_abs": 0.005859,
+      "motion_mae": 0.001031,
+      "gripper_flips": 0
+    },
+    "T2": {
+      "motion_max_abs": 0.004883,
+      "motion_mae": 0.000926,
+      "gripper_flips": 0
+    },
+    "T3": {
+      "motion_max_abs": 0.005859,
+      "motion_mae": 0.000905,
+      "gripper_flips": 0
+    },
+    "T4": {
+      "motion_max_abs": 0.007324,
+      "motion_mae": 0.00102,
+      "gripper_flips": 0
+    }
+  }
+}

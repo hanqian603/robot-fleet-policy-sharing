@@ -1,0 +1,25 @@
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T1/qualification-78500.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T1/qualification-check-78500.log
+T1 15 20
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T2/qualification-78520.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T2/qualification-check-78520.log
+T2 19 13
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T3/qualification-78540.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T3/qualification-check-78540.log
+T3 19 20
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T4/qualification-78560.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T4/qualification-check-78560.log
+T4 1 3
+Staged checkpoint inputs in /workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/merge-base
+Traceback (most recent call last):
+  File "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/evaluate_shared_experts.py", line 87, in <module>
+    raise ValueError("The trained checkpoint changed during the evaluation")
+  File "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/evaluate_shared_experts.py", line 69, in main
+    checks.mkdir(exist_ok=True, parents=True)
+  File "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/evaluate_shared_experts.py", line 33, in merge
+    execute(ROOT / "merge_stations.py", "dual", "native", "--experts", work / "experts",
+  File "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/evaluate_shared_experts.py", line 20, in execute
+    subprocess.run(command, cwd=cwd, stdout=stream, stderr=subprocess.STDOUT, check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', '/workspace/outputs/cross-station-generalization-20261201/python-env.sh', '/workspace/outputs/cross-station-generalization-20261201/merge_stations.py', 'dual', 'native', '--experts', '/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/.merge-3tdm7wuv/experts', '--output', '/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/.merge-3tdm7wuv/fusion']' returned non-zero exit status 1.

@@ -1,0 +1,12 @@
+Waiting for the direct multi-station training queue.
+All four direct models passed export checksum checks.
+stage-inputs (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/stage-inputs.log)
+Verified completed merge /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean
+Verified completed merge /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native
+Verified completed merge /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/original-native
+eval-independent (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-independent.log)
+eval-merged_goal_base (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-merged_goal_base.log)
+eval-mean (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-mean.log)
+eval-original_base (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-original_base.log)
+eval-multistation (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-multistation.log)
+Completed evaluations are in /workspace/outputs/cross-station-generalization-20261201/main-grid/results

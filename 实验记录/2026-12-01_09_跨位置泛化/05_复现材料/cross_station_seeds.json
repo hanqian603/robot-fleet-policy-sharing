@@ -1,0 +1,43 @@
+{
+  "test_seeds": [
+    64000,
+    64001,
+    64002,
+    64003,
+    64004,
+    64005,
+    64006,
+    64007
+  ],
+  "station_offsets_cm": [
+    -12,
+    -9,
+    -6,
+    -3,
+    0,
+    3,
+    6,
+    9,
+    12
+  ],
+  "training_offsets_cm": {
+    "T1": -9,
+    "T2": -3,
+    "T3": 3,
+    "T4": 9
+  },
+  "qualification_threshold_per_layout": 18,
+  "baseline_gate_seed_start": 63000,
+  "development_seed_starts": {
+    "T1": 63110,
+    "T2": 63120,
+    "T3": 63130,
+    "T4": 63140
+  },
+  "new_gate_seed_starts": {
+    "T1": 63310,
+    "T2": 63330,
+    "T3": 63350,
+    "T4": 63370
+  }
+}

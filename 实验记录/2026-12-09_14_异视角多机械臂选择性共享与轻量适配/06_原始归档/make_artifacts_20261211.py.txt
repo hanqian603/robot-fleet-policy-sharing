@@ -1,0 +1,419 @@
+"""Exp 14 artifact generator: 4 figures + 3 LaTeX tables, built ONLY from archived raw CSV/JSON.
+
+Run with:  python -OO make_artifacts.py
+"""
+import csv
+import json
+import math
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
+from PIL import Image  # noqa: E402
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE.parents[1]
+RAW = BASE / "06_原始归档"
+RES = RAW / "results"
+FRM = RAW / "frames"
+FIG_DIR = BASE / "02_图片与回放" / "数据图"
+FIG_DIR.mkdir(parents=True, exist_ok=True)
+
+plt.rcParams.update({
+    "font.family": "DejaVu Sans",
+    "font.size": 7.5,
+    "axes.titlesize": 8,
+    "axes.labelsize": 7.5,
+    "legend.fontsize": 6.5,
+    "xtick.labelsize": 6.5,
+    "ytick.labelsize": 6.5,
+    "axes.spines.top": False,
+    "axes.spines.right": False,
+    "savefig.dpi": 300,
+})
+
+C = {
+    "zero_shot": "#9e9e9e",
+    "fullft_indep": "#1f4e79",
+    "fullft_sel_vlm": "#c0504d",
+    "fullft_view_sel": "#e39b3a",
+    "light_proj_headtail": "#2e8b57",
+    "light_vislora_proj_headtail": "#7fbf7f",
+}
+ARM_LABEL = {
+    "zero_shot": "Zero-shot (Goal)",
+    "fullft_indep": "Independent Full-FT",
+    "fullft_sel_vlm": "Full-FT, shared VLM+vision",
+    "fullft_view_sel": "Full-FT, shared LLM / private vision",
+    "light_proj_headtail": "Frozen trunk + Proj+HeadTail (ours)",
+    "light_vislora_proj_headtail": "Frozen trunk + VisLoRA+Proj+HeadTail",
+}
+ARMS = list(ARM_LABEL)
+
+
+def jload(name):
+    return json.loads((RES / name).read_text(encoding="utf-8"))
+
+
+def cload(name):
+    with open(RES / name, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def save(fig, stem):
+    for ext in ("png", "pdf"):
+        fig.savefig(FIG_DIR / f"{stem}.{ext}", bbox_inches="tight", pad_inches=0.02)
+        fig.savefig(HERE / f"{stem}.{ext}", bbox_inches="tight", pad_inches=0.02)
+    plt.close(fig)
+
+
+def mib(b):
+    return b / (1024 ** 2)
+
+
+# ------------------------------------------------------------------ load
+A = jload("exp14_a_summary.json")
+B1 = jload("exp14_b1_summary.json")
+AUD = cload("exp14_b1_module_audit.csv")
+B2 = jload("exp14_b2_holdout_summary.json")
+EFF = cload("exp14_b2_sample_eff.csv")
+STO = jload("exp14_storage_bytes.json")
+PAR = jload("exp14_c_parity.json")
+SRV = cload("exp14_c_serving.csv")
+SCL = cload("exp14_c_scaling.csv")
+ONB = jload("exp14_c_onboarding.json")
+FLT = jload("exp14_c_live_fleet.json")
+
+fullft_bytes = sum(STO["fullft_T1_V1"].values())
+light_bytes = STO["light_proj_headtail_T1_V1_n16.pt"]
+vislora_bytes = STO["light_vislora_proj_headtail_T1_V1_n16.pt"]
+HS = B2["holdout_summary"]
+
+# ================================================================== Fig 1
+fig, axs = plt.subplots(1, 3, figsize=(7.16, 2.05), gridspec_kw={"width_ratios": [1.55, 1.0, 1.15]})
+poses = A["poses"]
+dual = [p for p in poses if not p["ext_only"]]
+ext = [p for p in poses if p["ext_only"]]
+sel_names = {v["pose"]: v["view_id"] for v in A["selected_views"]}
+ax = axs[0]
+xs = np.arange(len(dual))
+cols = ["#1f4e79" if p["pose"] == "nom_0" else ("#c0504d" if p["pose"] in sel_names else "#8fa9c7") for p in dual]
+ax.bar(xs, [p["rate"] * 100 for p in dual], color=cols, width=0.75)
+for x, p in zip(xs, dual):
+    if p["pose"] in sel_names:
+        ax.text(x, p["rate"] * 100 + 2, sel_names[p["pose"]], ha="center", fontsize=6, color="#c0504d", fontweight="bold")
+ax.axhline(50, ls="--", lw=0.7, color="k")
+ax.set_xticks(xs)
+ax.set_xticklabels([p["pose"].replace("comp_", "c").replace("yaw_", "") for p in dual], rotation=60, ha="right")
+ax.set_ylabel("Zero-shot success (%)")
+ax.set_ylim(0, 105)
+ext_txt = ", ".join(f"{p['pose'].replace('ext_', '')}: {int(p['rate'] * 100)}%" for p in ext)
+ax.set_title("(a) Camera-pose sweep (dual-cam, 20 ep/pose)")
+ax.text(0.99, 0.97, "wrist masked (ext-only):\n" + ext_txt, transform=ax.transAxes, ha="right", va="top", fontsize=5.6,
+        bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="0.7", lw=0.5))
+
+ax = axs[1]
+pd = A["probe_diagnostics"]
+vc = [p["vision_cos_dist"] for p in dual]
+rt = [p["rate"] * 100 for p in dual]
+ax.scatter(vc, rt, s=14, c=["#c0504d" if r < 50 else "#1f4e79" for r in rt], zorder=3)
+ax.axhline(50, ls="--", lw=0.7, color="k")
+ax.set_xlabel("Offline vision-feature cosine distance")
+ax.set_ylabel("Zero-shot success (%)")
+ax.set_title("(b) Retrain trigger (16 frames, no rollout)")
+ax.text(0.97, 0.95, f"Pearson r = {pd['pearson_r_vis_cos_vs_rate']:.2f}\nAUROC(<50%) = {pd['auroc_vis_cos_fail_lt50']:.2f}\n"
+        f"open-loop MAE AUROC = {pd['auroc_mae6d_fail_lt50']:.2f}", transform=ax.transAxes, ha="right", va="top", fontsize=5.8)
+
+ax = axs[2]
+order = sorted(AUD, key=lambda r: float(r["swap_base_mae6d"]), reverse=True)
+names = [r["module"].replace("vision_", "vis_").replace("_projector", "_proj") for r in order]
+vals = [float(r["swap_base_mae6d"]) for r in order]
+priv = {"vision_fused", "vision_projector", "head_20_23", "head_ln2_fc2", "proprio_projector"}
+ax.barh(np.arange(len(order)), vals, color=["#c0504d" if r["module"] in {"head_20_23", "head_ln2_fc2", "vision_projector", "proprio_projector"} else ("#e39b3a" if r["module"] == "vision_fused" else "#8fa9c7") for r in order])
+ax.set_yticks(np.arange(len(order)))
+ax.set_yticklabels(names)
+ax.invert_yaxis()
+ax.set_xlabel("Action MAE when module reverted to Goal")
+ax.set_title("(c) Which modules carry the viewpoint")
+for i, r in enumerate(order):
+    ax.text(vals[i], i, f" {float(r['mib_bf16']):.0f}M", va="center", fontsize=5.2)
+fig.tight_layout(w_pad=0.6)
+save(fig, "fig1_boundary_probe_audit")
+
+# ================================================================== Fig 2
+fig, axs = plt.subplots(1, 3, figsize=(7.16, 2.1), gridspec_kw={"width_ratios": [1.6, 1.0, 1.0]})
+ax = axs[0]
+tasks = ["T1", "T2", "T3", "T4"]
+w = 0.13
+for i, arm in enumerate(ARMS):
+    vals = [HS[arm]["per_task_out_of_20"][t] / 20 * 100 for t in tasks] + [HS[arm]["rate"] * 100]
+    xs = np.arange(5) + (i - 2.5) * w
+    ax.bar(xs, vals, width=w, color=C[arm], label=ARM_LABEL[arm])
+    lo, hi = HS[arm]["ci95"]
+    ax.errorbar(xs[-1], vals[-1], yerr=[[vals[-1] - lo * 100], [hi * 100 - vals[-1]]], fmt="none", ecolor="k", elinewidth=0.6, capsize=1.5)
+vv = {v["view_id"]: v["pose"] for v in A["selected_views"]}
+ax.set_xticks(np.arange(5))
+ax.set_xticklabels([f"T{i + 1}@V{i + 1}" for i in range(4)] + ["All (95% CI)"])
+ax.set_ylabel("Held-out success (%)")
+ax.set_ylim(0, 108)
+ax.set_title("(a) Paired held-out evaluation (20 seeds/arm/task)")
+ax.legend(ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.17), frameon=False, columnspacing=0.8, handlelength=1.0)
+
+ax = axs[1]
+for v, mk in zip(["V1", "V2", "V3", "V4"], ["o", "s", "^", "D"]):
+    rows = sorted([r for r in EFF if r["view_id"] == v], key=lambda r: int(r["n_demos"]))
+    ax.plot([int(r["n_demos"]) for r in rows], [float(r["dev_rate"]) * 100 for r in rows], marker=mk, ms=3.5, lw=1,
+            label=f"{v} ({vv[v]})")
+ax.set_xscale("log", base=2)
+ax.set_xticks([4, 8, 16])
+ax.set_xticklabels(["4", "8", "16"])
+ax.set_ylim(0, 105)
+ax.set_xlabel("Demos per viewpoint (T1, same task)")
+ax.set_ylabel("Dev success (%)")
+ax.set_title("(b) Sample efficiency (10 dev ep)")
+ax.legend(loc="lower right", frameon=False)
+
+ax = axs[2]
+pts = [
+    ("fullft_indep", mib(fullft_bytes)),
+    ("light_proj_headtail", mib(light_bytes)),
+    ("light_vislora_proj_headtail", mib(vislora_bytes)),
+]
+for arm, m in pts:
+    ax.scatter(m, HS[arm]["rate"] * 100, s=30, color=C[arm], zorder=3, edgecolor="k", lw=0.4)
+    ax.annotate(ARM_LABEL[arm].replace("Frozen trunk + ", "").replace(" (ours)", "*"), (m, HS[arm]["rate"] * 100),
+                textcoords="offset points", xytext=(4, -9 if "vislora" in arm else 4), fontsize=5.6)
+ax.scatter(0.5, HS["zero_shot"]["rate"] * 100, s=30, color=C["zero_shot"], edgecolor="k", lw=0.4)
+ax.annotate("Zero-shot (0 MiB)", (0.5, HS["zero_shot"]["rate"] * 100), textcoords="offset points", xytext=(4, 3), fontsize=5.6)
+ax.set_xscale("log")
+ax.set_xlabel("Private storage per arm (MiB, log)")
+ax.set_ylabel("Held-out success (%)")
+ax.set_ylim(20, 100)
+ax.set_title(f"(c) {mib(fullft_bytes) / mib(light_bytes):.0f}x less private state")
+fig.tight_layout(w_pad=0.6)
+save(fig, "fig2_holdout_efficiency")
+
+# ================================================================== Fig 3
+fig, axs = plt.subplots(1, 3, figsize=(7.16, 2.05))
+mode_lbl = {
+    "independent_fullft": ("Independent Full-FT x4", C["fullft_indep"]),
+    "fullft_view_selective": ("Full-FT view-selective", C["fullft_view_sel"]),
+}
+ax = axs[0]
+modes = []
+for r in SRV:
+    if r["mode"] not in modes:
+        modes.append(r["mode"])
+for m in modes:
+    rows = sorted([r for r in SRV if r["mode"] == m], key=lambda r: int(r["batch_size"]))
+    lbl, col = mode_lbl.get(m, ("Multi-view selective (ours)", C["light_proj_headtail"]))
+    ax.plot([int(r["batch_size"]) for r in rows], [float(r["throughput_gpu_chunks_s"]) for r in rows], marker="o", ms=3, lw=1, color=col, label=lbl)
+    ax.plot([int(r["batch_size"]) for r in rows], [float(r["throughput_e2e_chunks_s"]) for r in rows], marker="o", ms=2, lw=0.8, ls=":", color=col)
+ax.set_xscale("log", base=2)
+ax.set_xticks([1, 2, 4, 8, 16])
+ax.set_xticklabels(["1", "2", "4", "8", "16"])
+ax.set_xlabel("Mixed-viewpoint batch size B")
+ax.set_ylabel("Action chunks / s")
+ax.set_title("(a) Throughput (solid GPU, dotted end-to-end)")
+ax.legend(frameon=False, loc="upper left")
+
+ax = axs[1]
+smodes = []
+for r in SCL:
+    if r["mode"] not in smodes:
+        smodes.append(r["mode"])
+for m in smodes:
+    rows = sorted([r for r in SCL if r["mode"] == m], key=lambda r: int(r["K"]))
+    lbl, col = {"independent_fullft": mode_lbl["independent_fullft"], "fullft_view_selective": mode_lbl["fullft_view_selective"]}.get(
+        m, ("Multi-view selective (ours)", C["light_proj_headtail"]))
+    ok = [r for r in rows if r["status"] == "ok"]
+    ax.plot([int(r["K"]) for r in ok], [float(r["peak_alloc_gib"]) for r in ok], marker="o", ms=3, lw=1, color=col, label=lbl)
+    bad = [r for r in rows if r["status"] != "ok"]
+    if bad:
+        k0 = int(bad[0]["K"])
+        ax.scatter([k0], [46], marker="x", color=col, s=25)
+        ax.text(k0, 47.5, "OOM", color=col, fontsize=5.6, ha="center")
+ax.axhline(48, color="k", lw=0.6, ls="--")
+ax.set_xscale("log", base=2)
+ax.set_xticks([1, 2, 4, 8, 16, 32])
+ax.set_xticklabels(["1", "2", "4", "8", "16", "32"])
+ax.set_ylim(0, 52)
+ax.set_xlabel("Resident arms / viewpoints K")
+ax.set_ylabel("Peak GPU memory (GiB)")
+ax.set_title("(b) Fleet scaling on one 48 GB GPU")
+ax.legend(frameon=False, loc="center right", fontsize=5.8)
+
+ax = axs[2]
+pt = FLT["per_task"]
+xs = np.arange(4)
+ax.bar(xs - 0.18, [pt[t]["holdout_ref_successes"] / 20 * 100 for t in tasks], width=0.36, color="#a9d1b5", label="single-arm held-out")
+ax.bar(xs + 0.18, [pt[t]["fleet_successes"] / 20 * 100 for t in tasks], width=0.36, color=C["light_proj_headtail"], label="4-arm live fleet, one server")
+ax.set_xticks(xs)
+ax.set_xticklabels([f"T{i + 1}@V{i + 1}" for i in range(4)])
+ax.set_ylim(0, 118)
+ax.set_ylabel("Success (%)")
+ax.set_title(f"(c) Live fleet: {FLT['fleet_successes']}/80 vs {FLT['holdout_ref_successes']}/80")
+ax.legend(frameon=False, loc="upper center", ncol=1, fontsize=5.8)
+fig.tight_layout(w_pad=0.6)
+save(fig, "fig3_serving_scaling_fleet")
+
+# ================================================================== Fig 4 mosaic
+fig, axs = plt.subplots(3, 4, figsize=(3.45, 2.75))
+for i, v in enumerate(A["selected_views"]):
+    t = f"T{i + 1}"
+    imgs = [
+        FRM / f"pose_{v['pose']}.png",
+        FRM / f"holdout_zero_shot_{t}_end.png",
+        FRM / f"holdout_light_proj_headtail_{t}_end.png",
+    ]
+    for r, p in enumerate(imgs):
+        ax = axs[r, i]
+        im = Image.open(p).convert("RGB")
+        ax.imshow(np.asarray(im))
+        ax.set_xticks([])
+        ax.set_yticks([])
+        for s in ax.spines.values():
+            s.set_visible(True)
+            s.set_linewidth(0.4)
+    axs[0, i].set_title(f"{v['view_id']}: {v['pose']}", fontsize=6)
+rows_lbl = ["new camera", "zero-shot\n(final)", "adapter\n(final)"]
+for r in range(3):
+    axs[r, 0].set_ylabel(rows_lbl[r], fontsize=6)
+for i in range(4):
+    axs[2, i].set_xlabel(f"T{i + 1}", fontsize=6)
+fig.tight_layout(pad=0.2, h_pad=0.15, w_pad=0.15)
+save(fig, "fig4_multiview_mosaic")
+
+# ================================================================== Tables
+sto = {
+    "zero_shot": 0.0,
+    "fullft_indep": mib(fullft_bytes),
+    "fullft_sel_vlm": float(sum(float(r["mib_bf16"]) for r in AUD if r["module"] in {"proprio_projector", "head_20_23", "head_ln2_fc2"})),
+    "fullft_view_sel": float(sum(float(r["mib_bf16"]) for r in AUD if r["module"] in {"vision_featurizer", "vision_fused", "vision_projector", "proprio_projector", "head_20_23", "head_ln2_fc2"})),
+    "light_proj_headtail": mib(light_bytes),
+    "light_vislora_proj_headtail": mib(vislora_bytes),
+}
+mc = B2["mcnemar_p"]
+HOLD = cload("exp14_b2_holdout.csv")
+
+
+def exact_mcnemar(arm_a, arm_b):
+    a = {(r["task_label"], r["init_id"]): (int(r["success"]), r["init_sha256"]) for r in HOLD if r["arm"] == arm_a}
+    b = {(r["task_label"], r["init_id"]): (int(r["success"]), r["init_sha256"]) for r in HOLD if r["arm"] == arm_b}
+    assert a.keys() == b.keys() and all(a[k][1] == b[k][1] for k in a)
+    n10 = sum(1 for k in a if a[k][0] == 1 and b[k][0] == 0)
+    n01 = sum(1 for k in a if a[k][0] == 0 and b[k][0] == 1)
+    m = n10 + n01
+    if m == 0:
+        return 1.0
+    return min(1.0, 2.0 * sum(math.comb(m, i) for i in range(min(n10, n01) + 1)) * 0.5 ** m)
+
+
+p_light_vs_ft = exact_mcnemar("light_proj_headtail", "fullft_indep")
+mc_vs_ft = {
+    "zero_shot": mc["fullft_indep_vs_zero_shot"],
+    "fullft_view_sel": mc["fullft_view_sel_vs_fullft_indep"],
+    "light_vislora_proj_headtail": mc["vislora_vs_fullft_indep"],
+}
+
+
+def fmt_p(p):
+    if p is None:
+        return "--"
+    return "$<$0.001" if p < 0.001 else f"{p:.3f}"
+
+
+lines = [r"\begin{table}[t]", r"\centering", r"\caption{Paired held-out success on four arms with four different cameras (T$i$@V$i$, 20 identical initial states each, SHA-256 matched across arms). Private = per-arm storage beyond the shared Goal trunk.}",
+         r"\label{tab:holdout}", r"\setlength{\tabcolsep}{3pt}", r"\footnotesize",
+         r"\begin{tabular}{lccccccr}", r"\toprule",
+         r"Arm & T1 & T2 & T3 & T4 & All (\%) & 95\% CI & Private \\", r"\midrule"]
+short = {
+    "zero_shot": "Zero-shot Goal",
+    "fullft_indep": "Indep.\\ Full-FT",
+    "fullft_sel_vlm": "FT, shared VLM",
+    "fullft_view_sel": "FT, private vision",
+    "light_proj_headtail": "\\textbf{Proj+HeadTail}",
+    "light_vislora_proj_headtail": "VisLoRA+Proj+Tail",
+}
+for arm in ARMS:
+    h = HS[arm]
+    pt_ = h["per_task_out_of_20"]
+    lo, hi = h["ci95"]
+    s = sto[arm]
+    s_txt = "0" if s == 0 else (f"{s / 1024:.2f}\\,GiB" if s > 1024 else f"{s:.0f}\\,MiB")
+    lines.append(f"{short[arm]} & {pt_['T1']} & {pt_['T2']} & {pt_['T3']} & {pt_['T4']} & {h['rate'] * 100:.1f} & [{lo * 100:.0f},{hi * 100:.0f}] & {s_txt} \\\\")
+lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+(HERE / "tab_holdout.tex").write_text("\n".join(lines), encoding="utf-8")
+
+lines = [r"\begin{table}[t]", r"\centering",
+         r"\caption{Module audit of the four viewpoint Full-FT experts: relative weight drift $\|\Delta\|_F/\|W\|_F$ vs.\ Goal and action MAE on calibration frames when the module alone is reverted to Goal (0 gripper flips everywhere).}",
+         r"\label{tab:audit}", r"\setlength{\tabcolsep}{3.5pt}", r"\footnotesize",
+         r"\begin{tabular}{lrrr}", r"\toprule", r"Module & MiB & rel.\ drift & swap MAE \\", r"\midrule"]
+for r in sorted(AUD, key=lambda r: float(r["swap_base_mae6d"]), reverse=True):
+    lines.append(f"{r['module'].replace('_', chr(92) + '_')} & {float(r['mib_bf16']):.1f} & {float(r['rel_F_vs_base']):.4f} & {float(r['swap_base_mae6d']):.4f} \\\\")
+lines += [r"\midrule", f"\\multicolumn{{4}}{{l}}{{Pearson $r$(drift, swap MAE) $=$ {B1['pearson_r_relF_vs_mae6_base']:.2f}}} \\\\",
+          r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+(HERE / "tab_audit.tex").write_text("\n".join(lines), encoding="utf-8")
+
+
+def srow(mode, b):
+    for r in SRV:
+        if r["mode"] == mode and int(r["batch_size"]) == b:
+            return r
+    return None
+
+
+def max_k(mode):
+    ks = [int(r["K"]) for r in SCL if r["mode"] == mode and r["status"] == "ok"]
+    return max(ks) if ks else 0
+
+
+lines = [r"\begin{table}[t]", r"\centering",
+         r"\caption{Serving four viewpoints on one GPU. Static = resident weights for the four arms; latency is end-to-end p50 per mixed batch; $K_{\max}$ = largest resident fleet that fits in 48\,GB.}",
+         r"\label{tab:serving}", r"\setlength{\tabcolsep}{3pt}", r"\footnotesize",
+         r"\begin{tabular}{lrrrrr}", r"\toprule",
+         r"System & Static & B=1 & B=16 & GPU thr. & $K_{\max}$ \\",
+         r" & GiB & ms & ms & ch/s @16 & \\", r"\midrule"]
+mv_mode = [m for m in modes if m.startswith("multiview_selective")][0]
+for m, lbl in [("independent_fullft", "Indep.\\ Full-FT $\\times$4"), ("fullft_view_selective", "FT private vision"), (mv_mode, "\\textbf{Multi-view selective}")]:
+    r1, r16 = srow(m, 1), srow(m, 16)
+    scl_mode = "multiview_selective_light" if m == mv_mode else m
+    lines.append(f"{lbl} & {float(r1['static_alloc_gib']):.2f} & {float(r1['e2e_p50_ms']):.0f} & {float(r16['e2e_p50_ms']):.0f} & {float(r16['throughput_gpu_chunks_s']):.1f} & {max_k(scl_mode)} \\\\")
+lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+(HERE / "tab_serving.tex").write_text("\n".join(lines), encoding="utf-8")
+
+# Numbers macro file so the paper text never hardcodes results
+mx = {
+    "NomRate": f"{poses[0]['rate'] * 100:.0f}",
+    "ProbeAUROC": f"{pd['auroc_vis_cos_fail_lt50']:.2f}",
+    "ProbeR": f"{pd['pearson_r_vis_cos_vs_rate']:.2f}",
+    "FTDev": f"{B1['overall_fullft_dev_rate'] * 100:.1f}",
+    "ZSRate": f"{HS['zero_shot']['rate'] * 100:.1f}",
+    "FTRate": f"{HS['fullft_indep']['rate'] * 100:.1f}",
+    "SelVLMRate": f"{HS['fullft_sel_vlm']['rate'] * 100:.1f}",
+    "ViewSelRate": f"{HS['fullft_view_sel']['rate'] * 100:.1f}",
+    "LightRate": f"{HS['light_proj_headtail']['rate'] * 100:.1f}",
+    "VisLoRARate": f"{HS['light_vislora_proj_headtail']['rate'] * 100:.1f}",
+    "LightMiB": f"{mib(light_bytes):.0f}",
+    "FTMiB": f"{mib(fullft_bytes):.0f}",
+    "StorageRatio": f"{mib(fullft_bytes) / mib(light_bytes):.0f}",
+    "ParityMAE": f"{max(v['motion_mae'] for v in PAR['tasks'].values()):.4f}",
+    "ParityFlips": f"{sum(v['gripper_flips'] for v in PAR['tasks'].values())}",
+    "FleetOK": f"{FLT['fleet_successes']}",
+    "FleetRef": f"{FLT['holdout_ref_successes']}",
+    "FleetHz": f"{FLT['effective_fleet_control_hz']:.1f}",
+    "OnbMs": f"{ONB['register_to_first_service_ms']:.0f}",
+    "OnbDelta": f"{ONB['t1_to_t4_output_delta_after_e5']:.1g}",
+    "MVStatic": f"{float(srow(mv_mode, 1)['static_alloc_gib']):.2f}",
+    "IndStatic": f"{float(srow('independent_fullft', 1)['static_alloc_gib']):.2f}",
+    "MVKmax": f"{max_k('multiview_selective_light')}",
+    "IndKmax": f"{max_k('independent_fullft')}",
+    "PvsFT": fmt_p(p_light_vs_ft),
+    "PvsSel": fmt_p(mc["proj_headtail_vs_fullft_sel_vlm"]),
+}
+(HERE / "numbers.tex").write_text("\n".join(f"\\newcommand{{\\{k}}}{{{v}}}" for k, v in mx.items()) + "\n", encoding="utf-8")
+print(json.dumps(mx, indent=1, ensure_ascii=False))
+print("ARTIFACTS DONE")

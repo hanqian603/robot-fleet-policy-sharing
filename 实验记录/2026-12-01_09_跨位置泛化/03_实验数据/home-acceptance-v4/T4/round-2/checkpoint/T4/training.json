@@ -1,0 +1,846 @@
+{
+  "trained_from": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4",
+  "base_key": "T4",
+  "task": 4,
+  "action_format": "native",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "updates": 480,
+  "evaluation_interval": 120,
+  "random_seed": 53,
+  "development_seeds": [
+    65440,
+    65441,
+    65442,
+    65443,
+    65444,
+    65445,
+    65446,
+    65447,
+    65448,
+    65449,
+    65450,
+    65451,
+    65452,
+    65453,
+    65454,
+    65455,
+    65456,
+    65457,
+    65458,
+    65459
+  ],
+  "development_layout_counts": {
+    "moving_table": 20,
+    "fixed_table": 3
+  },
+  "lr_scale": 0.55,
+  "fixed_grasp_focus": false,
+  "match_vision_preprocess": false,
+  "demonstrations": {
+    "moving_table": [
+      "goal-55500.h5",
+      "goal-55501.h5",
+      "goal-55502.h5",
+      "goal-55503.h5",
+      "goal-55504.h5",
+      "goal-55505.h5",
+      "goal-55507.h5",
+      "goal-55508.h5",
+      "goal-55509.h5",
+      "goal-55510.h5",
+      "goal-55511.h5",
+      "goal-55512.h5",
+      "goal-55513.h5",
+      "goal-55514.h5",
+      "goal-55515.h5",
+      "goal-55516.h5",
+      "goal-58600.h5",
+      "goal-58602.h5",
+      "goal-58603.h5",
+      "goal-58604.h5",
+      "goal-58605.h5",
+      "goal-58606.h5",
+      "goal-58607.h5",
+      "goal-58608.h5",
+      "goal-58609.h5",
+      "goal-58610.h5",
+      "goal-58612.h5",
+      "goal-58613.h5",
+      "goal-58614.h5",
+      "goal-58615.h5",
+      "goal-58616.h5",
+      "goal-58617.h5",
+      "goal-58618.h5",
+      "goal-58619.h5",
+      "goal-58620.h5",
+      "goal-58621.h5",
+      "goal-58623.h5",
+      "goal-58624.h5",
+      "goal-58625.h5",
+      "goal-58626.h5"
+    ],
+    "fixed_table": [
+      "correction-65200.h5",
+      "correction-65205.h5",
+      "correction-65206.h5",
+      "correction-65207.h5",
+      "correction-65208.h5",
+      "correction-65209.h5",
+      "correction-65210.h5",
+      "correction-65213.h5",
+      "correction-65214.h5",
+      "correction-65215.h5",
+      "correction-65216.h5",
+      "correction-65217.h5",
+      "correction-65218.h5",
+      "correction-65219.h5",
+      "correction-65220.h5",
+      "correction-65221.h5",
+      "correction-65222.h5",
+      "correction-65223.h5",
+      "correction-65224.h5",
+      "correction-65225.h5",
+      "correction-65226.h5",
+      "correction-65228.h5",
+      "correction-65229.h5",
+      "correction-65230.h5",
+      "correction-65231.h5",
+      "correction-65232.h5",
+      "correction-65233.h5",
+      "correction-65234.h5",
+      "correction-65236.h5",
+      "correction-65237.h5",
+      "correction-65238.h5",
+      "correction-65239.h5",
+      "correction-65240.h5",
+      "correction-65241.h5",
+      "correction-65242.h5",
+      "correction-65244.h5",
+      "correction-65245.h5",
+      "correction-65246.h5",
+      "correction-65248.h5",
+      "correction-65250.h5",
+      "correction-66200.h5",
+      "correction-66204.h5",
+      "correction-66205.h5",
+      "correction-66206.h5",
+      "correction-66207.h5",
+      "correction-66208.h5",
+      "correction-66209.h5",
+      "correction-66210.h5",
+      "correction-66211.h5",
+      "correction-66212.h5",
+      "correction-66213.h5",
+      "correction-66214.h5",
+      "correction-66216.h5",
+      "correction-66218.h5",
+      "correction-66225.h5",
+      "correction-66226.h5",
+      "correction-66227.h5",
+      "correction-66229.h5",
+      "correction-66231.h5",
+      "correction-66232.h5",
+      "correction-66233.h5",
+      "correction-66234.h5",
+      "correction-66235.h5",
+      "correction-66237.h5",
+      "correction-66238.h5",
+      "correction-66239.h5",
+      "correction-66241.h5",
+      "correction-66242.h5",
+      "correction-66246.h5",
+      "correction-66247.h5",
+      "correction-66248.h5",
+      "correction-66249.h5",
+      "correction-66250.h5",
+      "correction-66252.h5",
+      "correction-66257.h5",
+      "correction-66258.h5",
+      "correction-66261.h5",
+      "correction-66263.h5",
+      "correction-66267.h5",
+      "correction-66269.h5",
+      "script-53000.h5",
+      "script-53001.h5",
+      "script-53002.h5",
+      "script-53003.h5",
+      "script-53004.h5",
+      "script-53005.h5",
+      "script-53006.h5",
+      "script-53007.h5",
+      "script-53008.h5",
+      "script-53009.h5",
+      "script-53010.h5",
+      "script-53011.h5",
+      "script-53012.h5",
+      "script-53013.h5",
+      "script-53014.h5",
+      "script-53015.h5"
+    ]
+  },
+  "demonstration_seeds": {
+    "moving_table": [
+      55500,
+      55501,
+      55502,
+      55503,
+      55504,
+      55505,
+      55507,
+      55508,
+      55509,
+      55510,
+      55511,
+      55512,
+      55513,
+      55514,
+      55515,
+      55516,
+      58600,
+      58602,
+      58603,
+      58604,
+      58605,
+      58606,
+      58607,
+      58608,
+      58609,
+      58610,
+      58612,
+      58613,
+      58614,
+      58615,
+      58616,
+      58617,
+      58618,
+      58619,
+      58620,
+      58621,
+      58623,
+      58624,
+      58625,
+      58626
+    ],
+    "fixed_table": [
+      65200,
+      65205,
+      65206,
+      65207,
+      65208,
+      65209,
+      65210,
+      65213,
+      65214,
+      65215,
+      65216,
+      65217,
+      65218,
+      65219,
+      65220,
+      65221,
+      65222,
+      65223,
+      65224,
+      65225,
+      65226,
+      65228,
+      65229,
+      65230,
+      65231,
+      65232,
+      65233,
+      65234,
+      65236,
+      65237,
+      65238,
+      65239,
+      65240,
+      65241,
+      65242,
+      65244,
+      65245,
+      65246,
+      65248,
+      65250,
+      66200,
+      66204,
+      66205,
+      66206,
+      66207,
+      66208,
+      66209,
+      66210,
+      66211,
+      66212,
+      66213,
+      66214,
+      66216,
+      66218,
+      66225,
+      66226,
+      66227,
+      66229,
+      66231,
+      66232,
+      66233,
+      66234,
+      66235,
+      66237,
+      66238,
+      66239,
+      66241,
+      66242,
+      66246,
+      66247,
+      66248,
+      66249,
+      66250,
+      66252,
+      66257,
+      66258,
+      66261,
+      66263,
+      66267,
+      66269,
+      53000,
+      53001,
+      53002,
+      53003,
+      53004,
+      53005,
+      53006,
+      53007,
+      53008,
+      53009,
+      53010,
+      53011,
+      53012,
+      53013,
+      53014,
+      53015
+    ]
+  },
+  "demonstration_layout_counts": {
+    "moving_table": 40,
+    "fixed_table": 96
+  },
+  "baseline": {
+    "step": 0,
+    "score": [
+      3,
+      23,
+      -8641
+    ],
+    "layout_counts": {
+      "moving_table": 20,
+      "fixed_table": 3
+    },
+    "details": {
+      "moving_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 119
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 1,
+          "steps": 147
+        },
+        {
+          "trial": 65446,
+          "seed": 65446,
+          "success": 1,
+          "steps": 137
+        },
+        {
+          "trial": 65447,
+          "seed": 65447,
+          "success": 1,
+          "steps": 125
+        },
+        {
+          "trial": 65448,
+          "seed": 65448,
+          "success": 1,
+          "steps": 144
+        },
+        {
+          "trial": 65449,
+          "seed": 65449,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65450,
+          "seed": 65450,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65451,
+          "seed": 65451,
+          "success": 1,
+          "steps": 146
+        },
+        {
+          "trial": 65452,
+          "seed": 65452,
+          "success": 1,
+          "steps": 144
+        },
+        {
+          "trial": 65453,
+          "seed": 65453,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65454,
+          "seed": 65454,
+          "success": 1,
+          "steps": 135
+        },
+        {
+          "trial": 65455,
+          "seed": 65455,
+          "success": 1,
+          "steps": 144
+        },
+        {
+          "trial": 65456,
+          "seed": 65456,
+          "success": 1,
+          "steps": 140
+        },
+        {
+          "trial": 65457,
+          "seed": 65457,
+          "success": 1,
+          "steps": 151
+        },
+        {
+          "trial": 65458,
+          "seed": 65458,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65459,
+          "seed": 65459,
+          "success": 1,
+          "steps": 125
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 298
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 273
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65446,
+          "seed": 65446,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65447,
+          "seed": 65447,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65448,
+          "seed": 65448,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65449,
+          "seed": 65449,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65450,
+          "seed": 65450,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65451,
+          "seed": 65451,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65452,
+          "seed": 65452,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65453,
+          "seed": 65453,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65454,
+          "seed": 65454,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65455,
+          "seed": 65455,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65456,
+          "seed": 65456,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65457,
+          "seed": 65457,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65458,
+          "seed": 65458,
+          "success": 1,
+          "steps": 254
+        },
+        {
+          "trial": 65459,
+          "seed": 65459,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  },
+  "selected": {
+    "step": 0,
+    "score": [
+      3,
+      23,
+      -8641
+    ],
+    "layout_counts": {
+      "moving_table": 20,
+      "fixed_table": 3
+    },
+    "details": {
+      "moving_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 119
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 1,
+          "steps": 147
+        },
+        {
+          "trial": 65446,
+          "seed": 65446,
+          "success": 1,
+          "steps": 137
+        },
+        {
+          "trial": 65447,
+          "seed": 65447,
+          "success": 1,
+          "steps": 125
+        },
+        {
+          "trial": 65448,
+          "seed": 65448,
+          "success": 1,
+          "steps": 144
+        },
+        {
+          "trial": 65449,
+          "seed": 65449,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65450,
+          "seed": 65450,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65451,
+          "seed": 65451,
+          "success": 1,
+          "steps": 146
+        },
+        {
+          "trial": 65452,
+          "seed": 65452,
+          "success": 1,
+          "steps": 144
+        },
+        {
+          "trial": 65453,
+          "seed": 65453,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65454,
+          "seed": 65454,
+          "success": 1,
+          "steps": 135
+        },
+        {
+          "trial": 65455,
+          "seed": 65455,
+          "success": 1,
+          "steps": 144
+        },
+        {
+          "trial": 65456,
+          "seed": 65456,
+          "success": 1,
+          "steps": 140
+        },
+        {
+          "trial": 65457,
+          "seed": 65457,
+          "success": 1,
+          "steps": 151
+        },
+        {
+          "trial": 65458,
+          "seed": 65458,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65459,
+          "seed": 65459,
+          "success": 1,
+          "steps": 125
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 298
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 273
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65446,
+          "seed": 65446,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65447,
+          "seed": 65447,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65448,
+          "seed": 65448,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65449,
+          "seed": 65449,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65450,
+          "seed": 65450,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65451,
+          "seed": 65451,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65452,
+          "seed": 65452,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65453,
+          "seed": 65453,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65454,
+          "seed": 65454,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65455,
+          "seed": 65455,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65456,
+          "seed": 65456,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65457,
+          "seed": 65457,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65458,
+          "seed": 65458,
+          "success": 1,
+          "steps": 254
+        },
+        {
+          "trial": 65459,
+          "seed": 65459,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  },
+  "selected_checkpoint": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4",
+  "selected_checkpoint_key": "T4"
+}

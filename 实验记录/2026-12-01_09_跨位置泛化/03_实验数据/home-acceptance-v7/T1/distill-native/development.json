@@ -1,0 +1,72 @@
+[
+  {
+    "step": 80,
+    "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-80/checkpoint/T1",
+    "screen": {
+      "moving_table": 7,
+      "fixed_table": 7
+    },
+    "development": {
+      "moving_table": 18,
+      "fixed_table": 17
+    },
+    "passed": false,
+    "misses": {
+      "moving_table": [
+        65404,
+        65409
+      ],
+      "fixed_table": [
+        65402,
+        65413,
+        65416
+      ]
+    }
+  },
+  {
+    "step": 200,
+    "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-200/checkpoint/T1",
+    "screen": {
+      "moving_table": 8,
+      "fixed_table": 6
+    },
+    "development": {
+      "moving_table": 20,
+      "fixed_table": 15
+    },
+    "passed": false,
+    "misses": {
+      "moving_table": [],
+      "fixed_table": [
+        65400,
+        65408,
+        65413,
+        65417,
+        65418
+      ]
+    }
+  },
+  {
+    "step": 360,
+    "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-360/checkpoint/T1",
+    "screen": {
+      "moving_table": 7,
+      "fixed_table": 6
+    },
+    "development": {
+      "moving_table": 18,
+      "fixed_table": 18
+    },
+    "passed": true,
+    "misses": {
+      "moving_table": [
+        65406,
+        65407
+      ],
+      "fixed_table": [
+        65411,
+        65413
+      ]
+    }
+  }
+]

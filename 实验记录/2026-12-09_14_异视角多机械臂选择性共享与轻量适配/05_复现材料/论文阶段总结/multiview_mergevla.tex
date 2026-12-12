@@ -1,0 +1,173 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx,booktabs,amsmath}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Latin Modern Roman}}
+\setlength{\intextsep}{6pt}
+\setlength{\textfloatsep}{7pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{2pt}
+\setlength{\floatsep}{5pt}
+\title{\LARGE\bf Adapting a Shared Vision--Language--Action Policy\\to Four Camera Views in LIBERO}
+\author{MergeVLA \quad Experiment 14 \quad December 2026}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{abstract}
+A robot can lose a familiar skill when only its external camera moves. We test whether four LIBERO policies can share their visual and language encoders under this shift. For each task we assign one challenging view and adapt two projectors and the last four action blocks, including the output layers. On 80 paired initial states, this adapter succeeds 72 times, compared with 26 for the unadapted policy and 73 for independently adapted experts. Serving four views in one batch increases end-to-end throughput from 19.04 to 27.32 action chunks per second on one RTX 5880 Ada. The batched simulator succeeds on 69 of the same 80 states. These results concern four trained task--view pairs. The trial leaves generalization to new pairings and physical robots open.
+\end{abstract}
+
+\section{Where can four policies share weights?}
+The choice of shared layers depends on which parts of a policy must change. In our earlier station experiments, sharing the Goal vision--language model (VLM) and action blocks 0--15 yielded 146/160 successes. Extending the prefix to block 19 yielded 148/160 on the same evaluation, against 142/160 for independent experts. In a separate SmolVLA experiment, sharing only the VLM yielded 67/80, versus 63/80 independently and 8/80 after averaging all weights. The policy architecture and evaluation sets differ across these studies.
+
+Experiment 14 changes the external camera while retaining the wrist camera. A direct test of the earlier sharing rule substitutes the Goal VLM and early action blocks into each trained expert. A second approach fixes these shared modules during training so that a smaller set of private weights can adapt to the deployed model. We compare these two procedures on matched simulator states and then measure the cost of serving the resulting policies.
+
+\section{Camera and data protocol}
+\subsection{Selecting four views}
+We rotate the simulator's external camera about a scene target and scale its distance from that target. For one fixed drawer scene we check that the physics state and wrist image are unchanged across the dual-camera settings. The development sweep covers 14 dual-camera settings and five wrist-masked controls, each evaluated on five initial states for each of four LIBERO-Goal tasks. The nominal view succeeds on 18/20 trials. The other 13 dual-camera poses each yield at most 9/20. The masked controls achieve a combined 1/100.
+
+\begin{table}[t]
+\centering
+\caption{Task assignments and camera offsets. Distance is a multiple of the nominal radius. The last column pools all four tasks during view selection.}
+\label{tab:poses}
+\small
+\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{llrrrr}
+\toprule
+Pair & Task & Yaw & Pitch & Dist. & Sweep \\
+\midrule
+T1/V1 & Open middle drawer & $+60^\circ$ & $0^\circ$ & 1.00 & 3/20\\
+T2/V2 & Push plate to stove & $-90^\circ$ & $0^\circ$ & 1.00 & 6/20\\
+T3/V3 & Put bowl on plate & $+45^\circ$ & $+20^\circ$ & 0.85 & 4/20\\
+T4/V4 & Rack wine bottle & $-45^\circ$ & $-12^\circ$ & 1.20 & 5/20\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[t]
+\centering
+\includegraphics[width=.94\columnwidth]{fig4_multiview_mosaic.pdf}
+\caption{The first row shows the same drawer scene from the four selected viewpoints. The lower rows show the final external image for each assigned task at held-out initial state 0. We use the simulator success predicate for scoring.}
+\label{fig:views}
+\end{figure}
+
+We select the lowest-scoring pose within each of four groups defined by yaw sign and the presence of pitch (Table~\ref{tab:poses}). This deliberately difficult sample cannot estimate performance for a random camera installation.
+
+\subsection{Training and evaluation data}
+For each task, the nominal policy generates 16 successful training trajectories and four calibration trajectories. Retries may reuse an initial state with perturbed motion. We replay saved physics states to render the same demonstrations from the assigned views. This preserves the action and wrist observation across renderings. All inputs use the same robot embodiment.
+
+We reserve simulator indices 34--49 for training, 30--33 for calibration, 20--29 for development and 0--19 for testing. The camera sweep uses a subset of development indices. Six methods share 80 held-out task--state pairs. We match the SHA-256 digest of the simulator state before the ten settling steps. Each episode allows up to 300 control steps with an eight-action prediction horizon.
+
+\twocolumn[{
+\centering
+\includegraphics[width=.97\textwidth]{fig1_boundary_probe_audit.pdf}
+\par\smallskip
+\begin{minipage}{.975\textwidth}
+\small \textbf{Fig. 2.} Development sweep and module audit. Green bars indicate the four selected views. The second panel shows the six largest mean absolute changes in the six motion outputs when a single module is restored to its Goal weights. The audit uses calibration frames.
+\end{minipage}
+\par\medskip
+\includegraphics[width=.97\textwidth]{fig2_holdout_efficiency.pdf}
+\par\smallskip
+\begin{minipage}{.975\textwidth}
+\small \textbf{Fig. 3.} Paired evaluation on the four assigned views. Each method sees the same 20 initial states per task. Wilson intervals describe pooled outcomes. The paired tests use discordant episodes.
+\end{minipage}
+\par\vspace{10pt}
+}]
+\setcounter{figure}{3}
+\section{Adaptation and held-out results}
+\subsection{What is trained}
+The independent expert uses rank-8 LoRA on backbone linear layers, trainable action queries, the action head and the proprioceptive projector. The archive calls it \texttt{fullft}. We evaluate the merged checkpoint. Training uses batches of four for up to 480 updates with checkpoint selection on ten development states per task.
+
+The shared-VLM baseline replaces the visual encoder, visual projector, language model, queries and blocks 0--19 with their Goal counterparts after training. The private-vision baseline retains the expert's visual encoder and projector as well as the private action tail and proprioceptive projector. These two policies score 38/80 and 58/80. T2 accounts for much of the remaining deficit, with only 3/20 successes under private vision versus 17/20 independently.
+
+The frozen-trunk adapter trains both projectors, blocks 20--23, final normalization and the output layer from the start. Its 54.10 million trainable parameters occupy 103.18 MiB in bfloat16 per policy. Adding rank-8 vision LoRA increases the private budget to 116.82 MiB. Without vision LoRA, the adapter wins on development success (39/40 versus 35/40) and is selected before testing.
+
+\subsection{What the comparisons establish}
+The adapter succeeds on 72/80 states (90.0\%). It recovers 47 failures of the unadapted policy and loses one success. Relative to private vision it gains 15 and loses one. Adding vision LoRA helps T2 but reduces T3 and T4 success. 
+
+\begin{table}[h]
+\centering
+\caption{Frozen-trunk adapter versus each reference. Wins and losses are paired. Two-sided exact McNemar tests are exploratory and unadjusted.}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrr}
+\toprule
+Reference & Wins & Losses & $p$\\
+\midrule
+Unadapted Goal & 47 & 1 & $<0.001$\\
+Shared VLM & 34 & 0 & $<0.001$\\
+Private vision & 15 & 1 & $<0.001$\\
+Adapter with vision LoRA & 10 & 6 & 0.454\\
+Independent expert & 5 & 6 & 1.000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 72/80 versus 73/80 comparison does not establish equivalence. In a separate T1-only development check, four demonstrations give 10/10 on each selected view. This check cannot establish a general data budget.
+
+\twocolumn[{
+\centering
+\includegraphics[width=.99\textwidth]{fig3_serving_scaling_fleet.pdf}
+\par\smallskip
+\begin{minipage}{.98\textwidth}
+\small \textbf{Fig. 4.} One RTX 5880 Ada serves requests from four camera views. Panels A and B include preprocessing and synchronization. Panel C measures peak tensor allocation in fresh processes with five single-request calls. Crosses indicate out-of-memory failures, with vertical offsets for clarity.
+\end{minipage}
+\par\vspace{10pt}
+}]
+\section{Serving multiple camera views}
+\subsection{Mixed batches}
+The adapter batches visual encoding, language inference and the first 20 action blocks. It routes each request to private projectors and a private tail. Independent experts group requests by task. Private vision uses per-task visual encoders.
+
+For each batch size we warm up ten times and time 30 batches, including preprocessing and synchronization. Network, simulation and queueing costs are excluded. At $B=4$ the adapter delivers $1.43\times$ the independent throughput and reduces p95 by 30.2\%. At $B=16$ the gap narrows to 22.86 versus 22.13 chunks/s.
+
+\begin{table}[h]
+\centering
+\caption{Mixed batch of four. Each row uses four resident policies. Memory is steady tensor allocation in the serving process.}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Method & GiB & Chunks/s & p50 (ms) & p95 (ms) \\
+\midrule
+Independent & 12.03 & 19.04 & 202.49 & 273.81\\
+Private vision & 8.51 & 19.99 & 200.12 & 203.29\\
+Adapter & 3.02 & 27.32 & 132.12 & 191.06\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Numerical and closed-loop checks}
+Across eight batches of four, the largest task-mean motion error against single calls is 0.001005. The maximum absolute error is 0.009766, with no gripper sign changes. Small differences may accumulate under feedback.
+
+Four synchronized LIBERO environments request chunks as their queues empty. They complete 11,344 steps in 276.7 seconds, an aggregate 41.0 steps/s including resets and rendering.
+
+\begin{table}[t]
+\centering
+\caption{Successes for the selected adapter on 20 matched initial states per task. Every state digest matches between runs.}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Execution & T1 & T2 & T3 & T4 & Total\\
+\midrule
+Single environment & 19 & 15 & 20 & 18 & 72/80\\
+Four environments & 20 & 15 & 18 & 16 & 69/80\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The concurrent run gains six successes and loses nine (exact $p=0.607$). The 3.75 percentage point drop warrants further testing on T3 and T4. Both scheduling and server code changed, so the cause remains unresolved.
+
+\subsection{Resident policies and registration}
+At 32 slots the adapter peaks at 6.12 GiB. We cycle four payloads to measure capacity for resident policies. Independent experts peak at 42.88 GiB at 16 and exhaust memory at 32.
+
+In the initial private-vision sweep, copied encoders retained a forward function bound to the CPU prototype. We rebound feature extraction to each GPU replica and reran this branch in isolated workers. The repaired branch peaks at 26.51 GiB for 16 slots and runs out of memory at 32. Figure~4 uses the repaired results.
+
+Registering a fifth adapter for T1/V4 takes 296.89 ms after loading the payload. The first mixed response finishes 457.64 ms after registration starts. Repeating a fixed four-input batch gives identical outputs before and after registration. This serial check leaves request loss under simultaneous arrivals unmeasured.
+
+\section{Scope and next test}
+The frozen-trunk adapter reaches 90.0\% success alone and 86.25\% with four environments. Its largest measured throughput gain over independent experts occurs at batch size four. Each task uses one trained view. A crossed task-by-view study with fresh states could separate task difficulty from camera effects. Moving from simulation to hardware requires camera synchronization, action calibration and a supervised pilot.
+\end{document}

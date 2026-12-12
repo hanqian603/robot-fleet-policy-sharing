@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T3",
+  "sha256": {
+    "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+    "action_head--checkpoint.pt": "c0a83927d7b1985eb619ef1dcb80193eec38fa3d2d0672e66f8b8a378410eec7",
+    "proprio_projector--checkpoint.pt": "2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c",
+    "dataset_statistics.json": "1638226ae6821c8fa019e1a004ae3c0b63bd664eb06c8044009da94e87cf031b",
+    "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+  }
+}

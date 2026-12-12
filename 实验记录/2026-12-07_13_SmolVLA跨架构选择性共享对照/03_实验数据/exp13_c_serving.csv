@@ -1,0 +1,11 @@
+mode,batch_size,throughput_chunks_s,mean_ms,p50_ms,p95_ms,static_vram_gib,peak_vram_gib
+selective_vlm_shared_mixed,1,8.85,112.94,112.85,113.5,1.4626,2.3448
+selective_vlm_shared_mixed,2,9.42,212.4,212.07,215.37,1.4626,2.3713
+selective_vlm_shared_mixed,4,9.74,410.6,409.91,415.24,1.4626,2.4243
+selective_vlm_shared_mixed,8,18.58,430.46,429.9,435.24,1.4626,2.5302
+selective_vlm_shared_mixed,16,33.09,483.57,485.05,490.55,1.4626,2.7426
+independent_seq,1,8.89,112.53,112.27,114.91,3.4402,3.4739
+independent_seq,2,8.92,224.18,223.81,227.14,3.4402,3.4797
+independent_seq,4,8.91,448.73,447.65,454.15,3.4402,3.4915
+independent_seq,8,17.11,467.47,466.85,472.31,3.4402,3.5402
+independent_seq,16,32.13,497.91,497.63,501.85,3.4402,3.6401

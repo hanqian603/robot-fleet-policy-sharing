@@ -1,0 +1,595 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-06 17:09:52.238133: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 17:09:52.265210: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 17:09:52.265314: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 17:09:52.266438: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 17:09:52.271532: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 17:09:53.060924: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Loaded Exp 12-A frozen params: k_end=15, tau_MAE=0.030412, tau_normMAE=0.030412
+=== Stage 1: Sanity + 64-Frame Probe Collection ===
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Spatial/config.json.back.20261206_171009
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Spatial/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[Sanity+Probe][Spatial][T0] ok=1 steps=199 frames=8
+[Sanity+Probe][Spatial][T1] ok=1 steps=109 frames=8
+[Sanity+Probe][Spatial][T2] ok=1 steps=101 frames=8
+[Sanity+Probe][Spatial][T3] ok=1 steps=89 frames=8
+[Sanity+Probe][Spatial][T4] ok=1 steps=129 frames=8
+[Sanity+Probe][Spatial][T5] ok=1 steps=93 frames=8
+[Sanity+Probe][Spatial][T6] ok=1 steps=115 frames=8
+[Sanity+Probe][Spatial][T7] ok=1 steps=120 frames=8
+[Sanity+Probe][Spatial][T8] ok=1 steps=102 frames=8
+[Sanity+Probe][Spatial][T9] ok=1 steps=121 frames=8
+[Sanity Summary][Spatial] ep5 pass=10/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Object/config.json.back.20261206_171117
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Object/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[Sanity+Probe][Object][T0] ok=1 steps=169 frames=8
+[Sanity+Probe][Object][T1] ok=1 steps=137 frames=8
+[Sanity+Probe][Object][T2] ok=1 steps=121 frames=8
+[Sanity+Probe][Object][T3] ok=1 steps=126 frames=8
+[Sanity+Probe][Object][T4] ok=1 steps=144 frames=8
+[Sanity+Probe][Object][T5] ok=1 steps=138 frames=8
+[Sanity+Probe][Object][T6] ok=1 steps=152 frames=8
+[Sanity+Probe][Object][T7] ok=1 steps=133 frames=8
+[Sanity+Probe][Object][T8] ok=1 steps=153 frames=8
+[Sanity+Probe][Object][T9] ok=1 steps=156 frames=8
+[Sanity Summary][Object] ep5 pass=10/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Goal/config.json.back.20261206_171243
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[Sanity+Probe][Goal][T0] ok=1 steps=151 frames=8
+[Sanity+Probe][Goal][T1] ok=1 steps=94 frames=8
+[Sanity+Probe][Goal][T2] ok=1 steps=100 frames=8
+[Sanity+Probe][Goal][T3] ok=1 steps=201 frames=8
+[Sanity+Probe][Goal][T4] ok=1 steps=89 frames=8
+[Sanity+Probe][Goal][T5] ok=1 steps=133 frames=8
+[Sanity+Probe][Goal][T6] ok=1 steps=118 frames=8
+[Sanity+Probe][Goal][T7] ok=1 steps=90 frames=8
+[Sanity+Probe][Goal][T8] ok=1 steps=88 frames=8
+[Sanity+Probe][Goal][T9] ok=1 steps=127 frames=8
+[Sanity Summary][Goal] ep5 pass=10/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Long10/config.json.back.20261206_171336
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Long10/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[Sanity+Probe][Long10][T0] ok=1 steps=298 frames=8
+[Sanity+Probe][Long10][T1] ok=1 steps=270 frames=8
+[Sanity+Probe][Long10][T2] ok=1 steps=259 frames=8
+[Sanity+Probe][Long10][T3] ok=1 steps=236 frames=8
+[Sanity+Probe][Long10][T4] ok=1 steps=308 frames=8
+[Sanity+Probe][Long10][T5] ok=1 steps=246 frames=8
+[Sanity+Probe][Long10][T6] ok=1 steps=227 frames=8
+[Sanity+Probe][Long10][T7] ok=1 steps=270 frames=8
+[Sanity+Probe][Long10][T8] ok=1 steps=405 frames=8
+[Sanity+Probe][Long10][T9] ok=1 steps=269 frames=8
+[Sanity Summary][Long10] ep5 pass=10/10
+Saved /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/exp12b/suite_probe_frames.npz
+=== Stage 2: Mean-VLM & Cross-Suite Offline Probe ===
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Spatial/config.json.back.20261206_171538
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Spatial/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[SuiteOffline][Spatial][Pretrained-VLM][1_v_feat] relF=7.74% mae=0.0459 norm=0.0981 pass_norm=0
+[SuiteOffline][Spatial][Pretrained-VLM][2_v_fused] relF=6.67% mae=0.1644 norm=0.2668 pass_norm=0
+[SuiteOffline][Spatial][Pretrained-VLM][3_v_proj] relF=6.75% mae=0.1741 norm=0.2836 pass_norm=0
+[SuiteOffline][Spatial][Pretrained-VLM][4_lm_early] relF=6.60% mae=0.1772 norm=0.2901 pass_norm=0
+[SuiteOffline][Spatial][Pretrained-VLM][5_lm_mid] relF=6.87% mae=0.1832 norm=0.2968 pass_norm=0
+[SuiteOffline][Spatial][Pretrained-VLM][6_full_vlm_no_aq] relF=7.27% mae=0.1991 norm=0.3112 pass_norm=0
+[SuiteOffline][Spatial][Goal][1_v_feat] relF=8.03% mae=0.0439 norm=0.0923 pass_norm=0
+[SuiteOffline][Spatial][Goal][2_v_fused] relF=8.22% mae=0.1658 norm=0.2712 pass_norm=0
+[SuiteOffline][Spatial][Goal][3_v_proj] relF=8.32% mae=0.1700 norm=0.2763 pass_norm=0
+[SuiteOffline][Spatial][Goal][4_lm_early] relF=8.24% mae=0.1711 norm=0.2765 pass_norm=0
+[SuiteOffline][Spatial][Goal][5_lm_mid] relF=8.71% mae=0.1847 norm=0.2942 pass_norm=0
+[SuiteOffline][Spatial][Goal][6_full_vlm_no_aq] relF=9.24% mae=0.1848 norm=0.3005 pass_norm=0
+[SuiteOffline][Spatial][Goal][7_full_vlm_aq] relF=9.24% mae=0.1852 norm=0.3011 pass_norm=0
+[SuiteOffline][Spatial][Goal][8_vlm_head_kstar] relF=9.24% mae=0.1852 norm=0.3011 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][1_v_feat] relF=6.17% mae=0.0392 norm=0.0870 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][2_v_fused] relF=5.54% mae=0.0685 norm=0.1342 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][3_v_proj] relF=5.61% mae=0.0746 norm=0.1418 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][4_lm_early] relF=5.50% mae=0.0845 norm=0.1562 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][5_lm_mid] relF=5.76% mae=0.1084 norm=0.1913 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][6_full_vlm_no_aq] relF=6.10% mae=0.1461 norm=0.2401 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][7_full_vlm_aq] relF=6.10% mae=0.1463 norm=0.2404 pass_norm=0
+[SuiteOffline][Spatial][Mean-VLM][8_vlm_head_kstar] relF=6.10% mae=0.1463 norm=0.2405 pass_norm=0
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Object/config.json.back.20261206_171805
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Object/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[SuiteOffline][Object][Pretrained-VLM][1_v_feat] relF=7.97% mae=0.0378 norm=0.0901 pass_norm=0
+[SuiteOffline][Object][Pretrained-VLM][2_v_fused] relF=6.34% mae=0.1455 norm=0.2413 pass_norm=0
+[SuiteOffline][Object][Pretrained-VLM][3_v_proj] relF=6.42% mae=0.1673 norm=0.2665 pass_norm=0
+[SuiteOffline][Object][Pretrained-VLM][4_lm_early] relF=6.17% mae=0.1562 norm=0.2508 pass_norm=0
+[SuiteOffline][Object][Pretrained-VLM][5_lm_mid] relF=6.27% mae=0.1610 norm=0.2576 pass_norm=0
+[SuiteOffline][Object][Pretrained-VLM][6_full_vlm_no_aq] relF=6.54% mae=0.1580 norm=0.2510 pass_norm=0
+[SuiteOffline][Object][Goal][1_v_feat] relF=8.26% mae=0.0380 norm=0.0890 pass_norm=0
+[SuiteOffline][Object][Goal][2_v_fused] relF=7.98% mae=0.1406 norm=0.2344 pass_norm=0
+[SuiteOffline][Object][Goal][3_v_proj] relF=8.07% mae=0.1376 norm=0.2309 pass_norm=0
+[SuiteOffline][Object][Goal][4_lm_early] relF=7.92% mae=0.1353 norm=0.2282 pass_norm=0
+[SuiteOffline][Object][Goal][5_lm_mid] relF=8.26% mae=0.1399 norm=0.2409 pass_norm=0
+[SuiteOffline][Object][Goal][6_full_vlm_no_aq] relF=8.69% mae=0.1402 norm=0.2385 pass_norm=0
+[SuiteOffline][Object][Goal][7_full_vlm_aq] relF=8.69% mae=0.1405 norm=0.2383 pass_norm=0
+[SuiteOffline][Object][Goal][8_vlm_head_kstar] relF=8.69% mae=0.1405 norm=0.2383 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][1_v_feat] relF=6.32% mae=0.0336 norm=0.0787 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][2_v_fused] relF=5.36% mae=0.0618 norm=0.1188 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][3_v_proj] relF=5.42% mae=0.0712 norm=0.1325 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][4_lm_early] relF=5.25% mae=0.0831 norm=0.1498 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][5_lm_mid] relF=5.41% mae=0.0945 norm=0.1666 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][6_full_vlm_no_aq] relF=5.68% mae=0.1089 norm=0.1866 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][7_full_vlm_aq] relF=5.68% mae=0.1085 norm=0.1862 pass_norm=0
+[SuiteOffline][Object][Mean-VLM][8_vlm_head_kstar] relF=5.68% mae=0.1084 norm=0.1862 pass_norm=0
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Goal/config.json.back.20261206_172034
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[SuiteOffline][Goal][Pretrained-VLM][1_v_feat] relF=2.20% mae=0.0084 norm=0.0157 pass_norm=1
+[SuiteOffline][Goal][Pretrained-VLM][2_v_fused] relF=4.88% mae=0.1521 norm=0.2409 pass_norm=0
+[SuiteOffline][Goal][Pretrained-VLM][3_v_proj] relF=4.93% mae=0.1575 norm=0.2476 pass_norm=0
+[SuiteOffline][Goal][Pretrained-VLM][4_lm_early] relF=5.01% mae=0.1620 norm=0.2532 pass_norm=0
+[SuiteOffline][Goal][Pretrained-VLM][5_lm_mid] relF=5.42% mae=0.1677 norm=0.2535 pass_norm=0
+[SuiteOffline][Goal][Pretrained-VLM][6_full_vlm_no_aq] relF=5.78% mae=0.1740 norm=0.2708 pass_norm=0
+[SuiteOffline][Goal][Goal][1_v_feat] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][2_v_fused] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][3_v_proj] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][4_lm_early] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][5_lm_mid] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][6_full_vlm_no_aq] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][7_full_vlm_aq] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Goal][8_vlm_head_kstar] relF=0.00% mae=0.0000 norm=0.0000 pass_norm=1
+[SuiteOffline][Goal][Mean-VLM][1_v_feat] relF=3.30% mae=0.0096 norm=0.0174 pass_norm=1
+[SuiteOffline][Goal][Mean-VLM][2_v_fused] relF=4.53% mae=0.0826 norm=0.1363 pass_norm=0
+[SuiteOffline][Goal][Mean-VLM][3_v_proj] relF=4.58% mae=0.0867 norm=0.1424 pass_norm=0
+[SuiteOffline][Goal][Mean-VLM][4_lm_early] relF=4.60% mae=0.1045 norm=0.1683 pass_norm=0
+[SuiteOffline][Goal][Mean-VLM][5_lm_mid] relF=4.93% mae=0.1240 norm=0.1923 pass_norm=0
+[SuiteOffline][Goal][Mean-VLM][6_full_vlm_no_aq] relF=5.26% mae=0.1469 norm=0.2254 pass_norm=0
+[SuiteOffline][Goal][Mean-VLM][7_full_vlm_aq] relF=5.26% mae=0.1469 norm=0.2255 pass_norm=0
+[SuiteOffline][Goal][Mean-VLM][8_vlm_head_kstar] relF=5.26% mae=0.1469 norm=0.2255 pass_norm=0
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Long10/config.json.back.20261206_172300
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Long10/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[SuiteOffline][Long10][Pretrained-VLM][1_v_feat] relF=2.79% mae=0.0085 norm=0.0184 pass_norm=1
+[SuiteOffline][Long10][Pretrained-VLM][2_v_fused] relF=5.63% mae=0.1247 norm=0.2171 pass_norm=0
+[SuiteOffline][Long10][Pretrained-VLM][3_v_proj] relF=5.68% mae=0.1250 norm=0.2169 pass_norm=0
+[SuiteOffline][Long10][Pretrained-VLM][4_lm_early] relF=5.80% mae=0.1260 norm=0.2168 pass_norm=0
+[SuiteOffline][Long10][Pretrained-VLM][5_lm_mid] relF=6.42% mae=0.1275 norm=0.2144 pass_norm=0
+[SuiteOffline][Long10][Pretrained-VLM][6_full_vlm_no_aq] relF=7.00% mae=0.1288 norm=0.2175 pass_norm=0
+[SuiteOffline][Long10][Goal][1_v_feat] relF=3.52% mae=0.0038 norm=0.0077 pass_norm=1
+[SuiteOffline][Long10][Goal][2_v_fused] relF=7.40% mae=0.1177 norm=0.2054 pass_norm=0
+[SuiteOffline][Long10][Goal][3_v_proj] relF=7.48% mae=0.1206 norm=0.2093 pass_norm=0
+[SuiteOffline][Long10][Goal][4_lm_early] relF=7.61% mae=0.1257 norm=0.2167 pass_norm=0
+[SuiteOffline][Long10][Goal][5_lm_mid] relF=8.35% mae=0.1268 norm=0.2162 pass_norm=0
+[SuiteOffline][Long10][Goal][6_full_vlm_no_aq] relF=9.03% mae=0.1298 norm=0.2232 pass_norm=0
+[SuiteOffline][Long10][Goal][7_full_vlm_aq] relF=9.03% mae=0.1300 norm=0.2240 pass_norm=0
+[SuiteOffline][Long10][Goal][8_vlm_head_kstar] relF=9.03% mae=0.1300 norm=0.2240 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][1_v_feat] relF=3.52% mae=0.0090 norm=0.0190 pass_norm=1
+[SuiteOffline][Long10][Mean-VLM][2_v_fused] relF=4.94% mae=0.0883 norm=0.1629 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][3_v_proj] relF=4.99% mae=0.0907 norm=0.1674 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][4_lm_early] relF=5.04% mae=0.0959 norm=0.1754 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][5_lm_mid] relF=5.49% mae=0.1054 norm=0.1887 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][6_full_vlm_no_aq] relF=5.95% mae=0.1157 norm=0.2003 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][7_full_vlm_aq] relF=5.95% mae=0.1156 norm=0.2003 pass_norm=0
+[SuiteOffline][Long10][Mean-VLM][8_vlm_head_kstar] relF=5.95% mae=0.1156 norm=0.2003 pass_norm=0
+Auto-selected Adaptive-Selective plan: {
+  "base": "Mean-VLM",
+  "suite_stages": {
+    "Spatial": "0_independent",
+    "Object": "0_independent",
+    "Goal": "1_v_feat",
+    "Long10": "1_v_feat"
+  },
+  "saved_params": 303230976,
+  "group_counts": {
+    "vision_featurizer": 2,
+    "vision_fused": 0,
+    "vision_projector": 0,
+    "lm_early": 0,
+    "lm_mid": 0,
+    "lm_late": 0,
+    "other": 0,
+    "action_queries": 0
+  },
+  "head_shared_count": 0
+}
+=== Stage 3: Paired Closed-Loop 4-Suite Evaluation (480 rollouts) ===
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Spatial/config.json.back.20261206_172526
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Spatial/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[CrossSuite][Spatial][independent (0_independent)] 29/30
+[CrossSuite][Spatial][fixed_deep_mean (Mean-VLM+GoalHead0-15)] 0/30
+[CrossSuite][Spatial][fixed_full_vlm_mean (Mean-VLM+SpecHead)] 0/30
+[CrossSuite][Spatial][adaptive_selective] exact fallback -> reused Independent (29/30)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Object/config.json.back.20261206_173515
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Object/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[CrossSuite][Object][independent (0_independent)] 30/30
+[CrossSuite][Object][fixed_deep_mean (Mean-VLM+GoalHead0-15)] 0/30
+[CrossSuite][Object][fixed_full_vlm_mean (Mean-VLM+SpecHead)] 0/30
+[CrossSuite][Object][adaptive_selective] exact fallback -> reused Independent (30/30)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Goal/config.json.back.20261206_174528
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[CrossSuite][Goal][independent (0_independent)] 29/30
+[CrossSuite][Goal][fixed_deep_mean (Mean-VLM+GoalHead0-15)] 0/30
+[CrossSuite][Goal][fixed_full_vlm_mean (Mean-VLM+SpecHead)] 0/30
+[CrossSuite][Goal][adaptive_selective (1_v_feat)] 30/30
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Long10/config.json.back.20261206_175838
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Long10/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[CrossSuite][Long10][independent (0_independent)] 29/30
+[CrossSuite][Long10][fixed_deep_mean (Mean-VLM+GoalHead0-15)] 0/30
+[CrossSuite][Long10][fixed_full_vlm_mean (Mean-VLM+SpecHead)] 0/30
+[CrossSuite][Long10][adaptive_selective (1_v_feat)] 29/30
+Exp 12-B Complete: {
+  "k_end": 15,
+  "tau_mae": 0.030412,
+  "tau_norm_mae": 0.030412,
+  "adaptive_plan": {
+    "base": "Mean-VLM",
+    "suite_stages": {
+      "Spatial": "0_independent",
+      "Object": "0_independent",
+      "Goal": "1_v_feat",
+      "Long10": "1_v_feat"
+    },
+    "saved_params": 303230976,
+    "group_counts": {
+      "vision_featurizer": 2,
+      "vision_fused": 0,
+      "vision_projector": 0,
+      "lm_early": 0,
+      "lm_mid": 0,
+      "lm_late": 0,
+      "other": 0,
+      "action_queries": 0
+    },
+    "head_shared_count": 0
+  },
+  "arms": {
+    "independent": {
+      "successes": 117,
+      "n": 120,
+      "rate": 0.975,
+      "wilson_95": [
+        0.9291,
+        0.9915
+      ],
+      "fleet_4_bf16_gib": 10.5304,
+      "paired_vs_ind": {
+        "both": 117,
+        "only_ind": 0,
+        "only_arm": 0,
+        "neither": 3,
+        "mcnemar_p": 1.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        },
+        "Object": {
+          "successes": 30,
+          "n": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8865,
+            1.0
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        },
+        "Goal": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        },
+        "Long10": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        }
+      }
+    },
+    "fixed_deep_mean": {
+      "successes": 0,
+      "n": 120,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.031
+      ],
+      "fleet_4_bf16_gib": 2.9247,
+      "paired_vs_ind": {
+        "both": 0,
+        "only_ind": 117,
+        "only_arm": 0,
+        "neither": 3,
+        "mcnemar_p": 0.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        },
+        "Object": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        },
+        "Goal": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        },
+        "Long10": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        }
+      }
+    },
+    "fixed_full_vlm_mean": {
+      "successes": 0,
+      "n": 120,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.031
+      ],
+      "fleet_4_bf16_gib": 3.5312,
+      "paired_vs_ind": {
+        "both": 0,
+        "only_ind": 117,
+        "only_arm": 0,
+        "neither": 3,
+        "mcnemar_p": 0.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        },
+        "Object": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        },
+        "Goal": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        },
+        "Long10": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        }
+      }
+    },
+    "adaptive_selective": {
+      "successes": 118,
+      "n": 120,
+      "rate": 0.9833,
+      "wilson_95": [
+        0.9413,
+        0.9954
+      ],
+      "fleet_4_bf16_gib": 9.9656,
+      "paired_vs_ind": {
+        "both": 116,
+        "only_ind": 1,
+        "only_arm": 2,
+        "neither": 1,
+        "mcnemar_p": 1.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent_fallback"
+        },
+        "Object": {
+          "successes": 30,
+          "n": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8865,
+            1.0
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent_fallback"
+        },
+        "Goal": {
+          "successes": 30,
+          "n": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8865,
+            1.0
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "1_v_feat"
+        },
+        "Long10": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "1_v_feat"
+        }
+      }
+    }
+  },
+  "elapsed_sec": 4193.5
+}

@@ -1,0 +1,384 @@
+{
+  "trained_from": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4",
+  "base_key": "T4",
+  "task": 4,
+  "action_format": "physical_motion",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "updates": 480,
+  "evaluation_interval": 120,
+  "random_seed": 53,
+  "development_seeds": [
+    65440,
+    65441,
+    65442,
+    65443,
+    65444,
+    65445
+  ],
+  "development_layout_counts": {
+    "moving_table": 6,
+    "fixed_table": 4
+  },
+  "lr_scale": 0.55,
+  "fixed_grasp_focus": false,
+  "match_vision_preprocess": true,
+  "demonstrations": {
+    "moving_table": [
+      "goal-55500.h5",
+      "goal-55501.h5",
+      "goal-55502.h5",
+      "goal-55503.h5",
+      "goal-55504.h5",
+      "goal-55505.h5",
+      "goal-55507.h5",
+      "goal-55508.h5",
+      "goal-55509.h5",
+      "goal-55510.h5",
+      "goal-55511.h5",
+      "goal-55512.h5",
+      "goal-55513.h5",
+      "goal-55514.h5",
+      "goal-55515.h5",
+      "goal-55516.h5",
+      "goal-58600.h5",
+      "goal-58602.h5",
+      "goal-58603.h5",
+      "goal-58604.h5",
+      "goal-58605.h5",
+      "goal-58606.h5",
+      "goal-58607.h5",
+      "goal-58608.h5",
+      "goal-58609.h5",
+      "goal-58610.h5",
+      "goal-58612.h5",
+      "goal-58613.h5",
+      "goal-58614.h5",
+      "goal-58615.h5",
+      "goal-58616.h5",
+      "goal-58617.h5",
+      "goal-58618.h5",
+      "goal-58619.h5",
+      "goal-58620.h5",
+      "goal-58621.h5",
+      "goal-58623.h5",
+      "goal-58624.h5",
+      "goal-58625.h5",
+      "goal-58626.h5"
+    ],
+    "fixed_table": [
+      "goal-59725.h5",
+      "goal-59737.h5",
+      "goal-59743.h5",
+      "goal-59768.h5",
+      "goal-59783.h5",
+      "goal-59808.h5",
+      "goal-59811.h5",
+      "goal-59818.h5",
+      "replay-67000.h5",
+      "replay-67001.h5",
+      "replay-67002.h5",
+      "replay-67003.h5",
+      "replay-67004.h5",
+      "replay-67005.h5",
+      "replay-67006.h5",
+      "replay-67008.h5",
+      "replay-67009.h5",
+      "replay-67011.h5",
+      "replay-67012.h5",
+      "replay-67013.h5",
+      "replay-67014.h5",
+      "replay-67015.h5",
+      "replay-67016.h5",
+      "replay-67017.h5",
+      "replay-67018.h5",
+      "replay-67019.h5",
+      "replay-67020.h5",
+      "replay-67021.h5",
+      "replay-67022.h5",
+      "replay-67023.h5",
+      "replay-67024.h5",
+      "replay-67025.h5",
+      "replay-67026.h5",
+      "replay-67027.h5",
+      "replay-67028.h5",
+      "replay-67029.h5",
+      "replay-67030.h5",
+      "replay-67031.h5",
+      "replay-67032.h5",
+      "replay-67033.h5"
+    ]
+  },
+  "demonstration_seeds": {
+    "moving_table": [
+      55500,
+      55501,
+      55502,
+      55503,
+      55504,
+      55505,
+      55507,
+      55508,
+      55509,
+      55510,
+      55511,
+      55512,
+      55513,
+      55514,
+      55515,
+      55516,
+      58600,
+      58602,
+      58603,
+      58604,
+      58605,
+      58606,
+      58607,
+      58608,
+      58609,
+      58610,
+      58612,
+      58613,
+      58614,
+      58615,
+      58616,
+      58617,
+      58618,
+      58619,
+      58620,
+      58621,
+      58623,
+      58624,
+      58625,
+      58626
+    ],
+    "fixed_table": [
+      59725,
+      59737,
+      59743,
+      59768,
+      59783,
+      59808,
+      59811,
+      59818,
+      67000,
+      67001,
+      67002,
+      67003,
+      67004,
+      67005,
+      67006,
+      67008,
+      67009,
+      67011,
+      67012,
+      67013,
+      67014,
+      67015,
+      67016,
+      67017,
+      67018,
+      67019,
+      67020,
+      67021,
+      67022,
+      67023,
+      67024,
+      67025,
+      67026,
+      67027,
+      67028,
+      67029,
+      67030,
+      67031,
+      67032,
+      67033
+    ]
+  },
+  "demonstration_layout_counts": {
+    "moving_table": 40,
+    "fixed_table": 40
+  },
+  "baseline": {
+    "step": 0,
+    "score": [
+      2,
+      8,
+      -2582
+    ],
+    "layout_counts": {
+      "moving_table": 6,
+      "fixed_table": 2
+    },
+    "details": {
+      "moving_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 119
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 1,
+          "steps": 151
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 298
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 273
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  },
+  "selected": {
+    "step": 120,
+    "score": [
+      4,
+      10,
+      -2146
+    ],
+    "layout_counts": {
+      "moving_table": 6,
+      "fixed_table": 4
+    },
+    "details": {
+      "moving_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 138
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 147
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 136
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 156
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 1,
+          "steps": 151
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 163
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 186
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 162
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 177
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  },
+  "selected_checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4",
+  "selected_checkpoint_key": "T4"
+}

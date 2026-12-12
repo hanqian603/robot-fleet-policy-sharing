@@ -1,0 +1,13 @@
+mode,K,static_alloc_gib,peak_alloc_gib
+independent,1,0.8667,0.8944
+independent,2,1.7245,1.7523
+independent,4,3.4402,3.468
+independent,8,6.8716,6.8994
+independent,16,13.7344,13.7622
+independent,32,27.4601,27.4878
+selective_vlm_shared,1,0.8909,0.9734
+selective_vlm_shared,2,1.0816,1.1641
+selective_vlm_shared,4,1.4633,1.5458
+selective_vlm_shared,8,2.2268,2.3093
+selective_vlm_shared,16,3.7553,3.8378
+selective_vlm_shared,32,6.8128,6.8953

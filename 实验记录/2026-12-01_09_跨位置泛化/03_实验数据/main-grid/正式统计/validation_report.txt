@@ -1,0 +1,30 @@
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\independent\T1.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\independent\T2.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\independent\T3.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\independent\T4.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\merged_goal_base\T1.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\merged_goal_base\T2.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\merged_goal_base\T3.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\merged_goal_base\T4.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\mean\T1.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\mean\T2.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\mean\T3.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\mean\T4.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\original_base\T1.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\original_base\T2.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\original_base\T3.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\original_base\T4.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\multistation\T1.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\multistation\T2.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\multistation\T3.csv : 144 行
+读取 H:\codex_project\mergeVLA\实验记录\2026-12-01_09_跨位置泛化\03_实验数据\main-grid\results\multistation\T4.csv : 144 行
+核心三方法总行数 = 1728 (期望 1728)
+  independent: 576 行 OK
+  merged_goal_base: 576 行 OK
+  mean: 576 行 OK
+  original_base: 576 行 OK
+  multistation: 576 行 OK
+布局 = ['moving_table', 'fixed_table']
+每格恰 8 个冻结种子，种子集合与 cross_station_seeds.json 一致 OK
+逐项哈希配对 OK：576 个 (task,layout,station,seed) 项在 5 个方法间 sim_state/initial_pose 完全一致
+世界偏移、训练工位和 is_home/is_unseen 标记核对 OK

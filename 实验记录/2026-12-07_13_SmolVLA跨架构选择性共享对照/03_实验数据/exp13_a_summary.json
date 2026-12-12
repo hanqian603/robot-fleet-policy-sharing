@@ -1,0 +1,64 @@
+{
+  "elapsed_s": 909.129007101059,
+  "steps_per_task": 400,
+  "batch_size": 16,
+  "vlm_lr": 3e-05,
+  "expert_lr": 0.0001,
+  "overall_dev_successes": 29,
+  "overall_dev_episodes": 40,
+  "overall_dev_rate": 0.725,
+  "tasks": {
+    "T1": {
+      "init_loss_20": 0.3000878818333149,
+      "final_loss_20": 0.08070386163890361,
+      "train_sec": 178.98377084732056,
+      "drift": {
+        "vlm_rel_F": 0.0006098541518667186,
+        "expert_rel_F": 0.017832558519557513,
+        "out_proj_rel_F": 0.006300737794042185
+      },
+      "dev_successes": 6,
+      "dev_episodes": 10,
+      "dev_rate": 0.6
+    },
+    "T2": {
+      "init_loss_20": 0.22237573713064193,
+      "final_loss_20": 0.056067077349871396,
+      "train_sec": 184.44970870018005,
+      "drift": {
+        "vlm_rel_F": 0.0006263936673526653,
+        "expert_rel_F": 0.016725293960909188,
+        "out_proj_rel_F": 0.005876507300691154
+      },
+      "dev_successes": 8,
+      "dev_episodes": 10,
+      "dev_rate": 0.8
+    },
+    "T3": {
+      "init_loss_20": 0.2068111840635538,
+      "final_loss_20": 0.0328877211548388,
+      "train_sec": 181.44390726089478,
+      "drift": {
+        "vlm_rel_F": 0.0005414641475326329,
+        "expert_rel_F": 0.015173188039087423,
+        "out_proj_rel_F": 0.0055906320537523375
+      },
+      "dev_successes": 9,
+      "dev_episodes": 10,
+      "dev_rate": 0.9
+    },
+    "T4": {
+      "init_loss_20": 0.2282410252839327,
+      "final_loss_20": 0.056380020827054976,
+      "train_sec": 187.06946539878845,
+      "drift": {
+        "vlm_rel_F": 0.0005373704928112043,
+        "expert_rel_F": 0.016042360139719842,
+        "out_proj_rel_F": 0.006468855313052484
+      },
+      "dev_successes": 6,
+      "dev_episodes": 10,
+      "dev_rate": 0.6
+    }
+  }
+}

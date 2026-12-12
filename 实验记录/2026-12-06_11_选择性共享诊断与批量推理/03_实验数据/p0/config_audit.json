@@ -1,0 +1,94 @@
+{
+  "goal": {
+    "norm_stats_keys": [
+      "austin_buds_dataset_converted_externally_to_rlds",
+      "austin_sailor_dataset_converted_externally_to_rlds",
+      "austin_sirius_dataset_converted_externally_to_rlds",
+      "bc_z",
+      "berkeley_autolab_ur5",
+      "berkeley_cable_routing",
+      "berkeley_fanuc_manipulation",
+      "bridge_orig",
+      "cmu_stretch",
+      "dlr_edan_shared_control_converted_externally_to_rlds",
+      "dobbe",
+      "fmb_dataset",
+      "fractal20220817_data",
+      "furniture_bench_dataset_converted_externally_to_rlds",
+      "iamlab_cmu_pickup_insert_converted_externally_to_rlds",
+      "jaco_play",
+      "kuka",
+      "nyu_franka_play_dataset_converted_externally_to_rlds",
+      "roboturk",
+      "stanford_hydra_dataset_converted_externally_to_rlds",
+      "taco_play",
+      "toto",
+      "ucsd_kitchen_dataset_converted_externally_to_rlds",
+      "utaustin_mutex",
+      "viola"
+    ],
+    "num_tensors": 982,
+    "aq_shape": [
+      64,
+      896
+    ]
+  },
+  "tasks": {
+    "T1": {
+      "num_tensors": 982,
+      "aq_shape": [
+        64,
+        896
+      ],
+      "stats_keys": [
+        "T1"
+      ],
+      "action_stats_match_goal_schema": true,
+      "head_tensors": 464,
+      "projector_tensors": 4,
+      "hidden_size": 896
+    },
+    "T2": {
+      "num_tensors": 982,
+      "aq_shape": [
+        64,
+        896
+      ],
+      "stats_keys": [
+        "T2"
+      ],
+      "action_stats_match_goal_schema": true,
+      "head_tensors": 464,
+      "projector_tensors": 4,
+      "hidden_size": 896
+    },
+    "T3": {
+      "num_tensors": 982,
+      "aq_shape": [
+        64,
+        896
+      ],
+      "stats_keys": [
+        "T3"
+      ],
+      "action_stats_match_goal_schema": true,
+      "head_tensors": 464,
+      "projector_tensors": 4,
+      "hidden_size": 896
+    },
+    "T4": {
+      "num_tensors": 982,
+      "aq_shape": [
+        64,
+        896
+      ],
+      "stats_keys": [
+        "T4"
+      ],
+      "action_stats_match_goal_schema": true,
+      "head_tensors": 464,
+      "projector_tensors": 4,
+      "hidden_size": 896
+    }
+  }
+}

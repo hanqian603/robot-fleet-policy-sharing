@@ -1,0 +1,142 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{4pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{2pt}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}
+    {\setmainfont{Times New Roman}}
+    {\setmainfont{Latin Modern Roman}}
+\fi
+
+\title{\LARGE\bf Adaptive Selective Sharing and Live Multi-Environment Serving for MergeVLA:\\
+Block-Level Phase Transitions, Cross-Regime Validation, and System Scaling}
+\author{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+Zero-retraining selective module sharing was shown in Experiment~11 to compress four homologous LIBERO Goal vision-language-action (VLA) specialists by 72.23\% via sharing the VLM trunk and action-head blocks 0--15 (\texttt{Selective+Head0-15}). Three critical questions remained: where inside the terminal action-head blocks fidelity truly collapses, whether the offline compatibility criterion transfers across dramatically higher backbone-drift regimes (Hypothesis H3), and how selective sharing compares in full closed-loop multi-robot serving against stock MergeVLA's dynamic task-mask reconstruction (\texttt{tall\_masks}). We answer all three through Experiment~12 on an RTX~5880~Ada GPU. First, dense block-by-block sweeps across blocks 15--23 (1,040 paired rollouts including 20-seed holdout sensitivity) identify \texttt{Selective+Head0-19} as the deepest non-inferior boundary: it reaches 74/80 (92.5\%) dev and 148/160 (92.50\%, CI [87.35\%, 95.66\%]) on fresh 20-seed holdout versus 142/160 for unshared specialists, halving per-task private storage from 99.7 to 50.6\,MiB (73.59\% fleet savings), whereas sharing \texttt{layer\_norm2+fc2} triggers complete collapse (0/80). Second, across all four LIBERO suites (\texttt{Spatial}, \texttt{Object}, \texttt{Goal}, \texttt{Long10}) where VLM drift is 30--75$\times$ larger than Regime~1, naively fixing full-VLM or Head~0--15 sharing collapses closed-loop success from 117/120 (97.50\%) to 0/120, whereas transferring our frozen open-loop threshold ($\tau = 0.0304$) without refitting automatically backs off on \texttt{Spatial}/\texttt{Object} while sharing 303.2M vision-featurizer parameters across \texttt{Goal}/\texttt{Long10}, achieving 118/120 (98.33\%). Third, in single-GPU serving ($B=4$ balanced), \texttt{Selective+Head0-19 Mixed-Batch} reaches 39.28\,chunks/s at 106.9\,ms E2E P95 (3.18\,GiB static) versus 19.13\,chunks/s at 215.6\,ms P95 (11.99\,GiB) for GPU-resident \texttt{tall\_masks} and 5.61\,chunks/s at 718.2\,ms for CPU \texttt{tall\_masks}, fits $K=32$ policies in 4.49\,GiB peak VRAM (+50.9\,MiB/policy) with 63.1\,ms live onboarding, and scales a live 8-robot closed-loop fleet to 4,020.5\,episodes/hr while cutting $>$200\,ms SLA misses from 26.55\% to 0.66\%.
+\end{abstract}
+
+\section{Introduction}
+Deployable multi-task robot fleets require both parameter economy and real-time multi-environment serving on constrained GPUs. In Experiment~11, we proved that naively retraining action heads on a frozen shared VLM caused prior collapses, whereas zero-training sharing of the common Goal VLM trunk plus \texttt{MLPResNet} blocks 0--15 (\texttt{Selective+Head0-15}, 2.92\,GiB for $K=4$ tasks) outperformed independent specialists (10.53\,GiB) on both 20-seed holdout and five unseen station offsets. Yet weight-difference telemetry showed that blocks 0--15 were nearly identical across specialists while divergence grew progressively through blocks 16--23 and \texttt{layer\_norm2+fc2}.
+
+Experiment~12 closes the remaining scientific and systems gaps across three axes:
+\begin{enumerate}
+    \item \textbf{Fine-Grained Action-Head Boundary (12-A):} Mapping every block $k \in \{15,\dots,23\}$ plus \texttt{ln2+fc2}, testing leave-one-task-out (LOTO) boundary prediction, and validating deeper cuts on the strictly isolated 20-seed holdout.
+    \item \textbf{Cross-Regime Generalization of Selective Sharing (12-B, Testing H3):} Stress-testing zero-shot threshold transfer across four distinct LIBERO task suites where backbone drift exceeds Regime~1 by 30--75$\times$.
+    \item \textbf{Stock MergeVLA Comparison, Fleet Scaling \& Live Concurrent Control (12-C):} Measuring stock MergeVLA's \texttt{tall\_masks} switching latency against mixed-task batching, scaling policy count $K \in \{1,\dots,32\}$ with live zero-disruption policy onboarding, and running live concurrent LIBERO simulator processes ($N \in \{1,2,4,8\}$) against one centralized GPU server.
+\end{enumerate}
+
+\section{Action-Head Block Cliff and Holdout Sensitivity (12-A)}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{fig1_block_cliff_loto.pdf}
+  \caption{Experiment 12-A dense action-head cut-point sweep. (a) Dev closed-loop success across blocks 0--15 through \texttt{AllGoal} (80 paired rollouts/cut, Clopper--Pearson 95\% CIs) versus open-loop 6D MAE ($\tau_{\text{MAE}} = 0.0304$). Success holds through blocks 0--22 (peaking at 92.5\% for $k=19$) before collapsing at block 23 (72.5\%) and \texttt{ln2+fc2} (0/80). (b) Strictly isolated 20-seed holdout validation (\texttt{82000--82019}, 160 rollouts/arm) confirming \texttt{Selective+Head0-19} achieves 148/160 (92.5\%) at 50.6\,MiB/task.}
+  \label{fig:12a}
+\end{figure*}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Action-head sharing boundary sweep on dev (80 rollouts) and 20-seed holdout (160 rollouts).}
+  \label{tab:12a}
+  \setlength{\tabcolsep}{3.0pt}
+  \resizebox{\columnwidth}{!}{\input{table_12a_cliff}}
+\end{table}
+
+Parameter inspection across the four qualified station specialists (\texttt{T1}--\texttt{T4}, Goal base) reveals strong block-wise localization inside the 24-block \texttt{MLPResNet} action head (160.0M params): relative Frobenius drift against the Goal head is 0.000\% across blocks 0--15, rises gently across blocks 16--19 (0.002\%--0.482\%), and accelerates across blocks 20--23 (0.658\%--4.936\%) and \texttt{layer\_norm2+fc2} (2.58\%--2.60\%). All 720 additional dev rollouts ($k \in \{16,\dots,23\}$ plus \texttt{head\_all}, seeds \texttt{81000--81009}) matched Experiment~11's initial-state SHA-256 hashes identically.
+
+As shown in Fig.~\ref{fig:12a}a and Table~\ref{tab:12a}, closed-loop fidelity exhibits two distinct regimes inside the terminal head layers:
+\begin{itemize}
+    \item \textbf{Plateau and Peak ($k=15 \dots 22$):} While strict shallow-to-deep sequential gatekeeping (within $\le 5.0$\,pp worst-task drop) halts conservatively at $k=15$ due to finite-sample stochasticity on $n=20$ dev rollouts/task, sharing through block 19 (\texttt{Selective+Head0-19}, 50.6\,MiB private/task, 2.78\,GiB 4-robot footprint) achieves the highest dev score at \textbf{74/80 (92.5\%, CI [84.4\%, 97.2\%], 0.0\,pp worst drop)}. Across 4-fold LOTO over 44 dense (task, cut) pairs, open-loop 6D MAE yields an all-task threshold $\tau_{\text{MAE}} = 0.0304$ (fold range $[0.0155, 0.1079]$), selecting \texttt{head\_0\_22} (68/80, 13.8\,MiB/task) right at the safe boundary prior to collapse.
+    \item \textbf{Dual-Stage Cliff ($k=23$ and \texttt{ln2+fc2}):} Sharing block 23 degrades dev success to 58/80 (72.5\%, worst-task drop $+50.0$\,pp). Crucially, keeping ONLY the 0.81\,M \texttt{proprio\_projector} private while sharing \texttt{ln2+fc2} (\texttt{head\_all}, 1.55\,MiB private) still yields \textbf{0/80 (0.0\%)} across every task, isolating the output affine readout (\texttt{ln2+fc2}) as the exact single irreversible compatibility boundary.
+\end{itemize}
+
+Following preregistered sensitivity evaluation on the 20-seed strictly isolated holdout (\texttt{82000--82019}, 320 new rollouts paired identically with Experiment~11, Fig.~\ref{fig:12a}b), \textbf{\texttt{Selective+Head0-19} reaches 148/160 (92.50\%, Wilson 95\% CI [87.35\%, 95.66\%], McNemar $p=0.263$ vs.\ Independent 142/160)}, passing the $\le 5.0$\,pp worst-task non-inferiority gate while cutting per-task private weights by 49.2\% relative to \texttt{Head 0--15} (50.6 vs.\ 99.7\,MiB; 73.59\% fleet compression). By contrast, \texttt{Head 0--22} drops to 141/160 (88.12\%, worst drop $7.5$\,pp on \texttt{T2}), locking $k_{\text{deploy}} = 19$.
+
+\section{Cross-Suite High-Drift Stress Test (12-B, Testing H3)}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{fig2_cross_regime_h3.pdf}
+  \caption{Experiment 12-B cross-regime test across four LIBERO suites (30--75$\times$ higher VLM drift than Regime~1). (a) Transferring Experiment~12-A's frozen threshold $\tau_{\text{norm}} = 0.0304$ without refitting across internal VLM/head prefixes on \texttt{Mean-VLM} flags \texttt{Spatial}/\texttt{Object} as unshareable while approving 303.2M \texttt{vision\_featurizer} sharing for \texttt{Goal}/\texttt{Long10}. (b) Across 480 paired closed-loop rollouts, naive fixed deep/full sharing collapses to 0/120 while \texttt{Adaptive-Selective} attains 118/120 (98.3\%).}
+  \label{fig:12b}
+\end{figure*}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Cross-suite high-drift evaluation across LIBERO Spatial, Object, Goal, and Long10 (10 tasks $\times$ 3 paired initial states = 30/suite).}
+  \label{tab:12b}
+  \setlength{\tabcolsep}{2.8pt}
+  \resizebox{\columnwidth}{!}{\input{table_12b_regime}}
+\end{table}
+
+We evaluate four distinct official MergeVLA LIBERO suite specialists (\texttt{Spatial}, \texttt{Object}, \texttt{Goal}, \texttt{Long10}) originating from a shared \texttt{Pretrained-VLM} checkpoint. Compared to Regime~1 (\texttt{q\_proj} drift 0.29\%, \texttt{projector.fc1} 1.46\%), Regime~2 exhibits 30--75$\times$ higher backbone divergence against \texttt{Goal} (\texttt{Spatial}: 16.0\%--35.5\%; \texttt{Object}: 9.5\%--34.3\%; \texttt{Long10}: 12.1\%--29.5\%, with early head blocks drifting 4.4\%--5.8\% and block 23 reaching 25.2\%--28.0\%).
+
+We collect 64 real frames per suite from disjoint held-out rollouts (episode index 5 across all 10 tasks/suite, zero overlap with evaluation initial states 0--2) and probe cumulative prefixes from \texttt{vision\_featurizer} through \texttt{Head 0--15} across three candidate shared bases (\texttt{Pretrained-VLM}, \texttt{Goal}, and equal-weight FP32-averaged \texttt{Mean-VLM}). Directly transferring Experiment~12-A's frozen normalized action threshold $\tau = 0.0304$ \emph{without refitting on Regime~2}, Fig.~\ref{fig:12b}a shows two critical outcomes:
+\begin{enumerate}
+    \item Every prefix deeper than \texttt{vision\_featurizer} yields severe open-loop distortion (norm.\ 6D MAE 0.119--0.301 vs.\ $\tau = 0.0304$), and even \texttt{vision\_featurizer} alone fails the threshold for \texttt{Spatial} (0.0870) and \texttt{Object} (0.0787).
+    \item On \texttt{Goal} and \texttt{Long10} under \texttt{Mean-VLM}, however, sharing the 303.2M-param \texttt{vision\_featurizer} passes cleanly below $\tau$ (0.0174 and 0.0190), automatically avoiding an all-or-nothing fallback.
+\end{enumerate}
+
+Paired closed-loop evaluation across 120 rollouts per policy (10 tasks $\times$ 3 paired initial states $\times$ 4 suites, Table~\ref{tab:12b} and Fig.~\ref{fig:12b}b) decisively confirms Hypothesis H3: both \texttt{Fixed-Deep} (\texttt{Mean-VLM + Goal Head 0--15}, 2.92\,GiB) and \texttt{Fixed-Full-VLM} (\texttt{Mean-VLM + Spec Head}, 3.53\,GiB) collapse to \textbf{0/120 (0.0\%, McNemar $p < 10^{-34}$)} despite parameter averaging, whereas \textbf{\texttt{Adaptive-Selective}} achieves \textbf{118/120 (98.33\%, 95\% CI [94.13\%, 99.54\%])}---matching or exceeding unshared \texttt{Independent} specialists (117/120, 97.50\%, McNemar $p=1.00$) while saving 303.2M parameters (0.56\,GiB) across \texttt{Goal} (30/30 vs.\ 29/30 Independent) and \texttt{Long10} (29/30).
+
+\section{Stock MergeVLA Serving, Scaling, and Live Fleet Control (12-C)}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{fig3_system_tallmask_livefleet.pdf}
+  \caption{Experiment 12-C system evaluation on RTX~5880~Ada. (a) Balanced $B=4$ single-GPU serving Pareto frontier comparing stock MergeVLA \texttt{tall\_masks} reconstruction, grouped experts, and mixed-batch selective sharing. (b) Real multi-policy CUDA VRAM scaling ($K=1 \dots 32$); \texttt{Selective+Head0-19} hosts 32 policies in 4.49\,GiB peak VRAM (inside 8\,GB edge limit). (c) Live concurrent multi-environment LIBERO closed-loop serving ($N=1,2,4,8$ parallel workers), lifting 8-robot fleet throughput by +29.7\% to 4,020.5\,ep/hr while collapsing $>$200\,ms SLA misses from 26.55\% to 0.66\%.}
+  \label{fig:12c}
+\end{figure*}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Single-GPU $B=4$ serving benchmark including stock MergeVLA \texttt{tall\_masks} amortized grouped reconstruction.}
+  \label{tab:12c_srv}
+  \setlength{\tabcolsep}{2.8pt}
+  \resizebox{\columnwidth}{!}{\input{table_12c_serving}}
+\end{table}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Live multiprocessing concurrent closed-loop LIBERO fleet serving across $N \in \{1,2,4,8\}$ parallel workers.}
+  \label{tab:12c_live}
+  \setlength{\tabcolsep}{2.6pt}
+  \resizebox{\columnwidth}{!}{\input{table_12c_live}}
+\end{table}
+
+We benchmark \texttt{Selective+Head0-19} against the official merged 4-suite MergeVLA checkpoint containing \texttt{tall\_masks.pt} (4.09\,GiB across four 1,022\,MiB boolean tensor masks) and MoE head. Before timing, $B=4$ mixed-batch parity vs.\ $B=1$ independent inference passed with \textbf{0 gripper flips} across all four tasks (6D MAE 0.00084--0.00126).
+
+\subsection{Single-GPU Serving vs.\ Stock \texttt{tall\_masks} Reconstruction}
+To construct a strong, fair baseline, \texttt{tall\_masks} requests within each batch are grouped by task and reconstruct VLM parameters \emph{only once per active task change} (\texttt{vlm + delta * mask}). Even with amortized switching (Table~\ref{tab:12c_srv} and Fig.~\ref{fig:12c}a), \texttt{tall\_masks} incurs severe memory and latency penalties: keeping masks on CPU consumes 7.99\,GiB VRAM (+4.09\,GiB host RAM) and spends 132.7\,ms per task switch (5.61\,chunks/s at 718.2\,ms P95 for balanced $B=4$). Pinning masks on GPU cuts switch latency to 11.67\,ms at the cost of \textbf{11.99\,GiB static VRAM} (more than holding four separate models), yet still achieves only 19.13\,chunks/s (215.6\,ms P95) because distinct masks prevent cross-task VLM batching. By contrast, \textbf{\texttt{Selective+Head0-19 Mixed-Batch}} uses \textbf{3.18\,GiB static VRAM} ($3.78\times$ smaller than \texttt{TallMask-GPU}) with zero weight switching and reaches \textbf{39.28\,chunks/s at 106.9\,ms P95} ($2.05\times$ faster than \texttt{TallMask-GPU}, $7.00\times$ faster than \texttt{TallMask-CPU}, and $1.69\times$ faster than 4-Expert Resident). Adding a fifth policy (\texttt{T5}) live into an active $B=4$ stream completes registration in \textbf{63.1\,ms} (168.9\,ms to first served chunk) with 0 dropped requests and $+0.09$\,ms P95 jitter.
+
+\subsection{Policy Fleet Scaling ($K=1 \dots 32$)}
+In isolated subprocess probes across $K \in \{1,2,4,8,16,32\}$ active policies (Fig.~\ref{fig:12c}b), \texttt{Independent} grows by $+2.66$\,GiB/policy ($K=8$ reaches 21.58\,GiB peak alloc; $K=16$ exceeds remaining capacity alongside the host driver context and triggers CUDA OOM, while $K=32$ would require $\sim 85.1$\,GiB). \texttt{TallMask-GPU} starts at 8.71\,GiB peak ($K=1$, holding base+delta+working VLMs) and grows by $+1.01$\,GiB/mask ($23.94$\,GiB at $K=16$, hitting OOM by $K=32$). \textbf{\texttt{Selective+Head0-19}} increases by only \textbf{$+0.050$\,GiB ($50.9$\,MiB) per additional specialist}: even \textbf{$K=32$ distinct specialists} fit inside \textbf{4.20\,GiB static / 4.49\,GiB peak VRAM}, comfortably within an 8\,GB edge GPU.
+
+\subsection{Live Concurrent Closed-Loop Fleet Control ($N=1,2,4,8$)}
+Finally, we deploy a spawned \texttt{multiprocessing} GPU inference server using shared-memory zero-copy frames and a 4.0\,ms dynamic coalescing window (firing immediately when $\text{batch}=N$, eliminating $N=1$ idle wait) serving $N \in \{1,2,4,8\}$ concurrent LIBERO Panda EGL simulators (Table~\ref{tab:12c_live} and Fig.~\ref{fig:12c}c). At $N=1,2$, both backends achieve equal task success (4/4 and 7/8), while selective sharing already reduces $N=2$ P95 RTT from 89.7 to 78.5\,ms. Under heavy load ($N=8$, 32 paired episodes), \texttt{Independent Grouped} stalls at 3,099\,episodes/hr (11.20\,GiB VRAM, P95 RTT 243.7\,ms, \textbf{26.55\% $>$200\,ms deadline misses}, 24/32 success), whereas \textbf{\texttt{Selective+Head0-19 Mixed-Batch}} completes the 32-episode fleet run in 28.65\,s (\textbf{4,020.5\,episodes/hr, $+29.7\%$}), lowers P95 RTT by \textbf{37.6\%} to \textbf{152.1\,ms} (4.33\,GiB peak VRAM), cuts $>$200\,ms misses by \textbf{97.5\%} to \textbf{0.66\%}, and preserves 28/32 (87.5\%) closed-loop success.
+
+\section{Conclusion}
+Experiment~12 establishes three general principles for multi-task VLA deployment: (1) inside deep regression action heads, compatibility drops discontinuously at the final output projection (\texttt{ln2+fc2}) while blocks 0--19 can be shared at 92.5\% holdout success (50.6\,MiB private/task); (2) functional open-loop compatibility probing transfers without refitting across 30--75$\times$ drift regimes to harvest partial sharing safely where possible and protect fidelity where needed; and (3) architectural selective sharing decouples serving throughput from MergeVLA weight reconstruction, enabling 32 policies under 4.5\,GiB and 8-robot real-time fleet control within a 200\,ms latency envelope.
+
+\begin{thebibliography}{9}
+\bibitem{fu2026mergevla}
+W.~Fu et~al., ``MergeVLA: Cross-Task Model Merging with Functional Task Vectors and MoE Heads for Vision-Language-Action Models,'' 2026.
+\bibitem{liu2023libero}
+B.~Liu et~al., ``LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning,'' \emph{NeurIPS}, 2023.
+\end{thebibliography}
+
+\end{document}

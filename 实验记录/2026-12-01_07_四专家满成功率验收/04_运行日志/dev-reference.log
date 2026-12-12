@@ -1,0 +1,43 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table reference 0 5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table reference 1 7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table reference 10 358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table reference 11 aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table reference 0 5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table reference 1 7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table reference 10 358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b 7 1 
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table reference 11 aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead 7 1 
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table reference 0 cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table reference 1 5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table reference 10 4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table reference 11 701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table reference 0 cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table reference 1 5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table reference 10 4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013 7 0 
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table reference 11 701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd 7 0 
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+3 put_the_bowl_on_the_plate 3 moving_table reference 0 66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd 7 1 
+3 put_the_bowl_on_the_plate 3 moving_table reference 1 458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb 7 1 
+3 put_the_bowl_on_the_plate 3 moving_table reference 10 a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2 7 1 
+3 put_the_bowl_on_the_plate 3 moving_table reference 11 fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506 7 1 
+3 put_the_bowl_on_the_plate 3 fixed_table reference 0 66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd 7 1 
+3 put_the_bowl_on_the_plate 3 fixed_table reference 1 458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb 7 1 
+3 put_the_bowl_on_the_plate 3 fixed_table reference 10 a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2 7 1 
+3 put_the_bowl_on_the_plate 3 fixed_table reference 11 fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506 7 1 
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+4 put_the_wine_bottle_on_the_rack 4 moving_table reference 0 c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654 7 1 
+4 put_the_wine_bottle_on_the_rack 4 moving_table reference 1 f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483 7 1 
+4 put_the_wine_bottle_on_the_rack 4 moving_table reference 10 2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c 7 1 
+4 put_the_wine_bottle_on_the_rack 4 moving_table reference 11 1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518 7 1 
+4 put_the_wine_bottle_on_the_rack 4 fixed_table reference 0 c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654 7 1 
+4 put_the_wine_bottle_on_the_rack 4 fixed_table reference 1 f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483 7 1 
+4 put_the_wine_bottle_on_the_rack 4 fixed_table reference 10 2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c 7 1 
+4 put_the_wine_bottle_on_the_rack 4 fixed_table reference 11 1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518 7 1 

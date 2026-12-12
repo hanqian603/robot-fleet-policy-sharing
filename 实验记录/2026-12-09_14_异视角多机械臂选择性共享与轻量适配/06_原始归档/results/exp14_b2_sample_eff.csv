@@ -1,0 +1,13 @@
+variant,task_label,view_id,n_demos,dev_successes,dev_episodes,dev_rate,train_sec
+proj_headtail,T1,V1,4,10,10,1.0,61.9
+proj_headtail,T1,V1,8,10,10,1.0,211.0
+proj_headtail,T1,V1,16,10,10,1.0,244.4
+proj_headtail,T1,V2,4,10,10,1.0,251.1
+proj_headtail,T1,V2,8,10,10,1.0,57.0
+proj_headtail,T1,V2,16,10,10,1.0,250.0
+proj_headtail,T1,V3,4,10,10,1.0,222.0
+proj_headtail,T1,V3,8,10,10,1.0,57.0
+proj_headtail,T1,V3,16,10,10,1.0,135.1
+proj_headtail,T1,V4,4,10,10,1.0,218.0
+proj_headtail,T1,V4,8,10,10,1.0,147.2
+proj_headtail,T1,V4,16,8,10,0.8,240.4

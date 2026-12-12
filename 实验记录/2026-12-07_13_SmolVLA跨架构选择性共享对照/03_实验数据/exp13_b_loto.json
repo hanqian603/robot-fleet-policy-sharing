@@ -1,0 +1,292 @@
+{
+  "independent_dev_rate": 0.725,
+  "selected_selective_best": "vlm_only",
+  "dev_sweep_summary": {
+    "independent": {
+      "successes": 29,
+      "n": 40,
+      "rate": 0.725,
+      "tasks": {
+        "T1": 6,
+        "T2": 8,
+        "T3": 9,
+        "T4": 6
+      }
+    },
+    "vlm_only": {
+      "successes": 32,
+      "n": 40,
+      "rate": 0.8,
+      "tasks": {
+        "T1": 9,
+        "T2": 8,
+        "T3": 10,
+        "T4": 5
+      }
+    },
+    "vlm_exp_0_3": {
+      "successes": 25,
+      "n": 40,
+      "rate": 0.625,
+      "tasks": {
+        "T1": 9,
+        "T2": 1,
+        "T3": 10,
+        "T4": 5
+      }
+    },
+    "vlm_exp_0_7": {
+      "successes": 26,
+      "n": 40,
+      "rate": 0.65,
+      "tasks": {
+        "T1": 8,
+        "T2": 2,
+        "T3": 10,
+        "T4": 6
+      }
+    },
+    "vlm_exp_0_11": {
+      "successes": 18,
+      "n": 40,
+      "rate": 0.45,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 8,
+        "T4": 7
+      }
+    },
+    "vlm_exp_0_13": {
+      "successes": 10,
+      "n": 40,
+      "rate": 0.25,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 5,
+        "T4": 5
+      }
+    },
+    "vlm_exp_0_15": {
+      "successes": 5,
+      "n": 40,
+      "rate": 0.125,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 3,
+        "T4": 2
+      }
+    },
+    "vlm_exp_all_no_out": {
+      "successes": 7,
+      "n": 40,
+      "rate": 0.175,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 7,
+        "T4": 0
+      }
+    },
+    "full_mean": {
+      "successes": 6,
+      "n": 40,
+      "rate": 0.15,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 6,
+        "T4": 0
+      }
+    }
+  },
+  "cut_meta": {
+    "independent": {
+      "shared_params_M": 0.0,
+      "private_mib_bf16": 858.395,
+      "fleet4_gib_bf16": 3.3531,
+      "sharing_ratio": 0.0,
+      "mean_mae_6d": 0.0,
+      "mean_grip_flip": 0.0,
+      "per_task_mae_6d": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T3": 0.0,
+        "T4": 0.0
+      }
+    },
+    "vlm_only": {
+      "shared_params_M": 350.1652,
+      "private_mib_bf16": 190.5079,
+      "fleet4_gib_bf16": 1.3964,
+      "sharing_ratio": 0.5835,
+      "mean_mae_6d": 0.008862,
+      "mean_grip_flip": 0.00625,
+      "per_task_mae_6d": {
+        "T1": 0.009812,
+        "T2": 0.00957,
+        "T3": 0.00755,
+        "T4": 0.008516
+      }
+    },
+    "vlm_exp_0_3": {
+      "shared_params_M": 374.7265,
+      "private_mib_bf16": 143.6609,
+      "fleet4_gib_bf16": 1.2592,
+      "sharing_ratio": 0.6245,
+      "mean_mae_6d": 0.015841,
+      "mean_grip_flip": 0.007187,
+      "per_task_mae_6d": {
+        "T1": 0.018144,
+        "T2": 0.016586,
+        "T3": 0.013796,
+        "T4": 0.014839
+      }
+    },
+    "vlm_exp_0_7": {
+      "shared_params_M": 399.2877,
+      "private_mib_bf16": 96.814,
+      "fleet4_gib_bf16": 1.1219,
+      "sharing_ratio": 0.6654,
+      "mean_mae_6d": 0.019582,
+      "mean_grip_flip": 0.008438,
+      "per_task_mae_6d": {
+        "T1": 0.026519,
+        "T2": 0.018538,
+        "T3": 0.016404,
+        "T4": 0.016866
+      }
+    },
+    "vlm_exp_0_11": {
+      "shared_params_M": 423.849,
+      "private_mib_bf16": 49.9671,
+      "fleet4_gib_bf16": 0.9847,
+      "sharing_ratio": 0.7063,
+      "mean_mae_6d": 0.025343,
+      "mean_grip_flip": 0.011562,
+      "per_task_mae_6d": {
+        "T1": 0.036948,
+        "T2": 0.023684,
+        "T3": 0.020534,
+        "T4": 0.020208
+      }
+    },
+    "vlm_exp_0_13": {
+      "shared_params_M": 436.1297,
+      "private_mib_bf16": 26.5436,
+      "fleet4_gib_bf16": 0.916,
+      "sharing_ratio": 0.7268,
+      "mean_mae_6d": 0.030349,
+      "mean_grip_flip": 0.012813,
+      "per_task_mae_6d": {
+        "T1": 0.042576,
+        "T2": 0.029706,
+        "T3": 0.024402,
+        "T4": 0.024711
+      }
+    },
+    "vlm_exp_0_14": {
+      "shared_params_M": 442.398,
+      "private_mib_bf16": 14.5878,
+      "fleet4_gib_bf16": 0.881,
+      "sharing_ratio": 0.7373,
+      "mean_mae_6d": 0.034101,
+      "mean_grip_flip": 0.013125,
+      "per_task_mae_6d": {
+        "T1": 0.04749,
+        "T2": 0.033516,
+        "T3": 0.027638,
+        "T4": 0.027759
+      }
+    },
+    "vlm_exp_0_15": {
+      "shared_params_M": 448.4103,
+      "private_mib_bf16": 3.1202,
+      "fleet4_gib_bf16": 0.8474,
+      "sharing_ratio": 0.7473,
+      "mean_mae_6d": 0.037725,
+      "mean_grip_flip": 0.013438,
+      "per_task_mae_6d": {
+        "T1": 0.052226,
+        "T2": 0.038511,
+        "T3": 0.029833,
+        "T4": 0.030328
+      }
+    },
+    "vlm_exp_all_no_out": {
+      "shared_params_M": 450.0231,
+      "private_mib_bf16": 0.044,
+      "fleet4_gib_bf16": 0.8384,
+      "sharing_ratio": 0.75,
+      "mean_mae_6d": 0.042921,
+      "mean_grip_flip": 0.01375,
+      "per_task_mae_6d": {
+        "T1": 0.055697,
+        "T2": 0.041705,
+        "T3": 0.034598,
+        "T4": 0.039685
+      }
+    },
+    "full_mean": {
+      "shared_params_M": 450.0462,
+      "private_mib_bf16": 0.0,
+      "fleet4_gib_bf16": 0.8383,
+      "sharing_ratio": 0.75,
+      "mean_mae_6d": 0.043983,
+      "mean_grip_flip": 0.01375,
+      "per_task_mae_6d": {
+        "T1": 0.056778,
+        "T2": 0.042819,
+        "T3": 0.03545,
+        "T4": 0.040885
+      }
+    }
+  },
+  "loto_folds": [
+    {
+      "held_out_task": "T1",
+      "tau_mae": 0.01181,
+      "safe_cuts_on_train": [
+        "vlm_only"
+      ],
+      "predicted_cut_for_held": "vlm_only",
+      "held_pred_dev_ok": 9,
+      "held_ind_dev_ok": 6
+    },
+    {
+      "held_out_task": "T2",
+      "tau_mae": 0.022913,
+      "safe_cuts_on_train": [
+        "vlm_only",
+        "vlm_exp_0_3",
+        "vlm_exp_0_7"
+      ],
+      "predicted_cut_for_held": "vlm_exp_0_7",
+      "held_pred_dev_ok": 2,
+      "held_ind_dev_ok": 8
+    },
+    {
+      "held_out_task": "T3",
+      "tau_mae": 0.012911,
+      "safe_cuts_on_train": [
+        "vlm_only"
+      ],
+      "predicted_cut_for_held": "vlm_only",
+      "held_pred_dev_ok": 10,
+      "held_ind_dev_ok": 9
+    },
+    {
+      "held_out_task": "T4",
+      "tau_mae": 0.012576,
+      "safe_cuts_on_train": [
+        "vlm_only"
+      ],
+      "predicted_cut_for_held": "vlm_only",
+      "held_pred_dev_ok": 5,
+      "held_ind_dev_ok": 6
+    }
+  ],
+  "mean_tau_mae": 0.015052
+}

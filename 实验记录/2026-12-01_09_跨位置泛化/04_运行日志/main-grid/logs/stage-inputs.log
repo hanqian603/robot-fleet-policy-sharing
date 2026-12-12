@@ -1,0 +1,10 @@
+
+2026-12-03T03:51:12Z stage-inputs
+Staging failed: Incomplete checkpoint /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-360/checkpoint/T1: missing ['training.json']
+
+2026-12-03T05:57:50Z stage-inputs
+Staged checkpoint inputs in /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs
+
+2026-12-03T16:52:06Z stage-inputs
+Verified existing checkpoint inputs in /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs
+Staged checkpoint inputs in /workspace/outputs/cross-station-generalization-20261201/main-grid/multistation-inputs

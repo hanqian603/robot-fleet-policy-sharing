@@ -1,0 +1,144 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-09 07:24:41.395890: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-09 07:24:41.423609: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-09 07:24:41.423892: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-09 07:24:41.424859: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-09 07:24:41.429293: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-09 07:24:42.168131: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json.back.20261209_072458
+Updated config.json at: /workspace/outputs/exp14-viewpoint-20261209/staged_base/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+POSE INVARIANCE ASSERTIONS PASSED (14 dual-cam poses)
+OFFLINE PROBES COMPUTED
+[BOUNDARY] nom_0          (y=   +0,p=  +0,d=1.00,ext=0): 18/20 ( 90.0%) | vis_cos=0.0000 mae6=0.0000 | {'T1': 5, 'T2': 4, 'T3': 5, 'T4': 4}
+[BOUNDARY] yaw_p30        (y=  +30,p=  +0,d=1.00,ext=0):  8/20 ( 40.0%) | vis_cos=0.1318 mae6=0.0394 | {'T1': 4, 'T2': 0, 'T3': 2, 'T4': 2}
+[BOUNDARY] yaw_m30        (y=  -30,p=  +0,d=1.00,ext=0):  8/20 ( 40.0%) | vis_cos=0.1259 mae6=0.0350 | {'T1': 0, 'T2': 0, 'T3': 5, 'T4': 3}
+[BOUNDARY] yaw_p60        (y=  +60,p=  +0,d=1.00,ext=0):  3/20 ( 15.0%) | vis_cos=0.1557 mae6=0.0452 | {'T1': 1, 'T2': 0, 'T3': 2, 'T4': 0}
+[BOUNDARY] yaw_m60        (y=  -60,p=  +0,d=1.00,ext=0):  9/20 ( 45.0%) | vis_cos=0.1489 mae6=0.0397 | {'T1': 2, 'T2': 0, 'T3': 5, 'T4': 2}
+[BOUNDARY] yaw_p90        (y=  +90,p=  +0,d=1.00,ext=0):  8/20 ( 40.0%) | vis_cos=0.1605 mae6=0.0420 | {'T1': 1, 'T2': 0, 'T3': 5, 'T4': 2}
+[BOUNDARY] yaw_m90        (y=  -90,p=  +0,d=1.00,ext=0):  6/20 ( 30.0%) | vis_cos=0.1590 mae6=0.0443 | {'T1': 3, 'T2': 0, 'T3': 3, 'T4': 0}
+[BOUNDARY] yaw_p135       (y= +135,p=  +0,d=1.00,ext=0):  7/20 ( 35.0%) | vis_cos=0.1682 mae6=0.0478 | {'T1': 1, 'T2': 0, 'T3': 5, 'T4': 1}
+[BOUNDARY] yaw_180        (y= +180,p=  +0,d=1.00,ext=0):  6/20 ( 30.0%) | vis_cos=0.1775 mae6=0.0482 | {'T1': 3, 'T2': 0, 'T3': 3, 'T4': 0}
+[BOUNDARY] comp_p45_up    (y=  +45,p= +20,d=0.85,ext=0):  4/20 ( 20.0%) | vis_cos=0.1566 mae6=0.0414 | {'T1': 0, 'T2': 0, 'T3': 4, 'T4': 0}
+[BOUNDARY] comp_m45_dn    (y=  -45,p= -12,d=1.20,ext=0):  5/20 ( 25.0%) | vis_cos=0.1411 mae6=0.0449 | {'T1': 0, 'T2': 0, 'T3': 5, 'T4': 0}
+[BOUNDARY] comp_p75_up    (y=  +75,p= +18,d=1.15,ext=0):  7/20 ( 35.0%) | vis_cos=0.1574 mae6=0.0430 | {'T1': 3, 'T2': 0, 'T3': 4, 'T4': 0}
+[BOUNDARY] comp_m75_dn    (y=  -75,p= +12,d=0.85,ext=0):  7/20 ( 35.0%) | vis_cos=0.1644 mae6=0.0409 | {'T1': 3, 'T2': 0, 'T3': 4, 'T4': 0}
+[BOUNDARY] comp_p120_up   (y= +120,p= +15,d=0.90,ext=0):  5/20 ( 25.0%) | vis_cos=0.1639 mae6=0.0409 | {'T1': 0, 'T2': 0, 'T3': 5, 'T4': 0}
+[BOUNDARY] ext_0          (y=   +0,p=  +0,d=1.00,ext=1):  0/20 (  0.0%) | vis_cos=0.2628 mae6=0.1362 | {'T1': 0, 'T2': 0, 'T3': 0, 'T4': 0}
+[BOUNDARY] ext_p30        (y=  +30,p=  +0,d=1.00,ext=1):  0/20 (  0.0%) | vis_cos=0.4102 mae6=0.1541 | {'T1': 0, 'T2': 0, 'T3': 0, 'T4': 0}
+[BOUNDARY] ext_p60        (y=  +60,p=  +0,d=1.00,ext=1):  0/20 (  0.0%) | vis_cos=0.4364 mae6=0.1370 | {'T1': 0, 'T2': 0, 'T3': 0, 'T4': 0}
+[BOUNDARY] ext_p90        (y=  +90,p=  +0,d=1.00,ext=1):  1/20 (  5.0%) | vis_cos=0.4394 mae6=0.1484 | {'T1': 1, 'T2': 0, 'T3': 0, 'T4': 0}
+[BOUNDARY] ext_m90        (y=  -90,p=  +0,d=1.00,ext=1):  0/20 (  0.0%) | vis_cos=0.4409 mae6=0.1437 | {'T1': 0, 'T2': 0, 'T3': 0, 'T4': 0}
+DONE EXP14_A SELECTED: [
+  {
+    "view_id": "V1",
+    "pose": "yaw_p60",
+    "yaw_deg": 60.0,
+    "pitch_deg": 0.0,
+    "dist_scale": 1.0,
+    "ext_only": false,
+    "successes": 3,
+    "n": 20,
+    "rate": 0.15,
+    "tasks": {
+      "T1": 1,
+      "T2": 0,
+      "T3": 2,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.362507,
+    "vision_cos_dist": 0.155716,
+    "proj_cos_dist": 0.415978,
+    "openloop_mae_6d": 0.045159
+  },
+  {
+    "view_id": "V2",
+    "pose": "yaw_m90",
+    "yaw_deg": -90.0,
+    "pitch_deg": 0.0,
+    "dist_scale": 1.0,
+    "ext_only": false,
+    "successes": 6,
+    "n": 20,
+    "rate": 0.3,
+    "tasks": {
+      "T1": 3,
+      "T2": 0,
+      "T3": 3,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.371869,
+    "vision_cos_dist": 0.158977,
+    "proj_cos_dist": 0.425518,
+    "openloop_mae_6d": 0.044304
+  },
+  {
+    "view_id": "V3",
+    "pose": "comp_p45_up",
+    "yaw_deg": 45.0,
+    "pitch_deg": 20.0,
+    "dist_scale": 0.85,
+    "ext_only": false,
+    "successes": 4,
+    "n": 20,
+    "rate": 0.2,
+    "tasks": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 4,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.363777,
+    "vision_cos_dist": 0.156619,
+    "proj_cos_dist": 0.437157,
+    "openloop_mae_6d": 0.041361
+  },
+  {
+    "view_id": "V4",
+    "pose": "comp_m45_dn",
+    "yaw_deg": -45.0,
+    "pitch_deg": -12.0,
+    "dist_scale": 1.2,
+    "ext_only": false,
+    "successes": 5,
+    "n": 20,
+    "rate": 0.25,
+    "tasks": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 5,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.332434,
+    "vision_cos_dist": 0.141067,
+    "proj_cos_dist": 0.369144,
+    "openloop_mae_6d": 0.044915
+  }
+]

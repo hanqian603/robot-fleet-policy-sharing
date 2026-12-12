@@ -1,0 +1,642 @@
+
+2026-12-03T07:36:34Z eval-mean
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-03 07:36:36.767853: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 07:36:36.796100: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 07:36:36.796218: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 07:36:36.797159: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 07:36:36.801626: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 07:36:37.559634: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json.back.20261203_073654
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT mean T1 moving_table -12cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -12cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -12cm seed=64002 success=1 steps=148 
+ROLLOUT mean T1 moving_table -12cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -12cm seed=64004 success=1 steps=131 
+ROLLOUT mean T1 moving_table -12cm seed=64005 success=1 steps=129 
+ROLLOUT mean T1 moving_table -12cm seed=64006 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -12cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -9cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -9cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -9cm seed=64002 success=1 steps=130 
+ROLLOUT mean T1 moving_table -9cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -9cm seed=64004 success=1 steps=177 
+ROLLOUT mean T1 moving_table -9cm seed=64005 success=1 steps=141 
+ROLLOUT mean T1 moving_table -9cm seed=64006 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -9cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -6cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -6cm seed=64001 success=1 steps=124 
+ROLLOUT mean T1 moving_table -6cm seed=64002 success=1 steps=130 
+ROLLOUT mean T1 moving_table -6cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -6cm seed=64004 success=1 steps=131 
+ROLLOUT mean T1 moving_table -6cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -6cm seed=64006 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -6cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 moving_table -3cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 moving_table -3cm seed=64001 success=1 steps=121 
+ROLLOUT mean T1 moving_table -3cm seed=64002 success=1 steps=137 
+ROLLOUT mean T1 moving_table -3cm seed=64003 success=1 steps=120 
+ROLLOUT mean T1 moving_table -3cm seed=64004 success=1 steps=140 
+ROLLOUT mean T1 moving_table -3cm seed=64005 success=1 steps=133 
+ROLLOUT mean T1 moving_table -3cm seed=64006 success=1 steps=120 
+ROLLOUT mean T1 moving_table -3cm seed=64007 success=1 steps=168 
+ROLLOUT mean T1 moving_table +0cm seed=64000 success=1 steps=135 
+ROLLOUT mean T1 moving_table +0cm seed=64001 success=1 steps=138 
+ROLLOUT mean T1 moving_table +0cm seed=64002 success=1 steps=134 
+ROLLOUT mean T1 moving_table +0cm seed=64003 success=1 steps=129 
+ROLLOUT mean T1 moving_table +0cm seed=64004 success=1 steps=138 
+ROLLOUT mean T1 moving_table +0cm seed=64005 success=1 steps=131 
+ROLLOUT mean T1 moving_table +0cm seed=64006 success=1 steps=132 
+ROLLOUT mean T1 moving_table +0cm seed=64007 success=1 steps=119 
+ROLLOUT mean T1 moving_table +3cm seed=64000 success=1 steps=124 
+ROLLOUT mean T1 moving_table +3cm seed=64001 success=1 steps=280 
+ROLLOUT mean T1 moving_table +3cm seed=64002 success=1 steps=130 
+ROLLOUT mean T1 moving_table +3cm seed=64003 success=1 steps=148 
+ROLLOUT mean T1 moving_table +3cm seed=64004 success=1 steps=214 
+ROLLOUT mean T1 moving_table +3cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 moving_table +3cm seed=64006 success=1 steps=129 
+ROLLOUT mean T1 moving_table +3cm seed=64007 success=1 steps=129 
+ROLLOUT mean T1 moving_table +6cm seed=64000 success=1 steps=135 
+ROLLOUT mean T1 moving_table +6cm seed=64001 success=1 steps=165 
+ROLLOUT mean T1 moving_table +6cm seed=64002 success=1 steps=130 
+ROLLOUT mean T1 moving_table +6cm seed=64003 success=1 steps=126 
+ROLLOUT mean T1 moving_table +6cm seed=64004 success=1 steps=146 
+ROLLOUT mean T1 moving_table +6cm seed=64005 success=1 steps=129 
+ROLLOUT mean T1 moving_table +6cm seed=64006 success=1 steps=126 
+ROLLOUT mean T1 moving_table +6cm seed=64007 success=1 steps=136 
+ROLLOUT mean T1 moving_table +9cm seed=64000 success=1 steps=129 
+ROLLOUT mean T1 moving_table +9cm seed=64001 success=1 steps=130 
+ROLLOUT mean T1 moving_table +9cm seed=64002 success=1 steps=124 
+ROLLOUT mean T1 moving_table +9cm seed=64003 success=1 steps=125 
+ROLLOUT mean T1 moving_table +9cm seed=64004 success=1 steps=129 
+ROLLOUT mean T1 moving_table +9cm seed=64005 success=1 steps=126 
+ROLLOUT mean T1 moving_table +9cm seed=64006 success=1 steps=128 
+ROLLOUT mean T1 moving_table +9cm seed=64007 success=1 steps=121 
+ROLLOUT mean T1 moving_table +12cm seed=64000 success=1 steps=121 
+ROLLOUT mean T1 moving_table +12cm seed=64001 success=1 steps=137 
+ROLLOUT mean T1 moving_table +12cm seed=64002 success=1 steps=126 
+ROLLOUT mean T1 moving_table +12cm seed=64003 success=1 steps=118 
+ROLLOUT mean T1 moving_table +12cm seed=64004 success=1 steps=125 
+ROLLOUT mean T1 moving_table +12cm seed=64005 success=1 steps=123 
+ROLLOUT mean T1 moving_table +12cm seed=64006 success=1 steps=121 
+ROLLOUT mean T1 moving_table +12cm seed=64007 success=1 steps=123 
+ROLLOUT mean T1 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -12cm seed=64002 success=1 steps=207 
+ROLLOUT mean T1 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -12cm seed=64005 success=1 steps=177 
+ROLLOUT mean T1 fixed_table -12cm seed=64006 success=1 steps=167 
+ROLLOUT mean T1 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -9cm seed=64000 success=1 steps=155 
+ROLLOUT mean T1 fixed_table -9cm seed=64001 success=1 steps=152 
+ROLLOUT mean T1 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -9cm seed=64003 success=1 steps=259 
+ROLLOUT mean T1 fixed_table -9cm seed=64004 success=1 steps=192 
+ROLLOUT mean T1 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -9cm seed=64006 success=1 steps=126 
+ROLLOUT mean T1 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table -6cm seed=64001 success=1 steps=134 
+ROLLOUT mean T1 fixed_table -6cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table -6cm seed=64003 success=1 steps=208 
+ROLLOUT mean T1 fixed_table -6cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table -6cm seed=64005 success=1 steps=141 
+ROLLOUT mean T1 fixed_table -6cm seed=64006 success=1 steps=128 
+ROLLOUT mean T1 fixed_table -6cm seed=64007 success=1 steps=161 
+ROLLOUT mean T1 fixed_table -3cm seed=64000 success=1 steps=123 
+ROLLOUT mean T1 fixed_table -3cm seed=64001 success=1 steps=138 
+ROLLOUT mean T1 fixed_table -3cm seed=64002 success=1 steps=151 
+ROLLOUT mean T1 fixed_table -3cm seed=64003 success=1 steps=115 
+ROLLOUT mean T1 fixed_table -3cm seed=64004 success=1 steps=163 
+ROLLOUT mean T1 fixed_table -3cm seed=64005 success=1 steps=136 
+ROLLOUT mean T1 fixed_table -3cm seed=64006 success=1 steps=126 
+ROLLOUT mean T1 fixed_table -3cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table +0cm seed=64000 success=1 steps=135 
+ROLLOUT mean T1 fixed_table +0cm seed=64001 success=1 steps=138 
+ROLLOUT mean T1 fixed_table +0cm seed=64002 success=1 steps=134 
+ROLLOUT mean T1 fixed_table +0cm seed=64003 success=1 steps=129 
+ROLLOUT mean T1 fixed_table +0cm seed=64004 success=1 steps=138 
+ROLLOUT mean T1 fixed_table +0cm seed=64005 success=1 steps=131 
+ROLLOUT mean T1 fixed_table +0cm seed=64006 success=1 steps=132 
+ROLLOUT mean T1 fixed_table +0cm seed=64007 success=1 steps=119 
+ROLLOUT mean T1 fixed_table +3cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table +3cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table +3cm seed=64002 success=1 steps=173 
+ROLLOUT mean T1 fixed_table +3cm seed=64003 success=1 steps=136 
+ROLLOUT mean T1 fixed_table +3cm seed=64004 success=1 steps=146 
+ROLLOUT mean T1 fixed_table +3cm seed=64005 success=0 steps=300 wrong_target_candidate
+ROLLOUT mean T1 fixed_table +3cm seed=64006 success=0 steps=300 wrong_target_candidate
+ROLLOUT mean T1 fixed_table +3cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table +6cm seed=64000 success=1 steps=143 
+ROLLOUT mean T1 fixed_table +6cm seed=64001 success=1 steps=182 
+ROLLOUT mean T1 fixed_table +6cm seed=64002 success=1 steps=138 
+ROLLOUT mean T1 fixed_table +6cm seed=64003 success=1 steps=144 
+ROLLOUT mean T1 fixed_table +6cm seed=64004 success=1 steps=137 
+ROLLOUT mean T1 fixed_table +6cm seed=64005 success=1 steps=145 
+ROLLOUT mean T1 fixed_table +6cm seed=64006 success=1 steps=145 
+ROLLOUT mean T1 fixed_table +6cm seed=64007 success=1 steps=155 
+ROLLOUT mean T1 fixed_table +9cm seed=64000 success=1 steps=197 
+ROLLOUT mean T1 fixed_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table +9cm seed=64002 success=1 steps=139 
+ROLLOUT mean T1 fixed_table +9cm seed=64003 success=1 steps=152 
+ROLLOUT mean T1 fixed_table +9cm seed=64004 success=1 steps=148 
+ROLLOUT mean T1 fixed_table +9cm seed=64005 success=1 steps=150 
+ROLLOUT mean T1 fixed_table +9cm seed=64006 success=1 steps=151 
+ROLLOUT mean T1 fixed_table +9cm seed=64007 success=1 steps=152 
+ROLLOUT mean T1 fixed_table +12cm seed=64000 success=0 steps=300 wrong_target_candidate
+ROLLOUT mean T1 fixed_table +12cm seed=64001 success=0 steps=300 wrong_target_candidate
+ROLLOUT mean T1 fixed_table +12cm seed=64002 success=1 steps=154 
+ROLLOUT mean T1 fixed_table +12cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT mean T1 fixed_table +12cm seed=64004 success=0 steps=300 wrong_target_candidate
+ROLLOUT mean T1 fixed_table +12cm seed=64005 success=1 steps=161 
+ROLLOUT mean T1 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T1 fixed_table +12cm seed=64007 success=1 steps=164 
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json.back.20261203_074748
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT mean T2 moving_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -6cm seed=64002 success=1 steps=160 
+ROLLOUT mean T2 moving_table -6cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -6cm seed=64005 success=1 steps=153 
+ROLLOUT mean T2 moving_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -3cm seed=64000 success=1 steps=150 
+ROLLOUT mean T2 moving_table -3cm seed=64001 success=1 steps=163 
+ROLLOUT mean T2 moving_table -3cm seed=64002 success=1 steps=147 
+ROLLOUT mean T2 moving_table -3cm seed=64003 success=1 steps=169 
+ROLLOUT mean T2 moving_table -3cm seed=64004 success=1 steps=156 
+ROLLOUT mean T2 moving_table -3cm seed=64005 success=1 steps=146 
+ROLLOUT mean T2 moving_table -3cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table -3cm seed=64007 success=1 steps=151 
+ROLLOUT mean T2 moving_table +0cm seed=64000 success=1 steps=155 
+ROLLOUT mean T2 moving_table +0cm seed=64001 success=1 steps=155 
+ROLLOUT mean T2 moving_table +0cm seed=64002 success=1 steps=149 
+ROLLOUT mean T2 moving_table +0cm seed=64003 success=1 steps=152 
+ROLLOUT mean T2 moving_table +0cm seed=64004 success=1 steps=145 
+ROLLOUT mean T2 moving_table +0cm seed=64005 success=1 steps=129 
+ROLLOUT mean T2 moving_table +0cm seed=64006 success=1 steps=134 
+ROLLOUT mean T2 moving_table +0cm seed=64007 success=1 steps=150 
+ROLLOUT mean T2 moving_table +3cm seed=64000 success=1 steps=139 
+ROLLOUT mean T2 moving_table +3cm seed=64001 success=1 steps=149 
+ROLLOUT mean T2 moving_table +3cm seed=64002 success=1 steps=140 
+ROLLOUT mean T2 moving_table +3cm seed=64003 success=1 steps=146 
+ROLLOUT mean T2 moving_table +3cm seed=64004 success=1 steps=126 
+ROLLOUT mean T2 moving_table +3cm seed=64005 success=1 steps=147 
+ROLLOUT mean T2 moving_table +3cm seed=64006 success=1 steps=133 
+ROLLOUT mean T2 moving_table +3cm seed=64007 success=1 steps=129 
+ROLLOUT mean T2 moving_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +6cm seed=64001 success=1 steps=124 
+ROLLOUT mean T2 moving_table +6cm seed=64002 success=1 steps=115 
+ROLLOUT mean T2 moving_table +6cm seed=64003 success=1 steps=125 
+ROLLOUT mean T2 moving_table +6cm seed=64004 success=1 steps=116 
+ROLLOUT mean T2 moving_table +6cm seed=64005 success=1 steps=131 
+ROLLOUT mean T2 moving_table +6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +6cm seed=64007 success=1 steps=117 
+ROLLOUT mean T2 moving_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +9cm seed=64001 success=1 steps=118 
+ROLLOUT mean T2 moving_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +9cm seed=64004 success=1 steps=110 
+ROLLOUT mean T2 moving_table +9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 moving_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table -6cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64006 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -6cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT mean T2 fixed_table -3cm seed=64000 success=1 steps=175 
+ROLLOUT mean T2 fixed_table -3cm seed=64001 success=1 steps=157 
+ROLLOUT mean T2 fixed_table -3cm seed=64002 success=1 steps=160 
+ROLLOUT mean T2 fixed_table -3cm seed=64003 success=1 steps=155 
+ROLLOUT mean T2 fixed_table -3cm seed=64004 success=1 steps=150 
+ROLLOUT mean T2 fixed_table -3cm seed=64005 success=1 steps=156 
+ROLLOUT mean T2 fixed_table -3cm seed=64006 success=1 steps=158 
+ROLLOUT mean T2 fixed_table -3cm seed=64007 success=1 steps=154 
+ROLLOUT mean T2 fixed_table +0cm seed=64000 success=1 steps=155 
+ROLLOUT mean T2 fixed_table +0cm seed=64001 success=1 steps=155 
+ROLLOUT mean T2 fixed_table +0cm seed=64002 success=1 steps=149 
+ROLLOUT mean T2 fixed_table +0cm seed=64003 success=1 steps=152 
+ROLLOUT mean T2 fixed_table +0cm seed=64004 success=1 steps=145 
+ROLLOUT mean T2 fixed_table +0cm seed=64005 success=1 steps=129 
+ROLLOUT mean T2 fixed_table +0cm seed=64006 success=1 steps=134 
+ROLLOUT mean T2 fixed_table +0cm seed=64007 success=1 steps=150 
+ROLLOUT mean T2 fixed_table +3cm seed=64000 success=1 steps=138 
+ROLLOUT mean T2 fixed_table +3cm seed=64001 success=1 steps=142 
+ROLLOUT mean T2 fixed_table +3cm seed=64002 success=1 steps=141 
+ROLLOUT mean T2 fixed_table +3cm seed=64003 success=1 steps=133 
+ROLLOUT mean T2 fixed_table +3cm seed=64004 success=1 steps=138 
+ROLLOUT mean T2 fixed_table +3cm seed=64005 success=1 steps=134 
+ROLLOUT mean T2 fixed_table +3cm seed=64006 success=1 steps=127 
+ROLLOUT mean T2 fixed_table +3cm seed=64007 success=1 steps=145 
+ROLLOUT mean T2 fixed_table +6cm seed=64000 success=1 steps=144 
+ROLLOUT mean T2 fixed_table +6cm seed=64001 success=1 steps=128 
+ROLLOUT mean T2 fixed_table +6cm seed=64002 success=1 steps=141 
+ROLLOUT mean T2 fixed_table +6cm seed=64003 success=1 steps=143 
+ROLLOUT mean T2 fixed_table +6cm seed=64004 success=1 steps=148 
+ROLLOUT mean T2 fixed_table +6cm seed=64005 success=1 steps=141 
+ROLLOUT mean T2 fixed_table +6cm seed=64006 success=1 steps=121 
+ROLLOUT mean T2 fixed_table +6cm seed=64007 success=1 steps=147 
+ROLLOUT mean T2 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +9cm seed=64002 success=1 steps=204 
+ROLLOUT mean T2 fixed_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +9cm seed=64004 success=1 steps=196 
+ROLLOUT mean T2 fixed_table +9cm seed=64005 success=1 steps=106 
+ROLLOUT mean T2 fixed_table +9cm seed=64006 success=1 steps=110 
+ROLLOUT mean T2 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T2 fixed_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json.back.20261203_080038
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT mean T3 moving_table -12cm seed=64000 success=1 steps=80 
+ROLLOUT mean T3 moving_table -12cm seed=64001 success=1 steps=86 
+ROLLOUT mean T3 moving_table -12cm seed=64002 success=1 steps=175 
+ROLLOUT mean T3 moving_table -12cm seed=64003 success=1 steps=84 
+ROLLOUT mean T3 moving_table -12cm seed=64004 success=1 steps=82 
+ROLLOUT mean T3 moving_table -12cm seed=64005 success=1 steps=80 
+ROLLOUT mean T3 moving_table -12cm seed=64006 success=1 steps=74 
+ROLLOUT mean T3 moving_table -12cm seed=64007 success=1 steps=224 
+ROLLOUT mean T3 moving_table -9cm seed=64000 success=1 steps=86 
+ROLLOUT mean T3 moving_table -9cm seed=64001 success=1 steps=87 
+ROLLOUT mean T3 moving_table -9cm seed=64002 success=1 steps=82 
+ROLLOUT mean T3 moving_table -9cm seed=64003 success=1 steps=84 
+ROLLOUT mean T3 moving_table -9cm seed=64004 success=1 steps=82 
+ROLLOUT mean T3 moving_table -9cm seed=64005 success=1 steps=80 
+ROLLOUT mean T3 moving_table -9cm seed=64006 success=1 steps=80 
+ROLLOUT mean T3 moving_table -9cm seed=64007 success=1 steps=166 
+ROLLOUT mean T3 moving_table -6cm seed=64000 success=1 steps=89 
+ROLLOUT mean T3 moving_table -6cm seed=64001 success=1 steps=87 
+ROLLOUT mean T3 moving_table -6cm seed=64002 success=1 steps=82 
+ROLLOUT mean T3 moving_table -6cm seed=64003 success=1 steps=85 
+ROLLOUT mean T3 moving_table -6cm seed=64004 success=1 steps=81 
+ROLLOUT mean T3 moving_table -6cm seed=64005 success=1 steps=145 
+ROLLOUT mean T3 moving_table -6cm seed=64006 success=1 steps=79 
+ROLLOUT mean T3 moving_table -6cm seed=64007 success=1 steps=96 
+ROLLOUT mean T3 moving_table -3cm seed=64000 success=1 steps=85 
+ROLLOUT mean T3 moving_table -3cm seed=64001 success=1 steps=91 
+ROLLOUT mean T3 moving_table -3cm seed=64002 success=1 steps=81 
+ROLLOUT mean T3 moving_table -3cm seed=64003 success=1 steps=88 
+ROLLOUT mean T3 moving_table -3cm seed=64004 success=1 steps=87 
+ROLLOUT mean T3 moving_table -3cm seed=64005 success=1 steps=77 
+ROLLOUT mean T3 moving_table -3cm seed=64006 success=1 steps=76 
+ROLLOUT mean T3 moving_table -3cm seed=64007 success=1 steps=78 
+ROLLOUT mean T3 moving_table +0cm seed=64000 success=1 steps=82 
+ROLLOUT mean T3 moving_table +0cm seed=64001 success=1 steps=89 
+ROLLOUT mean T3 moving_table +0cm seed=64002 success=1 steps=81 
+ROLLOUT mean T3 moving_table +0cm seed=64003 success=1 steps=88 
+ROLLOUT mean T3 moving_table +0cm seed=64004 success=1 steps=88 
+ROLLOUT mean T3 moving_table +0cm seed=64005 success=1 steps=80 
+ROLLOUT mean T3 moving_table +0cm seed=64006 success=1 steps=81 
+ROLLOUT mean T3 moving_table +0cm seed=64007 success=1 steps=92 
+ROLLOUT mean T3 moving_table +3cm seed=64000 success=1 steps=88 
+ROLLOUT mean T3 moving_table +3cm seed=64001 success=1 steps=89 
+ROLLOUT mean T3 moving_table +3cm seed=64002 success=1 steps=75 
+ROLLOUT mean T3 moving_table +3cm seed=64003 success=1 steps=89 
+ROLLOUT mean T3 moving_table +3cm seed=64004 success=1 steps=81 
+ROLLOUT mean T3 moving_table +3cm seed=64005 success=1 steps=79 
+ROLLOUT mean T3 moving_table +3cm seed=64006 success=1 steps=82 
+ROLLOUT mean T3 moving_table +3cm seed=64007 success=1 steps=83 
+ROLLOUT mean T3 moving_table +6cm seed=64000 success=1 steps=92 
+ROLLOUT mean T3 moving_table +6cm seed=64001 success=1 steps=100 
+ROLLOUT mean T3 moving_table +6cm seed=64002 success=1 steps=78 
+ROLLOUT mean T3 moving_table +6cm seed=64003 success=1 steps=89 
+ROLLOUT mean T3 moving_table +6cm seed=64004 success=1 steps=83 
+ROLLOUT mean T3 moving_table +6cm seed=64005 success=1 steps=74 
+ROLLOUT mean T3 moving_table +6cm seed=64006 success=1 steps=80 
+ROLLOUT mean T3 moving_table +6cm seed=64007 success=1 steps=85 
+ROLLOUT mean T3 moving_table +9cm seed=64000 success=1 steps=87 
+ROLLOUT mean T3 moving_table +9cm seed=64001 success=1 steps=84 
+ROLLOUT mean T3 moving_table +9cm seed=64002 success=1 steps=80 
+ROLLOUT mean T3 moving_table +9cm seed=64003 success=1 steps=86 
+ROLLOUT mean T3 moving_table +9cm seed=64004 success=1 steps=79 
+ROLLOUT mean T3 moving_table +9cm seed=64005 success=1 steps=78 
+ROLLOUT mean T3 moving_table +9cm seed=64006 success=1 steps=88 
+ROLLOUT mean T3 moving_table +9cm seed=64007 success=1 steps=80 
+ROLLOUT mean T3 moving_table +12cm seed=64000 success=1 steps=89 
+ROLLOUT mean T3 moving_table +12cm seed=64001 success=1 steps=92 
+ROLLOUT mean T3 moving_table +12cm seed=64002 success=1 steps=76 
+ROLLOUT mean T3 moving_table +12cm seed=64003 success=1 steps=82 
+ROLLOUT mean T3 moving_table +12cm seed=64004 success=1 steps=78 
+ROLLOUT mean T3 moving_table +12cm seed=64005 success=1 steps=75 
+ROLLOUT mean T3 moving_table +12cm seed=64006 success=1 steps=90 
+ROLLOUT mean T3 moving_table +12cm seed=64007 success=1 steps=73 
+ROLLOUT mean T3 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -12cm seed=64002 success=1 steps=107 
+ROLLOUT mean T3 fixed_table -12cm seed=64003 success=1 steps=161 
+ROLLOUT mean T3 fixed_table -12cm seed=64004 success=1 steps=86 
+ROLLOUT mean T3 fixed_table -12cm seed=64005 success=1 steps=120 
+ROLLOUT mean T3 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -6cm seed=64000 success=1 steps=86 
+ROLLOUT mean T3 fixed_table -6cm seed=64001 success=1 steps=86 
+ROLLOUT mean T3 fixed_table -6cm seed=64002 success=1 steps=77 
+ROLLOUT mean T3 fixed_table -6cm seed=64003 success=1 steps=83 
+ROLLOUT mean T3 fixed_table -6cm seed=64004 success=1 steps=80 
+ROLLOUT mean T3 fixed_table -6cm seed=64005 success=1 steps=82 
+ROLLOUT mean T3 fixed_table -6cm seed=64006 success=1 steps=82 
+ROLLOUT mean T3 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table -3cm seed=64000 success=1 steps=86 
+ROLLOUT mean T3 fixed_table -3cm seed=64001 success=1 steps=84 
+ROLLOUT mean T3 fixed_table -3cm seed=64002 success=1 steps=88 
+ROLLOUT mean T3 fixed_table -3cm seed=64003 success=1 steps=85 
+ROLLOUT mean T3 fixed_table -3cm seed=64004 success=1 steps=79 
+ROLLOUT mean T3 fixed_table -3cm seed=64005 success=1 steps=124 
+ROLLOUT mean T3 fixed_table -3cm seed=64006 success=1 steps=79 
+ROLLOUT mean T3 fixed_table -3cm seed=64007 success=1 steps=85 
+ROLLOUT mean T3 fixed_table +0cm seed=64000 success=1 steps=82 
+ROLLOUT mean T3 fixed_table +0cm seed=64001 success=1 steps=89 
+ROLLOUT mean T3 fixed_table +0cm seed=64002 success=1 steps=81 
+ROLLOUT mean T3 fixed_table +0cm seed=64003 success=1 steps=88 
+ROLLOUT mean T3 fixed_table +0cm seed=64004 success=1 steps=88 
+ROLLOUT mean T3 fixed_table +0cm seed=64005 success=1 steps=80 
+ROLLOUT mean T3 fixed_table +0cm seed=64006 success=1 steps=81 
+ROLLOUT mean T3 fixed_table +0cm seed=64007 success=1 steps=92 
+ROLLOUT mean T3 fixed_table +3cm seed=64000 success=1 steps=81 
+ROLLOUT mean T3 fixed_table +3cm seed=64001 success=1 steps=81 
+ROLLOUT mean T3 fixed_table +3cm seed=64002 success=1 steps=79 
+ROLLOUT mean T3 fixed_table +3cm seed=64003 success=1 steps=85 
+ROLLOUT mean T3 fixed_table +3cm seed=64004 success=1 steps=82 
+ROLLOUT mean T3 fixed_table +3cm seed=64005 success=1 steps=85 
+ROLLOUT mean T3 fixed_table +3cm seed=64006 success=1 steps=73 
+ROLLOUT mean T3 fixed_table +3cm seed=64007 success=1 steps=81 
+ROLLOUT mean T3 fixed_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +6cm seed=64001 success=1 steps=82 
+ROLLOUT mean T3 fixed_table +6cm seed=64002 success=1 steps=78 
+ROLLOUT mean T3 fixed_table +6cm seed=64003 success=1 steps=93 
+ROLLOUT mean T3 fixed_table +6cm seed=64004 success=1 steps=85 
+ROLLOUT mean T3 fixed_table +6cm seed=64005 success=1 steps=84 
+ROLLOUT mean T3 fixed_table +6cm seed=64006 success=1 steps=73 
+ROLLOUT mean T3 fixed_table +6cm seed=64007 success=1 steps=87 
+ROLLOUT mean T3 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +9cm seed=64005 success=1 steps=85 
+ROLLOUT mean T3 fixed_table +9cm seed=64006 success=1 steps=84 
+ROLLOUT mean T3 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64002 success=0 steps=300 missed_grasp_candidate
+ROLLOUT mean T3 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T3 fixed_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json.back.20261203_080906
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-mean/dual/mean/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT mean T4 moving_table -12cm seed=64000 success=1 steps=159 
+ROLLOUT mean T4 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -12cm seed=64002 success=1 steps=170 
+ROLLOUT mean T4 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -12cm seed=64005 success=1 steps=158 
+ROLLOUT mean T4 moving_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -12cm seed=64007 success=1 steps=214 
+ROLLOUT mean T4 moving_table -9cm seed=64000 success=1 steps=170 
+ROLLOUT mean T4 moving_table -9cm seed=64001 success=1 steps=174 
+ROLLOUT mean T4 moving_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -9cm seed=64003 success=1 steps=210 
+ROLLOUT mean T4 moving_table -9cm seed=64004 success=1 steps=151 
+ROLLOUT mean T4 moving_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -9cm seed=64006 success=1 steps=142 
+ROLLOUT mean T4 moving_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -6cm seed=64000 success=1 steps=282 
+ROLLOUT mean T4 moving_table -6cm seed=64001 success=1 steps=268 
+ROLLOUT mean T4 moving_table -6cm seed=64002 success=1 steps=204 
+ROLLOUT mean T4 moving_table -6cm seed=64003 success=1 steps=147 
+ROLLOUT mean T4 moving_table -6cm seed=64004 success=1 steps=148 
+ROLLOUT mean T4 moving_table -6cm seed=64005 success=1 steps=137 
+ROLLOUT mean T4 moving_table -6cm seed=64006 success=1 steps=132 
+ROLLOUT mean T4 moving_table -6cm seed=64007 success=1 steps=159 
+ROLLOUT mean T4 moving_table -3cm seed=64000 success=1 steps=141 
+ROLLOUT mean T4 moving_table -3cm seed=64001 success=1 steps=269 
+ROLLOUT mean T4 moving_table -3cm seed=64002 success=1 steps=149 
+ROLLOUT mean T4 moving_table -3cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table -3cm seed=64004 success=1 steps=136 
+ROLLOUT mean T4 moving_table -3cm seed=64005 success=1 steps=138 
+ROLLOUT mean T4 moving_table -3cm seed=64006 success=1 steps=132 
+ROLLOUT mean T4 moving_table -3cm seed=64007 success=1 steps=151 
+ROLLOUT mean T4 moving_table +0cm seed=64000 success=1 steps=134 
+ROLLOUT mean T4 moving_table +0cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +0cm seed=64002 success=1 steps=128 
+ROLLOUT mean T4 moving_table +0cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +0cm seed=64004 success=1 steps=128 
+ROLLOUT mean T4 moving_table +0cm seed=64005 success=1 steps=133 
+ROLLOUT mean T4 moving_table +0cm seed=64006 success=1 steps=129 
+ROLLOUT mean T4 moving_table +0cm seed=64007 success=1 steps=142 
+ROLLOUT mean T4 moving_table +3cm seed=64000 success=1 steps=142 
+ROLLOUT mean T4 moving_table +3cm seed=64001 success=1 steps=133 
+ROLLOUT mean T4 moving_table +3cm seed=64002 success=1 steps=137 
+ROLLOUT mean T4 moving_table +3cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +3cm seed=64004 success=1 steps=130 
+ROLLOUT mean T4 moving_table +3cm seed=64005 success=1 steps=146 
+ROLLOUT mean T4 moving_table +3cm seed=64006 success=1 steps=127 
+ROLLOUT mean T4 moving_table +3cm seed=64007 success=1 steps=145 
+ROLLOUT mean T4 moving_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +6cm seed=64001 success=1 steps=177 
+ROLLOUT mean T4 moving_table +6cm seed=64002 success=1 steps=127 
+ROLLOUT mean T4 moving_table +6cm seed=64003 success=1 steps=136 
+ROLLOUT mean T4 moving_table +6cm seed=64004 success=1 steps=132 
+ROLLOUT mean T4 moving_table +6cm seed=64005 success=1 steps=133 
+ROLLOUT mean T4 moving_table +6cm seed=64006 success=1 steps=148 
+ROLLOUT mean T4 moving_table +6cm seed=64007 success=1 steps=132 
+ROLLOUT mean T4 moving_table +9cm seed=64000 success=1 steps=185 
+ROLLOUT mean T4 moving_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +9cm seed=64002 success=1 steps=134 
+ROLLOUT mean T4 moving_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +9cm seed=64004 success=1 steps=129 
+ROLLOUT mean T4 moving_table +9cm seed=64005 success=1 steps=146 
+ROLLOUT mean T4 moving_table +9cm seed=64006 success=1 steps=127 
+ROLLOUT mean T4 moving_table +9cm seed=64007 success=1 steps=143 
+ROLLOUT mean T4 moving_table +12cm seed=64000 success=1 steps=153 
+ROLLOUT mean T4 moving_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +12cm seed=64002 success=1 steps=125 
+ROLLOUT mean T4 moving_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 moving_table +12cm seed=64004 success=1 steps=129 
+ROLLOUT mean T4 moving_table +12cm seed=64005 success=1 steps=154 
+ROLLOUT mean T4 moving_table +12cm seed=64006 success=1 steps=131 
+ROLLOUT mean T4 moving_table +12cm seed=64007 success=1 steps=152 
+ROLLOUT mean T4 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -9cm seed=64000 success=1 steps=146 
+ROLLOUT mean T4 fixed_table -9cm seed=64001 success=1 steps=133 
+ROLLOUT mean T4 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -9cm seed=64004 success=1 steps=179 
+ROLLOUT mean T4 fixed_table -9cm seed=64005 success=1 steps=145 
+ROLLOUT mean T4 fixed_table -9cm seed=64006 success=1 steps=153 
+ROLLOUT mean T4 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table -6cm seed=64000 success=1 steps=146 
+ROLLOUT mean T4 fixed_table -6cm seed=64001 success=1 steps=137 
+ROLLOUT mean T4 fixed_table -6cm seed=64002 success=1 steps=152 
+ROLLOUT mean T4 fixed_table -6cm seed=64003 success=1 steps=149 
+ROLLOUT mean T4 fixed_table -6cm seed=64004 success=1 steps=146 
+ROLLOUT mean T4 fixed_table -6cm seed=64005 success=1 steps=143 
+ROLLOUT mean T4 fixed_table -6cm seed=64006 success=1 steps=137 
+ROLLOUT mean T4 fixed_table -6cm seed=64007 success=1 steps=138 
+ROLLOUT mean T4 fixed_table -3cm seed=64000 success=1 steps=130 
+ROLLOUT mean T4 fixed_table -3cm seed=64001 success=1 steps=126 
+ROLLOUT mean T4 fixed_table -3cm seed=64002 success=1 steps=134 
+ROLLOUT mean T4 fixed_table -3cm seed=64003 success=1 steps=154 
+ROLLOUT mean T4 fixed_table -3cm seed=64004 success=1 steps=137 
+ROLLOUT mean T4 fixed_table -3cm seed=64005 success=1 steps=124 
+ROLLOUT mean T4 fixed_table -3cm seed=64006 success=1 steps=124 
+ROLLOUT mean T4 fixed_table -3cm seed=64007 success=1 steps=128 
+ROLLOUT mean T4 fixed_table +0cm seed=64000 success=1 steps=134 
+ROLLOUT mean T4 fixed_table +0cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +0cm seed=64002 success=1 steps=128 
+ROLLOUT mean T4 fixed_table +0cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +0cm seed=64004 success=1 steps=128 
+ROLLOUT mean T4 fixed_table +0cm seed=64005 success=1 steps=133 
+ROLLOUT mean T4 fixed_table +0cm seed=64006 success=1 steps=129 
+ROLLOUT mean T4 fixed_table +0cm seed=64007 success=1 steps=142 
+ROLLOUT mean T4 fixed_table +3cm seed=64000 success=1 steps=150 
+ROLLOUT mean T4 fixed_table +3cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +3cm seed=64002 success=1 steps=146 
+ROLLOUT mean T4 fixed_table +3cm seed=64003 success=1 steps=296 
+ROLLOUT mean T4 fixed_table +3cm seed=64004 success=1 steps=147 
+ROLLOUT mean T4 fixed_table +3cm seed=64005 success=1 steps=152 
+ROLLOUT mean T4 fixed_table +3cm seed=64006 success=1 steps=170 
+ROLLOUT mean T4 fixed_table +3cm seed=64007 success=1 steps=150 
+ROLLOUT mean T4 fixed_table +6cm seed=64000 success=1 steps=157 
+ROLLOUT mean T4 fixed_table +6cm seed=64001 success=1 steps=247 
+ROLLOUT mean T4 fixed_table +6cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +6cm seed=64003 success=1 steps=208 
+ROLLOUT mean T4 fixed_table +6cm seed=64004 success=1 steps=159 
+ROLLOUT mean T4 fixed_table +6cm seed=64005 success=1 steps=267 
+ROLLOUT mean T4 fixed_table +6cm seed=64006 success=1 steps=159 
+ROLLOUT mean T4 fixed_table +6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +9cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT mean T4 fixed_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +9cm seed=64005 success=1 steps=271 
+ROLLOUT mean T4 fixed_table +9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +12cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT mean T4 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +12cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT mean T4 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +12cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT mean T4 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT mean T4 fixed_table +12cm seed=64007 success=0 steps=300 collision_candidate

@@ -1,0 +1,57 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 1pt}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}
+    {\setmainfont{Times New Roman}}
+    {\setmainfont{Latin Modern Roman}}
+\fi
+\title{\LARGE\bf Position Sensitivity of MergeVLA Across Nine Simulated Stations}
+\author{}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+We test whether merging four task specialists reduces sensitivity to robot placement under a fixed front camera. Across 2,880 paired simulated rollouts, Goal-based MergeVLA completed 204/320 trials at five offsets absent from specialist training, compared with 208/320 for independent specialists. Its success was 121/160 when the arm and scene moved together and 83/160 when only the arm moved. Position sensitivity persisted after merging.
+\end{abstract}
+
+\section{Experimental Design}
+In LIBERO~\cite{liu2023libero}, four specialists learned to open a drawer, push a plate, place a bowl, and place a bottle, respectively. Their training offsets were $-9$, $-3$, $+3$, and $+9$\,cm. Each frozen expert passed separate home-station holdout tests with at least 18/20 successes in each layout. The formal grid covered $-12$ to $+12$\,cm in 3\,cm increments. In layout A, the arm and scene moved together. In layout B, only the arm moved. The front camera stayed fixed and the wrist camera moved with the arm.
+
+We compared independent specialists with MergeVLA~\cite{fu2026mergevla} and parameter averaging. MergeVLA used either the Goal or the original base, and the supplied task ID selected the expert module. We also trained a separate policy per task on all nine offsets. Each method used eight held-out resets per task, offset, and layout (576 rollouts). The initial simulator state and pose hashes matched across methods.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{unseen_layout.pdf}
+  \caption{Success on five offsets absent from specialist training. Counts are out of 160 trials per method and layout.}
+  \label{fig:layout}
+\end{figure}
+
+\newpage
+\section{Results}
+\begin{table}[!ht]
+  \centering
+  \caption{Successful rollouts pooled across the two layouts. Home is each task's own specialist training station. New offsets are defined relative to single-station training.}
+  \label{tab:results}
+  \setlength{\tabcolsep}{3.2pt}
+  \input{policy_rows}
+\end{table}
+
+The Goal-based merge completed 57/64 home trials, compared with 61/64 for independent specialists and 46/64 for parameter averaging (Table~\ref{tab:results}). At the five new offsets, the Goal-based merge succeeded alone on 17 paired resets, and the corresponding specialist succeeded alone on 21. The aggregate difference was $-1.25$ percentage points. All three main methods were less successful when only the arm moved (Fig.~\ref{fig:layout}). The original-base merge completed 0/576 trials. Direct training with 1,152 successful demonstrations yielded 62/576 and provided a reference for that training configuration.
+
+\section{Interpretation}
+The observed layout gap is consistent with an added challenge from changing arm-to-object geometry. Visual observations also change across these conditions, so the gap cannot isolate a physical cause. Review of 21 failure videos identified off-target contact, incomplete manipulation, and placement errors. Each reset seed was reused across offsets, and the paired counts describe performance on this test grid. The results apply to simulation with task IDs supplied at inference.
+
+\begin{thebibliography}{2}
+\bibitem{liu2023libero}
+B.~Liu et al., \lq\lq LIBERO: Benchmarking knowledge transfer for lifelong robot learning,'' in \emph{Proc. NeurIPS}, 2023.
+\bibitem{fu2026mergevla}
+Y.~Fu et al., \lq\lq MergeVLA: Cross-skill model merging toward a generalist vision-language-action agent,'' in \emph{Proc. IEEE/CVF CVPR}, 2026.
+\end{thebibliography}
+\end{document}

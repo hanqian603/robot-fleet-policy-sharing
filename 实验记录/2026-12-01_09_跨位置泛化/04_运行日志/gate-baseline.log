@@ -1,0 +1,224 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 14:28:18.853634: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 14:28:18.880804: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 14:28:18.881002: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 14:28:18.881903: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 14:28:18.886352: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 14:28:19.581980: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T1/config.json.back.20261201_142834
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63000 164c2c354ad6232bdd9edf45c7b32240c8bac285a179c73d6df725ae57378fbd 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63001 388b872b3dbb98fd6c1168dcafa78d5ed08a179d6b1052b3831b0dfa5931b10f 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63002 0bb4123513179e6c04c925ddd41174848b1b0ff79f0c674c3d0db66d4b8639c3 1 133
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63003 9b57c756920a90fead30b2d18c3d765026ddfe484c7d95599238fc20b24f1bfd 1 113
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63004 b7b85ed8a9f7997d87d1da6f8729782a31ca85b2ae47967e34b7e1b94c76df31 1 122
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63005 ea098cb0cc86554653a84efd5c75a23d562328948fbf221d6b20dc2cc22950e8 1 136
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63006 c323c2b81516a1a274179cbf10396a0efe3049d0d161ca3790b959237de59b74 1 143
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63007 7efd99c5abb94b8ef0eb4b7b67565d9f0a3ce7ec97759dcb71a0ecad814e2acf 1 144
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63008 7c1a3c7d65df97520f642e5e5ce32fdc13fe3ad6feefdf45437e41d86fef6b4c 1 234
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63009 65a427c5ea77ef4c35c9fe6d3b50298217a18ed7e61ee963e0f7fb9fcdb1e9dd 1 185
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63010 8c646bfe54bc6eec6e3985d21b0481f061b69834a9eccf4824f373bd219ecc44 1 133
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63011 96e9169425018fb097c212ddfa87600f7e23c39465391438f155113b6ed77a8f 1 117
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63012 5372e434e938d81b7ae4241debe4a10cf96f0837a6c6f1737803f1ef6cdf7f62 1 121
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63013 c0906fc9b64e594d61b59ce4770619141f6e5e7f9c829c3a9162e39c94e5d2a8 1 122
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63014 ff85de68f9931beadc69f80a559d78c571bab649eb9f99d9e4f47e6778f4f6f0 1 241
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63015 138543bed997c258bd3730a1687491f86d60a5e9dcbb1a52d583d42de4f4a8ad 1 221
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63016 cbe761e6943a5b5b0acc5af85f5cbd30643c8eedc13881ca5f7306ec977e0c2a 1 117
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63017 c9162763dfe9049ad7a19bd3cf2b1070735a8234779d99e0e7dad5b5f200eded 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63018 0d46c0b074a8ee454360a25474e05a424f4e4b1aca123d0a516dd0ce782c81c5 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   63019 0e2bb06dd86c3411ef0a6992765c9788c274924ba38695ff7394d9fe6f276e3f 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63000 29afbd4640193366fe22707b254a0ef2ca2426e947b149b61128dfb113ddca55 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63001 9068c0b8e52d4a349f77b5047570bcad8fb8d82f57ddc9ec9dbd3275d9c32c0d 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63002 ed3c7bbb17405ce4a5f84bb522e56adf1939b17dfb15f4000e693f1fa0f3218f 1 156
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63003 d0f568f1be942b89ad796cc973da3b97d6118cdad60fed32b8b0bb2512e645d1 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63004 f3e99f9702d89f6a45d1a3e31cabda104d7297c68d106e876ce6234bbde50eda 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63005 06ed7479a9acbaf789632d2610bee34db3dc9fc64edf8e8ea0d019d5165022a0 1 119
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63006 f3cb40f90c56aff5d55786de7def60bc22b27d4eb99eae74039293c40ad13768 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63007 4a60aaf719fbbd741b9f99cc5d957bed028b74bdd8aa7a4bc6e9b7dcf38e2f3f 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63008 28de37da242789b1d6405dbe548005e3e7beb45b72c8a17b4fd0685206a8e4c5 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63009 f73d7dfae0c07f3ccace93a4605838ded964709c9dbdeb986c287d7ef0ad475a 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63010 3291423504c9dd9321fce7702233a3f62f033da0cd7d866ae9a6ba0ca28220a7 1 158
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63011 cd2f48baccfa7d686ae6dc97b4fb53d7643b8d05577428e211cae624c4875498 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63012 5af807a6b55cd80a6d3b02af7e7527c8539c14b45e78be60d6caa6298f7354b1 1 137
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63013 4bb0826ab0b1698c93026219e13ed897b8ff267f6ecdbf7f3bac84608505bda5 1 133
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63014 c340d2fa873dfab63405ac4723ce6c165837293ca4510dd04fb5d65aecd5d286 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63015 b6a1044f5c28d4f33a99ea16904f9af60acc36427145dd57319d367e26d52b42 1 147
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63016 dd5a3ed2dc87c093e305564a85642d6a30ff9e822abfb826198f1d7520f07b6b 1 131
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63017 a5c3a640e3ab8167a71be78364efaa710e075c16c1f85ecb4808fbd03bfa66ee 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63018 a2398295731f565e5f8cf3be74a947c70645c902d1fd0d92c0d00fd96e755b10 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   63019 7ab940a6e9121e25edd93742302db4fa8e9f1fcaa018e3a17c7f6b8a520aa23a 0 300
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T2/config.json.back.20261201_143226
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63000 c26fb78cd72da78eab8b7c078edf6a061105d960fb755ca57cd548edbc716a32 1 122
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63001 4c301d91ef226856e50fdd2755d19ffbd4820a7f210f400af27603616651a087 1 131
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63002 904570739e908ce42c25d1f2325dfbc93401d4cdb96cb200d920e6693ef21912 1 236
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63003 53798b6205c374a3ae2d3a0c6f4ff3c8507e60933f8f937c2aa8f3687142fb1a 1 132
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63004 f60bc68446742349fb4bdf2ae165dd771c07f417adc8024b72a826832effae84 1 142
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63005 d043005dc706b9122642dca12f36c5a676c6b17d7a6a4c203e766ba36f80dde5 1 161
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63006 757427d7983fcf03f96219d06a6cc3483e504fbf5b4375c8499c7d526b43b650 1 136
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63007 595cc59942c2adac4948d1b6972648e465609d98c4336082e4678c7ffe40659c 1 182
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63008 e2c821c0bae949e5cfa362b0c5510327841029b926cbbf523d60e6481598d543 1 143
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63009 c061ef9126f946b09912b92ff60b45b4f1750172eb1663121f952bd9d4b5da0d 1 124
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63010 43d507f08c1b78b001435cb877019c400ac103a7896f058d564a22a3cc76f3ee 1 151
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63011 f316dc9cffa2b7936f09dff59cb472c9eb0d716f110746fcac889a931c602051 1 141
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63012 06abdd8692f2ff21a85af2038796cdce6766f6717b248c24a5c5d5529c345026 1 127
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63013 888c939a8d2e04c0aa1f7815385799856f9b9f2112516dc0656c694c0b6f8625 1 128
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63014 4419adf7b4a00be991b9162bcbb94bf9d4fafb060b18ad9e3cc37581c24b5101 1 127
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63015 8d35c7187c1c5212f9534e1662342a137ca3c4b5f3f7f91668de470cf3f03063 1 127
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63016 f2534355e64e94e80ccf5b15574ad60413023a0bc5ad8ebcd599d260cde0d87b 1 123
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63017 d61d241f578e3dce1be631ecf2929d7caa349aa5761d63f6cc191331c13a0b73 1 118
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63018 a912b3f8a22c55c66e27f1c62db2d8bbb594e5dab8e30c7232b9024c357e595f 1 114
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table specialist   63019 c364de83826b84e2690cee1b75121934642b5e70d25fc680c0256c3b03917e6d 1 126
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63000 29afbd4640193366fe22707b254a0ef2ca2426e947b149b61128dfb113ddca55 1 136
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63001 9068c0b8e52d4a349f77b5047570bcad8fb8d82f57ddc9ec9dbd3275d9c32c0d 1 119
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63002 ed3c7bbb17405ce4a5f84bb522e56adf1939b17dfb15f4000e693f1fa0f3218f 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63003 d0f568f1be942b89ad796cc973da3b97d6118cdad60fed32b8b0bb2512e645d1 1 262
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63004 f3e99f9702d89f6a45d1a3e31cabda104d7297c68d106e876ce6234bbde50eda 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63005 06ed7479a9acbaf789632d2610bee34db3dc9fc64edf8e8ea0d019d5165022a0 1 122
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63006 f3cb40f90c56aff5d55786de7def60bc22b27d4eb99eae74039293c40ad13768 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63007 4a60aaf719fbbd741b9f99cc5d957bed028b74bdd8aa7a4bc6e9b7dcf38e2f3f 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63008 28de37da242789b1d6405dbe548005e3e7beb45b72c8a17b4fd0685206a8e4c5 1 115
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63009 f73d7dfae0c07f3ccace93a4605838ded964709c9dbdeb986c287d7ef0ad475a 1 116
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63010 3291423504c9dd9321fce7702233a3f62f033da0cd7d866ae9a6ba0ca28220a7 1 129
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63011 cd2f48baccfa7d686ae6dc97b4fb53d7643b8d05577428e211cae624c4875498 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63012 5af807a6b55cd80a6d3b02af7e7527c8539c14b45e78be60d6caa6298f7354b1 1 111
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63013 4bb0826ab0b1698c93026219e13ed897b8ff267f6ecdbf7f3bac84608505bda5 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63014 c340d2fa873dfab63405ac4723ce6c165837293ca4510dd04fb5d65aecd5d286 1 122
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63015 b6a1044f5c28d4f33a99ea16904f9af60acc36427145dd57319d367e26d52b42 1 119
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63016 dd5a3ed2dc87c093e305564a85642d6a30ff9e822abfb826198f1d7520f07b6b 0 300
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63017 a5c3a640e3ab8167a71be78364efaa710e075c16c1f85ecb4808fbd03bfa66ee 1 126
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63018 a2398295731f565e5f8cf3be74a947c70645c902d1fd0d92c0d00fd96e755b10 1 256
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table specialist   63019 7ab940a6e9121e25edd93742302db4fa8e9f1fcaa018e3a17c7f6b8a520aa23a 1 113
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T3/config.json.back.20261201_143546
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63000 ed67225043abf96ca3066ad1024edb8ded074156cc1c1f0006d98e678639d321 1 82
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63001 f7fccb396aeffabbd5ef8ea4899803c2462d6ab9b4efb46fbedaf2ac9753d1e4 1 84
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63002 73d2238c5a4480e0b733514858a44dd73ed20ef4056d6a0fe7457e61caa8a4c6 1 85
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63003 5164322f2fa0a9ab2cd3fced21d1d0e84d2d86092c0381f914fb3d804c645696 1 85
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63004 ee052aee3af7f5d396753813457b5098b2c6104b026b0dbedd8ed2b7c90e2242 1 111
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63005 e835d8467f2d5438e6866ef057e2cdc97121890671acfb23a0e88ffde36f75bc 1 81
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63006 7aacffab5523b47c55d3d4d0bb108efff2a737e25358fd4be637bbf170e47c5a 1 76
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63007 50c3840e813697256bf9ab90037ee650101967dd655adfc2c260adfba390e2a5 1 86
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63008 b9f626f540a3eb5327e840a2604cfe4d39bdb43a5e75454e76e14c9426e5706f 1 95
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63009 98ebc05f4caedbcc3f9c53e97b1e39787f24ce7152e567bb3ea5182a578e06b2 1 86
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63010 c58d938ec3bae50d3739e7353a91c6ca558d4d33f6c701418f58cf7c140553db 1 87
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63011 2e4852dbe6a4c1236f2e7f033c65d68818ef2f86818ba24136eca0330d028163 1 96
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63012 5b54d887baa92a66c96941158a22aa12e43f1cb6c8054f171c3738fe68a4f94c 1 92
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63013 0f7998eff2e65878d53434a20cc7d228db86e7e26dfeb95d1a772297483a3667 1 79
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63014 6a5ff61953344ff83f1fcdbfad755805285ef4fad69569590dc4ea5c06991946 1 83
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63015 11d71bf41cb256e3c416fa23ba02af965f8713deebd4f724f7115d5ff0df2b6a 1 87
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63016 60f7f554f2d4f14b7b9e8e7734e6348ffee1ae963343e74acbfe9fa63f2c0f75 0 300
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63017 8da384bb9326ce870d7537671675a163db292783c2c8b69eefaf5ba85ea7a911 1 83
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63018 43c362feec84d1e1364b632f5fe969818afcf50ae4908996c97d2204b75530c8 1 177
+3 put_the_bowl_on_the_plate 3 moving_table specialist   63019 70d54dc19d87568304ecd33cb097245c3eec84c247235baa82b19c2aafb60fb0 1 85
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63000 29afbd4640193366fe22707b254a0ef2ca2426e947b149b61128dfb113ddca55 1 136
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63001 9068c0b8e52d4a349f77b5047570bcad8fb8d82f57ddc9ec9dbd3275d9c32c0d 1 87
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63002 ed3c7bbb17405ce4a5f84bb522e56adf1939b17dfb15f4000e693f1fa0f3218f 0 300
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63003 d0f568f1be942b89ad796cc973da3b97d6118cdad60fed32b8b0bb2512e645d1 1 78
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63004 f3e99f9702d89f6a45d1a3e31cabda104d7297c68d106e876ce6234bbde50eda 1 82
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63005 06ed7479a9acbaf789632d2610bee34db3dc9fc64edf8e8ea0d019d5165022a0 1 87
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63006 f3cb40f90c56aff5d55786de7def60bc22b27d4eb99eae74039293c40ad13768 1 82
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63007 4a60aaf719fbbd741b9f99cc5d957bed028b74bdd8aa7a4bc6e9b7dcf38e2f3f 1 81
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63008 28de37da242789b1d6405dbe548005e3e7beb45b72c8a17b4fd0685206a8e4c5 1 85
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63009 f73d7dfae0c07f3ccace93a4605838ded964709c9dbdeb986c287d7ef0ad475a 1 127
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63010 3291423504c9dd9321fce7702233a3f62f033da0cd7d866ae9a6ba0ca28220a7 1 90
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63011 cd2f48baccfa7d686ae6dc97b4fb53d7643b8d05577428e211cae624c4875498 0 300
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63012 5af807a6b55cd80a6d3b02af7e7527c8539c14b45e78be60d6caa6298f7354b1 1 83
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63013 4bb0826ab0b1698c93026219e13ed897b8ff267f6ecdbf7f3bac84608505bda5 1 90
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63014 c340d2fa873dfab63405ac4723ce6c165837293ca4510dd04fb5d65aecd5d286 1 81
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63015 b6a1044f5c28d4f33a99ea16904f9af60acc36427145dd57319d367e26d52b42 1 77
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63016 dd5a3ed2dc87c093e305564a85642d6a30ff9e822abfb826198f1d7520f07b6b 1 88
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63017 a5c3a640e3ab8167a71be78364efaa710e075c16c1f85ecb4808fbd03bfa66ee 0 300
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63018 a2398295731f565e5f8cf3be74a947c70645c902d1fd0d92c0d00fd96e755b10 1 120
+3 put_the_bowl_on_the_plate 3 fixed_table specialist   63019 7ab940a6e9121e25edd93742302db4fa8e9f1fcaa018e3a17c7f6b8a520aa23a 1 82
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json.back.20261201_143822
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/experts/dual/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63000 c1b329ce5bf431f6abe1d2032528e15e6cc5d3a1e7dafc0b57f2034f7649e13b 1 158
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63001 03ac6370ced95a91e3c0f8282a6b4c3e54efb4eda6647e2abd6dda1fc7c37ca1 1 151
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63002 e760c100a5704fcfc581b95e4bd30bac85ee3c44c75aa5f72d077c1293119b7d 0 300
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63003 e9e4eee583e1b8349f1ef007858c594b768f3faa372c3de15e89283ad3da95dd 1 137
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63004 da213497517c2e319a5bc613f18b81f63e988e12c4dc6449d6d46a5a7bb32072 1 215
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63005 954027239e843812c115c49d091ea3136b7eb961cb7288e640a8151816fe0e73 1 137
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63006 f525db80281a0b503180b430d5670041ccfa7d89ad387da540124ec6f94a507b 1 174
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63007 60fc66b2171cf0d3a3c7551520e5f8b47a05f0f8baa83b34c546131c343c79ad 1 143
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63008 27103f771dcb383c5d55cb172bb64d414a6926a027acc347c8967661b2c4fab6 1 190
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63009 630b16a9d82787169357f43da451ff82c7e2465a7df929d8b802a02ec556281c 1 157
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63010 1d1c247bb727109bd477abf4ba3c3b9deeaa06f69cb21a13c318fdc36b7a4561 1 156
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63011 c36ca1b750472d08dc602bfb172bc42270544bde5618b1f4a5fc8c965a223732 1 146
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63012 76f2b604cdafeb7245fc42b1eb09dfec232dd1b5ada425888d6721fd7905f8d2 1 126
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63013 fd4ba4b5d9d427101b131fa087cfa337283609430bfede3193957288a8c33161 1 141
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63014 58e2d09ed1f64fd2c8ccd764ab7594b5f4acdc73387c516fb2880a839bc2cd95 0 300
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63015 686a5c74bc4d7ca5e8b32bb31a6606013cea74b92fcb4fad0eb2f332ccec961b 1 152
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63016 32fe1bba989109a662648d1137f452f2397236343626124a6c726b55234195fd 0 300
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63017 3b71e864541bae4c9236be767d14655625e1472702faf9a368bbe4770efdcb52 0 300
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63018 dbfbccc4dc5c34d090202eb82aee2b6c23dd01ebf40bc881a509b21fbb521e36 1 151
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   63019 296522c15042f999749e8f2b8732857c87e0d7add4a0de88d5c04cbc7b74755a 1 153
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63000 29afbd4640193366fe22707b254a0ef2ca2426e947b149b61128dfb113ddca55 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63001 9068c0b8e52d4a349f77b5047570bcad8fb8d82f57ddc9ec9dbd3275d9c32c0d 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63002 ed3c7bbb17405ce4a5f84bb522e56adf1939b17dfb15f4000e693f1fa0f3218f 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63003 d0f568f1be942b89ad796cc973da3b97d6118cdad60fed32b8b0bb2512e645d1 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63004 f3e99f9702d89f6a45d1a3e31cabda104d7297c68d106e876ce6234bbde50eda 1 162
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63005 06ed7479a9acbaf789632d2610bee34db3dc9fc64edf8e8ea0d019d5165022a0 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63006 f3cb40f90c56aff5d55786de7def60bc22b27d4eb99eae74039293c40ad13768 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63007 4a60aaf719fbbd741b9f99cc5d957bed028b74bdd8aa7a4bc6e9b7dcf38e2f3f 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63008 28de37da242789b1d6405dbe548005e3e7beb45b72c8a17b4fd0685206a8e4c5 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63009 f73d7dfae0c07f3ccace93a4605838ded964709c9dbdeb986c287d7ef0ad475a 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63010 3291423504c9dd9321fce7702233a3f62f033da0cd7d866ae9a6ba0ca28220a7 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63011 cd2f48baccfa7d686ae6dc97b4fb53d7643b8d05577428e211cae624c4875498 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63012 5af807a6b55cd80a6d3b02af7e7527c8539c14b45e78be60d6caa6298f7354b1 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63013 4bb0826ab0b1698c93026219e13ed897b8ff267f6ecdbf7f3bac84608505bda5 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63014 c340d2fa873dfab63405ac4723ce6c165837293ca4510dd04fb5d65aecd5d286 1 258
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63015 b6a1044f5c28d4f33a99ea16904f9af60acc36427145dd57319d367e26d52b42 1 161
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63016 dd5a3ed2dc87c093e305564a85642d6a30ff9e822abfb826198f1d7520f07b6b 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63017 a5c3a640e3ab8167a71be78364efaa710e075c16c1f85ecb4808fbd03bfa66ee 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63018 a2398295731f565e5f8cf3be74a947c70645c902d1fd0d92c0d00fd96e755b10 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   63019 7ab940a6e9121e25edd93742302db4fa8e9f1fcaa018e3a17c7f6b8a520aa23a 0 300

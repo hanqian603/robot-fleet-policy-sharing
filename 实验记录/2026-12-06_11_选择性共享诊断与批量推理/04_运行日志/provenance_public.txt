@@ -1,0 +1,30 @@
+Workstation: Precision 7960 Tower (connection details omitted)
+Container: user2-mergevla (image b449bb73c3e1, mount /data/user2/mergevla -> /workspace)
+GPU: NVIDIA RTX 5880 Ada Generation (49140 MiB VRAM, GPU 1 mapped as CUDA device 0 inside container)
+Python Environment: /workspace/venvs/mergevla/bin/python (MUJOCO_GL=egl, PYOPENGL_PLATFORM=egl)
+Remote Run Root: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206
+
+Qualified Source Checkpoints (read-only symlinks staged under inputs/; original SHA-256 verified before and intact):
+- Goal VLM Base: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM
+- T1: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-360/checkpoint/T1
+  model.safetensors: 1c47eeab272c05b9a0243dd9df138998178feb1a1599d7b6b47468a45842b3c8
+  action_head--checkpoint.pt: 90b400651d456623044cb0a772036f177a4e940a995fe7b3bdf747765f372593
+  proprio_projector--checkpoint.pt: d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e
+- T2: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T2
+  model.safetensors: 93229379c48466326455783e91c11f9e441b5a4a8bc8e983ae7d74aaa75ac52a
+  action_head--checkpoint.pt: 852054861c094ce0255f320edb6961b4745ac542dbb97cfac1180828527e57a7
+  proprio_projector--checkpoint.pt: 5c97898de13ec46d0c0f3212e862f5b7eaaac4610c2aee8b30124a60caacce5e
+- T3: /workspace/outputs/expert-qualification-20261201/specialists-corrective/T3
+  model.safetensors: 6889755b6a7e5a591b97276aad3b50d24941e817a1fe5253ec52573318e95f4d
+  action_head--checkpoint.pt: 63c12348f79a3a8a2a961f66408c8a0b7a4e90500da09102d7d4a6f53238fc0a
+  proprio_projector--checkpoint.pt: 2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c
+- T4: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4
+  model.safetensors: 3a084b3d063026cae3d00324abc8d3a2f276b875184991e35492d8607b393ce5
+  action_head--checkpoint.pt: 76fa7ea3ec03b6ea55e1a6f14038fc46fd33e5c875bb1fa76b0a499055bdd243
+  proprio_projector--checkpoint.pt: bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9
+
+Seed Separation:
+- P0 & P1-B dev seeds: 81000-81009 (400 + 320 = 720 rollouts)
+- P1-C1 fresh home-station holdout seeds: 82000-82019 (480 rollouts)
+- P1-C2 5 unseen-station paired seeds: 64000-64007 across stations 1,3,5,7,9 (-12,-6,0,+6,+12 cm), paired against /workspace/outputs/cross-station-generalization-20261201/main-grid/results/initial_states.sqlite3 (320 rollouts)
+- All exit codes (p0.exit, p1_offline.exit, p1_depth.exit, p1_holdout.exit, p1_unseen.exit, p2_serving.exit) = 0.

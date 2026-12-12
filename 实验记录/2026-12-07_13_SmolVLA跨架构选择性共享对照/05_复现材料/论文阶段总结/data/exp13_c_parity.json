@@ -1,0 +1,22 @@
+{
+  "T1": {
+    "motion_mae": 0.000669,
+    "motion_max": 0.002826,
+    "gripper_flips": 0
+  },
+  "T2": {
+    "motion_mae": 0.000615,
+    "motion_max": 0.004805,
+    "gripper_flips": 0
+  },
+  "T3": {
+    "motion_mae": 0.000981,
+    "motion_max": 0.010423,
+    "gripper_flips": 0
+  },
+  "T4": {
+    "motion_mae": 0.000329,
+    "motion_max": 0.001802,
+    "gripper_flips": 0
+  }
+}

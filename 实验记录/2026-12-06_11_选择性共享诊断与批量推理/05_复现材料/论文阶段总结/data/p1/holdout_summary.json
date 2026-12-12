@@ -1,0 +1,229 @@
+{
+  "seeds": [
+    82000,
+    82001,
+    82002,
+    82003,
+    82004,
+    82005,
+    82006,
+    82007,
+    82008,
+    82009,
+    82010,
+    82011,
+    82012,
+    82013,
+    82014,
+    82015,
+    82016,
+    82017,
+    82018,
+    82019
+  ],
+  "paired_keys": 160,
+  "methods": {
+    "independent": {
+      "successes": 142,
+      "n": 160,
+      "rate": 0.8875,
+      "ci_95": [
+        0.8292,
+        0.9276
+      ],
+      "worst_task_drop_vs_ind_pp": 0.0,
+      "paired_vs_ind": {
+        "both": 142,
+        "only_ind": 0,
+        "only_method": 0,
+        "neither": 18,
+        "mcnemar_p": 1.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 29,
+          "n": 40,
+          "rate": 0.725,
+          "ci_95": [
+            0.5717,
+            0.8389
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 17,
+          "fixed_table": 12
+        },
+        "T2": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "ci_95": [
+            0.835,
+            0.9862
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 20,
+          "fixed_table": 18
+        },
+        "T3": {
+          "successes": 39,
+          "n": 40,
+          "rate": 0.975,
+          "ci_95": [
+            0.8712,
+            0.9956
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 19,
+          "fixed_table": 20
+        },
+        "T4": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 20,
+          "fixed_table": 16
+        }
+      }
+    },
+    "shared_vlm_zero_retrain": {
+      "successes": 149,
+      "n": 160,
+      "rate": 0.9313,
+      "ci_95": [
+        0.8811,
+        0.9612
+      ],
+      "worst_task_drop_vs_ind_pp": 5.0,
+      "paired_vs_ind": {
+        "both": 134,
+        "only_ind": 8,
+        "only_method": 15,
+        "neither": 3,
+        "mcnemar_p": 0.21
+      },
+      "tasks": {
+        "T1": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "ci_95": [
+            0.8014,
+            0.9742
+          ],
+          "drop_vs_ind_pp": -20.0,
+          "moving_table": 18,
+          "fixed_table": 19
+        },
+        "T2": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 5.0,
+          "moving_table": 16,
+          "fixed_table": 20
+        },
+        "T3": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "ci_95": [
+            0.835,
+            0.9862
+          ],
+          "drop_vs_ind_pp": 2.5,
+          "moving_table": 19,
+          "fixed_table": 19
+        },
+        "T4": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "ci_95": [
+            0.835,
+            0.9862
+          ],
+          "drop_vs_ind_pp": -5.0,
+          "moving_table": 18,
+          "fixed_table": 20
+        }
+      }
+    },
+    "selective_shared_head_0_15": {
+      "successes": 146,
+      "n": 160,
+      "rate": 0.9125,
+      "ci_95": [
+        0.8585,
+        0.9472
+      ],
+      "worst_task_drop_vs_ind_pp": 5.0,
+      "paired_vs_ind": {
+        "both": 133,
+        "only_ind": 9,
+        "only_method": 13,
+        "neither": 5,
+        "mcnemar_p": 0.5235
+      },
+      "tasks": {
+        "T1": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "ci_95": [
+            0.8014,
+            0.9742
+          ],
+          "drop_vs_ind_pp": -20.0,
+          "moving_table": 18,
+          "fixed_table": 19
+        },
+        "T2": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 5.0,
+          "moving_table": 16,
+          "fixed_table": 20
+        },
+        "T3": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "ci_95": [
+            0.8014,
+            0.9742
+          ],
+          "drop_vs_ind_pp": 5.0,
+          "moving_table": 17,
+          "fixed_table": 20
+        },
+        "T4": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "ci_95": [
+            0.7695,
+            0.9604
+          ],
+          "drop_vs_ind_pp": 0.0,
+          "moving_table": 19,
+          "fixed_table": 17
+        }
+      }
+    }
+  },
+  "elapsed_sec": 1750.2
+}

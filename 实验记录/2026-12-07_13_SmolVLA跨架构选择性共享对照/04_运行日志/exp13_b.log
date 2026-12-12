@@ -1,0 +1,249 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 7380.91it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 8530.33it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 9448.07it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 8809.71it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 7130.79it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+[AUDIT] vision_embed         rel_F=0.00130 mae_6d=0.00127 flip=0.0003
+[AUDIT] vision_layers_0_5    rel_F=0.00322 mae_6d=0.00505 flip=0.0041
+[AUDIT] vision_layers_6_11   rel_F=0.00155 mae_6d=0.00430 flip=0.0025
+[AUDIT] vision_norm          rel_F=0.00000 mae_6d=0.00047 flip=0.0000
+[AUDIT] connector            rel_F=0.00391 mae_6d=0.00076 flip=0.0000
+[AUDIT] text_embed           rel_F=0.00000 mae_6d=0.00049 flip=0.0000
+[AUDIT] text_layers_0_5      rel_F=0.00015 mae_6d=0.00069 flip=0.0003
+[AUDIT] text_layers_6_10     rel_F=0.00015 mae_6d=0.00035 flip=0.0003
+[AUDIT] text_layers_11_15    rel_F=0.00014 mae_6d=0.00026 flip=0.0000
+[AUDIT] text_norm            rel_F=0.00000 mae_6d=0.00000 flip=0.0000
+[AUDIT] state_proj           rel_F=0.00255 mae_6d=0.00082 flip=0.0000
+[AUDIT] action_in_proj       rel_F=0.00292 mae_6d=0.00074 flip=0.0000
+[AUDIT] action_time_mlp      rel_F=0.02327 mae_6d=0.01478 flip=0.0003
+[AUDIT] lm_expert_layer_0    rel_F=0.01292 mae_6d=0.00486 flip=0.0003
+[AUDIT] lm_expert_layer_1    rel_F=0.01392 mae_6d=0.00338 flip=0.0019
+[AUDIT] lm_expert_layer_2    rel_F=0.01344 mae_6d=0.00213 flip=0.0006
+[AUDIT] lm_expert_layer_3    rel_F=0.01410 mae_6d=0.00249 flip=0.0003
+[AUDIT] lm_expert_layer_4    rel_F=0.01400 mae_6d=0.00151 flip=0.0003
+[AUDIT] lm_expert_layer_5    rel_F=0.01391 mae_6d=0.00308 flip=0.0016
+[AUDIT] lm_expert_layer_6    rel_F=0.01340 mae_6d=0.00194 flip=0.0013
+[AUDIT] lm_expert_layer_7    rel_F=0.01397 mae_6d=0.00255 flip=0.0016
+[AUDIT] lm_expert_layer_8    rel_F=0.01342 mae_6d=0.00234 flip=0.0019
+[AUDIT] lm_expert_layer_9    rel_F=0.01458 mae_6d=0.00286 flip=0.0016
+[AUDIT] lm_expert_layer_10   rel_F=0.01352 mae_6d=0.00235 flip=0.0006
+[AUDIT] lm_expert_layer_11   rel_F=0.01393 mae_6d=0.00302 flip=0.0016
+[AUDIT] lm_expert_layer_12   rel_F=0.01290 mae_6d=0.00312 flip=0.0003
+[AUDIT] lm_expert_layer_13   rel_F=0.01353 mae_6d=0.00331 flip=0.0019
+[AUDIT] lm_expert_layer_14   rel_F=0.01159 mae_6d=0.00447 flip=0.0000
+[AUDIT] lm_expert_layer_15   rel_F=0.01325 mae_6d=0.00498 flip=0.0000
+[AUDIT] lm_expert_norm       rel_F=0.00000 mae_6d=0.00000 flip=0.0000
+[AUDIT] action_out_proj      rel_F=0.00439 mae_6d=0.00170 flip=0.0003
+CORR: {
+  "total_unique_params_M": 450.0462,
+  "all_modules": {
+    "n": 31,
+    "pearson_r_relF_vs_mae6d": 0.6531,
+    "spearman_rho_relF_vs_mae6d": 0.6423
+  },
+  "expert_modules_only": {
+    "n": 21,
+    "pearson_r_relF_vs_mae6d": 0.6995,
+    "spearman_rho_relF_vs_mae6d": 0.3649
+  }
+}
+[SWEEP-OL] independent        priv= 858.39 MiB fleet4=3.353 GiB mae6=0.00000
+[SWEEP-OL] vlm_only           priv= 190.51 MiB fleet4=1.396 GiB mae6=0.00886
+[SWEEP-OL] vlm_exp_0_3        priv= 143.66 MiB fleet4=1.259 GiB mae6=0.01584
+[SWEEP-OL] vlm_exp_0_7        priv=  96.81 MiB fleet4=1.122 GiB mae6=0.01958
+[SWEEP-OL] vlm_exp_0_11       priv=  49.97 MiB fleet4=0.985 GiB mae6=0.02534
+[SWEEP-OL] vlm_exp_0_13       priv=  26.54 MiB fleet4=0.916 GiB mae6=0.03035
+[SWEEP-OL] vlm_exp_0_14       priv=  14.59 MiB fleet4=0.881 GiB mae6=0.03410
+[SWEEP-OL] vlm_exp_0_15       priv=   3.12 MiB fleet4=0.847 GiB mae6=0.03773
+[SWEEP-OL] vlm_exp_all_no_out priv=   0.04 MiB fleet4=0.838 GiB mae6=0.04292
+[SWEEP-OL] full_mean          priv=   0.00 MiB fleet4=0.838 GiB mae6=0.04398
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/robosuite/scripts/setup_macros.py
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[0]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=0 | n_envs=1
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[5]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=5 | n_envs=1
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[8]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=8 | n_envs=1
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=9 | n_envs=1
+[SWEEP-DEV] independent       : 29/40 (72.5%) tasks={'T1': 6, 'T2': 8, 'T3': 9, 'T4': 6}
+[SWEEP-DEV] vlm_only          : 32/40 (80.0%) tasks={'T1': 9, 'T2': 8, 'T3': 10, 'T4': 5}
+[SWEEP-DEV] vlm_exp_0_3       : 25/40 (62.5%) tasks={'T1': 9, 'T2': 1, 'T3': 10, 'T4': 5}
+[SWEEP-DEV] vlm_exp_0_7       : 26/40 (65.0%) tasks={'T1': 8, 'T2': 2, 'T3': 10, 'T4': 6}
+[SWEEP-DEV] vlm_exp_0_11      : 18/40 (45.0%) tasks={'T1': 3, 'T2': 0, 'T3': 8, 'T4': 7}
+[SWEEP-DEV] vlm_exp_0_13      : 10/40 (25.0%) tasks={'T1': 0, 'T2': 0, 'T3': 5, 'T4': 5}
+[SWEEP-DEV] vlm_exp_0_15      : 5/40 (12.5%) tasks={'T1': 0, 'T2': 0, 'T3': 3, 'T4': 2}
+[SWEEP-DEV] vlm_exp_all_no_out: 7/40 (17.5%) tasks={'T1': 0, 'T2': 0, 'T3': 7, 'T4': 0}
+[SWEEP-DEV] full_mean         : 6/40 (15.0%) tasks={'T1': 0, 'T2': 0, 'T3': 6, 'T4': 0}
+SELECTED selective_best = vlm_only (dev 32/40 vs ind 29/40)
+[HOLDOUT] arm=independent        T1: 14/20 (70%)
+[HOLDOUT] arm=independent        T2: 16/20 (80%)
+[HOLDOUT] arm=independent        T3: 16/20 (80%)
+[HOLDOUT] arm=independent        T4: 17/20 (85%)
+[HOLDOUT] arm=vlm_only           T1: 15/20 (75%)
+[HOLDOUT] arm=vlm_only           T2: 17/20 (85%)
+[HOLDOUT] arm=vlm_only           T3: 18/20 (90%)
+[HOLDOUT] arm=vlm_only           T4: 17/20 (85%)
+[HOLDOUT] arm=full_mean          T1: 0/20 (0%)
+[HOLDOUT] arm=full_mean          T2: 0/20 (0%)
+[HOLDOUT] arm=full_mean          T3: 8/20 (40%)
+[HOLDOUT] arm=full_mean          T4: 0/20 (0%)
+DONE EXP13_B: {
+  "elapsed_s": 3102.5204384326935,
+  "selective_best_cut": "vlm_only",
+  "sha_verified_pairs": 80,
+  "arms": {
+    "independent": {
+      "successes": 63,
+      "n": 80,
+      "rate": 0.7875,
+      "wilson_95": [
+        0.6858,
+        0.8629
+      ],
+      "private_mib_bf16": 858.395,
+      "fleet4_gib_bf16": 3.3531,
+      "sharing_ratio": 0.0,
+      "paired_vs_ind": {
+        "both": 63,
+        "only_ind": 0,
+        "only_arm": 0,
+        "neither": 17,
+        "mcnemar_p": 1.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 14,
+          "n": 20,
+          "rate": 0.7
+        },
+        "T2": {
+          "successes": 16,
+          "n": 20,
+          "rate": 0.8
+        },
+        "T3": {
+          "successes": 16,
+          "n": 20,
+          "rate": 0.8
+        },
+        "T4": {
+          "successes": 17,
+          "n": 20,
+          "rate": 0.85
+        }
+      }
+    },
+    "vlm_only": {
+      "successes": 67,
+      "n": 80,
+      "rate": 0.8375,
+      "wilson_95": [
+        0.7416,
+        0.9025
+      ],
+      "private_mib_bf16": 190.5079,
+      "fleet4_gib_bf16": 1.3964,
+      "sharing_ratio": 0.5835,
+      "paired_vs_ind": {
+        "both": 61,
+        "only_ind": 2,
+        "only_arm": 6,
+        "neither": 11,
+        "mcnemar_p": 0.2891
+      },
+      "tasks": {
+        "T1": {
+          "successes": 15,
+          "n": 20,
+          "rate": 0.75
+        },
+        "T2": {
+          "successes": 17,
+          "n": 20,
+          "rate": 0.85
+        },
+        "T3": {
+          "successes": 18,
+          "n": 20,
+          "rate": 0.9
+        },
+        "T4": {
+          "successes": 17,
+          "n": 20,
+          "rate": 0.85
+        }
+      }
+    },
+    "full_mean": {
+      "successes": 8,
+      "n": 80,
+      "rate": 0.1,
+      "wilson_95": [
+        0.0515,
+        0.1851
+      ],
+      "private_mib_bf16": 0.0,
+      "fleet4_gib_bf16": 0.8383,
+      "sharing_ratio": 0.75,
+      "paired_vs_ind": {
+        "both": 8,
+        "only_ind": 55,
+        "only_arm": 0,
+        "neither": 17,
+        "mcnemar_p": 0.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 0,
+          "n": 20,
+          "rate": 0.0
+        },
+        "T2": {
+          "successes": 0,
+          "n": 20,
+          "rate": 0.0
+        },
+        "T3": {
+          "successes": 8,
+          "n": 20,
+          "rate": 0.4
+        },
+        "T4": {
+          "successes": 0,
+          "n": 20,
+          "rate": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+scope,task,layout,b_expert_only,c_merged_only,n_paired,exact_p
+task x layout,T1,moving_table,5,0,72,0.0625
+task x layout (unseen only),T1,moving_table,3,0,40,0.25
+task x layout,T1,fixed_table,4,2,72,0.6875
+task x layout (unseen only),T1,fixed_table,2,1,40,1.0
+task x layout,T2,moving_table,4,3,72,1.0
+task x layout (unseen only),T2,moving_table,4,3,40,1.0
+task x layout,T2,fixed_table,1,1,72,1.0
+task x layout (unseen only),T2,fixed_table,0,0,40,1.0
+task x layout,T3,moving_table,3,2,72,1.0
+task x layout (unseen only),T3,moving_table,1,1,40,1.0
+task x layout,T3,fixed_table,6,8,72,0.790527
+task x layout (unseen only),T3,fixed_table,3,4,40,1.0
+task x layout,T4,moving_table,6,7,72,1.0
+task x layout (unseen only),T4,moving_table,4,5,40,1.0
+task x layout,T4,fixed_table,4,5,72,1.0
+task x layout (unseen only),T4,fixed_table,4,3,40,1.0
+global,ALL,ALL,33,28,576,0.608921
+global (unseen only),ALL,ALL,21,17,320,0.627103

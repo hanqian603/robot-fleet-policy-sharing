@@ -1,0 +1,96 @@
+{
+  "candidates": {
+    "head_0_19": {
+      "k_end": 19,
+      "successes": 148,
+      "n": 160,
+      "rate": 0.925,
+      "wilson_95": [
+        0.8735,
+        0.9566
+      ],
+      "worst_task_drop_vs_ind_pp": 5.0,
+      "passed_non_inferiority_5pp": true,
+      "paired_vs_ind": {
+        "both": 135,
+        "only_ind": 7,
+        "only_method": 13,
+        "neither": 5,
+        "mcnemar_p": 0.2632
+      },
+      "tasks": {
+        "T1": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "drop_vs_ind_pp": -20.0
+        },
+        "T2": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "drop_vs_ind_pp": 5.0
+        },
+        "T3": {
+          "successes": 39,
+          "n": 40,
+          "rate": 0.975,
+          "drop_vs_ind_pp": 0.0
+        },
+        "T4": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "drop_vs_ind_pp": 0.0
+        }
+      }
+    },
+    "head_0_22": {
+      "k_end": 22,
+      "successes": 141,
+      "n": 160,
+      "rate": 0.8812,
+      "wilson_95": [
+        0.822,
+        0.9226
+      ],
+      "worst_task_drop_vs_ind_pp": 7.5,
+      "passed_non_inferiority_5pp": false,
+      "paired_vs_ind": {
+        "both": 130,
+        "only_ind": 12,
+        "only_method": 11,
+        "neither": 7,
+        "mcnemar_p": 1.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 31,
+          "n": 40,
+          "rate": 0.775,
+          "drop_vs_ind_pp": -5.0
+        },
+        "T2": {
+          "successes": 35,
+          "n": 40,
+          "rate": 0.875,
+          "drop_vs_ind_pp": 7.5
+        },
+        "T3": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "drop_vs_ind_pp": 5.0
+        },
+        "T4": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "drop_vs_ind_pp": -5.0
+        }
+      }
+    }
+  },
+  "elapsed_sec": 1158.3,
+  "k_deploy": 19
+}

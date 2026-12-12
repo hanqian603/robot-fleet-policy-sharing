@@ -1,0 +1,7 @@
+staged_path	source_path
+checkpoint-links/Pretrained-VLM	/data/user2/mergevla/outputs/four-stations-20261130-v1/checkpoint-links/Pretrained-VLM
+experts/dual/T1	/data/user2/mergevla/outputs/four-stations-t1-20261130-v2/drawer-student/checkpoint-480
+experts/dual/T2	/data/user2/mergevla/outputs/four-stations-20261130-v1/experts/dual/T2
+experts/dual/T3	/data/user2/mergevla/outputs/four-stations-20261130-v1/experts/dual/T3
+experts/dual/T4	/data/user2/mergevla/outputs/four-stations-20261130-v1/experts/dual/T4
+fusion/wrist/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL	/data/user2/mergevla/outputs/four-stations-20261130-v1/fusion/wrist/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL

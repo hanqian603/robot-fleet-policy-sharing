@@ -1,0 +1,16 @@
+{
+  "candidate": "approach-50",
+  "screen": {
+    "moving_table": 6,
+    "fixed_table": 1
+  },
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v5/T4/approach-output/approach-50/checkpoint/T4",
+  "sha256": {
+    "model.safetensors": "3310ea7d6723ab058783e5d0ba87839ccd39dbf116c9ed9061708efb6939f07f",
+    "action_head--checkpoint.pt": "3b5eb65a8234043742c4a59a271f322ab120fb880776c49fd9768b8d4665a50b",
+    "proprio_projector--checkpoint.pt": "19485e25ab82d1eda88f5fdb8627f91bdbcc257047a51c76bf4a932abb52f2e6",
+    "dataset_statistics.json": "37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112",
+    "config.json": "f42d057f3461f26a722945c33b557a732282478d7f4dbc2ca09b86905372aeb1"
+  },
+  "development": null
+}

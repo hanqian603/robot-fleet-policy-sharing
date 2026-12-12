@@ -1,0 +1,4 @@
+Running collect_corrections.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T4/round-1/collect-fixed_table.log
+Running adapt_home_expert.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T4/round-1/train.log
+Running collect_corrections.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T4/round-2/collect-fixed_table.log
+Running adapt_home_expert.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T4/round-2/train.log

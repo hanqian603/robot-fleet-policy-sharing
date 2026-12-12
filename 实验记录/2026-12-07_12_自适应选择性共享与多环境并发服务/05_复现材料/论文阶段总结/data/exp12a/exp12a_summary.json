@@ -1,0 +1,9 @@
+{
+  "selected_kstar_cfg": "head_0_15",
+  "selected_k_end": 15,
+  "loto_motion_mae_tau": 0.030412,
+  "loto_norm_mae_tau": 0.030412,
+  "holdout": null,
+  "unseen": null,
+  "elapsed_sec": 2895.8
+}

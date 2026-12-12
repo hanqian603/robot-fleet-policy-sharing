@@ -1,0 +1,111 @@
+{
+  "seeds": [
+    81000,
+    81001,
+    81002,
+    81003,
+    81004,
+    81005,
+    81006,
+    81007,
+    81008,
+    81009
+  ],
+  "configs": [
+    "2_vision_proj",
+    "6_full_vlm_goal_proj",
+    "7_full_vlm_head_0_15",
+    "8_all_goal"
+  ],
+  "tasks": {
+    "T1": {
+      "2_vision_proj": {
+        "moving_table": 10,
+        "fixed_table": 7,
+        "total": 17
+      },
+      "6_full_vlm_goal_proj": {
+        "moving_table": 8,
+        "fixed_table": 8,
+        "total": 16
+      },
+      "7_full_vlm_head_0_15": {
+        "moving_table": 8,
+        "fixed_table": 9,
+        "total": 17
+      },
+      "8_all_goal": {
+        "moving_table": 0,
+        "fixed_table": 0,
+        "total": 0
+      }
+    },
+    "T2": {
+      "2_vision_proj": {
+        "moving_table": 10,
+        "fixed_table": 9,
+        "total": 19
+      },
+      "6_full_vlm_goal_proj": {
+        "moving_table": 8,
+        "fixed_table": 10,
+        "total": 18
+      },
+      "7_full_vlm_head_0_15": {
+        "moving_table": 7,
+        "fixed_table": 10,
+        "total": 17
+      },
+      "8_all_goal": {
+        "moving_table": 0,
+        "fixed_table": 0,
+        "total": 0
+      }
+    },
+    "T3": {
+      "2_vision_proj": {
+        "moving_table": 9,
+        "fixed_table": 9,
+        "total": 18
+      },
+      "6_full_vlm_goal_proj": {
+        "moving_table": 9,
+        "fixed_table": 10,
+        "total": 19
+      },
+      "7_full_vlm_head_0_15": {
+        "moving_table": 9,
+        "fixed_table": 10,
+        "total": 19
+      },
+      "8_all_goal": {
+        "moving_table": 0,
+        "fixed_table": 0,
+        "total": 0
+      }
+    },
+    "T4": {
+      "2_vision_proj": {
+        "moving_table": 10,
+        "fixed_table": 9,
+        "total": 19
+      },
+      "6_full_vlm_goal_proj": {
+        "moving_table": 9,
+        "fixed_table": 10,
+        "total": 19
+      },
+      "7_full_vlm_head_0_15": {
+        "moving_table": 8,
+        "fixed_table": 10,
+        "total": 18
+      },
+      "8_all_goal": {
+        "moving_table": 0,
+        "fixed_table": 0,
+        "total": 0
+      }
+    }
+  },
+  "elapsed_sec": 1444.9
+}

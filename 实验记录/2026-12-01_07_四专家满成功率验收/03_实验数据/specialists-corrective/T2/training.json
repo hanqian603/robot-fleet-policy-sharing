@@ -1,0 +1,128 @@
+{
+  "trained_from": "specialists/T2",
+  "task": 2,
+  "action_format": "physical_motion",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "random_seed": 51,
+  "demonstrations": {
+    "moving_table": [
+      "goal-53500.h5",
+      "goal-53502.h5",
+      "goal-53503.h5",
+      "goal-53504.h5",
+      "goal-53505.h5",
+      "goal-53507.h5",
+      "goal-53508.h5",
+      "goal-53509.h5",
+      "goal-53510.h5",
+      "goal-53511.h5",
+      "goal-53513.h5",
+      "goal-53514.h5",
+      "goal-53515.h5",
+      "goal-53516.h5",
+      "goal-53517.h5",
+      "goal-53518.h5",
+      "goal-53519.h5",
+      "goal-53520.h5",
+      "goal-53521.h5",
+      "goal-53522.h5"
+    ],
+    "fixed_table": [
+      "goal-53500.h5",
+      "goal-53501.h5",
+      "goal-53502.h5",
+      "goal-53503.h5",
+      "goal-53504.h5",
+      "goal-53505.h5",
+      "goal-53506.h5",
+      "goal-53507.h5",
+      "goal-53508.h5",
+      "goal-53509.h5",
+      "goal-53510.h5",
+      "goal-53511.h5",
+      "goal-53512.h5",
+      "goal-53513.h5",
+      "goal-53514.h5",
+      "goal-53515.h5",
+      "goal-53516.h5",
+      "goal-53517.h5",
+      "goal-53518.h5",
+      "goal-53519.h5",
+      "goal-recovery-56000.h5",
+      "goal-recovery-56002.h5",
+      "goal-recovery-56003.h5",
+      "goal-recovery-56004.h5",
+      "goal-recovery-56005.h5",
+      "goal-recovery-56006.h5",
+      "goal-recovery-56008.h5",
+      "goal-recovery-56010.h5",
+      "goal-recovery-56012.h5",
+      "goal-recovery-56014.h5",
+      "goal-recovery-56015.h5",
+      "goal-recovery-56016.h5",
+      "goal-recovery-56017.h5",
+      "goal-recovery-56018.h5",
+      "goal-recovery-56019.h5",
+      "goal-recovery-56022.h5",
+      "goal-recovery-56024.h5",
+      "goal-recovery-56025.h5",
+      "goal-recovery-56026.h5",
+      "goal-recovery-56028.h5"
+    ]
+  },
+  "selected": {
+    "step": 120,
+    "score": [
+      4,
+      8,
+      -961
+    ],
+    "details": {
+      "moving_table": [
+        {
+          "index": 0,
+          "success": 1,
+          "steps": 135
+        },
+        {
+          "index": 1,
+          "success": 1,
+          "steps": 111
+        },
+        {
+          "index": 10,
+          "success": 1,
+          "steps": 128
+        },
+        {
+          "index": 11,
+          "success": 1,
+          "steps": 122
+        }
+      ],
+      "fixed_table": [
+        {
+          "index": 0,
+          "success": 1,
+          "steps": 118
+        },
+        {
+          "index": 1,
+          "success": 1,
+          "steps": 110
+        },
+        {
+          "index": 10,
+          "success": 1,
+          "steps": 119
+        },
+        {
+          "index": 11,
+          "success": 1,
+          "steps": 118
+        }
+      ]
+    }
+  }
+}

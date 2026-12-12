@@ -1,0 +1,17 @@
+Shared-Backbone Training for MergeVLA
+One-page progress report in the IEEE IROS conference format
+
+Run from this directory with Python, Matplotlib, and Tectonic installed.
+
+  python make_artifacts.py
+  tectonic shared_mergevla.tex
+
+The chart and tables come from the archived simulator outcomes and checkpoint
+comparisons in data/. The home-station results precede fusion, with 480 total
+rollouts and 20 held-out states per method, task, and layout. The two fusion
+smoke tests use a separate set of eight paired development states.
+
+In the experiment archive, run summarize_shared_home.py in 05_复现材料 with
+03_实验数据 as the first argument and --out set to a new CSV path to regenerate
+home-comparison.csv from the raw simulator outcome files. The script checks
+coverage and initial-state hashes on the paired holdout trials.

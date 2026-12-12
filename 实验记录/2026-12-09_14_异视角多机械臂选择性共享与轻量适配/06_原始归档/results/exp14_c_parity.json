@@ -1,0 +1,26 @@
+{
+  "variant": "proj_headtail",
+  "batches_tested": 8,
+  "tasks": {
+    "T1": {
+      "motion_mae": 0.000863,
+      "motion_max": 0.005859,
+      "gripper_flips": 0
+    },
+    "T2": {
+      "motion_mae": 0.000809,
+      "motion_max": 0.007813,
+      "gripper_flips": 0
+    },
+    "T3": {
+      "motion_mae": 0.000836,
+      "motion_max": 0.009766,
+      "gripper_flips": 0
+    },
+    "T4": {
+      "motion_mae": 0.001005,
+      "motion_max": 0.006348,
+      "gripper_flips": 0
+    }
+  }
+}

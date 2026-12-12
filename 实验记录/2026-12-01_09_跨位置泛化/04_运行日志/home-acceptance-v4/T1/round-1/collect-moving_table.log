@@ -1,0 +1,59 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 06:29:06.790303: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 06:29:06.817137: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 06:29:06.817248: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 06:29:06.818304: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 06:29:06.823207: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 06:29:07.593504: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/phase-experts/T1/config.json.back.20261202_062922
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/phase-experts/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+T1 moving_table seed=65000 recovered drawer_handle_proximity policy=75 teacher=90 saved=1/24
+T1 moving_table seed=65001 recovered drawer_handle_proximity policy=85 teacher=91 saved=2/24
+T1 moving_table seed=65002 recovered drawer_handle_proximity policy=81 teacher=88 saved=3/24
+T1 moving_table seed=65003 recovered drawer_handle_proximity policy=80 teacher=94 saved=4/24
+T1 moving_table seed=65004 recovered drawer_handle_proximity policy=82 teacher=89 saved=5/24
+T1 moving_table seed=65005 recovered drawer_handle_proximity policy=80 teacher=89 saved=6/24
+T1 moving_table seed=65006 recovered drawer_handle_proximity policy=79 teacher=91 saved=7/24
+T1 moving_table seed=65007 recovered drawer_handle_proximity policy=85 teacher=87 saved=8/24
+T1 moving_table seed=65008 recovered drawer_handle_proximity policy=81 teacher=89 saved=9/24
+T1 moving_table seed=65009 recovered drawer_handle_proximity policy=80 teacher=96 saved=10/24
+T1 moving_table seed=65010 recovered drawer_handle_proximity policy=88 teacher=88 saved=11/24
+T1 moving_table seed=65011 recovered drawer_handle_proximity policy=78 teacher=93 saved=12/24
+T1 moving_table seed=65012 recovered drawer_handle_proximity policy=74 teacher=99 saved=13/24
+T1 moving_table seed=65013 recovered drawer_handle_proximity policy=89 teacher=89 saved=14/24
+T1 moving_table seed=65014 recovered drawer_handle_proximity policy=88 teacher=88 saved=15/24
+T1 moving_table seed=65015 recovered drawer_handle_proximity policy=80 teacher=92 saved=16/24
+T1 moving_table seed=65016 recovered drawer_handle_proximity policy=77 teacher=94 saved=17/24
+T1 moving_table seed=65017 recovered drawer_handle_proximity policy=75 teacher=91 saved=18/24
+T1 moving_table seed=65018 recovered drawer_handle_proximity policy=85 teacher=92 saved=19/24
+T1 moving_table seed=65019 recovered drawer_handle_proximity policy=84 teacher=90 saved=20/24
+T1 moving_table seed=65020 recovered drawer_handle_proximity policy=77 teacher=98 saved=21/24
+T1 moving_table seed=65021 recovered drawer_handle_proximity policy=85 teacher=90 saved=22/24
+T1 moving_table seed=65022 recovered drawer_handle_proximity policy=76 teacher=93 saved=23/24
+T1 moving_table seed=65023 recovered drawer_handle_proximity policy=76 teacher=92 saved=24/24
+Saved 24/24 corrections after 24 attempts in /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T1/round-1/moving_table

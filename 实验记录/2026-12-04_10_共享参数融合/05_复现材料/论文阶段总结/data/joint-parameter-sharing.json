@@ -1,0 +1,36 @@
+{
+  "checkpoints": {
+    "T1": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/selected/T1",
+    "T2": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/selected/T2",
+    "T3": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/selected/T3",
+    "T4": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/selected/T4"
+  },
+  "backbone": {
+    "parameters": 1252553792,
+    "equal_across_all": 1252553792,
+    "shared_fraction": 1.0,
+    "entirely_equal_tensors": 982,
+    "equal_by_pair": {
+      "T1-T2": 1252553792,
+      "T1-T3": 1252553792,
+      "T1-T4": 1252553792,
+      "T2-T3": 1252553792,
+      "T2-T4": 1252553792,
+      "T3-T4": 1252553792
+    }
+  },
+  "action_head": {
+    "parameters": 159996959,
+    "equal_across_all": 138083354,
+    "shared_fraction": 0.86303736560393,
+    "entirely_equal_tensors": 295,
+    "equal_by_pair": {
+      "T1-T2": 140691915,
+      "T1-T3": 140052558,
+      "T1-T4": 139540347,
+      "T2-T3": 142522345,
+      "T2-T4": 140807308,
+      "T3-T4": 140376536
+    }
+  }
+}

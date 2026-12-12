@@ -1,0 +1,16 @@
+{
+  "task": 4,
+  "status": "holdout_below_gate",
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T4",
+  "sha256": {
+    "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+    "action_head--checkpoint.pt": "77c004e116432cda7b1220022efe614ce3c02a5d51fc0770564ea282984172bc",
+    "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9",
+    "dataset_statistics.json": "44fcf117fcbadd3833e6c8b5184d508e622858d937d107a8d4672110720bd74e",
+    "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+  },
+  "gate_seed_start": 78560,
+  "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T4/gate-78560",
+  "moving_table": 1,
+  "fixed_table": 3
+}

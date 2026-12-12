@@ -1,0 +1,5 @@
+task,name,station,layout,mode,state_index,state_sha256,reset_seed,success,steps
+4,put_the_wine_bottle_on_the_rack,4,fixed_table,current,0,c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654,7,0,300
+4,put_the_wine_bottle_on_the_rack,4,fixed_table,current,1,f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483,7,0,300
+4,put_the_wine_bottle_on_the_rack,4,fixed_table,current,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,7,0,300
+4,put_the_wine_bottle_on_the_rack,4,fixed_table,current,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,7,0,300

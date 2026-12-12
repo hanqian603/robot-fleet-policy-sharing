@@ -1,0 +1,51 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 16:40:59.350391: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 16:40:59.378315: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 16:40:59.378538: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 16:40:59.379379: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 16:40:59.383788: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 16:41:00.169874: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"seed": 67800, "template_seed": 66601, "success": true, "steps": 201, "state_sha256": "a161c8eb1738b5790f05a370009d884a922bfa81603b9479030469c3b60a946e"}
+{"seed": 67801, "template_seed": 66603, "success": true, "steps": 136, "state_sha256": "a8bfd235817b6d5cf03901a82ceda8b7f42dab7af927f9f556c526ea16a7ab93"}
+{"seed": 67802, "template_seed": 66604, "success": true, "steps": 135, "state_sha256": "bca997b3780d0f74a95820d5afa66e1fe5dcf5d0923525c681a75ab0eb95169f"}
+{"seed": 67803, "template_seed": 66605, "success": true, "steps": 137, "state_sha256": "ee6a2b33baf7db5ed7325f6ca80eb87a3d26dc09523e9f288ac2383a8925c59f"}
+{"seed": 67804, "template_seed": 66606, "success": true, "steps": 204, "state_sha256": "ebeeadeb6f229600d633c42f738d1028a1de22d6e0324e48c82bda4132209c37"}
+{"seed": 67805, "template_seed": 66608, "success": true, "steps": 133, "state_sha256": "850602145847aa72ca7b096b4cb2a614958f5b92ba2f05cb016f8ee1c7ec50dc"}
+{"seed": 67806, "template_seed": 66609, "success": true, "steps": 128, "state_sha256": "99fff024681d0ac28266af3c01bf908812d8ba84f45a6fb29a7a458c0d41ffa3"}
+{"seed": 67807, "template_seed": 66612, "success": true, "steps": 135, "state_sha256": "103d60e232c7e0e6af79799a38f457cc7972448dc10824b3a8f01c5a3f38c61e"}
+{"seed": 67808, "template_seed": 66613, "success": true, "steps": 119, "state_sha256": "ec76d891a823ae8d591e07d8b84ecd316e543b3162f6b1416e2cc04442f9e36d"}
+{"seed": 67809, "template_seed": 66616, "success": true, "steps": 171, "state_sha256": "4fdf7b92986879f962182c2a1e17b33f6130780d265211d90316bad8503b4bcb"}
+{"seed": 67810, "template_seed": 66617, "success": false, "steps": 165, "state_sha256": "84695694e3cac5c04ca5072100ee1db0c2b32f33b8e727de570e297ca60afd96"}
+{"seed": 67810, "template_seed": 66618, "success": true, "steps": 125, "state_sha256": "84695694e3cac5c04ca5072100ee1db0c2b32f33b8e727de570e297ca60afd96"}
+{"seed": 67811, "template_seed": 66618, "success": true, "steps": 125, "state_sha256": "207ae1a33ece643e38ece15aafcd10fe4d660d2dc792865e7ac8159a0c8e665f"}
+{"seed": 67812, "template_seed": 66619, "success": true, "steps": 207, "state_sha256": "998f2597a8a04c94d9a8b045439c50dc48a36e56b29b81bc9c28da75cac17562"}
+{"seed": 67813, "template_seed": 66620, "success": true, "steps": 272, "state_sha256": "d3d5167d2ba640f91af2f3b5d0120cb37599070add3933d20c8e143e3dce8c88"}
+{"seed": 67814, "template_seed": 66621, "success": true, "steps": 147, "state_sha256": "95f4526a38656d074ce1a6e6fca7e3774c51a4bac8284cd0b3d7b95724e696bf"}
+{"seed": 67815, "template_seed": 66601, "success": true, "steps": 201, "state_sha256": "0f95f77e24b6295bd65ee7b42977f2bb158b297ec2794721cb135fbb08ef15ed"}
+{"seed": 67816, "template_seed": 66603, "success": true, "steps": 136, "state_sha256": "ce3f2c681202dfb4ee9fdb5885d9f35c39df4665be858d05eb86e49003b4f7fc"}
+{"seed": 67817, "template_seed": 66604, "success": true, "steps": 135, "state_sha256": "81eefce06e8cceef91896d950510b63908f36094ded1806c8a4d9d05963d7118"}
+{"seed": 67818, "template_seed": 66605, "success": true, "steps": 137, "state_sha256": "10dc04a05ef7006f6e15aba6f55a54b7a53680756eb0df94c11ba81c68143204"}
+{"seed": 67819, "template_seed": 66606, "success": true, "steps": 204, "state_sha256": "da81f2c1e382c7fb8023c78117fd26a534161af36051c196be580d3f68fc125f"}
+{"seed": 67820, "template_seed": 66608, "success": true, "steps": 133, "state_sha256": "f8eed6be28bb0e8d34977eaec14cd27a3f52c4a6591c13b89b1f2e82e0815155"}
+{"seed": 67821, "template_seed": 66609, "success": true, "steps": 128, "state_sha256": "eb219eb5394c8294b5257fa19062cee5da4ad78bd25ff79129b314688d03a455"}
+{"seed": 67822, "template_seed": 66612, "success": true, "steps": 135, "state_sha256": "13f3a802a2f3081f84267f07921ed1c0991795fa2391ec7faa0087760f2223e6"}
+{"seed": 67823, "template_seed": 66613, "success": true, "steps": 119, "state_sha256": "0afaf33c8b71a71167052ae0519f1b2818afbf89a5599541a872817c38c559ca"}
+VERIFIED_REPLAYS 24

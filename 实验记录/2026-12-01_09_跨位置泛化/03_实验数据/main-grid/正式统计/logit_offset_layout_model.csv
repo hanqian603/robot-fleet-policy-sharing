@@ -1,0 +1,64 @@
+scope,term,beta,cluster_se,z,p_normal,converged,separation_flag,note
+per-task:T1,Intercept,90.009,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,offset_cm,7.4582,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,layoutB,-90.111,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,model:merged_goal_base,-84.4912,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,model:mean,-87.8662,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,offset:layoutB,-7.714,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,offset:model:merged_goal_base,-6.9545,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,layoutB:model:merged_goal_base,84.321,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,offset:layoutB:model:merged_goal_base,6.9924,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,offset:model:mean,-7.1829,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,layoutB:model:mean,88.7317,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T1,offset:layoutB:model:mean,7.4645,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T2,Intercept,-0.1671,0.1589,-1.052,0.293006,True,False,
+per-task:T2,offset_cm,0.0056,0.0057,0.986,0.324198,True,False,
+per-task:T2,layoutB,0.1046,0.1488,0.703,0.482234,True,False,
+per-task:T2,model:merged_goal_base,-0.056,0.1338,-0.418,0.675591,True,False,
+per-task:T2,model:mean,-0.0044,0.1225,-0.036,0.971079,True,False,
+per-task:T2,offset:layoutB,0.0869,0.0203,4.291,1.8e-05,True,False,
+per-task:T2,offset:model:merged_goal_base,-0.0056,0.0181,-0.308,0.75772,True,False,
+per-task:T2,layoutB:model:merged_goal_base,0.057,0.1628,0.35,0.726335,True,False,
+per-task:T2,offset:layoutB:model:merged_goal_base,-0.0012,0.0237,-0.05,0.959836,True,False,
+per-task:T2,offset:model:mean,0.037,0.0148,2.509,0.012118,True,False,
+per-task:T2,layoutB:model:mean,0.067,0.1092,0.613,0.539568,True,False,
+per-task:T2,offset:layoutB:model:mean,-0.0472,0.0174,-2.714,0.006657,True,False,
+per-task:T3,Intercept,3.1695,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,offset_cm,0.0353,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,layoutB,-2.827,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,model:merged_goal_base,-0.3316,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,model:mean,25.0599,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,offset:layoutB,-0.0699,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,offset:model:merged_goal_base,-0.0486,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,layoutB:model:merged_goal_base,0.451,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,offset:layoutB:model:merged_goal_base,0.0447,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,offset:model:mean,-0.0353,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,layoutB:model:mean,-24.9446,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T3,offset:layoutB:model:mean,0.0405,,,,False,True,"complete/quasi separation: coefficients unreliable, report descriptively (see ANALYSIS_SPEC.md)"
+per-task:T4,Intercept,2.5007,0.6386,3.916,9e-05,True,False,
+per-task:T4,offset_cm,0.3121,0.0685,4.554,5e-06,True,False,
+per-task:T4,layoutB,-1.0534,1.1422,-0.922,0.3564,True,False,
+per-task:T4,model:merged_goal_base,-0.093,1.2408,-0.075,0.94026,True,False,
+per-task:T4,model:mean,-1.2257,0.9034,-1.357,0.174863,True,False,
+per-task:T4,offset:layoutB,0.0297,0.1545,0.192,0.847495,True,False,
+per-task:T4,offset:model:merged_goal_base,-0.0353,0.1741,-0.203,0.839271,True,False,
+per-task:T4,layoutB:model:merged_goal_base,0.1757,1.8389,0.096,0.923879,True,False,
+per-task:T4,offset:layoutB:model:merged_goal_base,0.0228,0.2616,0.087,0.930659,True,False,
+per-task:T4,offset:model:mean,-0.2755,0.0902,-3.055,0.002253,True,False,
+per-task:T4,layoutB:model:mean,0.0679,1.2364,0.055,0.956186,True,False,
+per-task:T4,offset:layoutB:model:mean,-0.1155,0.1583,-0.73,0.46534,True,False,
+pooled,Intercept,1.6373,0.2041,8.021,0.0,True,False,
+pooled,offset_cm,0.0703,0.0214,3.284,0.001025,True,False,
+pooled,layoutB,-1.2635,0.2841,-4.447,9e-06,True,False,
+pooled,task:T2,-1.0797,0.126,-8.568,0.0,True,False,
+pooled,task:T3,0.4434,0.1195,3.709,0.000208,True,False,
+pooled,task:T4,-0.0,0.1168,-0.0,1.0,True,False,
+pooled,model:merged_goal_base,-0.1273,0.1087,-1.171,0.241575,True,False,
+pooled,model:mean,-0.2387,0.2094,-1.14,0.254323,True,False,
+pooled,offset:layoutB,-0.0559,0.0326,-1.714,0.086603,True,False,
+pooled,offset:model:merged_goal_base,0.0034,0.0171,0.2,0.841222,True,False,
+pooled,layoutB:model:merged_goal_base,0.1425,0.1496,0.953,0.340713,True,False,
+pooled,offset:layoutB:model:merged_goal_base,-0.0034,0.0201,-0.169,0.8661,True,False,
+pooled,offset:model:mean,0.0008,0.0273,0.03,0.976083,True,False,
+pooled,layoutB:model:mean,0.4068,0.2381,1.708,0.08755,True,False,
+pooled,offset:layoutB:model:mean,-0.0083,0.0262,-0.315,0.752637,True,False,

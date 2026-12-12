@@ -1,0 +1,199 @@
+{
+  "trained_from": "repaired-experts/T4",
+  "task": 4,
+  "action_format": "physical_motion",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "random_seed": 53,
+  "development_seeds": [
+    63140,
+    63141,
+    63142,
+    63143,
+    63144,
+    63145
+  ],
+  "lr_scale": 0.55,
+  "fixed_grasp_focus": false,
+  "match_vision_preprocess": false,
+  "demonstrations": {
+    "moving_table": [
+      "goal-55500.h5",
+      "goal-55501.h5",
+      "goal-55502.h5",
+      "goal-55503.h5",
+      "goal-55504.h5",
+      "goal-55505.h5",
+      "goal-55507.h5",
+      "goal-55508.h5",
+      "goal-55509.h5",
+      "goal-55510.h5",
+      "goal-55511.h5",
+      "goal-55512.h5",
+      "goal-55513.h5",
+      "goal-55514.h5",
+      "goal-55515.h5",
+      "goal-55516.h5",
+      "goal-58600.h5",
+      "goal-58602.h5",
+      "goal-58603.h5",
+      "goal-58604.h5",
+      "goal-58605.h5",
+      "goal-58606.h5",
+      "goal-58607.h5",
+      "goal-58608.h5",
+      "goal-58609.h5",
+      "goal-58610.h5",
+      "goal-58612.h5",
+      "goal-58613.h5",
+      "goal-58614.h5",
+      "goal-58615.h5",
+      "goal-58616.h5",
+      "goal-58617.h5",
+      "goal-58618.h5",
+      "goal-58619.h5",
+      "goal-58620.h5",
+      "goal-58621.h5",
+      "goal-58623.h5",
+      "goal-58624.h5",
+      "goal-58625.h5",
+      "goal-58626.h5"
+    ],
+    "fixed_table": [
+      "recover-58800.h5",
+      "recover-58801.h5",
+      "recover-58803.h5",
+      "recover-58804.h5",
+      "recover-58805.h5",
+      "recover-58806.h5",
+      "recover-58807.h5",
+      "recover-58808.h5",
+      "recover-58809.h5",
+      "recover-58810.h5",
+      "recover-58811.h5",
+      "recover-58812.h5",
+      "recover-58813.h5",
+      "recover-58814.h5",
+      "recover-58815.h5",
+      "recover-58818.h5",
+      "recover-58820.h5",
+      "recover-58821.h5",
+      "recover-58822.h5",
+      "recover-58823.h5",
+      "script-53000.h5",
+      "script-53001.h5",
+      "script-53002.h5",
+      "script-53003.h5",
+      "script-53004.h5",
+      "script-53005.h5",
+      "script-53006.h5",
+      "script-53007.h5",
+      "transport-59004.h5",
+      "transport-59007.h5",
+      "transport-59008.h5",
+      "transport-59013.h5",
+      "transport-59020.h5",
+      "transport-59022.h5",
+      "transport-59035.h5",
+      "transport-59036.h5",
+      "transport-59047.h5",
+      "transport-59050.h5",
+      "transport-59061.h5",
+      "transport-59064.h5",
+      "transport-59066.h5",
+      "transport-59069.h5",
+      "transport-59074.h5",
+      "transport-59085.h5",
+      "transport-59092.h5",
+      "transport-59096.h5",
+      "transport-59097.h5",
+      "transport-59098.h5"
+    ]
+  },
+  "selected": {
+    "step": 120,
+    "score": [
+      1,
+      7,
+      -2550
+    ],
+    "details": {
+      "moving_table": [
+        {
+          "trial": 63140,
+          "seed": 63140,
+          "success": 1,
+          "steps": 141
+        },
+        {
+          "trial": 63141,
+          "seed": 63141,
+          "success": 1,
+          "steps": 141
+        },
+        {
+          "trial": 63142,
+          "seed": 63142,
+          "success": 1,
+          "steps": 132
+        },
+        {
+          "trial": 63143,
+          "seed": 63143,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "trial": 63144,
+          "seed": 63144,
+          "success": 1,
+          "steps": 154
+        },
+        {
+          "trial": 63145,
+          "seed": 63145,
+          "success": 1,
+          "steps": 152
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 63140,
+          "seed": 63140,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 63141,
+          "seed": 63141,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 63142,
+          "seed": 63142,
+          "success": 1,
+          "steps": 180
+        },
+        {
+          "trial": 63143,
+          "seed": 63143,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 63144,
+          "seed": 63144,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 63145,
+          "seed": 63145,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  }
+}

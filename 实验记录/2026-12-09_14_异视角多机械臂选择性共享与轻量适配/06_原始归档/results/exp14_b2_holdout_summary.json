@@ -1,0 +1,189 @@
+{
+  "elapsed_s": 2277.26,
+  "best_light_variant": "proj_headtail",
+  "light_train_summary": {
+    "proj_headtail": {
+      "T1": {
+        "view_id": "V1",
+        "dev_successes": 10,
+        "best_step": 480,
+        "params_M": 54.0978,
+        "mib_bf16": 103.183,
+        "disk_mib": 103.214,
+        "train_sec": 244.4
+      },
+      "T2": {
+        "view_id": "V2",
+        "dev_successes": 10,
+        "best_step": 480,
+        "params_M": 54.0978,
+        "mib_bf16": 103.183,
+        "disk_mib": 103.214,
+        "train_sec": 208.7
+      },
+      "T3": {
+        "view_id": "V3",
+        "dev_successes": 10,
+        "best_step": 320,
+        "params_M": 54.0978,
+        "mib_bf16": 103.183,
+        "disk_mib": 103.214,
+        "train_sec": 120.0
+      },
+      "T4": {
+        "view_id": "V4",
+        "dev_successes": 9,
+        "best_step": 480,
+        "params_M": 54.0978,
+        "mib_bf16": 103.183,
+        "disk_mib": 103.214,
+        "train_sec": 232.2
+      }
+    },
+    "vislora_proj_headtail": {
+      "T1": {
+        "view_id": "V1",
+        "dev_successes": 9,
+        "best_step": 480,
+        "params_M": 61.2453,
+        "mib_bf16": 116.816,
+        "disk_mib": 116.983,
+        "train_sec": 308.1
+      },
+      "T2": {
+        "view_id": "V2",
+        "dev_successes": 10,
+        "best_step": 320,
+        "params_M": 61.2453,
+        "mib_bf16": 116.816,
+        "disk_mib": 116.983,
+        "train_sec": 194.2
+      },
+      "T3": {
+        "view_id": "V3",
+        "dev_successes": 10,
+        "best_step": 160,
+        "params_M": 61.2453,
+        "mib_bf16": 116.816,
+        "disk_mib": 116.983,
+        "train_sec": 79.0
+      },
+      "T4": {
+        "view_id": "V4",
+        "dev_successes": 6,
+        "best_step": 480,
+        "params_M": 61.2453,
+        "mib_bf16": 116.816,
+        "disk_mib": 116.983,
+        "train_sec": 315.9
+      }
+    }
+  },
+  "holdout_summary": {
+    "zero_shot": {
+      "successes": 26,
+      "episodes": 80,
+      "rate": 0.325,
+      "ci95": [
+        0.2324,
+        0.4336
+      ],
+      "per_task_out_of_20": {
+        "T1": 10,
+        "T2": 0,
+        "T3": 15,
+        "T4": 1
+      },
+      "mean_steps": 240.2
+    },
+    "fullft_indep": {
+      "successes": 73,
+      "episodes": 80,
+      "rate": 0.9125,
+      "ci95": [
+        0.8302,
+        0.957
+      ],
+      "per_task_out_of_20": {
+        "T1": 19,
+        "T2": 17,
+        "T3": 20,
+        "T4": 17
+      },
+      "mean_steps": 142.4
+    },
+    "fullft_sel_vlm": {
+      "successes": 38,
+      "episodes": 80,
+      "rate": 0.475,
+      "ci95": [
+        0.3692,
+        0.583
+      ],
+      "per_task_out_of_20": {
+        "T1": 17,
+        "T2": 0,
+        "T3": 17,
+        "T4": 4
+      },
+      "mean_steps": 210.0
+    },
+    "fullft_view_sel": {
+      "successes": 58,
+      "episodes": 80,
+      "rate": 0.725,
+      "ci95": [
+        0.6186,
+        0.8108
+      ],
+      "per_task_out_of_20": {
+        "T1": 19,
+        "T2": 3,
+        "T3": 20,
+        "T4": 16
+      },
+      "mean_steps": 167.2
+    },
+    "light_proj_headtail": {
+      "successes": 72,
+      "episodes": 80,
+      "rate": 0.9,
+      "ci95": [
+        0.8149,
+        0.9485
+      ],
+      "per_task_out_of_20": {
+        "T1": 19,
+        "T2": 15,
+        "T3": 20,
+        "T4": 18
+      },
+      "mean_steps": 130.5
+    },
+    "light_vislora_proj_headtail": {
+      "successes": 68,
+      "episodes": 80,
+      "rate": 0.85,
+      "ci95": [
+        0.7559,
+        0.9121
+      ],
+      "per_task_out_of_20": {
+        "T1": 19,
+        "T2": 20,
+        "T3": 15,
+        "T4": 14
+      },
+      "mean_steps": 157.0
+    }
+  },
+  "mcnemar_p": {
+    "fullft_indep_vs_zero_shot": 0.0,
+    "fullft_view_sel_vs_fullft_indep": 0.000729,
+    "fullft_view_sel_vs_fullft_sel_vlm": 1.1e-05,
+    "vislora_vs_zero_shot": 0.0,
+    "vislora_vs_fullft_indep": 0.301758,
+    "vislora_vs_proj_headtail": 0.454498,
+    "proj_headtail_vs_fullft_sel_vlm": 0.0
+  }
+}

@@ -1,0 +1,95 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 16:34:19.548028: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 16:34:19.578262: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 16:34:19.578456: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 16:34:19.579297: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 16:34:19.583593: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 16:34:20.417730: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json.back.20261202_163436
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58890, "success": 1, "steps": 165}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58891, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58892, "success": 1, "steps": 160}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58893, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58894, "success": 1, "steps": 173}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58895, "success": 1, "steps": 163}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58896, "success": 1, "steps": 162}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58897, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58898, "success": 1, "steps": 227}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58899, "success": 1, "steps": 191}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58900, "success": 1, "steps": 192}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58901, "success": 1, "steps": 162}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58902, "success": 1, "steps": 173}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58903, "success": 1, "steps": 161}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58904, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58905, "success": 1, "steps": 169}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58906, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58907, "success": 1, "steps": 166}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58908, "success": 1, "steps": 176}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58909, "success": 1, "steps": 158}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58910, "success": 1, "steps": 169}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58911, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58912, "success": 1, "steps": 179}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58913, "success": 1, "steps": 166}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58914, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58915, "success": 1, "steps": 156}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58916, "success": 1, "steps": 210}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58917, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58918, "success": 1, "steps": 163}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58919, "success": 1, "steps": 161}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58920, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58921, "success": 1, "steps": 167}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58922, "success": 1, "steps": 171}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58923, "success": 1, "steps": 158}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58924, "success": 1, "steps": 164}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58925, "success": 1, "steps": 169}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58926, "success": 1, "steps": 160}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58927, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58928, "success": 1, "steps": 173}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58929, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58930, "success": 1, "steps": 171}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58931, "success": 1, "steps": 163}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58932, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58933, "success": 1, "steps": 158}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58934, "success": 1, "steps": 156}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58935, "success": 1, "steps": 162}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58936, "success": 1, "steps": 159}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58937, "success": 1, "steps": 205}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58938, "success": 1, "steps": 165}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58939, "success": 1, "steps": 164}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58940, "success": 1, "steps": 163}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58941, "success": 1, "steps": 159}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58942, "success": 1, "steps": 172}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58943, "success": 1, "steps": 166}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58944, "success": 1, "steps": 155}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58945, "success": 1, "steps": 175}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58946, "success": 1, "steps": 287}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58947, "success": 0, "steps": 300}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58948, "success": 1, "steps": 158}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58949, "success": 1, "steps": 155}
+{"task": 4, "layout": "fixed_table", "teacher": "goal", "seed": 58950, "success": 1, "steps": 156}

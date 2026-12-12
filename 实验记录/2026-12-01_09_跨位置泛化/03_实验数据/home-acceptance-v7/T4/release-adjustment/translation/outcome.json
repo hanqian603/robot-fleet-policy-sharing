@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/release-adjustment/translation/checkpoint/T4",
+  "screen": {
+    "moving_table": 10,
+    "fixed_table": 3
+  },
+  "development": null
+}

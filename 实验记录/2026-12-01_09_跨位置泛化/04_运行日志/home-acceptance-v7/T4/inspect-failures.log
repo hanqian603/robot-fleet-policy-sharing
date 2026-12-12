@@ -1,0 +1,51 @@
+2026-12-02 16:35:01.604931: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 16:35:01.633812: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 16:35:01.634129: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 16:35:01.635154: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 16:35:01.639749: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 16:35:02.459655: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+12/02 [16:35:18] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /workspace/venvs/mergevla/lib/python3.10/             
+                          site-packages/robosuite/scripts/setup_mac             
+                          ros.py                                                
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Instantiating pretrained VLA policy...
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"seed": 65442, "initial_sha256": "23f437b014f308624355c53ad1d4ec5e7b311f2ddd1f66a1a4d8c16432a8237d", "success": false, "steps": 300, "min_gap_m": 0.030508004427165725, "peak_lift_m": 0.2763046056225561, "mean_first_xyz": [0.024642949459152186, 0.03408813993606566, -0.10345458536102299], "first_close": 115}
+{"seed": 65445, "initial_sha256": "ac8980b8f65ece858377460a1a40bca267a3b8e9a8fd3b05a64992d29c267e5c", "success": false, "steps": 300, "min_gap_m": 0.038158992682072304, "peak_lift_m": 0.27707662058435567, "mean_first_xyz": [-0.009613032157440193, -0.006958002847290062, -0.1200561479440308], "first_close": 108}
+{"seed": 65448, "initial_sha256": "771cc74a51c225e232bb25e56258a255a53f917929ea804ae8a8fb4e53d04c5f", "success": false, "steps": 300, "min_gap_m": 0.0433140723220931, "peak_lift_m": 0.27308629056671896, "mean_first_xyz": [0.02656555689064022, 0.05722046427047728, -0.1172485307424927], "first_close": 108}
+{"seed": 65450, "initial_sha256": "3a8387e79b317429870a5c0fac050855a0685b2b3a0a2991a65269ffcdc2d8be", "success": false, "steps": 300, "min_gap_m": 0.06457093888635362, "peak_lift_m": 0.010497866844158876, "mean_first_xyz": [0.03468323271247861, 0.060913091242065454, -0.0638122511784363], "first_close": 101}
+{"seed": 65457, "initial_sha256": "a8774d7d6da592dd6008f62e6615cb81626225884cd0d7f66435b1364b75598c", "success": false, "steps": 300, "min_gap_m": 0.054090647686455086, "peak_lift_m": 0.27246930126781865, "mean_first_xyz": [0.030914311795196492, 0.0314331106259155, -0.10632323771911625], "first_close": 115}
+{"seed": 65459, "initial_sha256": "da7d452606a86e6caf737cf79182bce7f8793b90c629ea05be92c176cd55f02a", "success": false, "steps": 300, "min_gap_m": 0.03278347788685198, "peak_lift_m": 0.00293939927346365, "mean_first_xyz": [0.028915410418014514, 0.03329468290084833, -0.08535766144241336], "first_close": 100}

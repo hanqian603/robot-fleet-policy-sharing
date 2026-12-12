@@ -1,0 +1,12 @@
+\begin{tabular}{lccccccc}
+\toprule
+Serving Architecture ($B=4$) & Static (GiB) & Switch (ms) & Bal. P95 (ms) & Bal. c/s & Skew P95 (ms) & Skew c/s \\
+\midrule
+Stock TallMask-CPU (Grouped) & 7.99 & 132.7 & 718.2 & 5.61 & 546.3 & 9.80 \\
+Stock TallMask-GPU (Grouped) & 11.99 & 11.7 & 215.6 & 19.13 & 168.5 & 29.48 \\
+4-Expert Resident (Grouped) & 10.76 & 0.0 & 179.3 & 23.19 & 138.7 & 34.65 \\
+Shared-VLM (Mixed-Batch) & 3.69 & 0.0 & 140.2 & 29.66 & 124.4 & 35.75 \\
+Selective+Head 0--15 (Mixed) & 3.28 & 0.0 & 114.9 & 36.47 & 106.5 & 39.32 \\
+\textbf{Selective+Head 0--19 (Mixed)} & 3.18 & \textbf{0.0} & 106.9 & 39.28 & 102.0 & 40.74 \\
+\bottomrule
+\end{tabular}

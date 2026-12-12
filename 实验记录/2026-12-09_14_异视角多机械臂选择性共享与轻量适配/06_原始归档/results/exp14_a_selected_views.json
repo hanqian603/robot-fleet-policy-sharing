@@ -1,0 +1,86 @@
+[
+  {
+    "view_id": "V1",
+    "pose": "yaw_p60",
+    "yaw_deg": 60.0,
+    "pitch_deg": 0.0,
+    "dist_scale": 1.0,
+    "ext_only": false,
+    "successes": 3,
+    "n": 20,
+    "rate": 0.15,
+    "tasks": {
+      "T1": 1,
+      "T2": 0,
+      "T3": 2,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.362507,
+    "vision_cos_dist": 0.155716,
+    "proj_cos_dist": 0.415978,
+    "openloop_mae_6d": 0.045159
+  },
+  {
+    "view_id": "V2",
+    "pose": "yaw_m90",
+    "yaw_deg": -90.0,
+    "pitch_deg": 0.0,
+    "dist_scale": 1.0,
+    "ext_only": false,
+    "successes": 6,
+    "n": 20,
+    "rate": 0.3,
+    "tasks": {
+      "T1": 3,
+      "T2": 0,
+      "T3": 3,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.371869,
+    "vision_cos_dist": 0.158977,
+    "proj_cos_dist": 0.425518,
+    "openloop_mae_6d": 0.044304
+  },
+  {
+    "view_id": "V3",
+    "pose": "comp_p45_up",
+    "yaw_deg": 45.0,
+    "pitch_deg": 20.0,
+    "dist_scale": 0.85,
+    "ext_only": false,
+    "successes": 4,
+    "n": 20,
+    "rate": 0.2,
+    "tasks": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 4,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.363777,
+    "vision_cos_dist": 0.156619,
+    "proj_cos_dist": 0.437157,
+    "openloop_mae_6d": 0.041361
+  },
+  {
+    "view_id": "V4",
+    "pose": "comp_m45_dn",
+    "yaw_deg": -45.0,
+    "pitch_deg": -12.0,
+    "dist_scale": 1.2,
+    "ext_only": false,
+    "successes": 5,
+    "n": 20,
+    "rate": 0.25,
+    "tasks": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 5,
+      "T4": 0
+    },
+    "ext_vision_cos_dist": 0.332434,
+    "vision_cos_dist": 0.141067,
+    "proj_cos_dist": 0.369144,
+    "openloop_mae_6d": 0.044915
+  }
+]

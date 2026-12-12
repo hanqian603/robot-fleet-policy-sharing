@@ -1,0 +1,69 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 09:25:05.751091: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 09:25:05.780824: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 09:25:05.781043: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 09:25:05.781921: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 09:25:05.786478: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 09:25:06.511264: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/expert-qualification-20261201/weights/goal/config.json.back.20261201_092522
+Updated config.json at: /workspace/outputs/expert-qualification-20261201/weights/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table goal 0 5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4 7 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table goal 1 7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655 7 1 110
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table goal 10 358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b 7 1 127
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table goal 11 aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead 7 1 131
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table goal 0 5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4 7 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table goal 1 7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655 7 1 126
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table goal 10 358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b 7 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table goal 11 aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead 7 0 300
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table goal 0 cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7 7 1 121
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table goal 1 5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf 7 1 143
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table goal 10 4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013 7 1 124
+2 push_the_plate_to_the_front_of_the_stove 2 moving_table goal 11 701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd 7 1 128
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table goal 0 cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7 7 1 113
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table goal 1 5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf 7 1 117
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table goal 10 4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013 7 1 117
+2 push_the_plate_to_the_front_of_the_stove 2 fixed_table goal 11 701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd 7 1 108
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+3 put_the_bowl_on_the_plate 3 moving_table goal 0 66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd 7 1 81
+3 put_the_bowl_on_the_plate 3 moving_table goal 1 458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb 7 1 78
+3 put_the_bowl_on_the_plate 3 moving_table goal 10 a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2 7 1 76
+3 put_the_bowl_on_the_plate 3 moving_table goal 11 fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506 7 1 81
+3 put_the_bowl_on_the_plate 3 fixed_table goal 0 66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd 7 1 127
+3 put_the_bowl_on_the_plate 3 fixed_table goal 1 458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb 7 1 87
+3 put_the_bowl_on_the_plate 3 fixed_table goal 10 a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2 7 1 74
+3 put_the_bowl_on_the_plate 3 fixed_table goal 11 fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506 7 1 84
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+4 put_the_wine_bottle_on_the_rack 4 moving_table goal 0 c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654 7 1 139
+4 put_the_wine_bottle_on_the_rack 4 moving_table goal 1 f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483 7 1 124
+4 put_the_wine_bottle_on_the_rack 4 moving_table goal 10 2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c 7 1 147
+4 put_the_wine_bottle_on_the_rack 4 moving_table goal 11 1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518 7 1 136
+4 put_the_wine_bottle_on_the_rack 4 fixed_table goal 0 c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654 7 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table goal 1 f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483 7 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table goal 10 2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c 7 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table goal 11 1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518 7 1 143

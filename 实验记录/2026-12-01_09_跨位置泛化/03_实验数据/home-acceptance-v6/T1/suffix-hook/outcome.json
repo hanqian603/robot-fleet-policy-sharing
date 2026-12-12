@@ -1,0 +1,27 @@
+{
+  "task": 1,
+  "status": "development_below_gate",
+  "candidates": [
+    {
+      "step": 120,
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/head-120/checkpoint/T1",
+      "screen": {
+        "moving_table": 5,
+        "fixed_table": 3
+      },
+      "development": null
+    },
+    {
+      "step": 320,
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/head-320/checkpoint/T1",
+      "screen": {
+        "moving_table": 8,
+        "fixed_table": 7
+      },
+      "development": {
+        "moving_table": 20,
+        "fixed_table": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+diff --git a/model_merging/mergy.py b/model_merging/mergy.py
+index 32fa76b..d6c8aa8 100644
+--- a/model_merging/mergy.py
++++ b/model_merging/mergy.py
+@@ -54,10 +54,10 @@ tasks = {
+     "10": TaskSuite.LIBERO_10
+ }
+ ckptsprosigmoid = {
+-    "spatial": "/path/to/spatial_ckpt",
+-    "object": "/path/to/object_ckpt",
+-    "goal": "/path/to/goal_ckpt",
+-    "10": "/path/to/long10_ckpt"
++    "spatial": "/workspace/checkpoints/MergeVLA-LIBERO/Spatial",
++    "object": "/workspace/checkpoints/MergeVLA-LIBERO/Object",
++    "goal": "/workspace/checkpoints/MergeVLA-LIBERO/Goal",
++    "10": "/workspace/checkpoints/MergeVLA-LIBERO/Long10"
+ }
+ 
+ def invert_keys(all_keys, exclude_keys):
+@@ -130,8 +130,8 @@ def initialize_action_head(llm_dim, is_zero_init=True):
+ 
+ def load_vlm(is_zero_init=True):
+     """Load the pretrained VLM backbone and adapt its state_dict to the VLA format."""
+-    vlm_path = "path/to/prism-qwen25-extra-dinosiglip-224px-0_5b"
+-    hf_token = 'your_hf_token'
++    vlm_path = "/workspace/pretrained_models/prism-qwen25-extra-dinosiglip-224px-0_5b"
++    hf_token = None
+     vlm = load(vlm_path, hf_token=hf_token, load_for_training=True)
+ 
+     config = AutoConfig.from_pretrained("pretrained_models/configs", trust_remote_code=True)
+@@ -160,6 +160,11 @@ def load_vlm(is_zero_init=True):
+     RAW_STATE_DICT = rename_state_dict_keys(old_state_dict, replace_map)
+ 
+     missing_keys, unexpected_keys = vla.load_state_dict(RAW_STATE_DICT, strict=False)
++    print("缺失参数:", missing_keys, flush=True)
++    print("多余参数:", unexpected_keys, flush=True)
++    assert not unexpected_keys, "存在未识别的基座参数，停止转换"
++    assert set(missing_keys) <= {"action_queries.weight"}, "存在未加载的基座参数，停止转换"
++
+     del old_state_dict
+ 
+     # turn action_queries into zeros
+@@ -183,7 +188,7 @@ def save_vlm(checkpoint_dir):
+ 
+ def load_vlm_from_vla():
+     """Load a pretrained VLM from a saved VLA-format checkpoint."""
+-    vlm_path = "/path/to/Pretrained-VLM"
++    vlm_path = "/workspace/pretrained_models/Pretrained-VLM"
+     cfg = GenerateConfig(pretrained_checkpoint=vlm_path)
+     model = get_model(cfg)
+ 

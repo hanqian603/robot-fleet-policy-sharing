@@ -1,0 +1,184 @@
+2026-12-06 18:42:04.329404: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 18:42:04.364873: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 18:42:04.365518: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 18:42:04.367643: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 18:42:04.374028: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 18:42:05.370582: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+12/06 [18:42:19] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /workspace/venvs/mergevla/lib/python3.10/             
+                          site-packages/robosuite/scripts/setup_mac             
+                          ros.py                                                
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using k_deploy = 19 from Exp 12-A
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/goal/config.json.back.20261206_184221
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json.back.20261206_184234
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T2/config.json.back.20261206_184247
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T3/config.json.back.20261206_184300
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T4/config.json.back.20261206_184313
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Parity check (k*=19): {"T1": {"motion_mae": 0.001258, "motion_max": 0.005859, "gripper_flips": 0}, "T2": {"motion_mae": 0.000839, "motion_max": 0.004883, "gripper_flips": 0}, "T3": {"motion_mae": 0.00095, "motion_max": 0.005859, "gripper_flips": 0}, "T4": {"motion_mae": 0.000882, "motion_max": 0.004395, "gripper_flips": 0}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json.back.20261206_184327
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+LIVE ONBOARDING: {"steady_b4_p95_ms": 105.64, "register_only_ms": 63.13, "register_to_first_service_ms": 168.88, "first_service_b4_ms": 105.73, "dropped_requests": 0}
+[sel_head0_19][balanced][B=1] e2e_p95=48.734ms tput=22.25c/s alloc=3.4266G
+[sel_head0_19][balanced][B=2] e2e_p95=64.738ms tput=32.83c/s alloc=3.6742G
+[sel_head0_19][balanced][B=4] e2e_p95=106.905ms tput=39.28c/s alloc=4.1694G
+[sel_head0_19][balanced][B=8] e2e_p95=191.422ms tput=44.47c/s alloc=5.1624G
+[sel_head0_19][balanced][B=16] e2e_p95=382.876ms tput=42.97c/s alloc=7.1452G
+[sel_head0_19][skewed][B=1] e2e_p95=46.146ms tput=22.52c/s alloc=3.4266G
+[sel_head0_19][skewed][B=2] e2e_p95=63.583ms tput=33.45c/s alloc=3.6742G
+[sel_head0_19][skewed][B=4] e2e_p95=101.96ms tput=40.74c/s alloc=4.1694G
+[sel_head0_19][skewed][B=8] e2e_p95=192.124ms tput=43.22c/s alloc=5.1624G
+[sel_head0_19][skewed][B=16] e2e_p95=404.552ms tput=41.46c/s alloc=7.1452G
+12/06 [18:45:19] INFO     | >> generated new fontManager    font_manager.py:1639
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Pretrained-VLM/config.json.back.20261206_184521
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/MergeVLA-TallMask/config.json.back.20261206_184533
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/MergeVLA-TallMask/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/MergeVLA-TallMask/config.json.back.20261206_184609
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs_suites/MergeVLA-TallMask/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[TallMask-CPU Switch] {'mean_ms': 132.701, 'p50_ms': 132.622, 'p95_ms': 133.15, 'p99_ms': 133.474} static=7.9906G (load=2.65s)
+[TallMask-CPU][balanced][B=1] e2e_p95=183.776ms tput=5.59c/s alloc=8.2383G
+[TallMask-CPU][balanced][B=2] e2e_p95=358.797ms tput=5.64c/s alloc=8.2641G
+[TallMask-CPU][balanced][B=4] e2e_p95=718.24ms tput=5.61c/s alloc=8.2668G
+[TallMask-CPU][balanced][B=8] e2e_p95=755.375ms tput=10.75c/s alloc=8.5375G
+[TallMask-CPU][balanced][B=16] e2e_p95=864.064ms tput=18.68c/s alloc=9.0826G
+[TallMask-CPU][skewed][B=1] e2e_p95=181.365ms tput=8.03c/s alloc=8.2387G
+[TallMask-CPU][skewed][B=2] e2e_p95=353.54ms tput=8.52c/s alloc=8.4817G
+[TallMask-CPU][skewed][B=4] e2e_p95=546.278ms tput=9.8c/s alloc=8.7264G
+[TallMask-CPU][skewed][B=8] e2e_p95=769.618ms tput=12.06c/s alloc=9.4615G
+[TallMask-CPU][skewed][B=16] e2e_p95=902.784ms tput=17.99c/s alloc=10.9309G
+[TallMask-GPU Switch] {'mean_ms': 11.673, 'p50_ms': 11.674, 'p95_ms': 11.698, 'p99_ms': 11.703} static=11.9925G
+[TallMask-GPU][balanced][B=1] e2e_p95=56.191ms tput=18.88c/s alloc=12.2393G
+[TallMask-GPU][balanced][B=2] e2e_p95=109.142ms tput=19.11c/s alloc=12.2648G
+[TallMask-GPU][balanced][B=4] e2e_p95=215.628ms tput=19.13c/s alloc=12.267G
+[TallMask-GPU][balanced][B=8] e2e_p95=263.563ms tput=31.1c/s alloc=12.5382G
+[TallMask-GPU][balanced][B=16] e2e_p95=379.216ms tput=42.95c/s alloc=13.0833G
+[TallMask-GPU][skewed][B=1] e2e_p95=55.525ms tput=19.93c/s alloc=12.2393G
+[TallMask-GPU][skewed][B=2] e2e_p95=104.049ms tput=23.51c/s alloc=12.4816G
+[TallMask-GPU][skewed][B=4] e2e_p95=168.518ms tput=29.48c/s alloc=12.7273G
+[TallMask-GPU][skewed][B=8] e2e_p95=264.003ms tput=33.37c/s alloc=13.4621G
+[TallMask-GPU][skewed][B=16] e2e_p95=409.576ms tput=39.94c/s alloc=14.9317G
+=== Phase 3: K=1..32 Subprocess Scaling ===
+[Scaling][independent][K=1] {'mode': 'independent', 'K': 1, 'status': 'ok', 'static_alloc_gib': 2.6608, 'peak_alloc_gib': 2.9417, 'peak_reserved_gib': 2.9883, 'nvml_used_gib': 11.6807}
+[Scaling][independent][K=2] {'mode': 'independent', 'K': 2, 'status': 'ok', 'static_alloc_gib': 5.3239, 'peak_alloc_gib': 5.6041, 'peak_reserved_gib': 5.6523, 'nvml_used_gib': 14.3447}
+[Scaling][independent][K=4] {'mode': 'independent', 'K': 4, 'status': 'ok', 'static_alloc_gib': 10.6489, 'peak_alloc_gib': 10.9291, 'peak_reserved_gib': 11.0195, 'nvml_used_gib': 19.7119}
+[Scaling][independent][K=8] {'mode': 'independent', 'K': 8, 'status': 'ok', 'static_alloc_gib': 21.2976, 'peak_alloc_gib': 21.5778, 'peak_reserved_gib': 21.7461, 'nvml_used_gib': 30.4385}
+[Scaling][independent][K=16] {'mode': 'independent', 'K': 16, 'status': 'oom', 'error': 'CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 16.31 MiB is free. Pro'}
+[Scaling][tallmask_gpu][K=1] {'mode': 'tallmask_gpu', 'K': 1, 'status': 'ok', 'static_alloc_gib': 8.4308, 'peak_alloc_gib': 8.7099, 'peak_reserved_gib': 8.8828, 'nvml_used_gib': 17.5752}
+[Scaling][tallmask_gpu][K=2] {'mode': 'tallmask_gpu', 'K': 2, 'status': 'ok', 'static_alloc_gib': 9.4518, 'peak_alloc_gib': 9.7306, 'peak_reserved_gib': 9.916, 'nvml_used_gib': 18.6084}
+[Scaling][tallmask_gpu][K=4] {'mode': 'tallmask_gpu', 'K': 4, 'status': 'ok', 'static_alloc_gib': 11.4803, 'peak_alloc_gib': 11.7594, 'peak_reserved_gib': 11.9941, 'nvml_used_gib': 20.6865}
+[Scaling][tallmask_gpu][K=8] {'mode': 'tallmask_gpu', 'K': 8, 'status': 'ok', 'static_alloc_gib': 15.5399, 'peak_alloc_gib': 15.8191, 'peak_reserved_gib': 16.1504, 'nvml_used_gib': 24.8428}
+[Scaling][tallmask_gpu][K=16] {'mode': 'tallmask_gpu', 'K': 16, 'status': 'ok', 'static_alloc_gib': 23.6614, 'peak_alloc_gib': 23.9406, 'peak_reserved_gib': 24.4629, 'nvml_used_gib': 33.1553}
+[Scaling][tallmask_gpu][K=32] {'mode': 'tallmask_gpu', 'K': 32, 'status': 'oom', 'error': 'CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 16.31 MiB is free. Pro'}
+[Scaling][selective_kstar][K=1] {'mode': 'selective_kstar', 'K': 1, 'status': 'ok', 'static_alloc_gib': 2.6607, 'peak_alloc_gib': 2.9433, 'peak_reserved_gib': 2.9883, 'nvml_used_gib': 11.6807}
+[Scaling][selective_kstar][K=2] {'mode': 'selective_kstar', 'K': 2, 'status': 'ok', 'static_alloc_gib': 2.7104, 'peak_alloc_gib': 2.9931, 'peak_reserved_gib': 3.0469, 'nvml_used_gib': 11.7393}
+[Scaling][selective_kstar][K=4] {'mode': 'selective_kstar', 'K': 4, 'status': 'ok', 'static_alloc_gib': 2.8097, 'peak_alloc_gib': 3.0924, 'peak_reserved_gib': 3.1465, 'nvml_used_gib': 11.8389}
+[Scaling][selective_kstar][K=8] {'mode': 'selective_kstar', 'K': 8, 'status': 'ok', 'static_alloc_gib': 3.0079, 'peak_alloc_gib': 3.2911, 'peak_reserved_gib': 3.4395, 'nvml_used_gib': 12.1318}
+[Scaling][selective_kstar][K=16] {'mode': 'selective_kstar', 'K': 16, 'status': 'ok', 'static_alloc_gib': 3.4057, 'peak_alloc_gib': 3.6894, 'peak_reserved_gib': 3.9277, 'nvml_used_gib': 12.6201}
+[Scaling][selective_kstar][K=32] {'mode': 'selective_kstar', 'K': 32, 'status': 'ok', 'static_alloc_gib': 4.2024, 'peak_alloc_gib': 4.4861, 'peak_reserved_gib': 4.8242, 'nvml_used_gib': 13.5166}
+Exp 12-C Part A complete!

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/joint/evaluation-inputs/T1",
+  "sha256": {
+    "model.safetensors": "dcdeef7aad2872f8b2dcdf48be635b449e5e362227d2228f6258e7543062082a",
+    "action_head--checkpoint.pt": "b15ff0d60434d084dd26059b001a1c1eacbd748051dda47ee2f418ba5d4082ca",
+    "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+    "dataset_statistics.json": "3370a05b4be271355ff0be9209e192c87407e7cafbaa0448dcc9b7548e25233f",
+    "config.json": "7528c87c5c333b32b0462b7968261e72bd5743d7dc42898fd0adb1e45ea664a5"
+  }
+}

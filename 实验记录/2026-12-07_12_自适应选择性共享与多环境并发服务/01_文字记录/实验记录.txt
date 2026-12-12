@@ -1,0 +1,81 @@
+实验 12：动作头逐块相变剖析、跨漂移机制自适应验证（H3）与并发闭环系统服务
+
+日期：2026-12-07
+运行环境：RTX 5880 Ada (48 GB) 工作站 Docker 容器 user2-mergevla（GPU 1 独占映射为 cuda:0）
+协作流程：Antigravity（主控与复核） + Codex CLI（工程蓝图） + Kimi Code CLI（科学/统计审查），严格串行一次性调度
+
+======================================================================
+一、实验目的与待回答问题
+======================================================================
+实验 11 已证明在四工位 LIBERO Goal 专家间零重训共享 Goal VLM + action_head 0-15 块（Selective+Head0-15，4 机总权重 2.92 GiB，压缩 72.23%）可在 20 种子新留出达 146/160（91.25%），高于独立专家 142/160。本阶段聚焦最后三个科学及系统闭环问题：
+1. [12-A] 24 块 MLPResNet 动作头（blocks 15..23 与 layer_norm2+fc2）内部到底在哪一精确边界发生功能崩溃？4 折 LOTO 准则能否提前预测该边界？深层切点在 20 种子独立留出集上表现如何？
+2. [12-B / 假设 H3] 当任务间骨干参数漂移放大 30–75 倍（LIBERO 官方 4 大跨套件专家：Spatial、Object、Goal、Long10）时，不经重拟合直接迁移 12-A 冻结探针阈值，自适应选择性共享是否能在盲目深共享（Fixed-Deep / Fixed-Full-VLM）崩溃的场景中精细退避或保留安全局部共享，保住闭环成功率？
+3. [12-C] 在单 GPU 并发服务场景下，Selective+Head0-k_deploy 对比原生 MergeVLA 基于 tall_masks.pt（4.09 GB）的分组摊销切换重构优势多大？真实多策略规模化 K=1..32 显存边界、运行中零中断新增策略注册，以及 N=1,2,4,8 个并发 LIBERO 闭环仿真进程直连单 GPU 服务端的真实吞吐与尾部延迟如何？
+
+======================================================================
+二、实验 12-A：动作头逐块相变剖面、LOTO 与 20 种子留出验证
+======================================================================
+1. 离线密集探针（4 任务 x 11 切点 = 44 点，每任务 64 真实帧）：
+   - 相比 Goal action_head，T1–T4 的块 0–15 相对 Frobenius 漂移 rel_F 为 0.000%，16–19 块缓升至 0.002%–0.482%，20–23 块升至 0.658%–4.936%，layer_norm2+fc2 为 2.582%–2.595%。
+   - 开放回路 6D MAE 在 head_0_15 至 head_0_20 基本持平（T4: 0.007943 -> 0.008024），21–22 块开始上扬（0.00858 -> 0.01062），23 块跃升（0.03277），而仅仅替换 layer_norm2+fc2（head_all，仅留 0.81M proprio_projector 私有）即激增约 30 倍至 0.1757–0.2539。
+
+2. Dev 闭环逐块扫描（81000–81009，k=16..23 + head_all，720 回合，全数校验 initial_state_sha256 与实验 11 一致）汇总 exp11 数据：
+   - 0_none (Independent, 10.53 GiB)：70/80 (87.5%, CP 95% CI [78.2%, 93.8%])
+   - head_0_15 (私有 99.7 MiB/任务, 2.92 GiB)：71/80 (88.8%, [79.7%, 94.7%])，序贯门控（最差任务<=5.0pp）严格停止于此。
+   - head_0_19 (私有 50.6 MiB/任务, 2.78 GiB)：dev 峰值 **74/80 (92.5%, [84.4%, 97.2%])，最差任务降幅 +0.0 pp**。
+   - head_0_22 (私有 13.8 MiB/任务, 2.67 GiB)：68/80 (85.0%, [75.3%, 92.0%])，全任务 4 折 LOTO 冻结阈值 tau_MAE = 0.030412 选中此切点。
+   - head_0_23 (私有 1.56 MiB/任务, 2.64 GiB)：骤降至 **58/80 (72.5%)**，最差任务下降 +50.0 pp。
+   - head_all (ln2+fc2 共享, 私有 1.55 MiB)：**0/80 (0.0%)**，与 all_goal 一致，锁定 layer_norm2+fc2 为不可逆核心瓶颈层。
+
+3. 20 种子严格留出敏感性验证（82000–82019，320 配对回合，exp12a_holdout_deep.py）：
+   - Independent：142/160 (88.75%)
+   - Selective+Head0-15：146/160 (91.25%，私有 99.7 MiB/任务)
+   - **Selective+Head0-19 (k_deploy=19)**：**148/160 (92.50%, 95% Wilson CI [87.35%, 95.66%], McNemar p=0.2632)**，最差任务降幅 +5.0 pp（通过非劣效门控），单任务私有权重再减半至 **50.63 MiB**（4 机总压缩率 **73.59%**）。
+   - Selective+Head0-22：141/160 (88.12%)，T2 最差下降 7.5 pp（未通过 <=5.0 pp 门控）。
+   - 最终锁定部署构型：Selective+Head0-19（k_deploy = 19）。
+
+======================================================================
+三、实验 12-B：跨套件高漂移压力测试（验证假设 H3）
+======================================================================
+1. 套件与漂移强度：
+   - 评测官方 4 套 LIBERO 专家：Spatial, Object, Goal, Long10（共源自 Pretrained-VLM）。VLM 相对 Goal 的漂移比实验 11（0.29%–1.46%）高出 30–75 倍（Spatial 16.0–35.5%，Object 9.5–34.3%，Long10 12.1–29.5%；action_head 块 0–15 漂移 4.4–5.8%，块 23 达 25.2–28.0%）。
+2. 零样本阈值迁移与内部分段探针（每套件 10 任务 x ep_idx=5 采样 64 帧，与闭环测试初态 0–2 零重叠）：
+   - 直接套用实验 12-A 冻结归一化阈值 tau_normMAE = 0.030412（零重拟合），在 Pretrained-VLM、Goal 与 FP32 均权平均 Mean-VLM 上扫描 8 个内部分段前缀（vision_featurizer -> +vision_fused -> +projector -> +lm_early/mid/late -> +AQ -> +Head0-15）：
+     - Spatial 与 Object 即便仅共享 vision_featurizer 其 norm_mae 也达 0.0870 / 0.0787（> 0.0304），自动退避为 0_independent；
+     - Goal 与 Long10 在 Mean-VLM 下仅共享 303.2M vision_featurizer 的 norm_mae 为 0.0174 / 0.0190（< 0.0304），通过门控；更深层（+vision_fused 起）全部达 0.136–0.226，自动截断。
+3. 跨套件 480 回合配对闭环评测（4 组 x 4 套件 x 10 任务 x 3 初态，全初态 SHA-256 严格一致）：
+   - Independent Specialists (10.53 GiB)：117/120 (97.50%, CI [92.91%, 99.15%])（Spatial 29/30, Object 30/30, Goal 29/30, Long10 29/30）
+   - Fixed-Deep (Mean-VLM + Goal Head 0–15, 2.92 GiB)：**0/120 (0.00%, McNemar p < 1e-34)**
+   - Fixed-Full-VLM (Mean-VLM + Spec Head, 3.53 GiB)：**0/120 (0.00%, McNemar p < 1e-34)**
+   - **Adaptive-Selective (Mean-VLM vision_featurizer on Goal/Long10, 0-ind fallback on Spatial/Object, 9.97 GiB)**：**118/120 (98.33%, CI [94.13%, 99.54%], McNemar p=1.00)**（Spatial 29/30, Object 30/30, **Goal 30/30**, Long10 29/30）。验证 H3 成立。
+
+======================================================================
+四、实验 12-C：tall_masks 服务对比、K=1..32 扩展与活体并发闭环
+======================================================================
+1. 数值一致性与零中断实时注册（k_deploy=19）：
+   - B=4 混合批与 B=1 独立推理对比：T1–T4 全部 **0 次夹爪翻转**（6D MAE 0.000839–0.001258）。
+   - B=4 稳态运行中实时注册第 5 策略（T5）：仅权重注册耗时 **63.13 ms**，从注册开始到第 1 次包含 T5 的混批响应仅 **168.88 ms**，0 丢包，P95 延迟抖动仅 +0.09 ms（105.64 -> 105.73 ms）。
+2. Stock MergeVLA (tall_masks.pt) vs 混合批（RTX 5880 Ada, B=4 均衡流量，均含按任务分组摊销开关优化）：
+   - TallMask-CPU (7.99 GiB VRAM + 4.09 GiB CPU 内存)：单次切换 132.7 ms，B=4 吞吐 5.61 chunks/s，E2E P95 = 718.2 ms。
+   - TallMask-GPU (11.99 GiB VRAM)：单次切换 11.67 ms，B=4 吞吐 19.13 chunks/s，E2E P95 = 215.6 ms。
+   - 4-Exp Resident Grouped (10.76 GiB)：23.19 chunks/s，E2E P95 = 179.3 ms。
+   - Selective+Head0-15 Mixed (3.28 GiB)：36.47 chunks/s，E2E P95 = 114.9 ms。
+   - **Selective+Head0-19 Mixed (3.18 GiB static / 4.17 GiB peak)**：**39.28 chunks/s，E2E P95 = 106.9 ms**（对比 TallMask-GPU **吞吐 2.05x、P95 降 50.4%、静态显存降 3.78x**；对比 TallMask-CPU **吞吐 7.00x、P95 降 85.1%**）。
+3. 多策略显存扩展（独立子进程实测 K=1..32）：
+   - Independent：每策略线性增 +2.66 GiB，K=8 达 21.58 GiB 峰值，K=16 触发 OOM（受制于主进程残留 8.45 GiB 驱动上下文；理论 K=32 需 ~85.1 GiB > 48 GB）。
+   - TallMask-GPU：K=1 达 8.71 GiB 峰值，每掩码 +1.01 GiB，K=16 达 23.94 GiB，K=32 触发 OOM。
+   - **Selective+Head0-19**：每新增策略仅 **+0.050 GiB (50.9 MiB)**；**K=32 全并发仅占 4.20 GiB 静态 / 4.49 GiB 峰值显存**，可装入 8 GB 边缘 GPU。
+4. 活体多环境并发闭环服务（multiprocessing spawn，SharedMemory 零拷贝，4 ms 动态批汇聚窗，N=1,2,4,8，seeds 83000–83003，配对验证通过）：
+   - N=1：Ind 4/4 (1098.5 ep/hr, P95 48.9 ms, 10.93G) vs Sel+H19 4/4 (1082.4 ep/hr, P95 49.6 ms, 3.12G)。
+   - N=2：Ind 7/8 (P95 89.7 ms) vs Sel+H19 7/8 (P95 78.5 ms, 3.36G)。
+   - N=4：Ind 12/16 (2286.7 ep/hr, P95 143.7 ms, >200ms 1.14%) vs Sel+H19 13/16 (2586.8 ep/hr, P95 111.4 ms, >200ms 0.00%, 3.84G)。
+   - **N=8 (32 配对回合)**：Ind 24/32 (75.0%, 37.17s, 3099.3 ep/hr, P95 243.7 ms, **>200ms 超时 26.55%**, 11.20G) vs **Sel+H19 28/32 (87.5%, 28.65s, 4020.5 ep/hr (+29.7%), P95 152.1 ms (-37.6%), >200ms 超时仅 0.66% (-97.5%), 4.33 GiB)**。
+
+======================================================================
+五、文件清单
+======================================================================
+- 01_文字记录/实验记录.txt；01_文字记录/论文阶段总结/adaptive_selective_sharing_mergevla.pdf
+- 02_图片与回放/：fig1–fig3 高清 PNG、代表性 12-A/12-B MP4 与 live_fleet_N4_selective_head_0_19_mixed.mp4 四宫格并发回放
+- 03_实验数据/exp12a, exp12b, exp12c 原始 CSV/JSON 全集
+- 04_运行日志/exp12*.log 及 .exit（全为 0）
+- 05_复现材料/：全部工作站脚本 + 论文阶段总结（make_artifacts.py、ieeeconf.cls、adaptive_selective_sharing_mergevla.tex、table_*.tex、fig*.pdf、data/、REPRODUCE.txt、PDF）

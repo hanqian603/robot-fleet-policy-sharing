@@ -1,0 +1,321 @@
+camera,method,layout,station,base_y_cm,task,name,state_index,state_sha256,success,steps,selected_task,router_scores
+dual,independent,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,152,T1,{}
+dual,independent,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,independent,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,138,T1,{}
+dual,independent,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,139,T1,{}
+dual,independent,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,128,T1,{}
+dual,independent,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,127,T1,{}
+dual,independent,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,135,T1,{}
+dual,independent,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,independent,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,117,T1,{}
+dual,independent,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,independent,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,136,T1,{}
+dual,independent,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,135,T1,{}
+dual,independent,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,128,T1,{}
+dual,independent,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,135,T1,{}
+dual,independent,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,135,T1,{}
+dual,independent,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,141,T1,{}
+dual,independent,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,independent,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,independent,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,131,T2,{}
+dual,independent,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,122,T2,{}
+dual,independent,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,108,T2,{}
+dual,independent,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,107,T2,{}
+dual,independent,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,independent,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,independent,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,independent,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,independent,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,independent,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,117,T2,{}
+dual,independent,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,129,T2,{}
+dual,independent,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,120,T2,{}
+dual,independent,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,104,T2,{}
+dual,independent,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,98,T2,{}
+dual,independent,moving_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,108,T3,{}
+dual,independent,moving_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,85,T3,{}
+dual,independent,moving_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,96,T3,{}
+dual,independent,moving_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,84,T3,{}
+dual,independent,moving_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,86,T3,{}
+dual,independent,moving_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,82,T3,{}
+dual,independent,moving_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,86,T3,{}
+dual,independent,moving_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,83,T3,{}
+dual,independent,fixed_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,90,T3,{}
+dual,independent,fixed_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,independent,fixed_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,89,T3,{}
+dual,independent,fixed_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,83,T3,{}
+dual,independent,fixed_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,80,T3,{}
+dual,independent,fixed_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,82,T3,{}
+dual,independent,fixed_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,independent,fixed_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,independent,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,independent,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,independent,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,184,T4,{}
+dual,independent,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,independent,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,128,T4,{}
+dual,independent,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,152,T4,{}
+dual,independent,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,146,T4,{}
+dual,independent,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,129,T4,{}
+dual,independent,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,128,T4,{}
+dual,independent,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,independent,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,133,T4,{}
+dual,independent,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,independent,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,153,T4,{}
+dual,independent,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,independent,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,189,T4,{}
+dual,independent,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,163,T4,{}
+dual,merged,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,merged,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,merged,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,merged,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,merged,moving_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,moving_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,moving_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,moving_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,moving_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,moving_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,moving_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,moving_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,fixed_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,fixed_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,fixed_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,fixed_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,fixed_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,fixed_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,fixed_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,merged,fixed_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,merged,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,merged,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,merged,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,mean,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+dual,mean,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,135,T1,{}
+dual,mean,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,131,T1,{}
+dual,mean,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,148,T1,{}
+dual,mean,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,127,T1,{}
+dual,mean,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,132,T1,{}
+dual,mean,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,118,T1,{}
+dual,mean,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,177,T1,{}
+dual,mean,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,119,T1,{}
+dual,mean,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+dual,mean,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,136,T1,{}
+dual,mean,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,131,T1,{}
+dual,mean,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,126,T1,{}
+dual,mean,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,133,T1,{}
+dual,mean,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,1,136,T1,{}
+dual,mean,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,1,133,T1,{}
+dual,mean,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,mean,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,mean,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,146,T2,{}
+dual,mean,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,140,T2,{}
+dual,mean,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,122,T2,{}
+dual,mean,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,119,T2,{}
+dual,mean,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,mean,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,mean,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+dual,mean,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,mean,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,134,T2,{}
+dual,mean,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,120,T2,{}
+dual,mean,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,132,T2,{}
+dual,mean,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,127,T2,{}
+dual,mean,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,204,T2,{}
+dual,mean,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+dual,mean,moving_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,81,T3,{}
+dual,mean,moving_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,125,T3,{}
+dual,mean,moving_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,83,T3,{}
+dual,mean,moving_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,92,T3,{}
+dual,mean,moving_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,82,T3,{}
+dual,mean,moving_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,92,T3,{}
+dual,mean,moving_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,mean,moving_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,89,T3,{}
+dual,mean,fixed_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,82,T3,{}
+dual,mean,fixed_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,mean,fixed_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,85,T3,{}
+dual,mean,fixed_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,89,T3,{}
+dual,mean,fixed_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,1,80,T3,{}
+dual,mean,fixed_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,1,86,T3,{}
+dual,mean,fixed_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+dual,mean,fixed_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+dual,mean,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,128,T4,{}
+dual,mean,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,mean,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+dual,mean,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,134,T4,{}
+dual,mean,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,127,T4,{}
+dual,mean,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,143,T4,{}
+dual,mean,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,152,T4,{}
+dual,mean,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,146,T4,{}
+dual,mean,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,136,T4,{}
+dual,mean,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,mean,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,137,T4,{}
+dual,mean,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,159,T4,{}
+dual,mean,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,148,T4,{}
+dual,mean,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,1,154,T4,{}
+dual,mean,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,1,202,T4,{}
+dual,mean,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T1,{}
+wrist,merged,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T1,{}
+wrist,merged,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+wrist,merged,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+wrist,merged,moving_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,moving_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,moving_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,moving_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,moving_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,moving_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,moving_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,moving_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,fixed_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,fixed_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,fixed_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,fixed_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,fixed_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,fixed_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,fixed_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T3,{}
+wrist,merged,fixed_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T3,{}
+wrist,merged,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+wrist,merged,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,{}
+wrist,merged,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,{}
+dual,router,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.5}"
+dual,router,moving_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 59.75, 'T2': 59.5, 'T3': 59.25, 'T4': 60.5}"
+dual,router,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.5, 'T2': 59.25, 'T3': 59.0, 'T4': 60.0}"
+dual,router,moving_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 58.75, 'T2': 59.0, 'T3': 58.5, 'T4': 59.75}"
+dual,router,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.75, 'T2': 60.0, 'T3': 59.0, 'T4': 60.5}"
+dual,router,moving_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 60.0, 'T2': 60.0, 'T3': 59.5, 'T4': 60.5}"
+dual,router,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.0, 'T2': 59.5, 'T3': 58.75, 'T4': 59.75}"
+dual,router,moving_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 59.0, 'T2': 59.5, 'T3': 59.0, 'T4': 60.5}"
+dual,router,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.5, 'T2': 59.25, 'T3': 59.0, 'T4': 60.25}"
+dual,router,fixed_table,1,-9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 59.0, 'T2': 58.75, 'T3': 58.25, 'T4': 59.5}"
+dual,router,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.25}"
+dual,router,fixed_table,2,-3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 59.25, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.25}"
+dual,router,fixed_table,3,3,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 59.25, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,0,300,T4,"{'T1': 59.0, 'T2': 59.5, 'T3': 58.5, 'T4': 60.0}"
+dual,router,fixed_table,4,9,1,open_the_middle_drawer_of_the_cabinet,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,0,300,T4,"{'T1': 58.5, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 59.5, 'T2': 59.75, 'T3': 59.25, 'T4': 60.5}"
+dual,router,moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 59.0, 'T2': 59.25, 'T3': 59.0, 'T4': 60.0}"
+dual,router,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 59.75}"
+dual,router,moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 58.5, 'T2': 58.5, 'T3': 58.0, 'T4': 59.5}"
+dual,router,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 60.0, 'T2': 60.0, 'T3': 59.5, 'T4': 60.75}"
+dual,router,moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 59.25, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.5}"
+dual,router,moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.75, 'T4': 60.0}"
+dual,router,fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 58.75, 'T2': 58.5, 'T3': 58.25, 'T4': 59.5}"
+dual,router,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 59.25, 'T2': 59.0, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 58.5, 'T2': 58.5, 'T3': 58.5, 'T4': 59.5}"
+dual,router,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 58.5, 'T2': 58.5, 'T3': 58.5, 'T4': 59.5}"
+dual,router,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T4,"{'T1': 58.75, 'T2': 59.0, 'T3': 58.5, 'T4': 59.75}"
+dual,router,fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T4,"{'T1': 58.5, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,moving_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 59.0, 'T2': 58.75, 'T3': 58.75, 'T4': 59.75}"
+dual,router,moving_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,moving_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 58.5, 'T2': 58.5, 'T3': 58.0, 'T4': 59.25}"
+dual,router,moving_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 59.5}"
+dual,router,moving_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 59.0, 'T4': 60.0}"
+dual,router,moving_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.5, 'T2': 59.75, 'T3': 59.5, 'T4': 60.5}"
+dual,router,moving_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 59.0, 'T2': 59.25, 'T3': 58.75, 'T4': 60.0}"
+dual,router,moving_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,fixed_table,1,-9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 59.0, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,1,-9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.0, 'T2': 58.5, 'T3': 58.25, 'T4': 59.5}"
+dual,router,fixed_table,2,-3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,2,-3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,3,3,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 58.75, 'T2': 59.0, 'T3': 58.5, 'T4': 59.5}"
+dual,router,fixed_table,3,3,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.5, 'T2': 59.5, 'T3': 59.0, 'T4': 60.5}"
+dual,router,fixed_table,4,9,3,put_the_bowl_on_the_plate,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,0,300,T4,"{'T1': 58.75, 'T2': 59.25, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,4,9,3,put_the_bowl_on_the_plate,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.75, 'T4': 60.0}"
+dual,router,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 59.25, 'T2': 59.5, 'T3': 59.0, 'T4': 60.5}"
+dual,router,moving_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,moving_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 58.5, 'T2': 58.75, 'T3': 58.5, 'T4': 59.5}"
+dual,router,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 59.75, 'T2': 59.5, 'T3': 59.5, 'T4': 60.5}"
+dual,router,moving_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 60.0}"
+dual,router,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 59.0, 'T2': 59.5, 'T3': 59.0, 'T4': 60.0}"
+dual,router,moving_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.5, 'T4': 59.75}"
+dual,router,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 58.5, 'T2': 59.0, 'T3': 58.5, 'T4': 59.5}"
+dual,router,fixed_table,1,-9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 59.0, 'T2': 59.0, 'T3': 58.75, 'T4': 60.0}"
+dual,router,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 59.5, 'T2': 60.0, 'T3': 59.5, 'T4': 60.5}"
+dual,router,fixed_table,2,-3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 59.0, 'T2': 59.25, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 59.0, 'T2': 59.25, 'T3': 59.0, 'T4': 60.0}"
+dual,router,fixed_table,3,3,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 58.75, 'T2': 59.0, 'T3': 58.5, 'T4': 59.5}"
+dual,router,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,10,2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c,0,300,T4,"{'T1': 58.5, 'T2': 58.75, 'T3': 58.5, 'T4': 59.75}"
+dual,router,fixed_table,4,9,4,put_the_wine_bottle_on_the_rack,11,1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518,0,300,T4,"{'T1': 58.5, 'T2': 59.0, 'T3': 58.5, 'T4': 59.5}"

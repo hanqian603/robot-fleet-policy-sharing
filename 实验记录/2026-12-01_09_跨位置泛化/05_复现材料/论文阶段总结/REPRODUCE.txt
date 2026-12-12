@@ -1,0 +1,13 @@
+Nine-station MergeVLA interim report
+
+Run from this directory:
+
+  python make_artifacts.py
+  tectonic nine_station_mergevla.tex
+
+The plotting script requires Matplotlib. scope_counts.csv is the validated
+summary derived from the 2,880 real simulator rollouts. It is an exact copy of
+03_实验数据/main-grid/正式统计/success_counts_by_scope.csv in the experiment archive.
+The archived analyze_nine_station.py can reproduce that input from the raw
+20 per-task rollout CSVs. The numbers at the ends of the figure bars are
+success counts. Every bar has 160 trials.

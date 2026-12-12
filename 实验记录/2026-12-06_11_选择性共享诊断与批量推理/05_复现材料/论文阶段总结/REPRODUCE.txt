@@ -1,0 +1,15 @@
+Selective Module Sharing and Mixed-Batch Serving for MergeVLA
+IEEE IROS/ICRA-format summary paper
+
+Reproduce figures, LaTeX tables, and PDF from this directory (Python + Matplotlib + Tectonic):
+
+  python make_artifacts.py
+  tectonic selective_sharing_mergevla.tex
+
+All numeric results, statistical intervals, and charts are computed directly from the archived raw CSV/JSON outputs in data/:
+- p0/: offline_probe.csv, closed_loop_rollouts.csv, summary.json, config_audit.json (seeds 81000-81009, 400 rollouts)
+- p1/: svd_rank_analysis.json, module_metrics.csv, prefix_offline_curve.csv, depth_curve_rollouts.csv,
+       depth_curve_summary.json, loto_validation.json, holdout_20seed_rollouts.csv, holdout_summary.json
+       (seeds 82000-82019, 480 rollouts), unseen_5station_rollouts.csv, unseen_5station_summary.json
+       (seeds 64000-64007 across 5 unseen offsets, 320 rollouts)
+- p2/: parity_check.json, serving_benchmark.csv, serving_summary.json (RTX 5880 Ada 48 GB single-GPU benchmark)

@@ -1,0 +1,18 @@
+Experiment 12 IEEE Paper & Figure Reproduction Instructions
+==========================================================
+
+All figures and LaTeX tables in this folder are programmatically generated from
+archived raw CSV and JSON data under `./data/`.
+
+1. Regenerate figures and LaTeX tables:
+   python make_artifacts.py
+
+2. Compile the IEEE conference PDF:
+   tectonic adaptive_selective_sharing_mergevla.tex
+
+3. Workstation experiment reproduction (RTX 5880 Ada, Docker user2-mergevla):
+   - exp12a_block_sweep.py        (Dense blocks 15..23 cliff & LOTO)
+   - exp12a_holdout_deep.py       (20-seed holdout sensitivity k=19 vs 22)
+   - exp12b_cross_suite_regime.py (4-suite LIBERO Spatial/Object/Goal/Long10 test)
+   - exp12c_serving_tallmasks_scaling.py (tall_masks overhead, K=1..32, onboarding)
+   - exp12c_live_fleet_server.py  (Live N=1..8 multiprocessing closed-loop fleet)

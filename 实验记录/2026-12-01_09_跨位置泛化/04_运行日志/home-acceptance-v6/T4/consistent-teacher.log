@@ -1,0 +1,90 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 15:26:53.400305: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 15:26:53.429083: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 15:26:53.429267: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 15:26:53.430076: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 15:26:53.434216: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 15:26:54.241718: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/consistent-teacher/source/T4/config.json.back.20261202_152710
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/consistent-teacher/source/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+CACHED fixed_teacher 384
+CACHED moving_teacher 384
+TRAIN 40 0.02615067921578884 0.030780626460909843 0.0
+TRAIN 80 0.0229929368942976 0.02108200639486313 0.0
+TRAIN 120 0.023319199681282043 0.02058086358010769 0.0
+TRAIN 160 0.015387858264148235 0.021422307938337326 0.0
+screen moving_table 65440 0 300
+screen moving_table 65441 0 300
+screen moving_table 65442 0 300
+screen moving_table 65443 1 170
+screen moving_table 65444 0 300
+screen moving_table 65445 0 300
+screen fixed_table 65440 0 300
+screen fixed_table 65441 0 300
+screen fixed_table 65442 0 300
+screen fixed_table 65443 0 300
+screen fixed_table 65444 0 300
+screen fixed_table 65445 0 300
+TRAIN 200 0.016112325713038445 0.01844673603773117 0.0
+TRAIN 240 0.014425828121602535 0.014956039376556873 0.0
+TRAIN 280 0.017424650490283966 0.016426213085651398 0.0
+TRAIN 320 0.01606457307934761 0.01527129765599966 0.0
+TRAIN 360 0.015006243251264095 0.01459134928882122 0.0
+TRAIN 400 0.014673406258225441 0.015289172530174255 0.0
+screen moving_table 65440 0 300
+screen moving_table 65441 1 215
+screen moving_table 65442 1 210
+screen moving_table 65443 0 300
+screen moving_table 65444 0 300
+screen moving_table 65445 0 300
+screen fixed_table 65440 0 300
+screen fixed_table 65441 0 300
+screen fixed_table 65442 0 300
+screen fixed_table 65443 0 300
+screen fixed_table 65444 0 300
+screen fixed_table 65445 0 300
+TRAIN 440 0.01401557493954897 0.014893930405378342 0.0
+TRAIN 480 0.014718174003064632 0.014928585849702358 0.0
+TRAIN 520 0.015287633053958416 0.015588481910526752 0.0
+TRAIN 560 0.015212580561637878 0.013922493904829025 0.0
+TRAIN 600 0.014552086591720581 0.01415971014648676 0.0
+TRAIN 640 0.013913559727370739 0.013835817575454712 0.0
+TRAIN 680 0.014032663777470589 0.01435478962957859 0.0
+TRAIN 720 0.014736518263816833 0.014651181176304817 0.0
+screen moving_table 65440 1 192
+screen moving_table 65441 1 172
+screen moving_table 65442 0 300
+screen moving_table 65443 1 152
+screen moving_table 65444 0 300
+screen moving_table 65445 1 192
+screen fixed_table 65440 0 300
+screen fixed_table 65441 0 300
+screen fixed_table 65442 0 300
+screen fixed_table 65443 0 300
+screen fixed_table 65444 0 300
+screen fixed_table 65445 0 300

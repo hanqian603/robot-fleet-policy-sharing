@@ -1,0 +1,333 @@
+{
+  "elapsed_s": 724.4220240116119,
+  "splits": {
+    "holdout_init_ids": "0..19",
+    "dev_init_ids": "20..29",
+    "calib_init_ids": "30..33",
+    "train_init_ids": "34..49"
+  },
+  "zeroshot_dev": [
+    {
+      "task_label": "T1",
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_description": "open the middle drawer of the cabinet",
+      "n_init_states": 50,
+      "successes": 9,
+      "episodes": 10,
+      "rate": 0.9,
+      "details": [
+        {
+          "init_id": 20,
+          "success": true,
+          "steps": 122,
+          "init_sha256": "0769f1727cc1e6db"
+        },
+        {
+          "init_id": 21,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "82ed4c12b8191f35"
+        },
+        {
+          "init_id": 22,
+          "success": true,
+          "steps": 122,
+          "init_sha256": "91f61c1620a66004"
+        },
+        {
+          "init_id": 23,
+          "success": true,
+          "steps": 125,
+          "init_sha256": "21a3359f17e4b58f"
+        },
+        {
+          "init_id": 24,
+          "success": true,
+          "steps": 129,
+          "init_sha256": "820287758ffe0c8d"
+        },
+        {
+          "init_id": 25,
+          "success": true,
+          "steps": 128,
+          "init_sha256": "111b67f6963b24b4"
+        },
+        {
+          "init_id": 26,
+          "success": true,
+          "steps": 122,
+          "init_sha256": "10fb4baca6265d84"
+        },
+        {
+          "init_id": 27,
+          "success": true,
+          "steps": 139,
+          "init_sha256": "3b838526ae63bb43"
+        },
+        {
+          "init_id": 28,
+          "success": true,
+          "steps": 139,
+          "init_sha256": "590318d81bda4481"
+        },
+        {
+          "init_id": 29,
+          "success": true,
+          "steps": 138,
+          "init_sha256": "8fbb29749c02e421"
+        }
+      ]
+    },
+    {
+      "task_label": "T2",
+      "suite": "libero_goal",
+      "task_id": 5,
+      "task_description": "push the plate to the front of the stove",
+      "n_init_states": 50,
+      "successes": 6,
+      "episodes": 10,
+      "rate": 0.6,
+      "details": [
+        {
+          "init_id": 20,
+          "success": true,
+          "steps": 140,
+          "init_sha256": "0aef49b3ef78d6b8"
+        },
+        {
+          "init_id": 21,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "cedb0c89ba3493fa"
+        },
+        {
+          "init_id": 22,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "f418b5e381338a0a"
+        },
+        {
+          "init_id": 23,
+          "success": true,
+          "steps": 119,
+          "init_sha256": "c934b86a1437dab6"
+        },
+        {
+          "init_id": 24,
+          "success": true,
+          "steps": 135,
+          "init_sha256": "205bf20f0ce86921"
+        },
+        {
+          "init_id": 25,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "1a88e6f1de4dc6c0"
+        },
+        {
+          "init_id": 26,
+          "success": true,
+          "steps": 128,
+          "init_sha256": "da67da93783f0d12"
+        },
+        {
+          "init_id": 27,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "d52123cea88652a2"
+        },
+        {
+          "init_id": 28,
+          "success": true,
+          "steps": 133,
+          "init_sha256": "5f9547f58ec62f5b"
+        },
+        {
+          "init_id": 29,
+          "success": true,
+          "steps": 130,
+          "init_sha256": "a42fa8d7d4fc4bf0"
+        }
+      ]
+    },
+    {
+      "task_label": "T3",
+      "suite": "libero_goal",
+      "task_id": 8,
+      "task_description": "put the bowl on the plate",
+      "n_init_states": 50,
+      "successes": 8,
+      "episodes": 10,
+      "rate": 0.8,
+      "details": [
+        {
+          "init_id": 20,
+          "success": true,
+          "steps": 81,
+          "init_sha256": "7e1c12854a3cebbf"
+        },
+        {
+          "init_id": 21,
+          "success": true,
+          "steps": 82,
+          "init_sha256": "0b82643e9d1267f7"
+        },
+        {
+          "init_id": 22,
+          "success": true,
+          "steps": 81,
+          "init_sha256": "a2c518f0a6f310d9"
+        },
+        {
+          "init_id": 23,
+          "success": true,
+          "steps": 79,
+          "init_sha256": "2103ee1b20ae75dd"
+        },
+        {
+          "init_id": 24,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "587cbade65a5e3a7"
+        },
+        {
+          "init_id": 25,
+          "success": true,
+          "steps": 80,
+          "init_sha256": "a2d97a6819cedb58"
+        },
+        {
+          "init_id": 26,
+          "success": true,
+          "steps": 81,
+          "init_sha256": "a46906fe922e703b"
+        },
+        {
+          "init_id": 27,
+          "success": true,
+          "steps": 81,
+          "init_sha256": "5705ce7ad0a839b0"
+        },
+        {
+          "init_id": 28,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "69fcde0eb8498783"
+        },
+        {
+          "init_id": 29,
+          "success": true,
+          "steps": 84,
+          "init_sha256": "4f54e74c699a8d7d"
+        }
+      ]
+    },
+    {
+      "task_label": "T4",
+      "suite": "libero_goal",
+      "task_id": 9,
+      "task_description": "put the wine bottle on the rack",
+      "n_init_states": 50,
+      "successes": 3,
+      "episodes": 10,
+      "rate": 0.3,
+      "details": [
+        {
+          "init_id": 20,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "2e88f7a0190ac21d"
+        },
+        {
+          "init_id": 21,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "dc7e9560e44cfc01"
+        },
+        {
+          "init_id": 22,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "30d45bb4e87b5e44"
+        },
+        {
+          "init_id": 23,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "4bb05ed6344e1401"
+        },
+        {
+          "init_id": 24,
+          "success": true,
+          "steps": 133,
+          "init_sha256": "6183dde42495f1e8"
+        },
+        {
+          "init_id": 25,
+          "success": true,
+          "steps": 137,
+          "init_sha256": "2e93712134bf0c77"
+        },
+        {
+          "init_id": 26,
+          "success": true,
+          "steps": 128,
+          "init_sha256": "2c178e3290ff246b"
+        },
+        {
+          "init_id": 27,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "9d731e6c4923d9b1"
+        },
+        {
+          "init_id": 28,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "219b29a4064b175d"
+        },
+        {
+          "init_id": 29,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "ef0789c5c9735429"
+        }
+      ]
+    }
+  ],
+  "demo_manifest": {
+    "T1": {
+      "task_description": "open the middle drawer of the cabinet",
+      "task_id": 0,
+      "train_episodes": 16,
+      "train_steps": 2028,
+      "calib_episodes": 4,
+      "calib_steps": 518
+    },
+    "T2": {
+      "task_description": "push the plate to the front of the stove",
+      "task_id": 5,
+      "train_episodes": 16,
+      "train_steps": 2114,
+      "calib_episodes": 4,
+      "calib_steps": 510
+    },
+    "T3": {
+      "task_description": "put the bowl on the plate",
+      "task_id": 8,
+      "train_episodes": 16,
+      "train_steps": 1288,
+      "calib_episodes": 4,
+      "calib_steps": 326
+    },
+    "T4": {
+      "task_description": "put the wine bottle on the rack",
+      "task_id": 9,
+      "train_episodes": 16,
+      "train_steps": 2213,
+      "calib_episodes": 4,
+      "calib_steps": 519
+    }
+  }
+}

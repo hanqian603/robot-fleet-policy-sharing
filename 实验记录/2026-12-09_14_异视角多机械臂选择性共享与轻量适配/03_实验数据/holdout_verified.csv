@@ -1,0 +1,7 @@
+arm,T1,T2,T3,T4,successes,episodes,rate,wilson_lo,wilson_hi
+zero_shot,10,0,15,1,26,80,0.325,0.2324,0.4336
+fullft_indep,19,17,20,17,73,80,0.9125,0.8302,0.957
+fullft_sel_vlm,17,0,17,4,38,80,0.475,0.3692,0.583
+fullft_view_sel,19,3,20,16,58,80,0.725,0.6186,0.8108
+light_proj_headtail,19,15,20,18,72,80,0.9,0.8149,0.9485
+light_vislora_proj_headtail,19,20,15,14,68,80,0.85,0.7559,0.9121

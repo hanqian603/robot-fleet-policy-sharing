@@ -1,0 +1,172 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 12:56:37.078242: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 12:56:37.107746: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 12:56:37.107919: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 12:56:37.108864: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 12:56:37.113896: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 12:56:38.086162: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json.back.20261201_125703
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261201_125736
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json.back.20261201_125957
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261201_130016
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 10, 'state_sha256': '4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 2, 'name': 'push_the_plate_to_the_front_of_the_stove', 'state_index': 11, 'state_sha256': '701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd', 'success': 0, 'steps': 300, 'selected_task': 'T2', 'router_scores': {}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json.back.20261201_130231
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261201_130251
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 10, 'state_sha256': 'a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 3, 'name': 'put_the_bowl_on_the_plate', 'state_index': 11, 'state_sha256': 'fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506', 'success': 0, 'steps': 300, 'selected_task': 'T3', 'router_scores': {}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json.back.20261201_130513
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261201_130532
+Updated config.json at: /workspace/outputs/four-stations-retrained-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 10, 'state_sha256': '2874eeef938cd922b1606c0ed9436b5a5fee7970b44a9603c0297cc750f7376c', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 4, 'name': 'put_the_wine_bottle_on_the_rack', 'state_index': 11, 'state_sha256': '1843f6d2284eb2bc2f8a6a9c71bcc88567a06cad19f428999acc4d0312adb518', 'success': 0, 'steps': 300, 'selected_task': 'T4', 'router_scores': {}}

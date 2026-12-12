@@ -1,0 +1,103 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 15:40:37.293392: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 15:40:37.319945: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 15:40:37.320052: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 15:40:37.320869: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 15:40:37.325257: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 15:40:38.089111: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/source/T1/config.json.back.20261202_154055
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/source/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+CACHED recovery 111
+CACHED moving_anchor 144
+CACHED fixed_anchor 144
+TRAIN 1 0.052302323281764984 2.2476971935248002e-05 3.2349740649806336e-05
+TRAIN 40 0.027197089046239853 0.00241081858985126 0.003264830680564046
+TRAIN 80 0.05173727869987488 0.0018219241173937917 0.0027723514940589666
+TRAIN 120 0.047186508774757385 0.0017842683009803295 0.004222848918288946
+screen moving_table 65400 0 300
+screen moving_table 65401 1 120
+screen moving_table 65404 1 131
+screen moving_table 65406 1 122
+screen moving_table 65408 0 300
+screen moving_table 65410 1 120
+screen moving_table 65413 1 147
+screen moving_table 65418 0 300
+screen fixed_table 65400 1 122
+screen fixed_table 65401 0 300
+screen fixed_table 65404 0 300
+screen fixed_table 65406 1 115
+screen fixed_table 65408 0 300
+screen fixed_table 65410 0 300
+screen fixed_table 65413 0 300
+screen fixed_table 65418 1 117
+TRAIN 160 0.025724194943904877 0.0006021226872690022 0.004170393105596304
+TRAIN 200 0.037145309150218964 0.0005760745843872428 0.001840770710259676
+TRAIN 240 0.021600814536213875 0.0006256645428948104 0.0027920540887862444
+TRAIN 280 0.019667107611894608 0.0009049277286976576 0.007698194123804569
+TRAIN 320 0.015472941100597382 0.0003675273328553885 0.0022567380219697952
+screen moving_table 65400 1 119
+screen moving_table 65401 1 123
+screen moving_table 65404 1 113
+screen moving_table 65406 1 130
+screen moving_table 65408 1 124
+screen moving_table 65410 1 120
+screen moving_table 65413 1 128
+screen moving_table 65418 1 125
+screen fixed_table 65400 1 148
+screen fixed_table 65401 1 201
+screen fixed_table 65404 1 108
+screen fixed_table 65406 1 127
+screen fixed_table 65408 1 122
+screen fixed_table 65410 1 203
+screen fixed_table 65413 0 300
+screen fixed_table 65418 1 106
+development-rest moving_table 65402 1 141
+development-rest moving_table 65403 1 149
+development-rest moving_table 65405 1 114
+development-rest moving_table 65407 1 136
+development-rest moving_table 65409 1 116
+development-rest moving_table 65411 1 121
+development-rest moving_table 65412 1 121
+development-rest moving_table 65414 1 112
+development-rest moving_table 65415 1 115
+development-rest moving_table 65416 1 112
+development-rest moving_table 65417 1 122
+development-rest moving_table 65419 1 113
+development-rest fixed_table 65402 1 116
+development-rest fixed_table 65403 1 113
+development-rest fixed_table 65405 1 122
+development-rest fixed_table 65407 1 193
+development-rest fixed_table 65409 1 118
+development-rest fixed_table 65411 0 300
+development-rest fixed_table 65412 1 106
+development-rest fixed_table 65414 1 182
+development-rest fixed_table 65415 0 300
+development-rest fixed_table 65416 1 139
+development-rest fixed_table 65417 0 300
+development-rest fixed_table 65419 0 300
+T1_FINAL {"task": 1, "status": "development_below_gate", "candidates": [{"step": 120, "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/head-120/checkpoint/T1", "screen": {"moving_table": 5, "fixed_table": 3}, "development": null}, {"step": 320, "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/head-320/checkpoint/T1", "screen": {"moving_table": 8, "fixed_table": 7}, "development": {"moving_table": 20, "fixed_table": 15}}]}

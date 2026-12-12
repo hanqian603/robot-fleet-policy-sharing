@@ -1,0 +1,134 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+2026-12-03 15:30:00.471788: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 15:30:00.555120: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 15:30:00.555192: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 15:30:00.556161: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 15:30:00.644693: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 15:30:01.546555: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72280, "success": 1, "steps": 169}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72281, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72282, "success": 1, "steps": 171}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72283, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72284, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72285, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72286, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72287, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72288, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72289, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72290, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72291, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72292, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72293, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72294, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72295, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72296, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72297, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72298, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72299, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72300, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72301, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72302, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72303, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72304, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72305, "success": 1, "steps": 169}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72306, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72307, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72308, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72309, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72310, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72311, "success": 1, "steps": 172}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72312, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72313, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72314, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72315, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72316, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72317, "success": 1, "steps": 169}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72318, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72319, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72320, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72321, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72322, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72323, "success": 1, "steps": 170}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72324, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72325, "success": 1, "steps": 169}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72326, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72327, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72328, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72329, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72330, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72331, "success": 0, "steps": 186}
+{"task": 2, "layout": "moving_table", "teacher": "script", "offset_cm": -9, "seed": 72332, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72280, "success": 1, "steps": 171}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72281, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72282, "success": 1, "steps": 171}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72283, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72284, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72285, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72286, "success": 1, "steps": 172}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72287, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72288, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72289, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72290, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72291, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72292, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72293, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72294, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72295, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72296, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72297, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72298, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72299, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72300, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72301, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72302, "success": 1, "steps": 171}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72303, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72304, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72305, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72306, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72307, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72308, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72309, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72310, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72311, "success": 1, "steps": 172}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72312, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72313, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72314, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72315, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72316, "success": 1, "steps": 171}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72317, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72318, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72319, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72320, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72321, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72322, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72323, "success": 1, "steps": 171}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72324, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72325, "success": 1, "steps": 170}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72326, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72327, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72328, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72329, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72330, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72331, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72332, "success": 1, "steps": 171}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72333, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72334, "success": 0, "steps": 186}
+{"task": 2, "layout": "fixed_table", "teacher": "script", "offset_cm": -9, "seed": 72335, "success": 1, "steps": 170}

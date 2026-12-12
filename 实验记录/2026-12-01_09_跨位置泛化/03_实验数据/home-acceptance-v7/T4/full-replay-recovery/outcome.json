@@ -1,0 +1,10 @@
+{
+  "task": 4,
+  "status": "development_below_gate",
+  "selected": {
+    "moving_table": 20,
+    "fixed_table": 14
+  },
+  "step": 0,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4"
+}

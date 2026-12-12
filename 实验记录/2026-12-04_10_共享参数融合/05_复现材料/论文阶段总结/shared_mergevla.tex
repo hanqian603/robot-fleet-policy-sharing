@@ -1,0 +1,101 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 1pt}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}
+    {\setmainfont{Times New Roman}}
+    {\setmainfont{Latin Modern Roman}}
+\fi
+\title{\LARGE\bf Shared-Backbone Training for MergeVLA\\
+       A Home-Station Simulation Study}
+\author{}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+We test whether four single-task robot specialists can share a backbone and
+retain their home-station skills before MergeVLA. Exact agreement across the
+four experts increased from 26.64\% to 98.44\% with a frozen backbone and
+98.45\% with joint LoRA training. Across 480 paired simulation rollouts, the
+original, frozen-backbone, and joint-LoRA experts completed 142/160, 110/160,
+and 83/160 trials, respectively. Both shared variants yielded a runnable
+merged checkpoint and fell short of the home-station qualification criterion.
+\end{abstract}
+
+\section{Experimental Design}
+Four LIBERO~\cite{liu2023libero} specialists learned to open a drawer (T1),
+push a plate (T2), place a bowl (T3), and place a bottle (T4) at offsets of
+$-9$, $-3$, $+3$, and $+9$\,cm, respectively. In the first layout, the arm
+and scene move together. In the second, only the arm moves. The front
+camera stays fixed and the wrist camera moves with the arm.
+
+Both variants used 192 successful trajectories collected with the original
+specialists, 24 per task and layout. They started from the same task-specific
+action heads and retained the original proprioception projectors. The first
+version trained the heads with a frozen Goal backbone. The second also
+trained one shared rank-8 LoRA adapter, accumulating equally weighted
+gradients from all four tasks per optimizer step. A separate development set
+selected the checkpoints at steps 360 and 180, respectively.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{home_success.pdf}
+  \caption{Home-station successes by task, pooled over both layouts
+  (40 held-out trials per bar). Values come from the recorded simulation
+  outcomes.}
+  \label{fig:home}
+\end{figure}
+
+\newpage
+\section{Held-Out Performance}
+We evaluated each policy on its task's original station using 20 new initial
+states per task and layout. Initial MuJoCo state hashes matched across the
+three methods for every paired trial. The qualification threshold was
+18/20 for every task and layout. Agreement in Table~\ref{tab:agreement}
+counts floating-point entries with exactly equal values across all four
+stored backbones and action heads.
+
+\begin{table}[!ht]
+  \centering
+  \caption{Exact parameter agreement and home-station performance
+  before fusion.}
+  \label{tab:agreement}
+  \setlength{\tabcolsep}{5pt}
+  \input{home_results}
+\end{table}
+
+The shared models had identical backbones within each variant. The
+frozen-backbone experts lost most of their bottle-placement successes
+(4/40 versus 39/40 for the original expert). The joint-LoRA experts had
+their largest decline on drawer opening (9/40 versus 32/40), while their
+bottle placement recovered to 29/40 (Fig.~\ref{fig:home}). Four of the eight
+original-expert cells also fell below the threshold on these fresh resets.
+
+\section{Fusion Check and Scope}
+Stock MergeVLA~\cite{fu2026mergevla} returned an empty task vector for the
+frozen backbone. An adapted merge retained the shared backbone and action
+queries and reused the standard projector and action-head merge.
+The resulting checkpoints completed \input{fusion_results}\unskip{}.
+These development trials used one initial state per task and layout, with
+task IDs supplied. They establish that the checkpoint can run closed-loop
+simulation.
+
+Both shared variants missed the home-station qualification threshold.
+The experiments establish that these training and merge procedures can
+increase parameter agreement and produce a single checkpoint, with reduced
+home-station success in this evaluation. Formal evaluation of the new
+variants across stations remains open.
+
+\begin{thebibliography}{2}
+\bibitem{liu2023libero}
+B.~Liu et al., \lq\lq LIBERO: Benchmarking knowledge transfer for lifelong robot learning,'' in \emph{Proc. NeurIPS}, 2023.
+\bibitem{fu2026mergevla}
+Y.~Fu et al., \lq\lq MergeVLA: Cross-skill model merging toward a generalist vision-language-action agent,'' in \emph{Proc. IEEE/CVF CVPR}, 2026.
+\end{thebibliography}
+\end{document}

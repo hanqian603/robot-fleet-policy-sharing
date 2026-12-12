@@ -1,0 +1,16 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Traceback (most recent call last):
+  File "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/drawer_interpolation.py", line 122, in <module>
+    main()
+  File "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/drawer_interpolation.py", line 92, in main
+    blend_checkpoint(base, second, checkpoint, alpha, not args.hook_strength)
+  File "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/drawer_interpolation.py", line 59, in blend_checkpoint
+    with safe_open(left / name, framework="pt", device="cpu") as first, +            safe_open(right / name, framework="pt", device="cpu") as second:
+TypeError: bad operand type for unary +: 'builtins.safe_open'

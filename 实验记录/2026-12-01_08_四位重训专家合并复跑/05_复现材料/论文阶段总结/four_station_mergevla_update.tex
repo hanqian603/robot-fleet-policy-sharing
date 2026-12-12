@@ -1,0 +1,62 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 1pt}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{TeX Gyre Termes}
+    {\setmainfont{TeX Gyre Termes}}
+    {\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Latin Modern Roman}}}
+\fi
+\title{\LARGE\bf The Effect of the Merge Base on Four-Station MergeVLA}
+\author{}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+We evaluated four task specialists and their merged variants across four simulated robot positions under a fixed front camera. In 384 paired rollouts, independent specialists completed 45/64 trials. Using their shared Goal initialization as the MergeVLA base increased task-selected success from 0/64 to 47/64. Parameter averaging also reached 47/64. The Goal-based model and independent experts each completed 32/48 cross-station trials.
+\end{abstract}
+
+\section{Experimental Design}
+We simulated a LIBERO Panda~\cite{liu2023libero} at lateral offsets of $-9$, $-3$, $+3$, and $+9$\,cm. The front camera was fixed in the world, and the wrist camera moved with the arm. The arm and task scene translated together in layout A. Only the arm translated in layout B, which also changed arm-to-object geometry.
+
+We adapted four specialists from a shared Goal checkpoint using rank-8 LoRA and task-specific demonstrations at their assigned stations. The tasks were opening the middle drawer, pushing a plate to the stove, placing a bowl on the plate, and placing a bottle on the rack. For each task, we reused LIBERO initial states 10 and 11 at every station in both layouts. Each configuration ran 64 trials. Success was the simulator's binary task outcome.
+
+The MergeVLA~\cite{fu2026mergevla} base serves as the reference for task-vector merging and reconstruction. We compared the original vision-language base with the specialists' shared Goal initialization while holding the specialists and task-head selection fixed. Automatic routing used the original base. The wrist-only reference used prior single-camera weights.
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{station_scope.pdf}
+  \caption{Success by station group, pooled across the two layouts. Labels show successful trials and total trials.}
+  \label{fig:scope}
+\end{figure}
+
+\newpage
+\section{Results}
+The Goal base restored task-selected MergeVLA from 0/64 to 47/64 (Table~\ref{tab:main}). Of the 45 independent-expert successes, Goal-based MergeVLA retained 42, lost three, and completed five previously failed trials. The net gain came from training stations (13/16 to 15/16). Cross-station counts were 32/48 for both policies. Parameter averaging achieved 34/48 cross-station and 47/64 overall (Fig.~\ref{fig:scope}). The original-base router selected T4 in all 64 trials, matching the requested task in 16/64.
+
+\begin{table}[!ht]
+  \centering
+  \caption{Successful paired rollouts by configuration and layout.}
+  \label{tab:main}
+  \setlength{\tabcolsep}{3.2pt}
+  \input{policy_rows}
+\end{table}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Each independent specialist on its assigned task at its training station. Paired counts pool both layouts. Holdout columns use 20 scene resets per layout.}
+  \label{tab:experts}
+  \setlength{\tabcolsep}{5pt}
+  \input{expert_rows}
+\end{table}
+
+\section{Discussion}
+Base choice affected closed-loop success in this rerun. Cross-station success stayed at 32/48 for both independent experts and Goal-based MergeVLA, leaving the question of reduced position sensitivity unresolved. Each paired cell contains two initial states, which were used for checkpoint selection at the training stations. Each specialist fell short of 20/20 in at least one layout on the separate holdout tests (Table~\ref{tab:experts}).
+
+\input{references}
+\end{document}

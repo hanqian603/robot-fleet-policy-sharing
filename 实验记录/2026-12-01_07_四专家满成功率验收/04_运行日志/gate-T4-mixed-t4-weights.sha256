@@ -1,0 +1,5 @@
+fd474e71394a148e5bfc446bcdf4031554d9ba368504bb42bd352275b9cdcbff  specialists-mixed-t4/T4/model.safetensors
+802e4650cd31b02ee1e31d5846ac786b536b81b5f6ed4ac6ef9579e4d0daf5a1  specialists-mixed-t4/T4/action_head--checkpoint.pt
+49fd166597daf21e0468a677dcae68c2295db3bf43ba36628afea466af4ef87c  specialists-mixed-t4/T4/proprio_projector--checkpoint.pt
+37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112  specialists-mixed-t4/T4/dataset_statistics.json
+4a3aae8e24abb690a34213fb1108b61a97c434d4fc53fd71412f26ff0893a030  specialists-mixed-t4/T4/training.json

@@ -1,0 +1,277 @@
+{
+  "seeds": [
+    81000,
+    81001,
+    81002,
+    81003,
+    81004,
+    81005,
+    81006,
+    81007,
+    81008,
+    81009
+  ],
+  "variants": [
+    "spec_vlm__spec_aq__spec_head",
+    "spec_vlm__goal_aq__spec_head",
+    "goal_vlm__spec_aq__spec_head",
+    "goal_vlm__goal_aq__spec_head",
+    "goal_vlm__goal_aq__exp10_frozen_head"
+  ],
+  "tasks": {
+    "T1": {
+      "diff_vlm_noaq_tensors": 369,
+      "offline": {
+        "spec_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.0,
+          "motion_max_6d_mean": 0.0,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 1.0
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.00072944164640844,
+          "motion_max_6d_mean": 0.0040073394975757605,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9999136282131076
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.015656391857863664,
+          "motion_max_6d_mean": 0.05889701872710228,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9763907436281443
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.015651216187849794,
+          "motion_max_6d_mean": 0.05921745329901695,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9763595778495073
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "motion_mae_6d": 0.02424893788700193,
+          "motion_max_6d_mean": 0.08352088969983101,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9763595778495073
+        }
+      },
+      "closed_loop": {
+        "spec_vlm__spec_aq__spec_head": {
+          "moving_table": 8,
+          "fixed_table": 7,
+          "total": 15
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "moving_table": 8,
+          "fixed_table": 7,
+          "total": 15
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "moving_table": 8,
+          "fixed_table": 9,
+          "total": 17
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "moving_table": 8,
+          "fixed_table": 8,
+          "total": 16
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "moving_table": 3,
+          "fixed_table": 10,
+          "total": 13
+        }
+      },
+      "elapsed_sec": 441.1
+    },
+    "T2": {
+      "diff_vlm_noaq_tensors": 369,
+      "offline": {
+        "spec_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.0,
+          "motion_max_6d_mean": 0.0,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 1.0
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.0006798505817073578,
+          "motion_max_6d_mean": 0.004184722921314249,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9999473541975021
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.0084766348626855,
+          "motion_max_6d_mean": 0.034889221365852374,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9933415083214641
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.008463362895049151,
+          "motion_max_6d_mean": 0.03482055681472779,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9933413388207555
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "motion_mae_6d": 0.014170765947623846,
+          "motion_max_6d_mean": 0.060039520563869485,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9933413388207555
+        }
+      },
+      "closed_loop": {
+        "spec_vlm__spec_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 7,
+          "total": 17
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 7,
+          "total": 17
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "moving_table": 9,
+          "fixed_table": 10,
+          "total": 19
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "moving_table": 8,
+          "fixed_table": 10,
+          "total": 18
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "moving_table": 10,
+          "fixed_table": 7,
+          "total": 17
+        }
+      },
+      "elapsed_sec": 401.1
+    },
+    "T3": {
+      "diff_vlm_noaq_tensors": 369,
+      "offline": {
+        "spec_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.0,
+          "motion_max_6d_mean": 0.0,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 1.0
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.0008163253507104526,
+          "motion_max_6d_mean": 0.004899501825034626,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.999893656000495
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.015490512130624353,
+          "motion_max_6d_mean": 0.07485389746899605,
+          "gripper_flip_rate": 0.013671875,
+          "aq_hidden_cosine": 0.9830966694280505
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.015512337364828734,
+          "motion_max_6d_mean": 0.07452774085115434,
+          "gripper_flip_rate": 0.013671875,
+          "aq_hidden_cosine": 0.9830870581790805
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "motion_mae_6d": 0.02317366512282379,
+          "motion_max_6d_mean": 0.10677099281290771,
+          "gripper_flip_rate": 0.009765625,
+          "aq_hidden_cosine": 0.9830870581790805
+        }
+      },
+      "closed_loop": {
+        "spec_vlm__spec_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 10,
+          "total": 20
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 9,
+          "total": 19
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "moving_table": 9,
+          "fixed_table": 9,
+          "total": 18
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 9,
+          "total": 19
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "moving_table": 9,
+          "fixed_table": 10,
+          "total": 19
+        }
+      },
+      "elapsed_sec": 305.6
+    },
+    "T4": {
+      "diff_vlm_noaq_tensors": 369,
+      "offline": {
+        "spec_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.0,
+          "motion_max_6d_mean": 0.0,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 1.0
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.0006994505758289978,
+          "motion_max_6d_mean": 0.0038833618358230636,
+          "gripper_flip_rate": 0.0,
+          "aq_hidden_cosine": 0.9999165730550885
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "motion_mae_6d": 0.00793263816826172,
+          "motion_max_6d_mean": 0.03489303606313705,
+          "gripper_flip_rate": 0.01171875,
+          "aq_hidden_cosine": 0.9872580105438828
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "motion_mae_6d": 0.007945890267683043,
+          "motion_max_6d_mean": 0.03490352648066998,
+          "gripper_flip_rate": 0.01171875,
+          "aq_hidden_cosine": 0.9872434874996543
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "motion_mae_6d": 0.029701680093500465,
+          "motion_max_6d_mean": 0.09498548555183171,
+          "gripper_flip_rate": 0.0078125,
+          "aq_hidden_cosine": 0.9872434874996543
+        }
+      },
+      "closed_loop": {
+        "spec_vlm__spec_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 8,
+          "total": 18
+        },
+        "spec_vlm__goal_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 9,
+          "total": 19
+        },
+        "goal_vlm__spec_aq__spec_head": {
+          "moving_table": 9,
+          "fixed_table": 9,
+          "total": 18
+        },
+        "goal_vlm__goal_aq__spec_head": {
+          "moving_table": 10,
+          "fixed_table": 10,
+          "total": 20
+        },
+        "goal_vlm__goal_aq__exp10_frozen_head": {
+          "moving_table": 0,
+          "fixed_table": 2,
+          "total": 2
+        }
+      },
+      "elapsed_sec": 478.0
+    }
+  },
+  "total_elapsed_sec": 1627.9,
+  "paired_keys_verified": 80
+}

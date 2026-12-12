@@ -1,0 +1,18 @@
+{
+  "T1": {
+    "train_steps": 2057,
+    "calib_steps": 489
+  },
+  "T2": {
+    "train_steps": 2016,
+    "calib_steps": 469
+  },
+  "T3": {
+    "train_steps": 1266,
+    "calib_steps": 323
+  },
+  "T4": {
+    "train_steps": 2341,
+    "calib_steps": 506
+  }
+}

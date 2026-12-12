@@ -1,0 +1,159 @@
+2026-12-02 15:44:24.328934: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 15:44:24.360451: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 15:44:24.360653: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 15:44:24.361752: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 15:44:24.366812: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 15:44:25.147282: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+[robosuite WARNING] No private macro file found! (macros.py:53)
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+12/02 [15:44:38] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /workspace/venvs/mergevla/lib/python3.10/             
+                          site-packages/robosuite/scripts/setup_mac             
+                          ros.py                                                
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4/config.json.back.20261202_154439
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+{"step": 0, "score": [2, 8, -2582], "layout_counts": {"moving_table": 6, "fixed_table": 2}, "details": {"moving_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 119}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 134}, {"trial": 65442, "seed": 65442, "success": 1, "steps": 127}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 130}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 150}, {"trial": 65445, "seed": 65445, "success": 1, "steps": 151}], "fixed_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 298}, {"trial": 65441, "seed": 65441, "success": 0, "steps": 300}, {"trial": 65442, "seed": 65442, "success": 0, "steps": 300}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 273}, {"trial": 65444, "seed": 65444, "success": 0, "steps": 300}, {"trial": 65445, "seed": 65445, "success": 0, "steps": 300}]}}
+{"step": 1, "motion_l1": 0.025056838989257812, "gripper_bce": 0.1263875663280487, "seconds": 0.7}
+{"step": 60, "motion_l1": 0.02459610626101494, "gripper_bce": 0.19811898469924927, "seconds": 28.0}
+{"step": 120, "motion_l1": 0.018917342647910118, "gripper_bce": 0.2369120568037033, "seconds": 56.0}
+{"step": 120, "score": [4, 10, -2146], "layout_counts": {"moving_table": 6, "fixed_table": 4}, "details": {"moving_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 138}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 147}, {"trial": 65442, "seed": 65442, "success": 1, "steps": 130}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 136}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 156}, {"trial": 65445, "seed": 65445, "success": 1, "steps": 151}], "fixed_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 163}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 186}, {"trial": 65442, "seed": 65442, "success": 0, "steps": 300}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 162}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 177}, {"trial": 65445, "seed": 65445, "success": 0, "steps": 300}]}}
+/workspace/venvs/mergevla/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+{"step": 180, "motion_l1": 0.04167366027832031, "gripper_bce": 0.4639206528663635, "seconds": 160.5}
+{"step": 240, "motion_l1": 0.024047058075666428, "gripper_bce": 0.31795933842658997, "seconds": 191.9}
+{"step": 240, "score": [0, 6, -2655], "layout_counts": {"moving_table": 6, "fixed_table": 0}, "details": {"moving_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 136}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 144}, {"trial": 65442, "seed": 65442, "success": 1, "steps": 157}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 137}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 135}, {"trial": 65445, "seed": 65445, "success": 1, "steps": 146}], "fixed_table": [{"trial": 65440, "seed": 65440, "success": 0, "steps": 300}, {"trial": 65441, "seed": 65441, "success": 0, "steps": 300}, {"trial": 65442, "seed": 65442, "success": 0, "steps": 300}, {"trial": 65443, "seed": 65443, "success": 0, "steps": 300}, {"trial": 65444, "seed": 65444, "success": 0, "steps": 300}, {"trial": 65445, "seed": 65445, "success": 0, "steps": 300}]}}
+{"step": 300, "motion_l1": 0.02117730677127838, "gripper_bce": 0.1866946816444397, "seconds": 306.8}
+{"step": 360, "motion_l1": 0.028979597613215446, "gripper_bce": 0.10784175992012024, "seconds": 336.4}
+{"step": 360, "score": [1, 7, -2673], "layout_counts": {"moving_table": 6, "fixed_table": 1}, "details": {"moving_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 143}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 144}, {"trial": 65442, "seed": 65442, "success": 1, "steps": 149}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 148}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 168}, {"trial": 65445, "seed": 65445, "success": 1, "steps": 175}], "fixed_table": [{"trial": 65440, "seed": 65440, "success": 0, "steps": 300}, {"trial": 65441, "seed": 65441, "success": 0, "steps": 300}, {"trial": 65442, "seed": 65442, "success": 0, "steps": 300}, {"trial": 65443, "seed": 65443, "success": 0, "steps": 300}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 246}, {"trial": 65445, "seed": 65445, "success": 0, "steps": 300}]}}
+{"step": 420, "motion_l1": 0.023920059204101562, "gripper_bce": 0.1840049773454666, "seconds": 446.2}
+{"step": 480, "motion_l1": 0.033423855900764465, "gripper_bce": 0.2433113157749176, "seconds": 472.1}
+{"step": 480, "score": [3, 9, -2533], "layout_counts": {"moving_table": 6, "fixed_table": 3}, "details": {"moving_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 186}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 192}, {"trial": 65442, "seed": 65442, "success": 1, "steps": 155}, {"trial": 65443, "seed": 65443, "success": 1, "steps": 146}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 160}, {"trial": 65445, "seed": 65445, "success": 1, "steps": 172}], "fixed_table": [{"trial": 65440, "seed": 65440, "success": 1, "steps": 173}, {"trial": 65441, "seed": 65441, "success": 1, "steps": 259}, {"trial": 65442, "seed": 65442, "success": 0, "steps": 300}, {"trial": 65443, "seed": 65443, "success": 0, "steps": 300}, {"trial": 65444, "seed": 65444, "success": 1, "steps": 190}, {"trial": 65445, "seed": 65445, "success": 0, "steps": 300}]}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4/config.json.back.20261202_155507
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json.back.20261202_155547
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+SELECTED /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4 120 (4, 10, -2146)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 15:55:52.603154: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 15:55:52.629574: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 15:55:52.629861: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 15:55:52.630689: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 15:55:52.635027: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 15:55:53.340890: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json.back.20261202_155608
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65440 4a840f5382875e6359a858c9a361e2db99533c5133d2c699b80980868b91584c 1 136
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65441 01f75d2068031a02cbfbf34cbe1d12549aa6cb4eca1ee8822cf90af82fa7a709 1 135
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65442 2f58e447c49d6a5fd516e714ef6dbd3c03d687622c6a8adc2c144b768a9e98ea 1 133
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65443 478e726692b1604b28db8e05ebd02574a767914385baca74e0c3a5cea2063775 1 138
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65444 e1f446e0fa4bff35c8161340b3fd73209a0b153d14e97154dba0bcae3697482e 1 142
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65445 13c2bc567d377bb7de1ae3fa5aeaa9c8786e4fd1645317fe808921cd4c8c74c1 1 137
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65446 aab6973d9ee845d781e024d3a39a0b0c6e034ca2f0d383ded388d69c05068101 1 154
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65447 dfa8e9427029380d1473ca6051c2a9b8ca32ae3c2253ffc5da49ccd9f4a4b90c 1 140
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65448 af105e86e98f8753a7d8aca42c01567c59392c6454505703f9c0e814f3d28a07 1 161
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65449 6d1bc48330df5757cd52a4560570026bba5b2ca2c68ad019f734a635d2f612cb 1 159
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65450 c91aa3f0ffa5407f806ba0cdcf5e18973855b9bfe76741c5f3e4d1f992fd0165 1 144
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65451 7f4615d1d12e302ba9ce010505997b53bbd5210c226ce8bb0cdceb951ebd7e87 1 133
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65452 4aa8d91d5c24a03893d3b038728365cd78d266272b947ffa5d71b9538ae36db7 1 140
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65453 34fbe2c61128840493c34df44489f7071e831878d2b40fe0fae70dc9372fc3f5 1 135
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65454 0e402297732164195ae6b7a099cc9b1e96a92a494e8bd7c72ba47736ce92c720 1 183
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65455 15fbca1f143b8583d8d45fae684219f1202c8884d27a35a2ee6371811625efab 1 157
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65456 a8610ea3d9316af86a7adc23fdcc414426e82395ce3b2b8725c514e27a1a458c 1 138
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65457 c29446e3ad3f97e9eb1d0d5030ec0deda9b96d1598b798f28d558f6a0ccd272b 1 144
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65458 243e5ce248062279ab07c01bb0f9d9fb984a211cbbe78b4c8ce4ff49bf165f0d 1 128
+4 put_the_wine_bottle_on_the_rack 4 moving_table specialist   65459 b2db77111a8e812ff33a517c748e2ef3868aefb16399f845fbc45e38ed5fb1fc 1 132
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65440 6db2992d1491de45d77a04d5fa32863b263e230a58a4d020c4abd1c35583a242 1 162
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65441 ca459fb2139b10bb8c1516ac28f926d7c507d879b3dea6e6beafc91ffdee4ec7 1 174
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65442 23f437b014f308624355c53ad1d4ec5e7b311f2ddd1f66a1a4d8c16432a8237d 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65443 d27d42429da2f52fb79f0810ba6a7c74a5242a6241e54a110526112139c96914 1 163
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65444 5d057cc3d25e91d44955fca2710ecbf234916ba7fd00a685c087e1a8dc7a3d97 1 178
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65445 ac8980b8f65ece858377460a1a40bca267a3b8e9a8fd3b05a64992d29c267e5c 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65446 868401a347fa57e233fdfa7706c4283f7a5e48c0f4e0a83a412f237276b79306 1 170
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65447 c937a6496f2e11103f0861f174fa92f6ed6e23c6cdcda51192040565f3469749 1 165
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65448 771cc74a51c225e232bb25e56258a255a53f917929ea804ae8a8fb4e53d04c5f 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65449 03023bbc2946c147eaa9cf84a7b4da724621923b8571e110655768f3dd75b79b 1 176
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65450 3a8387e79b317429870a5c0fac050855a0685b2b3a0a2991a65269ffcdc2d8be 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65451 db602085fbc5446575829d48c74da78d44dde69483cb80fba64c563ae944b69c 1 174
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65452 81f71656eed5f9f25649f80bbdd8951bd81c3358ce52a593050b9775ccb28670 1 176
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65453 da462b514859c165bf10bf4377a2be21c361653dc032b3d9381666c813baf224 1 171
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65454 23aec43fbf2027f8ce8489e58ddfc8f507eb7395b8b6bdbedf9842b93c8271b3 1 162
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65455 3fbecf8926c4a247395f7e9131cb92e4dc35c4a0dd85f537df95e14a68925f7d 1 160
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65456 4d76adfa267031217aec3c0895a9399b2ac128893dcd381ff95d2c329bffc900 1 177
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65457 a8774d7d6da592dd6008f62e6615cb81626225884cd0d7f66435b1364b75598c 0 300
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65458 66ebff385689e06f318a9d3cd370358424b9bc3d9d77213613b6f5f6a116dc7f 1 166
+4 put_the_wine_bottle_on_the_rack 4 fixed_table specialist   65459 da7d452606a86e6caf737cf79182bce7f8793b90c629ea05be92c176cd55f02a 0 300
+T4 moving_table: 20/20 PASS
+T4 fixed_table: 14/20 FAIL

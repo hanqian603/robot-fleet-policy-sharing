@@ -23,3 +23,7 @@ __pycache__/
 /artifacts/mergevla-camera-shift-*/
 /ieeeconf/
 /ieeeconf.zip
+
+# Local editor state and private workstation connection details.
+/obsidian_kb/.obsidian/
+/实验记录/2026-12-06_11_选择性共享诊断与批量推理/04_运行日志/provenance.txt

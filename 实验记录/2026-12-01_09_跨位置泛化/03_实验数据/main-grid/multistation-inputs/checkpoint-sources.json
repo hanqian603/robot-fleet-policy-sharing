@@ -1,0 +1,129 @@
+{
+  "checkpoints": {
+    "T1": {
+      "source": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T1",
+      "resolved": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T1",
+      "weights": {
+        "action_head--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T1/action_head--checkpoint.pt",
+          "sha256": "d2b5e8fbc4c7cb0e2e99d9cc3ec927285ff20b3c93c7ba331d5be58ea66bf3fe"
+        },
+        "model.safetensors": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T1/model.safetensors",
+          "sha256": "33e01c9a21229c63c6c6c8cd207e44c6ade8885cb8131dd8b42a7dad6c90f99f"
+        },
+        "proprio_projector--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T1/proprio_projector--checkpoint.pt",
+          "sha256": "8300a6152a0ccb12274df0b909fef03fc195cc7d5c9e925002e2e42f96b03454"
+        }
+      },
+      "copied_sha256": {
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "config.json": "e37f6ea6f63cdddaa9ea0068af414ec96c363d89b08c0294fc3c2b043ff9101f",
+        "dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34",
+        "generation_config.json": "2877ed0063a3823d176aef5f6c15497e6d5dd56a0a49b259239fe730dac42808",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+        "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+        "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+        "tokenizer_config.json": "56886e0a32474246a404fb311f7e6dfb181a04343d0506de7a29a02a16746b17",
+        "training.json": "3ba91e5c88639696065340e232ab400f582ac35a0fd17bf8d8281d26b7d7b934",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "T2": {
+      "source": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T2",
+      "resolved": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T2",
+      "weights": {
+        "action_head--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T2/action_head--checkpoint.pt",
+          "sha256": "37bc1c654bca8ca65ac19ad92b627de785629bcfcc45485be5ea853a17955ba9"
+        },
+        "model.safetensors": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T2/model.safetensors",
+          "sha256": "449f36038f24b74a92471b25123139b239d2b567ee3e69546c73f389c412ffd3"
+        },
+        "proprio_projector--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T2/proprio_projector--checkpoint.pt",
+          "sha256": "8918007f6eb62ca51e3f4980a353649416c068bf7aa1b312a2e015fc1ab183fa"
+        }
+      },
+      "copied_sha256": {
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "config.json": "e37f6ea6f63cdddaa9ea0068af414ec96c363d89b08c0294fc3c2b043ff9101f",
+        "dataset_statistics.json": "52529713ffa976577526fb925099dff2814146188bc97b9a81514b8df0ebbeed",
+        "generation_config.json": "2877ed0063a3823d176aef5f6c15497e6d5dd56a0a49b259239fe730dac42808",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+        "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+        "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+        "tokenizer_config.json": "56886e0a32474246a404fb311f7e6dfb181a04343d0506de7a29a02a16746b17",
+        "training.json": "fc32570e37d401a71b7c6fe5fbcb887da222aa944dbae6257175011e8b4365ab",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "T3": {
+      "source": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T3",
+      "resolved": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T3",
+      "weights": {
+        "action_head--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T3/action_head--checkpoint.pt",
+          "sha256": "c61a402b270b6c536cc1b96817e7c33177051b6176d99923c9e77a2d53b957e5"
+        },
+        "model.safetensors": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T3/model.safetensors",
+          "sha256": "3d2c53e9add609b779479f9e7545bfc70e242d13be43235e1f996c8aea6cfff0"
+        },
+        "proprio_projector--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T3/proprio_projector--checkpoint.pt",
+          "sha256": "7679452808d7408e133f2ff4f44d265ed28ceeaa067ed89b933375c4c03b50a1"
+        }
+      },
+      "copied_sha256": {
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "config.json": "e37f6ea6f63cdddaa9ea0068af414ec96c363d89b08c0294fc3c2b043ff9101f",
+        "dataset_statistics.json": "d992c503468fb6bcfc1b7cc37d96231965f33927dff624c68b04884db52f3ea5",
+        "generation_config.json": "2877ed0063a3823d176aef5f6c15497e6d5dd56a0a49b259239fe730dac42808",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+        "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+        "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+        "tokenizer_config.json": "56886e0a32474246a404fb311f7e6dfb181a04343d0506de7a29a02a16746b17",
+        "training.json": "4374b7b7c2579233a5e048bc0a5576f07e0d274025c1f4c4ebd44176dcaa68c8",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "T4": {
+      "source": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T4",
+      "resolved": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T4",
+      "weights": {
+        "action_head--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T4/action_head--checkpoint.pt",
+          "sha256": "e458d2bb5e5f8cbe1ef11ce4516ace8e3ffee23f4b45dfd614c00f443641312b"
+        },
+        "model.safetensors": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T4/model.safetensors",
+          "sha256": "454f9c5c3d86690e0a91c8fd7b798075d75985e0bd8a3befb75a8a29ebdfa3f8"
+        },
+        "proprio_projector--checkpoint.pt": {
+          "path": "/workspace/outputs/cross-station-generalization-20261201/multistation-direct/models/T4/proprio_projector--checkpoint.pt",
+          "sha256": "27010c37c89921a81ded26ff4c1b55d4d048084f15c47634e4b9b7f709fe9d38"
+        }
+      },
+      "copied_sha256": {
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "config.json": "e37f6ea6f63cdddaa9ea0068af414ec96c363d89b08c0294fc3c2b043ff9101f",
+        "dataset_statistics.json": "37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112",
+        "generation_config.json": "2877ed0063a3823d176aef5f6c15497e6d5dd56a0a49b259239fe730dac42808",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+        "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+        "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+        "tokenizer_config.json": "56886e0a32474246a404fb311f7e6dfb181a04343d0506de7a29a02a16746b17",
+        "training.json": "a3d1ed536b7996047a53302f1bc97b4aa025285ab71d4f63aafdba1496766f7b",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    }
+  },
+  "files": {}
+}

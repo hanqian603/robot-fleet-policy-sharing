@@ -1,0 +1,10 @@
+stage-inputs (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/stage-inputs.log)
+goal-mean (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/goal-mean.log)
+goal-native (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/goal-native.log)
+original-native (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/original-native.log)
+eval-independent (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-independent.log)
+eval-merged_goal_base (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-merged_goal_base.log)
+eval-mean (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-mean.log)
+eval-original_base (log: /workspace/outputs/cross-station-generalization-20261201/main-grid/logs/eval-original_base.log)
+Multistation control pending. Supply a matching trained checkpoint root with --multistation.
+Completed evaluations are in /workspace/outputs/cross-station-generalization-20261201/main-grid/results

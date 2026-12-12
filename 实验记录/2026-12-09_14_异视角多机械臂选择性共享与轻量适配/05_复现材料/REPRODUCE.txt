@@ -1,0 +1,14 @@
+实验 14 本地复核与重建
+
+在本实验目录运行以下命令。数据校验只需 Python 3 标准库，作图需要 Matplotlib、NumPy、Pillow。论文使用 Tectonic 和随附的 ieeeconf.cls，字体优先 Times New Roman，也可回退到 Latin Modern Roman。
+
+python 05_复现材料/verify_exp14.py
+python 05_复现材料/论文阶段总结/make_artifacts.py
+Set-Location '05_复现材料/论文阶段总结'
+tectonic multiview_mergevla.tex
+
+只需 A/B 图表时给 make_artifacts.py 加 --ab-only。校验器比对原始回合、初态哈希、开发与留出划分、配对检验、服务时间和扩展性测量，拒绝将子进程 error 计为 OOM。原始缩放表不覆盖。最终表每行的 source 相对 06_原始归档。正文与表中数值是此次冻结的结果，绘图脚本不会自动改论文文字。
+
+工作站目录为 /workspace/outputs/exp14-viewpoint-20261209，使用 user2-mergevla 容器中的 /workspace/venvs/mergevla/bin/python。完整训练依赖原工作站的 MergeVLA、LIBERO、cross-station-generalization-20261201、模型和示教。归档包含评测结果与脚本，不含大权重和 HDF5 示教。不要在原始实验目录重新生成或覆盖基线结果。
+
+如需再次复现私有视觉补测，在工作站上述目录下另建一个与 scripts 平级的新目录，复制 06_原始归档/repair_scaling_20261212 内的 rerun_private.py 和 run.sh。在有空闲 GPU 的原容器里从该新目录运行 bash run.sh 并记录退出码。脚本引用同级 scripts/exp14_c_multiview_serving.py。修复只影响该独立进程的深拷贝行为。每个 K 由独立 Python 进程运行，读入相同基础权重与四套专家。若替换归档，应另存新版本并重新校验。

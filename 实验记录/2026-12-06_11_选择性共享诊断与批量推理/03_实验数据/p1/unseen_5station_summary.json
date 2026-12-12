@@ -1,0 +1,17 @@
+{
+  "chosen_method": "selective_shared_head_0_15",
+  "unseen_offsets_cm": [
+    -12,
+    -6,
+    0,
+    6,
+    12
+  ],
+  "n_episodes": 320,
+  "chosen_successes": 214,
+  "chosen_moving": 121,
+  "chosen_fixed": 93,
+  "exp09_independent_successes": 208,
+  "exp09_merged_goal_base_successes": 204,
+  "elapsed_sec": 1433.5
+}

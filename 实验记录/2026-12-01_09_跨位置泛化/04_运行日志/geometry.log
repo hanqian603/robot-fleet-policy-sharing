@@ -1,0 +1,84 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+T1 moving_table -12 cm
+T1 moving_table -9 cm
+T1 moving_table -6 cm
+T1 moving_table -3 cm
+T1 moving_table +0 cm
+T1 moving_table +3 cm
+T1 moving_table +6 cm
+T1 moving_table +9 cm
+T1 moving_table +12 cm
+T1 fixed_table -12 cm
+T1 fixed_table -9 cm
+T1 fixed_table -6 cm
+T1 fixed_table -3 cm
+T1 fixed_table +0 cm
+T1 fixed_table +3 cm
+T1 fixed_table +6 cm
+T1 fixed_table +9 cm
+T1 fixed_table +12 cm
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+T2 moving_table -12 cm
+T2 moving_table -9 cm
+T2 moving_table -6 cm
+T2 moving_table -3 cm
+T2 moving_table +0 cm
+T2 moving_table +3 cm
+T2 moving_table +6 cm
+T2 moving_table +9 cm
+T2 moving_table +12 cm
+T2 fixed_table -12 cm
+T2 fixed_table -9 cm
+T2 fixed_table -6 cm
+T2 fixed_table -3 cm
+T2 fixed_table +0 cm
+T2 fixed_table +3 cm
+T2 fixed_table +6 cm
+T2 fixed_table +9 cm
+T2 fixed_table +12 cm
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+T3 moving_table -12 cm
+T3 moving_table -9 cm
+T3 moving_table -6 cm
+T3 moving_table -3 cm
+T3 moving_table +0 cm
+T3 moving_table +3 cm
+T3 moving_table +6 cm
+T3 moving_table +9 cm
+T3 moving_table +12 cm
+T3 fixed_table -12 cm
+T3 fixed_table -9 cm
+T3 fixed_table -6 cm
+T3 fixed_table -3 cm
+T3 fixed_table +0 cm
+T3 fixed_table +3 cm
+T3 fixed_table +6 cm
+T3 fixed_table +9 cm
+T3 fixed_table +12 cm
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+T4 moving_table -12 cm
+T4 moving_table -9 cm
+T4 moving_table -6 cm
+T4 moving_table -3 cm
+T4 moving_table +0 cm
+T4 moving_table +3 cm
+T4 moving_table +6 cm
+T4 moving_table +9 cm
+T4 moving_table +12 cm
+T4 fixed_table -12 cm
+T4 fixed_table -9 cm
+T4 fixed_table -6 cm
+T4 fixed_table -3 cm
+T4 fixed_table +0 cm
+T4 fixed_table +3 cm
+T4 fixed_table +6 cm
+T4 fixed_table +9 cm
+T4 fixed_table +12 cm
+Verified all 72 nine-station geometries.

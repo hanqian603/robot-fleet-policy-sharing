@@ -1,0 +1,416 @@
+{
+  "trained_from": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4",
+  "base_key": "T4",
+  "task": 4,
+  "action_format": "native",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "updates": 240,
+  "evaluation_interval": 120,
+  "random_seed": 53,
+  "development_seeds": [
+    65440,
+    65441,
+    65442,
+    65443,
+    65444,
+    65445
+  ],
+  "development_layout_counts": {
+    "moving_table": 6,
+    "fixed_table": 2
+  },
+  "lr_scale": 0.3,
+  "fixed_grasp_focus": false,
+  "match_vision_preprocess": false,
+  "demonstrations": {
+    "moving_table": [
+      "goal-55500.h5",
+      "goal-55501.h5",
+      "goal-55502.h5",
+      "goal-55503.h5",
+      "goal-55504.h5",
+      "goal-55505.h5",
+      "goal-55507.h5",
+      "goal-55508.h5",
+      "goal-55509.h5",
+      "goal-55510.h5",
+      "goal-55511.h5",
+      "goal-55512.h5",
+      "goal-55513.h5",
+      "goal-55514.h5",
+      "goal-55515.h5",
+      "goal-55516.h5",
+      "goal-58600.h5",
+      "goal-58602.h5",
+      "goal-58603.h5",
+      "goal-58604.h5",
+      "goal-58605.h5",
+      "goal-58606.h5",
+      "goal-58607.h5",
+      "goal-58608.h5",
+      "goal-58609.h5",
+      "goal-58610.h5",
+      "goal-58612.h5",
+      "goal-58613.h5",
+      "goal-58614.h5",
+      "goal-58615.h5",
+      "goal-58616.h5",
+      "goal-58617.h5",
+      "goal-58618.h5",
+      "goal-58619.h5",
+      "goal-58620.h5",
+      "goal-58621.h5",
+      "goal-58623.h5",
+      "goal-58624.h5",
+      "goal-58625.h5",
+      "goal-58626.h5"
+    ],
+    "fixed_table": [
+      "goal-59725.h5",
+      "goal-59737.h5",
+      "goal-59743.h5",
+      "goal-59768.h5",
+      "goal-59783.h5",
+      "goal-59808.h5",
+      "goal-59811.h5",
+      "goal-59818.h5",
+      "script-59640.h5",
+      "script-59641.h5",
+      "script-59642.h5",
+      "script-59643.h5",
+      "script-59644.h5",
+      "script-59645.h5",
+      "script-59646.h5",
+      "script-59647.h5",
+      "script-59648.h5",
+      "script-59649.h5",
+      "script-59650.h5",
+      "script-59651.h5",
+      "script-59652.h5",
+      "script-59653.h5",
+      "script-59654.h5",
+      "script-59655.h5",
+      "script-59656.h5",
+      "script-59657.h5",
+      "script-59658.h5",
+      "script-59659.h5",
+      "script-59660.h5",
+      "script-59661.h5",
+      "script-59662.h5",
+      "script-59663.h5",
+      "script-59664.h5",
+      "script-59665.h5",
+      "script-59666.h5",
+      "script-59667.h5",
+      "script-59668.h5",
+      "script-59669.h5",
+      "script-59670.h5",
+      "script-59671.h5",
+      "script-59672.h5",
+      "script-59673.h5",
+      "script-59674.h5",
+      "script-59675.h5",
+      "script-59676.h5",
+      "script-59677.h5",
+      "script-59678.h5",
+      "script-59679.h5",
+      "script-59680.h5",
+      "script-59681.h5",
+      "script-59682.h5",
+      "script-59683.h5",
+      "script-59684.h5",
+      "script-59685.h5",
+      "script-59686.h5",
+      "script-59687.h5"
+    ]
+  },
+  "demonstration_seeds": {
+    "moving_table": [
+      55500,
+      55501,
+      55502,
+      55503,
+      55504,
+      55505,
+      55507,
+      55508,
+      55509,
+      55510,
+      55511,
+      55512,
+      55513,
+      55514,
+      55515,
+      55516,
+      58600,
+      58602,
+      58603,
+      58604,
+      58605,
+      58606,
+      58607,
+      58608,
+      58609,
+      58610,
+      58612,
+      58613,
+      58614,
+      58615,
+      58616,
+      58617,
+      58618,
+      58619,
+      58620,
+      58621,
+      58623,
+      58624,
+      58625,
+      58626
+    ],
+    "fixed_table": [
+      59725,
+      59737,
+      59743,
+      59768,
+      59783,
+      59808,
+      59811,
+      59818,
+      59640,
+      59641,
+      59642,
+      59643,
+      59644,
+      59645,
+      59646,
+      59647,
+      59648,
+      59649,
+      59650,
+      59651,
+      59652,
+      59653,
+      59654,
+      59655,
+      59656,
+      59657,
+      59658,
+      59659,
+      59660,
+      59661,
+      59662,
+      59663,
+      59664,
+      59665,
+      59666,
+      59667,
+      59668,
+      59669,
+      59670,
+      59671,
+      59672,
+      59673,
+      59674,
+      59675,
+      59676,
+      59677,
+      59678,
+      59679,
+      59680,
+      59681,
+      59682,
+      59683,
+      59684,
+      59685,
+      59686,
+      59687
+    ]
+  },
+  "demonstration_layout_counts": {
+    "moving_table": 40,
+    "fixed_table": 56
+  },
+  "baseline": {
+    "step": 0,
+    "score": [
+      2,
+      8,
+      -2582
+    ],
+    "layout_counts": {
+      "moving_table": 6,
+      "fixed_table": 2
+    },
+    "details": {
+      "moving_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 119
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 1,
+          "steps": 151
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 298
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 273
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  },
+  "selected": {
+    "step": 0,
+    "score": [
+      2,
+      8,
+      -2582
+    ],
+    "layout_counts": {
+      "moving_table": 6,
+      "fixed_table": 2
+    },
+    "details": {
+      "moving_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 119
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 1,
+          "steps": 134
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 1,
+          "steps": 127
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 130
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 1,
+          "steps": 151
+        }
+      ],
+      "fixed_table": [
+        {
+          "trial": 65440,
+          "seed": 65440,
+          "success": 1,
+          "steps": 298
+        },
+        {
+          "trial": 65441,
+          "seed": 65441,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65442,
+          "seed": 65442,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65443,
+          "seed": 65443,
+          "success": 1,
+          "steps": 273
+        },
+        {
+          "trial": 65444,
+          "seed": 65444,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "trial": 65445,
+          "seed": 65445,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  },
+  "selected_checkpoint": "/workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4",
+  "selected_checkpoint_key": "T4"
+}

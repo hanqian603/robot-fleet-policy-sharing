@@ -1,0 +1,135 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{4pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{2pt}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}
+    {\setmainfont{Times New Roman}}
+    {\setmainfont{Latin Modern Roman}}
+\fi
+
+\title{\LARGE\bf Selective Module Sharing Without Retraining for MergeVLA:\\
+Compatibility Diagnosis, Closed-Loop Fidelity, and Single-GPU Batch Serving}
+\author{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+Prior attempts to enforce 100\% shared vision-language-action (VLA) backbones across four LIBERO specialists caused severe per-task collapses (bottle placement dropping to 4/40 under a frozen backbone and drawer opening dropping to 9/40 under joint LoRA). Through zero-training $2\times 2$ module swapping across 400 paired rollouts, we show that the collapse was caused by naive behavior-cloning head retraining rather than backbone incompatibility: plugging the original specialist proprioception projectors and action heads onto a 100\% shared Goal VLM backbone achieves 73/80 (91.25\%) dev success versus 70/80 (87.50\%) for unshared specialists. Guided by a functional compatibility probe (Pearson $r=0.969$ with closed-loop degradation, whereas parameter drift yields $r=-0.15$), we identify a sharp phase transition inside the 24-block action head: sharing the entire VLM plus action-head blocks 0--15 reduces 4-robot BF16 weights by 72.23\% (10.53 to 2.92\,GiB) with zero retraining. Across 480 strictly held-out rollouts, this selective configuration completes 146/160 trials (91.25\%) versus 142/160 (88.75\%) for independent specialists, and achieves 214/320 versus 208/320 across five unseen station offsets. Deployed on an RTX 5880 Ada GPU with mixed-task batching, it reduces static resident memory from 10.76 to 3.28\,GiB and raises balanced 4-robot concurrent throughput by $1.57\times$ (36.47 vs.\ 23.19 chunks/s) while lowering end-to-end P95 latency by 35.9\% (114.9 vs.\ 179.3\,ms).
+\end{abstract}
+
+\section{Introduction}
+Serving a fleet of homologous manipulation robots on a single GPU poses a sharp trade-off between task fidelity and serving efficiency. Keeping $K$ independent VLA specialists resident consumes memory linearly in $K$ (10.76\,GiB measured for $K=4$ LIBERO Panda experts, exceeding 8\,GB edge GPUs) and fragments multi-robot requests across separate per-expert forward passes. Model merging methods such as MergeVLA~\cite{fu2026mergevla} preserve task-specific heads under a common base, yet prior work in this repository (Experiment~10) showed that retraining heads on a frozen shared Goal backbone collapsed bottle placement (\texttt{T4}) to 4/40, while joint rank-8 LoRA training recovered \texttt{T4} (29/40) at the cost of drawer opening (\texttt{T1}, 9/40).
+
+In Experiment~11, we resolve this paradox through a disciplined three-stage study totaling 1,520 paired LIBERO Panda rollouts and 50 single-GPU serving benchmarks on an NVIDIA RTX 5880 Ada (48\,GB):
+\begin{enumerate}
+    \item \textbf{Deconfounding (P0):} Zero-training $2\times 2$ swaps prove that backbone sharing did not cause the Experiment~10 collapse; pure-BC head retraining did.
+    \item \textbf{Functional Diagnosis \& Zero-Retraining Sharing (P1):} Parameter drift fails to predict module interchangeability, whereas an open-loop 6D MAE probe pinpoints a cliff at action-head blocks 16--23, enabling 72.23\% fleet parameter reduction with full closed-loop fidelity on held-out and unseen stations.
+    \item \textbf{Single-GPU Mixed-Batch Serving (P2):} A variable-prompt mixed-batch forward pass shares both VLM and early action-head compute across heterogeneous tasks with zero gripper flips vs.\ single-request inference.
+\end{enumerate}
+
+\section{Deconfounding Shared-Backbone Collapse (P0)}
+We evaluate the four qualified dual-camera LIBERO Goal specialists (\texttt{T1} open drawer at $-9$\,cm, \texttt{T2} push plate at $-3$\,cm, \texttt{T3} place bowl at $+3$\,cm, \texttt{T4} place bottle at $+9$\,cm) on 10 strictly isolated development seeds (81000--81009) across both moving-table and fixed-table layouts (80 paired rollouts per variant; all initial \texttt{sim\_state\_sha256} hashes matched). Config audits confirmed identical 982-tensor VLM schemas, $[64, 896]$ \texttt{action\_queries} (AQ), 4-tensor proprioception projectors, and 464-tensor action heads.
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{fig1_p0_deconfounding.pdf}
+  \caption{P0 zero-training $2\times 2$ module swap results across T1--T4 on dev seeds 81000--81009 (a) and corresponding open-loop 6D motion MAE on 64 real frames per task (b). Plugging original specialist heads directly onto the 100\% shared Goal VLM + AQ improves dev success to 73/80 (91.25\%), isolating the Experiment~10 collapse to pure-BC head retraining.}
+  \label{fig:p0}
+\end{figure*}
+
+\begin{table}[!ht]
+  \centering
+  \caption{P0 zero-training $2\times 2$ swap vs.\ Experiment~10 retrained head on dev seeds 81000--81009.}
+  \label{tab:p0}
+  \setlength{\tabcolsep}{4.0pt}
+  \input{table_p0}
+\end{table}
+
+As shown in Fig.~\ref{fig:p0} and Table~\ref{tab:p0}, swapping \texttt{action\_queries} or the entire VLM trunk to the unadapted Goal checkpoint caused zero collapse: \texttt{Goal / Goal / Spec} scored 73/80 (91.25\%)---including 20/20 on \texttt{T4}---compared to 70/80 (87.50\%) for the unshared specialists (\texttt{Spec / Spec / Spec}). Only substituting the Experiment~10 pure-BC retrained head (\texttt{Goal / Goal / Exp10-BC}) reproduced the collapse (51/80, with \texttt{T4} at 2/20 and \texttt{T1} moving-table at 3/10), accompanied by a $3.8\times$ spike in open-loop 6D MAE on \texttt{T4} (from $0.0079$ to $0.0297$). Removing the anchor-distillation and recovery data used by the original V7 specialist~\cite{liu2023libero}---not VLM incompatibility---explained the Experiment~10 failure.
+
+\section{Compatibility Diagnosis and Selective Sharing (P1)}
+
+\subsection{Parameter Drift vs.\ Functional Compatibility}
+We partitioned the 370 differing VLM tensors per specialist into seven architectural groups (\texttt{vision\_featurizer}, \texttt{vision\_fused}, \texttt{vision\_projector}, \texttt{lm\_early} 0--7, \texttt{lm\_mid} 8--15, \texttt{lm\_late} 16--23, \texttt{action\_queries}), alongside \texttt{proprio\_projector}, \texttt{action\_head\_blocks\_0\_15} (\texttt{ln1}, \texttt{fc1}, blocks 0--15; 108.5M params), and \texttt{action\_head\_full} (160.0M params). SVD analysis of $\Delta W = W_{\text{spec}} - W_{\text{goal}}$ across VLM linear layers confirmed strong low-rank structure (top-8 singular values capture 77\%--95\% of Frobenius energy; top-16 capture 84\%--95\%).
+
+Crucially, across all 28 (task, VLM group) leave-one-shared probes on 64 real frames per task, \textbf{relative parameter drift does not predict functional sensitivity} (Pearson $r = -0.15$, Spearman $\rho = 0.14$; Fig.~\ref{fig:compat}a). \texttt{vision\_projector} exhibits the largest relative drift (1.00\%--1.62\%) yet negligible action error (6D MAE $0.0011$--$0.0019$), whereas \texttt{vision\_fused} drifts only 0.21\%--0.31\% yet induces $0.0043$--$0.0106$ MAE. Extending the probe into the action head reveals a dramatic boundary: replacing \texttt{proprio\_projector} (0.81M) or \texttt{action\_head\_blocks\_0\_15} (108.5M) with Goal weights causes only $0.0005$--$0.0007$ MAE and zero gripper flips, whereas replacing the remaining 51.5M tail (blocks 16--23 + \texttt{ln2/fc2}) amplifies MAE by $\sim 300\times$ to $0.177$--$0.249$.
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{fig2_compatibility_depth.pdf}
+  \caption{Module compatibility and sharing depth analysis. (a) Relative parameter drift fails to correlate with leave-one-shared 6D MAE ($r=-0.15$). (b) Progressive prefix sharing across 80 dev rollouts per depth exhibits near-lossless retention through VLM + Head 0--15 (88.8\% at 2.92\,GiB) followed by a complete collapse at blocks 16--23 (0.0\% at 2.63\,GiB).}
+  \label{fig:compat}
+\end{figure*}
+
+\subsection{Closed-Loop Depth Curve and LOTO Validation}
+Evaluating intermediate prefix depths on dev seeds 81000--81009 (320 additional rollouts) confirmed this sharp transition (Fig.~\ref{fig:compat}b): sharing Vision+Projector (47.5\% fleet savings, 5.53\,GiB) achieved 73/80 (91.25\%); sharing the full VLM+AQ (66.5\%, 3.53\,GiB) or VLM+AQ+Goal projector (3.53\,GiB) achieved 73/80; and sharing VLM+AQ+\texttt{action\_head} blocks 0--15 (\texttt{Selective+Head0-15}, 72.23\% fleet savings, \textbf{2.92\,GiB}) retained \textbf{71/80 (88.75\%)}---exceeding unshared specialists (70/80)---before \texttt{All Goal} (75.0\%, 2.63\,GiB) collapsed to \textbf{0/80}. Across sharing depths, open-loop 6D MAE strongly correlated with closed-loop drop (Pearson $r = 0.969$, Spearman $\rho = 0.576$). A 4-fold Leave-One-Task-Out (LOTO) threshold test on open-loop MAE correctly classified 13/16 task-depth pairs (81.25\%) and unanimously selected \texttt{Selective+Head0-15} as the deepest non-inferior boundary on all four held-out tasks.
+
+\subsection{20-Seed Fresh Holdout and 5 Unseen Stations}
+On 20 strictly isolated fresh holdout seeds (82000--82019, 480 rollouts, 160 paired keys), both zero-retraining shared architectures passed the $\delta \le 5.0$\,pp worst-task non-inferiority gate and outperformed unshared specialists overall (Table~\ref{tab:holdout}): \texttt{Shared-VLM} reached 149/160 (93.13\%, 95\% Wilson CI [88.11\%, 96.12\%], McNemar $p=0.210$) and \texttt{Selective+Head0-15} reached 146/160 (91.25\%, CI [85.85\%, 94.72\%], $p=0.524$) vs.\ 142/160 (88.75\%, CI [82.92\%, 92.76\%]) for \texttt{Independent}.
+
+\begin{table}[!ht]
+  \centering
+  \caption{20-seed fresh home-station holdout (82000--82019, 480 rollouts).}
+  \label{tab:holdout}
+  \setlength{\tabcolsep}{2.8pt}
+  \resizebox{\columnwidth}{!}{\input{table_holdout}}
+\end{table}
+
+We further tested \texttt{Selective+Head0-15} across the five unseen station offsets ($-12, -6, 0, +6, +12$\,cm) using Experiment~09's exact paired seeds (64000--64007) and \texttt{initial\_states.sqlite3} hashes (320 rollouts; Table~\ref{tab:unseen}). It completed \textbf{214/320} trials (121/160 moving-table, 93/160 fixed-table), matching or exceeding Experiment~09's \texttt{Independent} (208/320) and \texttt{MergeVLA (Goal)} (204/320) while saving 72.23\% of fleet weights.
+
+\begin{table}[!ht]
+  \centering
+  \caption{Five unseen stations ($-12,-6,0,+6,+12$\,cm; 320 paired rollouts).}
+  \label{tab:unseen}
+  \setlength{\tabcolsep}{4.5pt}
+  \input{table_unseen}
+\end{table}
+
+\section{Single-GPU Mixed-Batch Serving (P2)}
+Because MergeVLA's original \texttt{predict\_action} hardcodes \texttt{batch\_size=1} reshapes, we implemented a clean batched wrapper supporting variable-length task prompts via right padding and per-sample \texttt{prompt\_len} action-token slicing. On a $B=4$ mixed batch (\texttt{T1+T2+T3+T4}), both \texttt{Shared-VLM Mixed} and \texttt{Selective+Head0-15 Mixed} matched $B=1$ single-request inference with \textbf{0 gripper flips} and $0.0008$--$0.0011$ 6D MAE (within BF16 rounding).
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\columnwidth]{fig3_serving_pareto.pdf}
+  \caption{Single-GPU serving evaluation on RTX 5880 Ada (48\,GB). (a) Balanced-traffic throughput vs.\ end-to-end P95 latency across $B\in\{1,2,4,8,16\}$. Under a 120\,ms P95 budget, \texttt{Selective+Head0-15 Mixed} serves all 4 robots concurrently ($B=4$) at 36.47 chunks/s vs.\ 23.19 for \texttt{4-Exp Grouped}. (b) Measured CUDA allocated memory drops below the 8\,GB GPU limit.}
+  \label{fig:serving}
+\end{figure}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Balanced-traffic single-GPU serving on RTX 5880 Ada (GiB, ms, chunks/s).}
+  \label{tab:serving}
+  \setlength{\tabcolsep}{2.6pt}
+  \resizebox{\columnwidth}{!}{\input{table_serving}}
+\end{table}
+
+Fig.~\ref{fig:serving} and Table~\ref{tab:serving} summarize measured performance against a fair concurrent baseline (\texttt{4-Exp Grouped}, keeping all four 10.76\,GiB specialists resident in VRAM and batching identical tasks):
+\begin{itemize}
+    \item \textbf{Memory Reduction:} Static resident CUDA memory drops $3.28\times$ from 10.76\,GiB to \textbf{3.28\,GiB} (\texttt{Selective+Head0-15}), with $B=4$ peak allocation at \textbf{4.27\,GiB} (vs.\ 11.04\,GiB) and $B=16$ peak at \textbf{7.25\,GiB}---enabling 4-robot fleet deployment inside 8\,GB GPUs where 4 independent experts OOM before serving a single request.
+    \item \textbf{Concurrent 4-Robot Throughput ($B=4$):} Because \texttt{Selective+Head0-15 Mixed} batches both the VLM trunk and blocks 0--15 of the 24-block action head across heterogeneous tasks, balanced $B=4$ end-to-end P95 latency falls by \textbf{35.9\%} (114.9 vs.\ 179.3\,ms) and throughput rises \textbf{$1.57\times$} (36.47 vs.\ 23.19 chunks/s). Under skewed 70/10/10/10 traffic at $B=4$, throughput reaches 39.32 chunks/s at 106.5\,ms P95 (vs.\ 34.65 chunks/s at 138.7\,ms for \texttt{4-Exp Grouped}).
+    \item \textbf{Large-Batch Saturation ($B=16$):} At $B=16$, \texttt{Shared-VLM Grouped} slightly leads on balanced throughput (43.3 vs.\ 40.7 chunks/s) because grouping eliminates prompt padding overhead; \texttt{Selective+Head0-15} remains competitive while using 4.6\,GiB less peak memory than \texttt{4-Exp Grouped}.
+\end{itemize}
+
+\section{Scope and Limitations}
+All closed-loop evaluations are conducted in LIBERO Panda simulation with known task IDs at inference time. Our zero-retraining selective sharing applies when experts share a common foundation initialization (Goal VLM) whose fine-tuned VLM drift remains small relative to the action head's tolerance; extending the functional diagnostic to independently initialized experts or physical NexArm hardware remains future work.
+
+\vspace{-4pt}
+\begin{thebibliography}{2}
+\bibitem{liu2023libero}
+B.~Liu et al., ``LIBERO: Benchmarking knowledge transfer for lifelong robot learning,'' in \emph{Proc. NeurIPS}, 2023.
+\bibitem{fu2026mergevla}
+Y.~Fu et al., ``MergeVLA: Cross-skill model merging toward a generalist vision-language-action agent,'' in \emph{Proc. IEEE/CVF CVPR}, 2026.
+\end{thebibliography}
+\end{document}

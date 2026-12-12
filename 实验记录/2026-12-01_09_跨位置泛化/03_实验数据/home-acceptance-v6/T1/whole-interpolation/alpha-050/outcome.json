@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/whole-interpolation/alpha-050/checkpoint/T1",
+  "screen": {
+    "moving_table": 6,
+    "fixed_table": 4
+  },
+  "development": null
+}

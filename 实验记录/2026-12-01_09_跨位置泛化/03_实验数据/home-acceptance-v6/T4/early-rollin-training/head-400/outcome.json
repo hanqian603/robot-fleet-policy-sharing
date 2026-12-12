@@ -1,0 +1,9 @@
+{
+  "step": 400,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/early-rollin-training/head-400/checkpoint/T4",
+  "screen": {
+    "moving_table": 5,
+    "fixed_table": 0
+  },
+  "development": null
+}

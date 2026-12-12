@@ -1,0 +1,22 @@
+
+2026-12-01T14:51:49Z qualification
+T1 repaired-experts/T1 63310 pending
+T1 experts/dual/T1 63000 [15, 7]
+T2 repaired-experts/T2 63330 pending
+T2 experts/dual/T2 63000 [20, 13]
+T3 alternate-expert/T3 63350 [20, 20]
+T4 repaired-experts/T4 63370 pending
+T4 experts/dual/T4 63000 [16, 3]
+Formal test seed list remains sealed. Both layouts must pass for all four tasks.
+
+2026-12-01T18:35:10Z qualification
+T1 phase-experts/T1 63610 [17, 15]
+T1 repaired-experts/T1 63310 [12, 18]
+T1 experts/dual/T1 63000 [15, 7]
+T2 repaired-experts/T2 63330 [20, 19]
+T3 alternate-expert/T3 63350 [20, 20]
+T4 phase-experts/T4 63670 [19, 0]
+T4 aligned-experts/T4 63470 [19, 0]
+T4 repaired-experts/T4 63370 [20, 2]
+T4 experts/dual/T4 63000 [16, 3]
+Formal test seed list remains sealed. Both layouts must pass for all four tasks.

@@ -1,0 +1,281 @@
+{
+  "k_end": 15,
+  "tau_mae": 0.030412,
+  "tau_norm_mae": 0.030412,
+  "adaptive_plan": {
+    "base": "Mean-VLM",
+    "suite_stages": {
+      "Spatial": "0_independent",
+      "Object": "0_independent",
+      "Goal": "1_v_feat",
+      "Long10": "1_v_feat"
+    },
+    "saved_params": 303230976,
+    "group_counts": {
+      "vision_featurizer": 2,
+      "vision_fused": 0,
+      "vision_projector": 0,
+      "lm_early": 0,
+      "lm_mid": 0,
+      "lm_late": 0,
+      "other": 0,
+      "action_queries": 0
+    },
+    "head_shared_count": 0
+  },
+  "arms": {
+    "independent": {
+      "successes": 117,
+      "n": 120,
+      "rate": 0.975,
+      "wilson_95": [
+        0.9291,
+        0.9915
+      ],
+      "fleet_4_bf16_gib": 10.5304,
+      "paired_vs_ind": {
+        "both": 117,
+        "only_ind": 0,
+        "only_arm": 0,
+        "neither": 3,
+        "mcnemar_p": 1.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        },
+        "Object": {
+          "successes": 30,
+          "n": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8865,
+            1.0
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        },
+        "Goal": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        },
+        "Long10": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent"
+        }
+      }
+    },
+    "fixed_deep_mean": {
+      "successes": 0,
+      "n": 120,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.031
+      ],
+      "fleet_4_bf16_gib": 2.9247,
+      "paired_vs_ind": {
+        "both": 0,
+        "only_ind": 117,
+        "only_arm": 0,
+        "neither": 3,
+        "mcnemar_p": 0.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        },
+        "Object": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        },
+        "Goal": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        },
+        "Long10": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+GoalHead0-15"
+        }
+      }
+    },
+    "fixed_full_vlm_mean": {
+      "successes": 0,
+      "n": 120,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.031
+      ],
+      "fleet_4_bf16_gib": 3.5312,
+      "paired_vs_ind": {
+        "both": 0,
+        "only_ind": 117,
+        "only_arm": 0,
+        "neither": 3,
+        "mcnemar_p": 0.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        },
+        "Object": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        },
+        "Goal": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        },
+        "Long10": {
+          "successes": 0,
+          "n": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1135
+          ],
+          "mcnemar_p_vs_ind": 0.0,
+          "selected_stage": "Mean-VLM+SpecHead"
+        }
+      }
+    },
+    "adaptive_selective": {
+      "successes": 118,
+      "n": 120,
+      "rate": 0.9833,
+      "wilson_95": [
+        0.9413,
+        0.9954
+      ],
+      "fleet_4_bf16_gib": 9.9656,
+      "paired_vs_ind": {
+        "both": 116,
+        "only_ind": 1,
+        "only_arm": 2,
+        "neither": 1,
+        "mcnemar_p": 1.0
+      },
+      "suites": {
+        "Spatial": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent_fallback"
+        },
+        "Object": {
+          "successes": 30,
+          "n": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8865,
+            1.0
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "0_independent_fallback"
+        },
+        "Goal": {
+          "successes": 30,
+          "n": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8865,
+            1.0
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "1_v_feat"
+        },
+        "Long10": {
+          "successes": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "wilson_95": [
+            0.8333,
+            0.9941
+          ],
+          "mcnemar_p_vs_ind": 1.0,
+          "selected_stage": "1_v_feat"
+        }
+      }
+    }
+  },
+  "elapsed_sec": 4193.5
+}

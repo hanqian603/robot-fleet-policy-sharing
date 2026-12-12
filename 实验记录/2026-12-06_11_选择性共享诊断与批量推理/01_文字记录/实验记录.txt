@@ -1,0 +1,46 @@
+选择性模块共享诊断、零重训保留与单 GPU 批量推理实验
+2026-12-06
+
+一、实验目的与运行环境
+本轮实验接续实验 10，在 RTX 5880 Ada（48 GB，容器 user2-mergevla）上依次执行 P0（零训练模块互换归因）、P1（细粒度模块兼容性诊断、SVD 有效秩、LOTO 安全性预测、20 种子新留出验收与 5 未见工位核验）及 P2（单 GPU 多策略混合批推理基准），总计完成 1,520 次配对闭环仿真（P0 400 + P1-B 320 + P1-C1 480 + P1-C2 320）与 50 组 GPU 服务基准扫描。
+
+二、P0：零训练 2×2 模块互换（开发种子 81000–81009，400 回合）
+固定原达标专家（qualified-models.json）的 proprio_projector 与动作统计，将 vlm_noAQ 与 action_queries 分别替换为 Goal 或保留 Spec，并对照实验 10 冻结组纯 BC 重训动作头：
+- Spec VLM / Spec AQ / Spec Head（原专家）：T1 15/20、T2 17/20、T3 20/20、T4 18/20，合计 70/80（87.5%）
+- Spec VLM / Goal AQ / Spec Head：15/20、17/20、19/20、19/20，合计 70/80（87.5%）
+- Goal VLM / Spec AQ / Spec Head：17/20、19/20、18/20、18/20，合计 72/80（90.0%）
+- Goal VLM / Goal AQ / Spec Head（零重训 100% 共享 VLM）：16/20、18/20、19/20、20/20，合计 73/80（91.25%）
+- Goal VLM / Goal AQ / Exp10-BC Head（复现实验 10 冻结组头）：13/20、17/20、19/20、2/20，合计 51/80（63.75%）
+结论：实验 10 冻结组中 T4 崩盘（2/20）与 T1 移动桌下跌（3/10）完全源于纯 BC 重训动作头导致的动作漂移（T4 离线 6D MAE 由 0.0079 暴增至 0.0297），而非 VLM 主干或 action_queries 不可共享。零重训直接把四专家的头与投影器挂到 100% 共享的 Goal VLM 上，闭环成功率不降反升。
+
+三、P1：模块兼容性诊断、深度相变与留出/跨工位验收
+1. 离线参数与功能探针（p1/module_metrics.csv，p1/svd_rank_analysis.json）：
+   - 专家微调带来的 369 个非 AQ 主干张量增量具有强低秩性（VLM 线性层 ΔW 的前 8 个奇异值平均解释 77%–95% 能量，前 16 个解释 84%–95%）。
+   - 参数距离与功能灵敏度不相关（VLM 7 组 × 4 任务上，rel_frobenius 与 leave-one-shared 6D MAE 的 Pearson r = -0.152，Spearman rho = 0.142）：vision_projector 相对参数漂移最大（1.00%–1.62%）但 6D MAE 仅 0.0011–0.0019；vision_fused 漂移仅 0.21%–0.31% 却引起 0.0043–0.0106 的 MAE。
+   - 动作头存在锐利相变：将 proprio_projector 或 action_head 前 16 块（blocks 0–15，108.5M 参数）替换为 Goal，6D MAE 仅 0.0005–0.0007 且 0 夹爪翻转；替换完整 action_head（blocks 16–23 + ln2/fc2，51.5M 参数）则使 MAE 暴增约 300 倍至 0.177–0.249。
+2. 闭环深度曲线与 LOTO 验证（开发种子 81000–81009，p1/loto_validation.json）：
+   - 0_none（10.53 GiB）：70/80（87.5%）
+   - 2_vision_proj（5.53 GiB，共享率 47.47%）：73/80（91.25%）
+   - 6_full_vlm_plus_aq（3.53 GiB，共享率 66.47%）：73/80（91.25%）
+   - 6_full_vlm_goal_proj（3.53 GiB，共享率 66.51%）：73/80（91.25%）
+   - 7_full_vlm_head_0_15（2.92 GiB，共享率 72.23%）：71/80（88.75%；T1 17, T2 17, T3 19, T4 18）
+   - 8_all_goal（2.63 GiB，共享率 75.00%）：0/80（0.0%）
+   - 离线 6D MAE 与闭环退化呈强相关（Pearson r = 0.969）；4 折 Leave-One-Task-Out 准确率 13/16（81.25%），在四任务上均将 7_full_vlm_head_0_15 判为可安全共享、8_all_goal 判为不可共享。
+3. 原工位 20 种子新留出配对验收（种子 82000–82019，480 回合，p1/holdout_summary.json）：
+   - independent（10.53 GiB）：142/160（88.75%，95% CI [82.92%, 92.76%]；T1 29/40, T2 38/40, T3 39/40, T4 36/40）
+   - shared_vlm_zero_retrain（3.53 GiB）：149/160（93.13%，CI [88.11%, 96.12%]；T1 37/40, T2 36/40, T3 38/40, T4 38/40；最差任务降幅 5.0 pp；McNemar p = 0.210）
+   - selective_shared_head_0_15（2.92 GiB）：146/160（91.25%，CI [85.85%, 94.72%]；T1 37/40, T2 36/40, T3 37/40, T4 36/40；最差任务降幅 5.0 pp；McNemar p = 0.5235）
+4. 5 个未见工位跨位置核验（−12, −6, 0, +6, +12 cm，种子 64000–64007，320 回合，与实验 09 initial_states.sqlite3 哈希逐项一致）：
+   - selective_shared_head_0_15：214/320（移动桌 121/160、固定桌 93/160），对照实验 09 归档 independent 208/320（124/84）与 Goal MergeVLA 204/320（121/83）。
+
+四、P2：单 GPU 多策略混合 Batch 服务基准（RTX 5880 Ada）
+- B=4 跨四任务（变长语言提示）混合单批前向 vs B=1 原生独立推理的数值等价性断言通过：6D 动作 MAE 0.0008–0.0011，夹爪翻转为 0。
+- 显存收益：4 专家常驻静态显存 10.76 GiB（B=4 峰值 11.04 GiB，B=16 峰值 11.86 GiB，NVML 最高 16.64 GiB，超出 8 GB 显卡上限）；selective_shared_head_0_15 静态显存降至 3.28 GiB（B=4 峰值 4.27 GiB，B=8 峰值 5.26 GiB，B=16 峰值 7.25 GiB），可稳定部署于 8 GB 单卡。
+- 吞吐与 P95 时延（Balanced 四任务均衡流量，B=4 对应 4 机器人并发）：
+  - 4-Exp Resident Seq：E2E P95 = 176.45 ms，吞吐 23.54 chunks/s
+  - 4-Exp Resident Grouped：E2E P95 = 179.30 ms，吞吐 23.19 chunks/s
+  - Shared-VLM Mixed：E2E P95 = 140.23 ms，吞吐 29.66 chunks/s
+  - Selective+Head0-15 Mixed：E2E P95 = 114.94 ms（GPU 前向 P95 = 83.74 ms），吞吐 36.47 chunks/s（在 P95 ≤ 120 ms 预算内，吞吐较公平常驻基线提升 1.57×，且端到端 P95 降低 35.9%）。B=8 时达到 41.43 chunks/s（P95 = 204.54 ms），B=16 时因混合批提示词右填充与末段拆分，P95（407.54 ms）略低于纯同任务大分组（383.93 ms）。
+
+五、结论与论文产出
+论文格式 PDF 阶段总结已编译为 01_文字记录/论文阶段总结/selective_sharing_mergevla.pdf，完整源码与复现数据位于 05_复现材料/论文阶段总结/。

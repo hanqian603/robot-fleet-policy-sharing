@@ -1,0 +1,69 @@
+{
+  "qualified": false,
+  "specialists": {
+    "T1": {
+      "task": 1,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T1",
+      "sha256": {
+        "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+        "action_head--checkpoint.pt": "356dd18cfd5599809a4cec30d510d2569dd4a797085af9b635aced4a747a05f4",
+        "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+        "dataset_statistics.json": "3370a05b4be271355ff0be9209e192c87407e7cafbaa0448dcc9b7548e25233f",
+        "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+      },
+      "gate_seed_start": 78500,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T1/gate-78500",
+      "moving_table": 15,
+      "fixed_table": 20
+    },
+    "T2": {
+      "task": 2,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T2",
+      "sha256": {
+        "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+        "action_head--checkpoint.pt": "e43b6d81548229652c1e4c4c51163b5a81a96779cf13af8582fa669a74e6b439",
+        "proprio_projector--checkpoint.pt": "5c97898de13ec46d0c0f3212e862f5b7eaaac4610c2aee8b30124a60caacce5e",
+        "dataset_statistics.json": "8f3316de4653af082cf083657b656ae730276467f8affe35eb6aeb479674a33e",
+        "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+      },
+      "gate_seed_start": 78520,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T2/gate-78520",
+      "moving_table": 19,
+      "fixed_table": 13
+    },
+    "T3": {
+      "task": 3,
+      "status": "passed",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T3",
+      "sha256": {
+        "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+        "action_head--checkpoint.pt": "c0a83927d7b1985eb619ef1dcb80193eec38fa3d2d0672e66f8b8a378410eec7",
+        "proprio_projector--checkpoint.pt": "2e1177093060d095d58631fd36a52a9c160120ede5dba0b1ca82b757d9abd29c",
+        "dataset_statistics.json": "1638226ae6821c8fa019e1a004ae3c0b63bd664eb06c8044009da94e87cf031b",
+        "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+      },
+      "gate_seed_start": 78540,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T3/gate-78540",
+      "moving_table": 19,
+      "fixed_table": 20
+    },
+    "T4": {
+      "task": 4,
+      "status": "holdout_below_gate",
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/selected/T4",
+      "sha256": {
+        "model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+        "action_head--checkpoint.pt": "77c004e116432cda7b1220022efe614ce3c02a5d51fc0770564ea282984172bc",
+        "proprio_projector--checkpoint.pt": "bd9b22d6c71266fb65e200d67225fd7979acda4c3961a7ff004021b534a63fb9",
+        "dataset_statistics.json": "44fcf117fcbadd3833e6c8b5184d508e622858d937d107a8d4672110720bd74e",
+        "config.json": "56421ebf621a0a70dbe0e19bf3578d16e35ce76e354864cc88dbe2836ae1d935"
+      },
+      "gate_seed_start": 78560,
+      "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/shared-experts-20261204/frozen/home-holdout/T4/gate-78560",
+      "moving_table": 1,
+      "fixed_table": 3
+    }
+  }
+}

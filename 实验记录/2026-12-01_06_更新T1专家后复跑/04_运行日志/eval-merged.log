@@ -1,0 +1,91 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-11-30 21:10:15.925141: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 21:10:15.956536: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-30 21:10:15.956626: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-30 21:10:15.957514: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-30 21:10:15.962414: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-30 21:10:16.976127: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-updated-expert-20261201/checkpoint-links/Pretrained-VLM/config.json.back.20261130_211032
+Updated config.json at: /workspace/outputs/four-stations-updated-expert-20261201/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-updated-expert-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261130_211053
+Updated config.json at: /workspace/outputs/four-stations-updated-expert-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'moving_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 1, 'base_y_cm': -9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 2, 'base_y_cm': -3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 3, 'base_y_cm': 3, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 10, 'state_sha256': '358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+ROLLOUT {'layout': 'fixed_table', 'station': 4, 'base_y_cm': 9, 'task': 1, 'name': 'open_the_middle_drawer_of_the_cabinet', 'state_index': 11, 'state_sha256': 'aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead', 'success': 0, 'steps': 300, 'selected_task': 'T1', 'router_scores': {}}
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-updated-expert-20261201/checkpoint-links/Pretrained-VLM/config.json.back.20261130_211316
+Updated config.json at: /workspace/outputs/four-stations-updated-expert-20261201/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/four-stations-updated-expert-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261130_211336
+Updated config.json at: /workspace/outputs/four-stations-updated-expert-20261201/fusion/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Traceback (most recent call last):
+  File "/workspace/outputs/four-stations-updated-expert-20261201/eval_stations.py", line 165, in <module>
+    main()
+  File "/workspace/outputs/four-stations-updated-expert-20261201/eval_stations.py", line 128, in main
+    policies={key:load_policy(directory,key,args.camera,args.method=="merged")}
+  File "/workspace/outputs/four-stations-updated-expert-20261201/eval_stations.py", line 29, in load_policy
+    model,head,projector,processor=fn(cfg)
+  File "/workspace/MergeVLA/experiments/robot/libero/run_libero_eval.py", line 204, in initialize_moe_model
+    mask[key] = tensor.to(vla_sd[key].device, dtype=vla_sd[key].dtype)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 17.94 MiB is free. Process 230319 has 5.37 GiB memory in use. Including non-PyTorch memory, this process has 8.34 GiB memory in use. Process 232303 has 4.02 GiB memory in use. Process 232305 has 10.90 GiB memory in use. Process 232304 has 18.65 GiB memory in use. Of the allocated memory 7.64 GiB is allocated by PyTorch, and 294.22 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

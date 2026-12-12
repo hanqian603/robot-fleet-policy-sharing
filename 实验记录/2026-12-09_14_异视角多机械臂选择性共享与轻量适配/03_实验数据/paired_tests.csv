@@ -1,0 +1,7 @@
+method,reference,wins,losses,ties,exact_p
+light_proj_headtail,zero_shot,47,1,32,3.481659405224491e-13
+light_proj_headtail,fullft_indep,5,6,69,1.0
+light_proj_headtail,fullft_sel_vlm,34,0,46,1.1641532182693481e-10
+light_proj_headtail,fullft_view_sel,15,1,64,0.000518798828125
+light_proj_headtail,light_vislora_proj_headtail,10,6,64,0.454498291015625
+fleet,light_proj_headtail,6,9,65,0.60723876953125

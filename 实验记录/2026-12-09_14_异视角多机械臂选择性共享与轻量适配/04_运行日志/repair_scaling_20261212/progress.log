@@ -1,0 +1,13 @@
+K=1 2026-12-12T07:33:29+00:00
+SCALING_JSON:{"mode": "fullft_view_selective", "K": 1, "status": "ok", "static_alloc_gib": 4.0854, "peak_alloc_gib": 4.3681, "peak_reserved_gib": 4.4316, "nvml_used_gib": 4.8633}
+K=2 2026-12-12T07:35:03+00:00
+SCALING_JSON:{"mode": "fullft_view_selective", "K": 2, "status": "ok", "static_alloc_gib": 5.5609, "peak_alloc_gib": 5.8435, "peak_reserved_gib": 5.9551, "nvml_used_gib": 6.3867}
+K=4 2026-12-12T07:36:38+00:00
+SCALING_JSON:{"mode": "fullft_view_selective", "K": 4, "status": "ok", "static_alloc_gib": 8.5129, "peak_alloc_gib": 8.7954, "peak_reserved_gib": 8.9727, "nvml_used_gib": 9.4043}
+K=8 2026-12-12T07:38:13+00:00
+SCALING_JSON:{"mode": "fullft_view_selective", "K": 8, "status": "ok", "static_alloc_gib": 14.4178, "peak_alloc_gib": 14.7003, "peak_reserved_gib": 15.0137, "nvml_used_gib": 15.4453}
+K=16 2026-12-12T07:39:51+00:00
+SCALING_JSON:{"mode": "fullft_view_selective", "K": 16, "status": "ok", "static_alloc_gib": 26.2285, "peak_alloc_gib": 26.511, "peak_reserved_gib": 27.0898, "nvml_used_gib": 27.5215}
+K=32 2026-12-12T07:41:34+00:00
+SCALING_JSON:{"mode": "fullft_view_selective", "K": 32, "status": "oom", "error": "CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 29.50 MiB is free. Inc"}
+DONE 2026-12-12T07:43:22+00:00

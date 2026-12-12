@@ -1,0 +1,165 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 16:45:09.353031: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 16:45:09.379675: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 16:45:09.379859: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 16:45:09.380702: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 16:45:09.384938: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 16:45:10.195268: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+CACHED moving_anchor 156
+CACHED fixed_anchor 215
+CACHED branch 36
+CACHED source 0
+CACHED replay 276
+TRAIN 1 {'moving_anchor': 7.72091225371696e-05, 'fixed_anchor': 5.190338924876414e-05, 'branch': 0.04442372918128967, 'replay': 0.0668090209364891}
+TRAIN 40 {'moving_anchor': 0.0006456272676587105, 'fixed_anchor': 0.005543795879930258, 'branch': 0.005336581729352474, 'replay': 0.016256162896752357}
+TRAIN 80 {'moving_anchor': 0.0008222689502872527, 'fixed_anchor': 0.0017945843283087015, 'branch': 0.0025349927600473166, 'replay': 0.00855165533721447}
+screen moving_table 65401 1 117
+screen moving_table 65406 1 171
+screen moving_table 65409 0 300
+screen moving_table 65411 1 138
+screen moving_table 65413 1 134
+screen moving_table 65415 1 121
+screen moving_table 65417 1 133
+screen moving_table 65419 1 124
+screen fixed_table 65401 1 198
+screen fixed_table 65406 1 120
+screen fixed_table 65409 1 119
+screen fixed_table 65411 1 121
+screen fixed_table 65413 0 300
+screen fixed_table 65415 1 146
+screen fixed_table 65417 1 215
+screen fixed_table 65419 1 129
+development-rest moving_table 65400 1 122
+development-rest moving_table 65402 1 121
+development-rest moving_table 65403 1 175
+development-rest moving_table 65404 0 300
+development-rest moving_table 65405 1 114
+development-rest moving_table 65407 1 141
+development-rest moving_table 65408 1 123
+development-rest moving_table 65410 1 115
+development-rest moving_table 65412 1 114
+development-rest moving_table 65414 1 120
+development-rest moving_table 65416 1 113
+development-rest moving_table 65418 1 130
+development-rest fixed_table 65400 1 127
+development-rest fixed_table 65402 0 300
+development-rest fixed_table 65403 1 123
+development-rest fixed_table 65404 1 108
+development-rest fixed_table 65405 1 126
+development-rest fixed_table 65407 1 239
+development-rest fixed_table 65408 1 119
+development-rest fixed_table 65410 1 133
+development-rest fixed_table 65412 1 113
+development-rest fixed_table 65414 1 120
+development-rest fixed_table 65416 0 300
+development-rest fixed_table 65418 1 119
+TRAIN 120 {'moving_anchor': 0.00089762092102319, 'fixed_anchor': 0.004288460593670607, 'branch': 0.002754475921392441, 'replay': 0.01890922524034977}
+TRAIN 160 {'moving_anchor': 0.0020521043334156275, 'fixed_anchor': 0.003730813041329384, 'branch': 0.0019353702664375305, 'replay': 0.005942031741142273}
+TRAIN 200 {'moving_anchor': 0.0009336392395198345, 'fixed_anchor': 0.0019335064571350813, 'branch': 0.0017527788877487183, 'replay': 0.015548712573945522}
+screen moving_table 65401 1 126
+screen moving_table 65406 1 124
+screen moving_table 65409 1 124
+screen moving_table 65411 1 131
+screen moving_table 65413 1 139
+screen moving_table 65415 1 113
+screen moving_table 65417 1 135
+screen moving_table 65419 1 129
+screen fixed_table 65401 1 175
+screen fixed_table 65406 1 117
+screen fixed_table 65409 1 127
+screen fixed_table 65411 1 197
+screen fixed_table 65413 0 300
+screen fixed_table 65415 1 144
+screen fixed_table 65417 0 300
+screen fixed_table 65419 1 127
+development-rest moving_table 65400 1 129
+development-rest moving_table 65402 1 121
+development-rest moving_table 65403 1 116
+development-rest moving_table 65404 1 120
+development-rest moving_table 65405 1 120
+development-rest moving_table 65407 1 177
+development-rest moving_table 65408 1 123
+development-rest moving_table 65410 1 115
+development-rest moving_table 65412 1 119
+development-rest moving_table 65414 1 122
+development-rest moving_table 65416 1 123
+development-rest moving_table 65418 1 134
+development-rest fixed_table 65400 0 300
+development-rest fixed_table 65402 1 119
+development-rest fixed_table 65403 1 133
+development-rest fixed_table 65404 1 124
+development-rest fixed_table 65405 1 130
+development-rest fixed_table 65407 1 186
+development-rest fixed_table 65408 0 300
+development-rest fixed_table 65410 1 120
+development-rest fixed_table 65412 1 139
+development-rest fixed_table 65414 1 120
+development-rest fixed_table 65416 1 113
+development-rest fixed_table 65418 0 300
+TRAIN 240 {'moving_anchor': 0.0012709314469248056, 'fixed_anchor': 0.00567070534452796, 'branch': 0.0012395083904266357, 'replay': 0.010090361349284649}
+TRAIN 280 {'moving_anchor': 0.0007246247841976583, 'fixed_anchor': 0.002324179746210575, 'branch': 0.0014058996457606554, 'replay': 0.007545793894678354}
+TRAIN 320 {'moving_anchor': 0.0005670866812579334, 'fixed_anchor': 0.0018448543269187212, 'branch': 0.0007686963072046638, 'replay': 0.003406607313081622}
+TRAIN 360 {'moving_anchor': 0.0006679048528894782, 'fixed_anchor': 0.001522011705674231, 'branch': 0.0008020707173272967, 'replay': 0.0047838203608989716}
+screen moving_table 65401 1 113
+screen moving_table 65406 0 300
+screen moving_table 65409 1 128
+screen moving_table 65411 1 124
+screen moving_table 65413 1 126
+screen moving_table 65415 1 135
+screen moving_table 65417 1 132
+screen moving_table 65419 1 119
+screen fixed_table 65401 1 138
+screen fixed_table 65406 1 123
+screen fixed_table 65409 1 125
+screen fixed_table 65411 0 300
+screen fixed_table 65413 0 300
+screen fixed_table 65415 1 137
+screen fixed_table 65417 1 276
+screen fixed_table 65419 1 135
+development-rest moving_table 65400 1 116
+development-rest moving_table 65402 1 184
+development-rest moving_table 65403 1 155
+development-rest moving_table 65404 1 124
+development-rest moving_table 65405 1 122
+development-rest moving_table 65407 0 300
+development-rest moving_table 65408 1 121
+development-rest moving_table 65410 1 129
+development-rest moving_table 65412 1 113
+development-rest moving_table 65414 1 116
+development-rest moving_table 65416 1 114
+development-rest moving_table 65418 1 124
+development-rest fixed_table 65400 1 137
+development-rest fixed_table 65402 1 118
+development-rest fixed_table 65403 1 124
+development-rest fixed_table 65404 1 117
+development-rest fixed_table 65405 1 125
+development-rest fixed_table 65407 1 151
+development-rest fixed_table 65408 1 150
+development-rest fixed_table 65410 1 132
+development-rest fixed_table 65412 1 123
+development-rest fixed_table 65414 1 122
+development-rest fixed_table 65416 1 131
+development-rest fixed_table 65418 1 150
+Running qualify_experts.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/qualification-65700.log
+Running check_specialist_gate.py, log /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/qualification-check-65700.log
+T1_OUTCOME {"task": 1, "status": "passed", "candidates": [{"step": 80, "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-80/checkpoint/T1", "screen": {"moving_table": 7, "fixed_table": 7}, "development": {"moving_table": 18, "fixed_table": 17}, "passed": false, "misses": {"moving_table": [65404, 65409], "fixed_table": [65402, 65413, 65416]}}, {"step": 200, "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-200/checkpoint/T1", "screen": {"moving_table": 8, "fixed_table": 6}, "development": {"moving_table": 20, "fixed_table": 15}, "passed": false, "misses": {"moving_table": [], "fixed_table": [65400, 65408, 65413, 65417, 65418]}}, {"step": 360, "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-360/checkpoint/T1", "screen": {"moving_table": 7, "fixed_table": 6}, "development": {"moving_table": 18, "fixed_table": 18}, "passed": true, "misses": {"moving_table": [65406, 65407], "fixed_table": [65411, 65413]}}], "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/step-360/checkpoint/T1", "sha256": {"model.safetensors": "1c47eeab272c05b9a0243dd9df138998178feb1a1599d7b6b47468a45842b3c8", "action_head--checkpoint.pt": "90b400651d456623044cb0a772036f177a4e940a995fe7b3bdf747765f372593", "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e", "dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34", "config.json": "ee721e3d59c99c0f903814569bc5d37e5bb908fb5c13cc02b006950d0d75cc25"}, "gate_seed_start": 65700, "gate_directory": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T1/distill-native/gate-65700", "moving_table": 18, "fixed_table": 18}

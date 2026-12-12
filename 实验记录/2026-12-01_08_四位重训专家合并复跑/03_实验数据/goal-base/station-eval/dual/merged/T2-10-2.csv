@@ -1,0 +1,17 @@
+layout,station,base_y_cm,task,name,state_index,state_sha256,success,steps,selected_task,router_scores
+moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+moving_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,122,T2,{}
+moving_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,119,T2,{}
+moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,107,T2,{}
+moving_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,107,T2,{}
+moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+moving_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,0,300,T2,{}
+fixed_table,1,-9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,0,300,T2,{}
+fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,119,T2,{}
+fixed_table,2,-3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,115,T2,{}
+fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,124,T2,{}
+fixed_table,3,3,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,117,T2,{}
+fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,10,4ba9cae141e8f225b486fd83b9646384462158a7f333bc113efe882150aed013,1,105,T2,{}
+fixed_table,4,9,2,push_the_plate_to_the_front_of_the_stove,11,701e9b1d0e22e38d16f3b8157233cbeb6f3519e970bfaa2381b94ec3e2dd98bd,1,115,T2,{}

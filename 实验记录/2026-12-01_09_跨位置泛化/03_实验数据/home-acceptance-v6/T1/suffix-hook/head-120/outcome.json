@@ -1,0 +1,9 @@
+{
+  "step": 120,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/suffix-hook/head-120/checkpoint/T1",
+  "screen": {
+    "moving_table": 5,
+    "fixed_table": 3
+  },
+  "development": null
+}

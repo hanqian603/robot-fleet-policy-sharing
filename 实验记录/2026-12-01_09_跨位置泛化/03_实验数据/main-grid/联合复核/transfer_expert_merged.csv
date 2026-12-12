@@ -1,0 +1,17 @@
+layout,task,pair,both_success,expert_only,fusion_only,both_fail
+fixed_table,T1,expert_vs_merged,19,2,1,18
+fixed_table,T1,expert_vs_mean,15,6,12,7
+fixed_table,T2,expert_vs_merged,16,0,0,24
+fixed_table,T2,expert_vs_mean,16,0,0,24
+fixed_table,T3,expert_vs_merged,19,3,4,14
+fixed_table,T3,expert_vs_mean,21,1,5,13
+fixed_table,T4,expert_vs_merged,21,4,3,12
+fixed_table,T4,expert_vs_mean,14,11,6,9
+moving_table,T1,expert_vs_merged,34,3,0,3
+moving_table,T1,expert_vs_mean,30,7,0,3
+moving_table,T2,expert_vs_merged,13,4,3,20
+moving_table,T2,expert_vs_mean,15,2,1,22
+moving_table,T3,expert_vs_merged,38,1,1,0
+moving_table,T3,expert_vs_mean,39,0,1,0
+moving_table,T4,expert_vs_merged,27,4,5,4
+moving_table,T4,expert_vs_mean,24,7,7,2

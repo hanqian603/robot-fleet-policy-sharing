@@ -1,0 +1,131 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 17:01:16.734753: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 17:01:16.762718: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 17:01:16.762842: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 17:01:16.763627: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 17:01:16.767772: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 17:01:17.599336: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"development_diagnostic": 65442, "goal_local_m": [0.0, -0.012, 0.022], "simulator_success": 1, "prefix_steps": 180}
+{"development_diagnostic": 65445, "goal_local_m": [0.0, -0.012, 0.022], "simulator_success": 1, "prefix_steps": 164}
+{"development_diagnostic": 65448, "goal_local_m": [0.0, -0.012, 0.022], "simulator_success": 1, "prefix_steps": 173}
+{"development_diagnostic": 65457, "goal_local_m": [0.0, -0.012, 0.022], "simulator_success": 1, "prefix_steps": 164}
+TEACHER_DIAGNOSTIC 4 / 4
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json.back.20261202_170151
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+{"seed": 68400, "source_outcome": "policy_success"}
+{"seed": 68401, "source_outcome": "grasp"}
+{"seed": 68402, "source_outcome": "grasp"}
+{"seed": 68403, "source_outcome": "grasp"}
+{"seed": 68404, "source_outcome": "policy_success"}
+{"seed": 68405, "goal_local_m": [0.0, -0.012, 0.022], "success": 0, "prefix_steps": 174, "state_sha256": "01f03a36a83c7be414495b404361ff2283f9ed6d9902af14fdd8d80f690c8bd2"}
+{"seed": 68405, "goal_local_m": [-0.025, -0.01, 0.022], "success": 1, "prefix_steps": 174, "state_sha256": "01f03a36a83c7be414495b404361ff2283f9ed6d9902af14fdd8d80f690c8bd2"}
+{"seed": 68406, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 164, "state_sha256": "0434a1a84c70a7ee80fe274626d143103f02b84374ad287bd8d88ffe965bccb7"}
+{"seed": 68407, "source_outcome": "grasp"}
+{"seed": 68408, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 166, "state_sha256": "9cedd39a1810748bf619b49d66c0fd7f233f7b5f6f0055f291da282dece2d3cf"}
+{"seed": 68409, "source_outcome": "policy_success"}
+{"seed": 68410, "source_outcome": "policy_success"}
+{"seed": 68411, "source_outcome": "policy_success"}
+{"seed": 68412, "source_outcome": "grasp"}
+{"seed": 68413, "source_outcome": "policy_success"}
+{"seed": 68414, "source_outcome": "policy_success"}
+{"seed": 68415, "source_outcome": "policy_success"}
+{"seed": 68416, "source_outcome": "policy_success"}
+{"seed": 68417, "source_outcome": "policy_success"}
+{"seed": 68418, "source_outcome": "policy_success"}
+{"seed": 68419, "source_outcome": "policy_success"}
+{"seed": 68420, "source_outcome": "policy_success"}
+{"seed": 68421, "source_outcome": "policy_success"}
+{"seed": 68422, "source_outcome": "grasp"}
+{"seed": 68423, "source_outcome": "policy_success"}
+{"seed": 68424, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 171, "state_sha256": "6977b09a1ed3b44c1f293bb0cf572bd1e4e19eba8c2b901b1c6be1215d1e76e4"}
+{"seed": 68425, "source_outcome": "grasp"}
+{"seed": 68426, "source_outcome": "grasp"}
+{"seed": 68427, "source_outcome": "policy_success"}
+{"seed": 68428, "source_outcome": "policy_success"}
+{"seed": 68429, "source_outcome": "policy_success"}
+{"seed": 68430, "source_outcome": "grasp"}
+{"seed": 68431, "source_outcome": "policy_success"}
+{"seed": 68432, "source_outcome": "policy_success"}
+{"seed": 68433, "source_outcome": "policy_success"}
+{"seed": 68434, "source_outcome": "grasp"}
+{"seed": 68435, "source_outcome": "grasp"}
+{"seed": 68436, "source_outcome": "policy_success"}
+{"seed": 68437, "source_outcome": "grasp"}
+{"seed": 68438, "source_outcome": "grasp"}
+{"seed": 68439, "source_outcome": "grasp"}
+{"seed": 68440, "source_outcome": "policy_success"}
+{"seed": 68441, "source_outcome": "policy_success"}
+{"seed": 68442, "source_outcome": "policy_success"}
+{"seed": 68443, "source_outcome": "policy_success"}
+{"seed": 68444, "source_outcome": "policy_success"}
+{"seed": 68445, "source_outcome": "policy_success"}
+{"seed": 68446, "source_outcome": "policy_success"}
+{"seed": 68447, "source_outcome": "policy_success"}
+{"seed": 68448, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 158, "state_sha256": "c62abe45c94d730203f4bf394829c374a864162e64e2c256ebf7806081f26bba"}
+{"seed": 68449, "source_outcome": "policy_success"}
+{"seed": 68450, "source_outcome": "policy_success"}
+{"seed": 68451, "source_outcome": "policy_success"}
+{"seed": 68452, "source_outcome": "policy_success"}
+{"seed": 68453, "source_outcome": "policy_success"}
+{"seed": 68454, "source_outcome": "policy_success"}
+{"seed": 68455, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 165, "state_sha256": "137c700eac9f92e9a13c3f33d43e88ecf9cab91b4ed3a5ae0af79a4314225cb2"}
+{"seed": 68456, "source_outcome": "policy_success"}
+{"seed": 68457, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 160, "state_sha256": "68323eeafffe2d5f5d3900dd2d79b1376214ff9a6d0c57a1e188162a4bbdaca9"}
+{"seed": 68458, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 156, "state_sha256": "33dbd314c0ea925ec2584bcec2205aa663f7d624311a9465bc09b7a1157e0f5a"}
+{"seed": 68459, "source_outcome": "policy_success"}
+{"seed": 68460, "source_outcome": "policy_success"}
+{"seed": 68461, "source_outcome": "grasp"}
+{"seed": 68462, "source_outcome": "policy_success"}
+{"seed": 68463, "source_outcome": "policy_success"}
+{"seed": 68464, "source_outcome": "policy_success"}
+{"seed": 68465, "source_outcome": "policy_success"}
+{"seed": 68466, "source_outcome": "grasp"}
+{"seed": 68467, "source_outcome": "policy_success"}
+{"seed": 68468, "source_outcome": "policy_success"}
+{"seed": 68469, "source_outcome": "policy_success"}
+{"seed": 68470, "source_outcome": "policy_success"}
+{"seed": 68471, "source_outcome": "grasp"}
+{"seed": 68472, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 177, "state_sha256": "f602d04bef2483fe436bbdba8f9b527fbd796926390f813deb56b719bdfb154b"}
+{"seed": 68473, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 166, "state_sha256": "38675b3d0c448175ea55f642a8179a9140329e4d3dcec21b73d2371aca4ed32d"}
+{"seed": 68474, "source_outcome": "grasp"}
+{"seed": 68475, "source_outcome": "grasp"}
+{"seed": 68476, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 165, "state_sha256": "7e159cf7678585584a8f9de9479020881105dbf92fd4b23d37e520aeeb1e9f8f"}
+{"seed": 68477, "source_outcome": "grasp"}
+{"seed": 68478, "source_outcome": "grasp"}
+{"seed": 68479, "source_outcome": "policy_success"}
+{"seed": 68480, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 165, "state_sha256": "b3b98d40462562c6a6644b0a68ebcc0f72e795f7d0b0b29ccb62dc1cd3cffc6c"}
+{"seed": 68481, "source_outcome": "policy_success"}
+{"seed": 68482, "source_outcome": "policy_success"}
+{"seed": 68483, "source_outcome": "grasp"}
+{"seed": 68484, "goal_local_m": [0.0, -0.012, 0.022], "success": 1, "prefix_steps": 165, "state_sha256": "45636388d26d7876eb98ddb4779789b1bd81095d90a1ef8e0c8bba5c436b56b5"}
+{"seed": 68485, "source_outcome": "policy_success"}
+{"seed": 68486, "source_outcome": "policy_success"}
+{"seed": 68487, "source_outcome": "policy_success"}
+{"seed": 68488, "source_outcome": "policy_success"}
+{"seed": 68489, "source_outcome": "policy_success"}
+VERIFIED_RACK_CORRECTIONS 13

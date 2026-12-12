@@ -1,0 +1,120 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{4pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{2pt}
+\ifdefined\XeTeXversion
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}
+    {\setmainfont{Times New Roman}}
+    {\setmainfont{Latin Modern Roman}}
+\fi
+
+\title{\LARGE\bf Cross-Architecture Selective Sharing for Multi-Task VLA Serving:\\
+Feedforward L1 Regression (MergeVLA) vs.\ Flow-Matching Expert (SmolVLA)}
+\author{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+Prior experiments on MergeVLA (OpenVLA-OFT: Qwen2.5-0.5B + SigLIP/DINOv2 + 24-block \texttt{MLPResNet}) demonstrated that zero-retraining selective module sharing cuts four-task fleet storage by 73.6\% and boosts closed-loop LIBERO-Goal holdout success to 92.50\%, yet raised a critical generalization question: do these principles hold across fundamentally different Vision-Language-Action (VLA) architectures? We execute Experiment~13 as a strict cross-architecture control on SmolVLA (450.0M total parameters: SmolVLM2-500M 12-layer Vision + 16-layer Text + 16-layer Cross-Attention Flow-Matching Action Expert \texttt{lm\_expert} using 10-step Euler integration) over the exact same four LIBERO-Goal tasks (\texttt{T1--T4}: drawer, plate, bowl, bottle). Full-model fine-tuning of four station specialists (\texttt{13-A}) lifts dev success from 26/40 (65.0\%) zero-shot to 29/40 (72.5\%) with genuine divergence across VLM (0.05--0.06\%) and \texttt{lm\_expert} (1.5--1.8\%). Controlled single-module and cumulative sweeps (\texttt{13-B}, 680 closed-loop rollouts) reveal both a striking convergence and an architectural divergence: (1) VLM sharing alone is not only lossless on SmolVLA, it improves paired 20-seed holdout accuracy from 63/80 (78.75\%, CI [68.6, 86.3]\%) to 67/80 (83.75\%, CI [74.2, 90.2]\%, $+$5.00\,pp) while compressing four-task storage by 58.4\% (3.35 $\to$ 1.40\,GiB) and defeating naive \texttt{Full-Mean} averaging (8/80, 10.00\%); (2) unlike MergeVLA's abrupt terminal cliff at \texttt{ln2+fc2}, SmolVLA exhibits gradual closed-loop erosion across flow-matching \texttt{lm\_expert} depth (80.0\% $\to$ 62.5\% at layers 0--3 $\to$ 12.5\% at layers 0--15) as velocity errors compound over 10 integration steps; and (3) inside \texttt{SmolVLASelectiveMixedServer} (\texttt{13-C}, verified to $0$ gripper flips in $B=4$ vs.\ $B=1$ parity), shared VLM prefill represents only 6.27\% of chunk latency (26.06 vs.\ 389.30\,ms 10-step Expert denoising), yielding modest throughput gains ($+9.3\%$ at $B=4$) but dramatic single-GPU fleet scaling ($K=32$ policies in 6.81 vs.\ 27.46\,GiB, $-$75.2\%, with 51.5\,ms live onboarding).
+\end{abstract}
+
+\section{Introduction}
+Experiments~11 and 12 established three core principles for zero-retraining multi-task VLA consolidation on MergeVLA (OpenVLA-OFT, 1.41B parameters): (P1) parameter-space Frobenius drift ($\mathrm{rel}_F$) fails to rank module compatibility ($r=-0.24$ across module means); (P2) sharing both the VLM trunk and the first 20/24 \texttt{MLPResNet} blocks (\texttt{Selective+Head0-19}) yields a 73.59\% four-task footprint reduction (10.53 $\to$ 2.78\,GiB) and higher holdout success (92.50\% vs.\ 88.75\% independent) before an abrupt terminal cliff at \texttt{ln2+fc2}; and (P3) mixed-task batching across shared modules delivers a $1.67\times$ throughput gain over sequential dispatch and scales $K=32$ policies in 4.20\,GiB.
+
+To test whether (P1)--(P3) are general multi-task VLA properties or artifacts of feedforward MLP regression heads, Experiment~13 evaluates \textbf{SmolVLA} (\texttt{lerobot/smolvla\_libero}, 450.0M params), which differs in VLM backbone (SmolVLM2-500M vs.\ Qwen2.5-0.5B + SigLIP/DINOv2), attention structure (interleaved self-attention and cross-attention from \texttt{lm\_expert} to VLM KV cache), and action generation paradigm (10-step Euler flow matching over 50-step chunks vs.\ single-pass L1 MLP regression).
+
+\section{Experimental Protocol and Specialist Fine-Tuning (13-0 \& 13-A)}
+We match MergeVLA's exact four LIBERO-Goal manipulation tasks: \texttt{T1} (\texttt{open the middle drawer of the cabinet}, task 0), \texttt{T2} (\texttt{push the plate to the front of the stove}, task 5), \texttt{T3} (\texttt{put the bowl on the plate}, task 8), and \texttt{T4} (\texttt{put the wine bottle on the rack}, task 9). Using LeRobot's native \texttt{LiberoEnv} (\texttt{20\,Hz}, \texttt{relative} control, \texttt{init\_states=true}), we strictly partition the 50 official LIBERO initial states per task into disjoint sets: \texttt{holdout} (\texttt{init\_id} 0--19), \texttt{dev} (20--29), \texttt{calib} (30--33, 4 trajectories/task for open-loop probing), and \texttt{train} (34--49, 16 demonstrations/task, 1,288--2,213 transitions each).
+
+Starting from \texttt{lerobot/smolvla\_libero}, zero-shot dev evaluation (\texttt{init\_id} 20--29) scores 26/40 (65.0\%: T1 9/10, T2 6/10, T3 8/10, T4 3/10). Full-model fine-tuning (\texttt{13-A}) updates all 450.0M parameters (including vision encoder, connector, VLM text layers, \texttt{lm\_expert}, time MLP, and I/O projections) for 400 steps per specialist ($\text{batch}=16$, $\text{lr}_{\text{VLM}}=3\times 10^{-5}$, $\text{lr}_{\text{expert}}=10^{-4}$, cosine decay). Independent specialists lift overall dev success to 29/40 (72.5\%: T1 6/10, T2 8/10, T3 9/10, T4 6/10), doubling T4 competence and creating genuine multi-module weight drift relative to base weights ($\mathrm{rel}_F$: 0.054--0.063\% in VLM, 1.52--1.78\% in \texttt{lm\_expert}, and 0.56--0.65\% in \texttt{action\_out\_proj}).
+
+\section{Cross-Architecture Sensitivity, Cliff Morphology, and Holdout Validation (13-B)}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_cross_arch_drift_vs_mae.pdf}
+  \caption{Parameter weight drift ($\mathrm{rel}_F$) versus functional open-loop 6D action MAE across single-module replacements against the 4-task uniform mean. (a) MergeVLA / OpenVLA-OFT (\texttt{Exp 11}): module means show negative/decoupled correlation ($r=-0.24$), with \texttt{vision\_projector} exhibiting large drift (1.24\%) yet tiny MAE (0.0016). (b) SmolVLA (\texttt{Exp 13-B}, 31 modules): all-module $r=0.65$ is driven by scale separation between VLM and \texttt{action\_time\_mlp}, whereas within \texttt{lm\_expert} and projection modules Spearman rank correlation drops to $\rho=0.36$ (\texttt{lm\_expert\_layer\_14} has lower drift than \texttt{layer\_4} yet $2.96\times$ larger MAE, 0.00447 vs.\ 0.00151).}
+  \label{fig:drift}
+\end{figure*}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_cross_arch_cliff.pdf}
+  \caption{Cross-architecture phase-transition comparison and 20-seed holdout validation. (a) Dev closed-loop success as progressively more action modules beyond the shared VLM trunk are averaged. MergeVLA (\texttt{Exp 12-A}) holds a flat plateau through 80\% of its feedforward \texttt{MLPResNet} (\texttt{Head0-19}: 92.5\%) before an abrupt cliff at \texttt{ln2+fc2} (0.0\%); SmolVLA peaks at \texttt{VLM-Only} (32/40 = 80.0\% vs.\ 72.5\% Indep.) and erodes gradually across flow-matching \texttt{lm\_expert} depth down to 12.5--17.5\%. (b) Paired 20-seed holdout outcomes (\texttt{init\_id} 0--19, exact \texttt{initial\_state\_sha256} verification) with Wilson 95\% CIs and 4-task static bf16 storage.}
+  \label{fig:cliff}
+\end{figure*}
+
+\subsection{Weight Drift vs.\ Functional Sensitivity}
+Figure~\ref{fig:drift} tests whether $\mathrm{rel}_F$ predicts functional compatibility on SmolVLA across 31 deduplicated module groups probed on held-out calibration trajectories with fixed Euler noise $x_0$. While coarse separation between low-drift VLM layers ($\mathrm{rel}_F \le 0.39\%$, MAE $0.0000$--$0.0051$) and higher-drift \texttt{action\_time\_mlp} ($\mathrm{rel}_F = 2.33\%$, MAE $0.0148$) produces overall $r=0.6531$ ($\rho=0.6423$), ranking within the 21 expert/projection groups weakens sharply ($\rho=0.3649$). For instance, \texttt{lm\_expert\_layer\_14} drifts less than \texttt{lm\_expert\_layer\_4} (1.16\% vs.\ 1.40\%) yet incurs $2.96\times$ larger 6D MAE (0.00447 vs.\ 0.00151), and \texttt{vision\_layers\_6\_11} ($\mathrm{rel}_F=0.16\%$) matches \texttt{lm\_expert\_layer\_15} ($\mathrm{rel}_F=1.33\%$) in functional MAE (0.00430 vs.\ 0.00498). Open-loop functional probing therefore remains strictly more informative than raw parameter norms.
+
+\subsection{Abrupt Terminal Cliff vs.\ Iterative Flow-Matching Erosion}
+Figure~\ref{fig:cliff}(a) reveals our central cross-architecture discovery across 9 cumulative sharing cuts on dev (\texttt{init\_id} 20--29, 360 rollouts):
+\begin{itemize}
+    \item \textbf{VLM Sharing Improves Generalization:} Sharing SmolVLA's full VLM (vision encoder + connector + text model = 350.17M params, 77.8\% of unique weights) reduces open-loop 6D MAE to only 0.00886 and lifts closed-loop dev success from 29/40 (72.5\%) to \textbf{32/40 (80.0\%)}, improving T1 (6 $\to$ 9/10) and T3 (9 $\to$ 10/10) while cutting 4-task static bf16 footprint by 58.35\% (3.35 $\to$ 1.40\,GiB).
+    \item \textbf{Early Expert Erosion Under Iterative Denoising:} Unlike MergeVLA's single-pass \texttt{MLPResNet}—where blocks 0--19 share cleanly before collapsing at \texttt{ln2+fc2}—sharing even the first four flow-matching \texttt{lm\_expert} layers (\texttt{vlm\_exp\_0\_3}, open-loop MAE 0.01584) drops dev success from 80.0\% to 25/40 (62.5\%), led by contact-sensitive T2 (\texttt{push the plate}, 8/10 $\to$ 1/10), and deeper cuts erode monotonically to 65.0\% (\texttt{0\_7}), 45.0\% (\texttt{0\_11}), 25.0\% (\texttt{0\_13}), 12.5\% (\texttt{0\_15}), 17.5\% (\texttt{all\_no\_out}), and 15.0\% (\texttt{full\_mean}). Because every \texttt{lm\_expert} block executes across 10 sequential Euler steps while cross-attending to VLM KV states, small per-block mismatch compounds across both depth and denoising iterations.
+    \item \textbf{LOTO Boundary Identification:} Across 4-fold Leave-One-Task-Out calibration, folds holding out T1, T3, or T4 obtain $\tau_{\text{MAE}} \in [0.0118, 0.0129]$ and select \texttt{vlm\_only} cleanly (predicting 9/10, 10/10, 5/10 vs.\ 6/10, 9/10, 6/10 independent), whereas holding out T2 reveals task heterogeneity ($\tau_{\text{MAE}}=0.0229$, over-predicting \texttt{vlm\_exp\_0\_7} because T1/T3/T4 tolerate shallow expert sharing).
+\end{itemize}
+
+\begin{table}[!t]
+\centering
+\caption{SmolVLA Paired 20-Seed Holdout Validation (\texttt{init\_id} 0--19, $n=80$/arm)}
+\label{tab:holdout}
+\resizebox{\columnwidth}{!}{\input{tables/tab2_smolvla_holdout.tex}}
+\end{table}
+
+\subsection{Paired 20-Seed Holdout Validation}
+Table~\ref{tab:holdout} and Figure~\ref{fig:cliff}(b) verify these findings on 80 strictly disjoint holdout episodes per arm (\texttt{init\_id} 0--19, exact \texttt{initial\_state\_sha256} and Euler noise pairing; 240 rollouts). \texttt{Selective (VLM-Shared)} achieves \textbf{67/80 (83.75\%, Wilson 95\% CI [74.16, 90.25]\%)}, matching or beating \texttt{Independent Specialists} (\textbf{63/80 = 78.75\%}, CI [68.58, 86.29]\%) on every task (T1 +5\,pp, T2 +5\,pp, T3 +10\,pp, T4 0\,pp; paired McNemar $p=0.2891$: 61 both, 6 VLM-Shared-only, 2 Indep-only) at 1.40\,GiB ($-$58.4\% memory). Conversely, \texttt{Full-Mean} collapses to \textbf{8/80 (10.00\%, $p<10^{-4}$)}. Figure~\ref{fig:mosaic} shows paired holdout keyframes across T1--T4 under \texttt{Selective (VLM-Shared)}.
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig4_smolvla_rollout_mosaic.pdf}
+  \caption{SmolVLA \texttt{Selective (VLM-Shared)} closed-loop holdout rollouts (\texttt{T1--T4}) across start, mid-grasp, and task-completion frames.}
+  \label{fig:mosaic}
+\end{figure}
+
+\section{Mixed-Task Serving, Latency Decomposition, and Fleet Scaling (13-C)}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_cross_arch_serving_pareto.pdf}
+  \caption{Cross-architecture systems comparison on RTX~5880~Ada (bf16). (a) Balanced mixed-task serving throughput across batch sizes $B \in \{1,\dots,16\}$. While MergeVLA's unified VLM + MLP prefix yields $1.67\times$ throughput at $B=4$ over sequential execution (39.28 vs.\ 23.54\,chunks/s), SmolVLA's chunk runtime is 93.7\% dominated by 10-step iterative \texttt{lm\_expert} denoising (389.3 vs.\ 26.1\,ms shared VLM prefill), limiting $B=4$ speedup to $1.09\times$ (9.74 vs.\ 8.91\,chunks/s). (b) Single-GPU resident policy VRAM scaling ($K=1..32$): SmolVLA \texttt{Selective} shrinks 32-policy static footprint by 75.2\% (6.81 vs.\ 27.46\,GiB).}
+  \label{fig:serving}
+\end{figure*}
+
+We implement \texttt{SmolVLASelectiveMixedServer} holding one shared Mean-VLM trunk (bf16) plus $K$ lightweight private \texttt{PrivateExpertHead} tails (190.5\,MiB each, keeping \texttt{action\_out\_proj} in fp32 per upstream SmolVLA). Mixed batches run \textbf{one unified Vision+Connector+VLM prefix prefill} across all $B$ requests, then slice \texttt{DynamicCache} entries cleanly per task group to run private 10-step Euler denoising. Prior to timing, $B=4$ mixed outputs match $4\times B=1$ unshared calls within $0.00033$--$0.00098$ motion MAE with \textbf{0 gripper sign flips} across all four tasks.
+
+\begin{table}[!t]
+\centering
+\caption{SmolVLA Serving Benchmark, Latency Split, and Live Onboarding}
+\label{tab:serving}
+\resizebox{\columnwidth}{!}{\input{tables/tab3_cross_arch_serving.tex}}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Cross-Architecture Summary: MergeVLA (Exp 11--12) vs.\ SmolVLA (Exp 13)}
+\label{tab:summary}
+\resizebox{\columnwidth}{!}{\input{tables/tab1_cross_arch_summary.tex}}
+\end{table}
+
+Table~\ref{tab:serving} and Figure~\ref{fig:serving} expose a second architectural principle driven by compute allocation:
+\begin{itemize}
+    \item \textbf{Memory Scaling Transfers Strongly ($-$75.2\% at $K=32$):} Measured live in bf16 with strict $<0.05$\,GiB CUDA cleanup assertions between phases, four-task static VRAM drops from 3.44 to 1.46\,GiB ($-$57.5\%) and 32-policy resident VRAM drops from \textbf{27.46\,GiB to 6.81\,GiB ($-$75.2\%, $+$190.9\,MiB/policy)}. Live registration of a 5th policy takes \textbf{51.5\,ms} (467.0\,ms to first served $B=4$ chunk) with \textbf{0 dropped requests}.
+    \item \textbf{Compute Speedup Depends on Action-Head Cost Share:} In MergeVLA, VLM prefill dominates runtime while the single-step shared \texttt{MLPResNet} blocks 0--19 execute rapidly, yielding $1.67\times$ balanced speedup over sequential 4-expert dispatch at $B=4$ (2.05$\times$ over GPU \texttt{tall\_masks}). In SmolVLA, however, unified VLM prefill takes only \textbf{26.06\,ms (6.27\%)} at $B=4$, whereas 10-step iterative flow matching inside \texttt{lm\_expert} consumes \textbf{389.30\,ms (93.73\%)}. Consequently, SmolVLA \texttt{VLM-Shared Mixed} achieves a modest $+9.3\%$ throughput gain at $B=4$ (9.74 vs.\ 8.91\,chunks/s; P95 latency 415.2 vs.\ 454.1\,ms). Scaling $B$ from 4 to 16 inside the private denoiser still improves throughput to 33.09\,chunks/s (2.74\,GiB peak).
+\end{itemize}
+
+\section{Conclusion}
+Table~\ref{tab:summary} synthesizes the cross-architecture comparison. Selective zero-retraining sharing generalizes robustly across both L1-regression (MergeVLA) and flow-matching (SmolVLA) VLA families along three core axes: (i) unshared parameter drift fails to reliably rank module compatibility, (ii) sharing compatible backbone layers strictly improves or preserves 20-seed holdout success ($+$3.75\,pp on MergeVLA, $+$5.00\,pp on SmolVLA) while slashing $K=32$ resident VRAM by $>$75\%, and (iii) live policy onboarding completes in tens of milliseconds without request drops. At the same time, action-head topology governs both the safe cut boundary and latency leverage: single-pass feedforward heads admit deep partial sharing up to an abrupt terminal cliff and large batching speedups, whereas iterative flow-matching transformers require private expert blocks beyond the shared VLM trunk and concentrate inference compute inside the multi-step denoising loop.
+
+\end{document}

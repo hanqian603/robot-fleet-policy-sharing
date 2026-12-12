@@ -1,0 +1,20 @@
+{
+  "blocks": 4,
+  "lr": 3e-05,
+  "moving_weight": 0.0,
+  "anchor_weight": 0.75,
+  "schedule": [
+    160,
+    400,
+    720
+  ],
+  "screen_seeds": [
+    65440,
+    65441,
+    65442,
+    65443,
+    65444,
+    65445
+  ],
+  "holdout_seed": 65940
+}

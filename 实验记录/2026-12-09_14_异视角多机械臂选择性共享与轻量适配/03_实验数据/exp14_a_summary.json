@@ -1,0 +1,479 @@
+{
+  "elapsed_s": 2279.66,
+  "poses": [
+    {
+      "pose": "nom_0",
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 18,
+      "n": 20,
+      "rate": 0.9,
+      "tasks": {
+        "T1": 5,
+        "T2": 4,
+        "T3": 5,
+        "T4": 4
+      },
+      "ext_vision_cos_dist": 0.0,
+      "vision_cos_dist": 0.0,
+      "proj_cos_dist": -0.0,
+      "openloop_mae_6d": 0.0
+    },
+    {
+      "pose": "yaw_p30",
+      "yaw_deg": 30.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 8,
+      "n": 20,
+      "rate": 0.4,
+      "tasks": {
+        "T1": 4,
+        "T2": 0,
+        "T3": 2,
+        "T4": 2
+      },
+      "ext_vision_cos_dist": 0.306771,
+      "vision_cos_dist": 0.131809,
+      "proj_cos_dist": 0.35503,
+      "openloop_mae_6d": 0.039394
+    },
+    {
+      "pose": "yaw_m30",
+      "yaw_deg": -30.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 8,
+      "n": 20,
+      "rate": 0.4,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 5,
+        "T4": 3
+      },
+      "ext_vision_cos_dist": 0.296581,
+      "vision_cos_dist": 0.125876,
+      "proj_cos_dist": 0.319918,
+      "openloop_mae_6d": 0.035006
+    },
+    {
+      "pose": "yaw_p60",
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 3,
+      "n": 20,
+      "rate": 0.15,
+      "tasks": {
+        "T1": 1,
+        "T2": 0,
+        "T3": 2,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.362507,
+      "vision_cos_dist": 0.155716,
+      "proj_cos_dist": 0.415978,
+      "openloop_mae_6d": 0.045159
+    },
+    {
+      "pose": "yaw_m60",
+      "yaw_deg": -60.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 9,
+      "n": 20,
+      "rate": 0.45,
+      "tasks": {
+        "T1": 2,
+        "T2": 0,
+        "T3": 5,
+        "T4": 2
+      },
+      "ext_vision_cos_dist": 0.353625,
+      "vision_cos_dist": 0.148876,
+      "proj_cos_dist": 0.392289,
+      "openloop_mae_6d": 0.039678
+    },
+    {
+      "pose": "yaw_p90",
+      "yaw_deg": 90.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 8,
+      "n": 20,
+      "rate": 0.4,
+      "tasks": {
+        "T1": 1,
+        "T2": 0,
+        "T3": 5,
+        "T4": 2
+      },
+      "ext_vision_cos_dist": 0.36947,
+      "vision_cos_dist": 0.160516,
+      "proj_cos_dist": 0.386243,
+      "openloop_mae_6d": 0.042015
+    },
+    {
+      "pose": "yaw_m90",
+      "yaw_deg": -90.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 6,
+      "n": 20,
+      "rate": 0.3,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 3,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.371869,
+      "vision_cos_dist": 0.158977,
+      "proj_cos_dist": 0.425518,
+      "openloop_mae_6d": 0.044304
+    },
+    {
+      "pose": "yaw_p135",
+      "yaw_deg": 135.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 7,
+      "n": 20,
+      "rate": 0.35,
+      "tasks": {
+        "T1": 1,
+        "T2": 0,
+        "T3": 5,
+        "T4": 1
+      },
+      "ext_vision_cos_dist": 0.386712,
+      "vision_cos_dist": 0.168188,
+      "proj_cos_dist": 0.424668,
+      "openloop_mae_6d": 0.047753
+    },
+    {
+      "pose": "yaw_180",
+      "yaw_deg": 180.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 6,
+      "n": 20,
+      "rate": 0.3,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 3,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.410883,
+      "vision_cos_dist": 0.177534,
+      "proj_cos_dist": 0.540487,
+      "openloop_mae_6d": 0.048246
+    },
+    {
+      "pose": "comp_p45_up",
+      "yaw_deg": 45.0,
+      "pitch_deg": 20.0,
+      "dist_scale": 0.85,
+      "ext_only": false,
+      "successes": 4,
+      "n": 20,
+      "rate": 0.2,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 4,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.363777,
+      "vision_cos_dist": 0.156619,
+      "proj_cos_dist": 0.437157,
+      "openloop_mae_6d": 0.041361
+    },
+    {
+      "pose": "comp_m45_dn",
+      "yaw_deg": -45.0,
+      "pitch_deg": -12.0,
+      "dist_scale": 1.2,
+      "ext_only": false,
+      "successes": 5,
+      "n": 20,
+      "rate": 0.25,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 5,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.332434,
+      "vision_cos_dist": 0.141067,
+      "proj_cos_dist": 0.369144,
+      "openloop_mae_6d": 0.044915
+    },
+    {
+      "pose": "comp_p75_up",
+      "yaw_deg": 75.0,
+      "pitch_deg": 18.0,
+      "dist_scale": 1.15,
+      "ext_only": false,
+      "successes": 7,
+      "n": 20,
+      "rate": 0.35,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 4,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.372178,
+      "vision_cos_dist": 0.157417,
+      "proj_cos_dist": 0.434044,
+      "openloop_mae_6d": 0.043013
+    },
+    {
+      "pose": "comp_m75_dn",
+      "yaw_deg": -75.0,
+      "pitch_deg": 12.0,
+      "dist_scale": 0.85,
+      "ext_only": false,
+      "successes": 7,
+      "n": 20,
+      "rate": 0.35,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 4,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.390037,
+      "vision_cos_dist": 0.164391,
+      "proj_cos_dist": 0.437473,
+      "openloop_mae_6d": 0.040946
+    },
+    {
+      "pose": "comp_p120_up",
+      "yaw_deg": 120.0,
+      "pitch_deg": 15.0,
+      "dist_scale": 0.9,
+      "ext_only": false,
+      "successes": 5,
+      "n": 20,
+      "rate": 0.25,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 5,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.386364,
+      "vision_cos_dist": 0.163901,
+      "proj_cos_dist": 0.431246,
+      "openloop_mae_6d": 0.040932
+    },
+    {
+      "pose": "ext_0",
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": true,
+      "successes": 0,
+      "n": 20,
+      "rate": 0.0,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.0,
+      "vision_cos_dist": 0.262799,
+      "proj_cos_dist": -0.0,
+      "openloop_mae_6d": 0.136162
+    },
+    {
+      "pose": "ext_p30",
+      "yaw_deg": 30.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": true,
+      "successes": 0,
+      "n": 20,
+      "rate": 0.0,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.306771,
+      "vision_cos_dist": 0.410191,
+      "proj_cos_dist": 0.35503,
+      "openloop_mae_6d": 0.154109
+    },
+    {
+      "pose": "ext_p60",
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": true,
+      "successes": 0,
+      "n": 20,
+      "rate": 0.0,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.362507,
+      "vision_cos_dist": 0.4364,
+      "proj_cos_dist": 0.415978,
+      "openloop_mae_6d": 0.136996
+    },
+    {
+      "pose": "ext_p90",
+      "yaw_deg": 90.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": true,
+      "successes": 1,
+      "n": 20,
+      "rate": 0.05,
+      "tasks": {
+        "T1": 1,
+        "T2": 0,
+        "T3": 0,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.36947,
+      "vision_cos_dist": 0.439422,
+      "proj_cos_dist": 0.386243,
+      "openloop_mae_6d": 0.148449
+    },
+    {
+      "pose": "ext_m90",
+      "yaw_deg": -90.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": true,
+      "successes": 0,
+      "n": 20,
+      "rate": 0.0,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.371869,
+      "vision_cos_dist": 0.440907,
+      "proj_cos_dist": 0.425518,
+      "openloop_mae_6d": 0.143699
+    }
+  ],
+  "probe_diagnostics": {
+    "pearson_r_vis_cos_vs_rate": -0.834,
+    "pearson_r_proj_cos_vs_rate": -0.2829,
+    "pearson_r_mae6d_vs_rate": -0.8352,
+    "auroc_vis_cos_fail_lt50": 1.0,
+    "auroc_proj_cos_fail_lt50": 0.9722,
+    "auroc_mae6d_fail_lt50": 1.0
+  },
+  "selected_views": [
+    {
+      "view_id": "V1",
+      "pose": "yaw_p60",
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 3,
+      "n": 20,
+      "rate": 0.15,
+      "tasks": {
+        "T1": 1,
+        "T2": 0,
+        "T3": 2,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.362507,
+      "vision_cos_dist": 0.155716,
+      "proj_cos_dist": 0.415978,
+      "openloop_mae_6d": 0.045159
+    },
+    {
+      "view_id": "V2",
+      "pose": "yaw_m90",
+      "yaw_deg": -90.0,
+      "pitch_deg": 0.0,
+      "dist_scale": 1.0,
+      "ext_only": false,
+      "successes": 6,
+      "n": 20,
+      "rate": 0.3,
+      "tasks": {
+        "T1": 3,
+        "T2": 0,
+        "T3": 3,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.371869,
+      "vision_cos_dist": 0.158977,
+      "proj_cos_dist": 0.425518,
+      "openloop_mae_6d": 0.044304
+    },
+    {
+      "view_id": "V3",
+      "pose": "comp_p45_up",
+      "yaw_deg": 45.0,
+      "pitch_deg": 20.0,
+      "dist_scale": 0.85,
+      "ext_only": false,
+      "successes": 4,
+      "n": 20,
+      "rate": 0.2,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 4,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.363777,
+      "vision_cos_dist": 0.156619,
+      "proj_cos_dist": 0.437157,
+      "openloop_mae_6d": 0.041361
+    },
+    {
+      "view_id": "V4",
+      "pose": "comp_m45_dn",
+      "yaw_deg": -45.0,
+      "pitch_deg": -12.0,
+      "dist_scale": 1.2,
+      "ext_only": false,
+      "successes": 5,
+      "n": 20,
+      "rate": 0.25,
+      "tasks": {
+        "T1": 0,
+        "T2": 0,
+        "T3": 5,
+        "T4": 0
+      },
+      "ext_vision_cos_dist": 0.332434,
+      "vision_cos_dist": 0.141067,
+      "proj_cos_dist": 0.369144,
+      "openloop_mae_6d": 0.044915
+    }
+  ]
+}

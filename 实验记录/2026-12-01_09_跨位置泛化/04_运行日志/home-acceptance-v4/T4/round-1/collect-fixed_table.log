@@ -1,0 +1,86 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 06:29:06.790612: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 06:29:06.817137: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 06:29:06.817383: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 06:29:06.818305: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 06:29:06.823207: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 06:29:07.592607: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4/config.json.back.20261202_062922
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/repaired-experts/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+T4 fixed_table seed=65200 recovered bottle_recoverable_approach policy=117 teacher=151 saved=1/40
+T4 fixed_table seed=65201 no_handoff - policy=300 teacher=0 saved=1/40
+T4 fixed_table seed=65202 no_handoff - policy=300 teacher=0 saved=1/40
+T4 fixed_table seed=65203 no_handoff - policy=300 teacher=0 saved=1/40
+T4 fixed_table seed=65204 no_handoff - policy=300 teacher=0 saved=1/40
+T4 fixed_table seed=65205 recovered bottle_early_approach policy=99 teacher=151 saved=2/40
+T4 fixed_table seed=65206 recovered bottle_pre_close policy=113 teacher=151 saved=3/40
+T4 fixed_table seed=65207 recovered bottle_early_approach policy=105 teacher=151 saved=4/40
+T4 fixed_table seed=65208 recovered bottle_early_approach policy=100 teacher=151 saved=5/40
+T4 fixed_table seed=65209 recovered bottle_early_approach policy=85 teacher=151 saved=6/40
+T4 fixed_table seed=65210 recovered bottle_early_pre_close policy=108 teacher=151 saved=7/40
+T4 fixed_table seed=65211 teacher_failed bottle_early_pre_close policy=107 teacher=193 saved=7/40
+T4 fixed_table seed=65212 teacher_failed bottle_early_approach policy=109 teacher=193 saved=7/40
+T4 fixed_table seed=65213 recovered bottle_early_approach policy=104 teacher=151 saved=8/40
+T4 fixed_table seed=65214 recovered bottle_early_approach policy=95 teacher=151 saved=9/40
+T4 fixed_table seed=65215 recovered bottle_early_approach policy=91 teacher=151 saved=10/40
+T4 fixed_table seed=65216 recovered bottle_recoverable_approach policy=120 teacher=151 saved=11/40
+T4 fixed_table seed=65217 recovered bottle_recoverable_approach policy=99 teacher=151 saved=12/40
+T4 fixed_table seed=65218 recovered bottle_early_approach policy=98 teacher=151 saved=13/40
+T4 fixed_table seed=65219 recovered bottle_early_approach policy=89 teacher=151 saved=14/40
+T4 fixed_table seed=65220 recovered bottle_early_approach policy=86 teacher=151 saved=15/40
+T4 fixed_table seed=65221 recovered bottle_early_approach policy=92 teacher=151 saved=16/40
+T4 fixed_table seed=65222 recovered bottle_early_approach policy=104 teacher=151 saved=17/40
+T4 fixed_table seed=65223 recovered bottle_early_approach policy=99 teacher=151 saved=18/40
+T4 fixed_table seed=65224 recovered bottle_recoverable_approach policy=114 teacher=151 saved=19/40
+T4 fixed_table seed=65225 recovered bottle_recoverable_approach policy=107 teacher=151 saved=20/40
+T4 fixed_table seed=65226 recovered bottle_early_approach policy=81 teacher=151 saved=21/40
+T4 fixed_table seed=65227 no_handoff - policy=300 teacher=0 saved=21/40
+T4 fixed_table seed=65228 recovered bottle_recoverable_approach policy=99 teacher=151 saved=22/40
+T4 fixed_table seed=65229 recovered bottle_recoverable_approach policy=135 teacher=151 saved=23/40
+T4 fixed_table seed=65230 recovered bottle_pre_close policy=105 teacher=151 saved=24/40
+T4 fixed_table seed=65231 recovered bottle_early_approach policy=99 teacher=151 saved=25/40
+T4 fixed_table seed=65232 recovered bottle_recoverable_approach policy=111 teacher=151 saved=26/40
+T4 fixed_table seed=65233 recovered bottle_early_approach policy=103 teacher=151 saved=27/40
+T4 fixed_table seed=65234 recovered bottle_early_approach policy=111 teacher=150 saved=28/40
+T4 fixed_table seed=65235 no_handoff - policy=300 teacher=0 saved=28/40
+T4 fixed_table seed=65236 recovered bottle_early_approach policy=100 teacher=151 saved=29/40
+T4 fixed_table seed=65237 recovered bottle_early_approach policy=102 teacher=151 saved=30/40
+T4 fixed_table seed=65238 recovered bottle_early_approach policy=89 teacher=151 saved=31/40
+T4 fixed_table seed=65239 recovered bottle_early_approach policy=93 teacher=151 saved=32/40
+T4 fixed_table seed=65240 recovered bottle_pre_close policy=109 teacher=151 saved=33/40
+T4 fixed_table seed=65241 recovered bottle_early_approach policy=107 teacher=151 saved=34/40
+T4 fixed_table seed=65242 recovered bottle_early_approach policy=87 teacher=151 saved=35/40
+T4 fixed_table seed=65243 teacher_failed bottle_early_approach policy=104 teacher=193 saved=35/40
+T4 fixed_table seed=65244 recovered bottle_early_approach policy=92 teacher=151 saved=36/40
+T4 fixed_table seed=65245 recovered bottle_recoverable_approach policy=140 teacher=151 saved=37/40
+T4 fixed_table seed=65246 recovered bottle_early_approach policy=103 teacher=151 saved=38/40
+T4 fixed_table seed=65247 no_handoff - policy=300 teacher=0 saved=38/40
+T4 fixed_table seed=65248 recovered bottle_early_pre_close policy=102 teacher=151 saved=39/40
+T4 fixed_table seed=65249 teacher_failed bottle_early_pre_close policy=100 teacher=193 saved=39/40
+T4 fixed_table seed=65250 recovered bottle_early_approach policy=91 teacher=151 saved=40/40
+Saved 40/40 corrections after 51 attempts in /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v4/T4/round-1/fixed_table

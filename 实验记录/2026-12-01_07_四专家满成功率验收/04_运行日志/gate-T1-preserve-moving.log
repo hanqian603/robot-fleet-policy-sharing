@@ -1,0 +1,74 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-01 10:07:55.885672: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 10:07:55.914952: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-01 10:07:55.915206: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-01 10:07:55.915991: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-01 10:07:55.920090: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 10:07:56.665866: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/expert-qualification-20261201/specialists-preserve-moving/T1/config.json.back.20261201_100813
+Updated config.json at: /workspace/outputs/expert-qualification-20261201/specialists-preserve-moving/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61300 f7ccbd087daeb3c7f0bf92c3d2dd8cdb4414d5d40582432401bc4f53aefe641f 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61301 7afab32d65be1588d0e84d0f4d2d436a86b974092fc7b84a2b6f620d6fa558ac 1 121
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61302 8a52b6fad0d53cfdb3f2cffb1bc3d9683402b21bd6a7eb1a9e4674f314a8000e 1 134
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61303 653fb7c24c4bac101686ce370710cffc58ea4572b0187556a367875a747124b0 1 120
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61304 450c041721fc62f3cd9435fb1f996646dccd8ef1e07c09ccbcd0e3e6a4acfdc3 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61305 634e6f278cb8ffb956fc2e7f5dad34371ee30c7742c2fbc5468de9ebefa908fb 1 119
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61306 eb3ef9594c1ba6da138616add2e3bb154d0b2c05dd69e4ea2d1ef0d965d3a1fc 1 254
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61307 faadd473275dbf316eb28b93cb7defcce557a20e544dfecae430a40b57cb0942 1 135
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61308 b756f66d0ef46b257f523c616a80e86b6e584ed861b67062d2ef6f7b1567e96a 1 252
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61309 92a2fc6bff111f9a852e99a5281a64cb38028f3dc7836a662385ac22eb309197 1 130
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61310 3020a0b62d750689dbbea4c315a41beb9c82f11150c169943478919f05ad97fb 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61311 2e0e3d20ff90252514c183874d781a943b1010bb55bc47f95ec1a5bc3b114036 1 110
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61312 f210e6cf52a487c24bed99dcbe0a17450a5da80f2ff4ed381ff1d539fa66682a 1 119
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61313 a738bf80740af615af2558c253a0d8a833c14e7d6c78051c7352265326c3dbae 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61314 f99ce91aeedc2dd16d68a420ee8541c0f9886828f99fadce6186a533a08de237 1 120
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61315 b9e94a47c3e8c6ea0ce6f9f0f66086759c47fe9f7d51e716252655fc95f97bbd 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61316 24f95d0f8d7c06c86b2ba10f2849e1ee6f3773943703db0b1ed8328c0743a506 1 166
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61317 8fb5f2ef8ed7448d262200fb87dc6af253eade239ffecb4409703c905d31ce41 1 121
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61318 61cc52122099c10fa024da56064794e55af7200d4903a28d1ed24e82e6bf279f 1 110
+1 open_the_middle_drawer_of_the_cabinet 1 moving_table specialist   61319 c4e40f724d79b62eeaa8bb2f09758fc1166aa90c1e07884e86a7b34f09092ffc 1 118
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61300 587fddc69332c3dc1724f6144e341ee57e107c9796f6fc09c6ae2bcfdf65184f 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61301 8161f7071e3344def4a506700a030841123d371b0d78038d1c0d702bea4f26fd 1 154
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61302 d158416438f6424c57fd9e724347aef95b0015d45de6eccd065c43830640d022 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61303 2e9e38ba1e0586df0dc5538def22b2c4e7cceb32d41a959cb0bed1e6f7219c82 1 208
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61304 4b3ed11f7bc442f6257c02ff6431754852585e48bf215e3a88eb2f8dee1bb2e2 1 135
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61305 38e29ff643a5ba6c69a79c596087db6a64ce608974cfb715dfe9eb55be8a2f21 1 155
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61306 15190e74fddf5b9b7ac55f6e43daeeb79d42988cae58c3fea6b6204458aa690e 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61307 2a7ba4256c7342078a406443626015fa2dcda638d781d2594063434bd37dacd0 1 119
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61308 83a0928d69d8cab41a6bb0fcf95c0b3e799377baf7e7b6c9aa84cfe688909a10 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61309 12c5e81f3979e189e4bc4ff7909cacd64b6e7493bee9559107fb83f1342e9f33 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61310 a9acbf508d8b58e3f9ab5af6bb34aa591496a334f0c1796a6db97b415047b5e8 1 136
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61311 bfb0cf1c6a827152893baddc0f89eb9362b5ff991cb26c5e9e6465894fae2868 1 128
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61312 1f6fdda0b7df76373d9a9f9d38d0c27b571097560abac10ce5d0a712d506d7ab 1 124
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61313 3307ae46e915c9b277999fcdede97112735552ae59bf40b443fc93a782c70cf2 1 137
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61314 a0967991a585c55ca18a87d39587ce28462f2997cab77c2f8ff88968da4b9fbb 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61315 847f29086efb3791258c79ed103e836b9b917fabc42104398c316b873221bd2e 1 118
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61316 dbdaf48ccb9b5baea9625133f747fa15d874991c66151e0b4c002af6912bbd55 1 121
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61317 57cb44627e0962829860f450e2e37e3c3d02ab31da5b115931a11489166df589 0 300
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61318 6fcef0185b4fd880fabd94114bb5ec6c6d80ff399e3c2ef54d6a9c3f2a650bd3 1 121
+1 open_the_middle_drawer_of_the_cabinet 1 fixed_table specialist   61319 5c53c3358cef7d7e2e5661c99b0d7f0defb91cafdc7b6691021fc5e57323a2a1 1 137

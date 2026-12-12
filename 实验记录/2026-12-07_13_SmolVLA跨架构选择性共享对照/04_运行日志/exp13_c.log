@@ -1,0 +1,53 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 7870.72it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 8415.87it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 8545.54it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 8210.79it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+[PARITY] T1: mae=0.000669 max=0.002826 flips=0
+[PARITY] T2: mae=0.000615 max=0.004805 flips=0
+[PARITY] T3: mae=0.000981 max=0.010423 flips=0
+[PARITY] T4: mae=0.000329 max=0.001802 flips=0
+Selective static VRAM (4 policies, bf16): 1.4626 GiB
+[SERVING] Selective B= 1:   8.85 c/s | P50=112.85 ms | P95=113.50 ms | peak=2.345 GiB
+[SERVING] Selective B= 2:   9.42 c/s | P50=212.07 ms | P95=215.37 ms | peak=2.371 GiB
+[SERVING] Selective B= 4:   9.74 c/s | P50=409.91 ms | P95=415.24 ms | peak=2.424 GiB
+[SERVING] Selective B= 8:  18.58 c/s | P50=429.90 ms | P95=435.24 ms | peak=2.530 GiB
+[SERVING] Selective B=16:  33.09 c/s | P50=485.05 ms | P95=490.55 ms | peak=2.743 GiB
+ONBOARDING: {
+  "steady_b4_p95_ms": 421.83,
+  "register_only_ms": 51.52,
+  "first_service_b4_ms": 415.41,
+  "register_to_first_service_ms": 466.98,
+  "dropped_requests": 0
+}
+Independent-4 static VRAM (4 policies, bf16): 3.4402 GiB
+[SERVING] Indep-Seq B= 1:   8.89 c/s | P50=112.27 ms | P95=114.91 ms | peak=3.474 GiB
+[SERVING] Indep-Seq B= 2:   8.92 c/s | P50=223.81 ms | P95=227.14 ms | peak=3.480 GiB
+[SERVING] Indep-Seq B= 4:   8.91 c/s | P50=447.65 ms | P95=454.15 ms | peak=3.491 GiB
+[SERVING] Indep-Seq B= 8:  17.11 c/s | P50=466.85 ms | P95=472.31 ms | peak=3.540 GiB
+[SERVING] Indep-Seq B=16:  32.13 c/s | P50=497.63 ms | P95=501.85 ms | peak=3.640 GiB
+[SCALING] Independent K= 1: static=0.8667 GiB, peak=0.8944 GiB
+[SCALING] Independent K= 2: static=1.7245 GiB, peak=1.7523 GiB
+[SCALING] Independent K= 4: static=3.4402 GiB, peak=3.4680 GiB
+[SCALING] Independent K= 8: static=6.8716 GiB, peak=6.8994 GiB
+[SCALING] Independent K=16: static=13.7344 GiB, peak=13.7622 GiB
+[SCALING] Independent K=32: static=27.4601 GiB, peak=27.4878 GiB
+[SCALING] Selective   K= 1: static=0.8909 GiB, peak=0.9734 GiB
+[SCALING] Selective   K= 2: static=1.0816 GiB, peak=1.1641 GiB
+[SCALING] Selective   K= 4: static=1.4633 GiB, peak=1.5458 GiB
+[SCALING] Selective   K= 8: static=2.2268 GiB, peak=2.3093 GiB
+[SCALING] Selective   K=16: static=3.7553 GiB, peak=3.8378 GiB
+[SCALING] Selective   K=32: static=6.8128 GiB, peak=6.8953 GiB
+DONE EXP13_C

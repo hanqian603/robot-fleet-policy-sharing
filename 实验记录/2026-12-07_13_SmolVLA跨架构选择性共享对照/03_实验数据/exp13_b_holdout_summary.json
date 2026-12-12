@@ -1,0 +1,130 @@
+{
+  "elapsed_s": 3102.5204384326935,
+  "selective_best_cut": "vlm_only",
+  "sha_verified_pairs": 80,
+  "arms": {
+    "independent": {
+      "successes": 63,
+      "n": 80,
+      "rate": 0.7875,
+      "wilson_95": [
+        0.6858,
+        0.8629
+      ],
+      "private_mib_bf16": 858.395,
+      "fleet4_gib_bf16": 3.3531,
+      "sharing_ratio": 0.0,
+      "paired_vs_ind": {
+        "both": 63,
+        "only_ind": 0,
+        "only_arm": 0,
+        "neither": 17,
+        "mcnemar_p": 1.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 14,
+          "n": 20,
+          "rate": 0.7
+        },
+        "T2": {
+          "successes": 16,
+          "n": 20,
+          "rate": 0.8
+        },
+        "T3": {
+          "successes": 16,
+          "n": 20,
+          "rate": 0.8
+        },
+        "T4": {
+          "successes": 17,
+          "n": 20,
+          "rate": 0.85
+        }
+      }
+    },
+    "vlm_only": {
+      "successes": 67,
+      "n": 80,
+      "rate": 0.8375,
+      "wilson_95": [
+        0.7416,
+        0.9025
+      ],
+      "private_mib_bf16": 190.5079,
+      "fleet4_gib_bf16": 1.3964,
+      "sharing_ratio": 0.5835,
+      "paired_vs_ind": {
+        "both": 61,
+        "only_ind": 2,
+        "only_arm": 6,
+        "neither": 11,
+        "mcnemar_p": 0.2891
+      },
+      "tasks": {
+        "T1": {
+          "successes": 15,
+          "n": 20,
+          "rate": 0.75
+        },
+        "T2": {
+          "successes": 17,
+          "n": 20,
+          "rate": 0.85
+        },
+        "T3": {
+          "successes": 18,
+          "n": 20,
+          "rate": 0.9
+        },
+        "T4": {
+          "successes": 17,
+          "n": 20,
+          "rate": 0.85
+        }
+      }
+    },
+    "full_mean": {
+      "successes": 8,
+      "n": 80,
+      "rate": 0.1,
+      "wilson_95": [
+        0.0515,
+        0.1851
+      ],
+      "private_mib_bf16": 0.0,
+      "fleet4_gib_bf16": 0.8383,
+      "sharing_ratio": 0.75,
+      "paired_vs_ind": {
+        "both": 8,
+        "only_ind": 55,
+        "only_arm": 0,
+        "neither": 17,
+        "mcnemar_p": 0.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 0,
+          "n": 20,
+          "rate": 0.0
+        },
+        "T2": {
+          "successes": 0,
+          "n": 20,
+          "rate": 0.0
+        },
+        "T3": {
+          "successes": 8,
+          "n": 20,
+          "rate": 0.4
+        },
+        "T4": {
+          "successes": 0,
+          "n": 20,
+          "rate": 0.0
+        }
+      }
+    }
+  }
+}

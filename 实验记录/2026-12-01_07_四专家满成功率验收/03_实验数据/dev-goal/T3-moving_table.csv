@@ -1,0 +1,5 @@
+task,name,station,layout,mode,state_index,state_sha256,reset_seed,success,steps
+3,put_the_bowl_on_the_plate,3,moving_table,goal,0,66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd,7,1,81
+3,put_the_bowl_on_the_plate,3,moving_table,goal,1,458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb,7,1,78
+3,put_the_bowl_on_the_plate,3,moving_table,goal,10,a26cb5d4dff6064642d5b4eef1ecfa5e44882500e12f5b00f3d81b06622a99f2,7,1,76
+3,put_the_bowl_on_the_plate,3,moving_table,goal,11,fd93f9a6c46870ebdc220001df42a4ced931aeab9c374e46dfcfe89149cb7506,7,1,81

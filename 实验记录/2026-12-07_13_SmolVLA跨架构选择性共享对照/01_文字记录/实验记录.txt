@@ -1,0 +1,45 @@
+实验 13：SmolVLA 跨架构选择性共享对照实验（2026-12-07）
+
+一、实验目的
+验证实验 11–12 在 MergeVLA（OpenVLA-OFT：Qwen2.5-0.5B + SigLIP/DINOv2 + 24 块 MLPResNet L1 单步回归动作头，1.41B 参数）上建立的“零重训选择性模块共享”科学结论与多策略并发服务特性，是否能泛化至结构与动作生成范式完全不同的 VLA 架构：SmolVLA（SmolVLM2-500M 12 层视觉 + 16 层文本 + 16 层交叉注意力流匹配 Transformer 动作专家 lm_expert，10 步 Euler 积分，450.0M 参数）。
+
+二、实验配置与严格数据划分
+- 硬件环境：工作站 RTX 5880 Ada GPU 1（独立运行环境，无跨卡干扰）；
+- 基础模型：lerobot/smolvla_libero（commit a24f1f380461b665158d52acd140152c79e8b36d）；
+- 对齐任务：LIBERO-Goal 与 MergeVLA 完全一致的 4 个核心任务：
+  T1 (id=0): open the middle drawer of the cabinet
+  T2 (id=5): push the plate to the front of the stove
+  T3 (id=8): put the bowl on the plate
+  T4 (id=9): put the wine bottle on the rack
+- 严格互斥的初始状态划分（50 个官方 LIBERO 初始状态）：
+  Holdout 留出集: init_id 0..19（20 种子 × 4 任务 = 80 回合/组，验证 exact initial_state_sha256 配对）；
+  Dev 验证集: init_id 20..29（10 种子 × 4 任务 = 40 回合/切点）；
+  Calib 标定集: init_id 30..33（每任务 4 条完整闭环轨迹，用于固定噪声 x_0 开环探针）；
+  Train 训练集: init_id 34..49（每任务采集 16 条成功示教，1,288–2,213 步）。
+
+三、主要实验结果（全部已验证 exit=0）
+1. 13-0 零样本基线与 13-A 四专家全模型微调：
+   - Base 零样本 Dev（init_id 20..29）：T1 9/10, T2 6/10, T3 8/10, T4 3/10，合计 26/40 (65.0%)；
+   - 全参数微调（400 步，lr_VLM=3e-5, lr_expert=1e-4）：独立微调后 Dev 升至 29/40 (72.5%)（T1 6/10, T2 8/10, T3 9/10, T4 6/10），显著改善 T2/T4，并在 VLM（rel_F 0.054–0.063%）、lm_expert（1.52–1.78%）与 action_out_proj（0.56–0.65%）产生真实权重分化。
+
+2. 13-B 权重漂移 vs. 功能敏感性、逐层相变扫描与 20 种子留出验证：
+   - 31 模块单模块替换审计：全模块 rel_F 与开环 6D MAE 呈粗尺度正相关（r=0.6531, rho=0.6423），但在动作专家内部排序迅速退化（21 组 expert 模块 Spearman rho=0.3649），例如 lm_expert_layer_14 漂移小于 layer_4（1.16% vs. 1.40%）却造成 2.96x 更大 6D MAE（0.00447 vs. 0.00151），再次验证“权重漂移不能替代功能探针”。
+   - 跨架构相变形态对比（360 个 Dev 配对回合）：
+     * 与 MergeVLA 共享 VLM + 前 20/24 MLPResNet 后在 ln2+fc2 骤降崩溃（92.5% -> 0.0%）不同，SmolVLA 仅共享完整 VLM（350.17M = 77.8% 参数）时 Dev 成功率由 72.5% 反而提升至 80.0%（32/40），而一旦将平均推进至流匹配 lm_expert 浅层（vlm_exp_0_3），接触敏感任务 T2 即从 8/10 跌至 1/10（62.5%），并随层深单调侵蚀至 45.0% (0_11) -> 25.0% (0_13) -> 12.5% (0_15) -> 15.0% (full_mean)。原因在于 10 步 Euler 积分在每步重复调用 lm_expert 并与 VLM KV 缓存交叉注意，微小的专家层参数误差会在深度与积分步两个维度上累积放大。
+   - 20 种子严格配对留出集（240 回合，80 对 SHA-256 全部校验）：
+     * Independent Specialists: 63/80 (78.75%, CI [68.58, 86.29]%), 4 机静态显存 3.35 GiB（单任务 858.4 MiB）；
+     * Selective (VLM-Shared):   67/80 (83.75%, CI [74.16, 90.25]%, +5.00 pp), 4 机 1.40 GiB（-58.35%，单任务私有 190.5 MiB），4 个任务均持平或优于独立专家（T1 15/20, T2 17/20, T3 18/20, T4 17/20）；
+     * Full-Mean (All Shared):  8/80 (10.00%, p < 1e-4; T1/T2/T4 均为 0/20)。
+
+3. 13-C 单卡混合批推理、延迟分解与 K=1..32 集群扩展：
+   - 数值等价门控（B=4 混合 vs. 4×B=1）：motion_mae 0.00033–0.00098，夹爪符号翻转 0 次；
+   - 推理算力结构揭示新机理：在 B=4 下，SmolVLA 共享的 VLM Prefill 仅占 26.06 ms（6.27%），而私有的 10 步 lm_expert 流匹配去噪耗时 389.30 ms（93.73%）。因此 VLM-Shared Mixed 带来温和吞吐收益（+9.3%，9.74 vs. 8.91 chunks/s；P95 从 454.1 降至 415.2 ms），但 B=16 仍可达 33.09 chunks/s（峰值仅 2.74 GiB）；
+   - 单卡多策略显存扩展（严格 <0.05 GiB 清空校验）：K=32 常驻策略静态显存由 27.46 GiB 降至 6.81 GiB（-75.19%，增量 +190.9 MiB/策略），运行中第 5 策略热注册仅 51.52 ms（首块服务 466.98 ms，0 丢包）。
+
+四、文件结构与核心产物
+- 01_文字记录/论文阶段总结/cross_arch_selective_sharing_smolvla.pdf：4 页 IEEE 双栏跨架构对照论文总结；
+- 02_图片与回放/：4 张出版级对比图表（PNG/PDF）及 T1–T4 留出闭环关键帧（rollout_frames/）；
+- 03_实验数据/：exp13_0/a/b/c 全部原始 CSV 与 JSON；
+- 04_运行日志/：全部脚本运行日志、.exit=0 状态文件；
+- 05_复现材料/：全部远端实验 Python 脚本（scripts/）与本地论文及自动作图代码（make_artifacts.py + data/ + .tex）；
+- 06_原始归档/：exp13_smolvla_control_raw.tar.gz。

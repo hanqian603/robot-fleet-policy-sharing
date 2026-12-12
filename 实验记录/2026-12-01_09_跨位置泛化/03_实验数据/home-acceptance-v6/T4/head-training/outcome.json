@@ -1,0 +1,33 @@
+{
+  "task": 4,
+  "candidates": [
+    {
+      "step": 160,
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/head-training/head-160/checkpoint/T4",
+      "screen": {
+        "moving_table": 6,
+        "fixed_table": 0
+      },
+      "development": null
+    },
+    {
+      "step": 400,
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/head-training/head-400/checkpoint/T4",
+      "screen": {
+        "moving_table": 6,
+        "fixed_table": 0
+      },
+      "development": null
+    },
+    {
+      "step": 720,
+      "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/head-training/head-720/checkpoint/T4",
+      "screen": {
+        "moving_table": 5,
+        "fixed_table": 0
+      },
+      "development": null
+    }
+  ],
+  "status": "development_below_gate"
+}

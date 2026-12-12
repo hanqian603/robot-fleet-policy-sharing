@@ -1,0 +1,57 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+2026-12-03 15:42:46.072217: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 15:42:46.095191: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 15:42:46.095318: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 15:42:46.096133: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 15:42:46.099884: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 15:42:46.973822: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74072, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74073, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74074, "success": 1, "steps": 182}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74075, "success": 1, "steps": 182}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74076, "success": 1, "steps": 182}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74077, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74078, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74079, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74080, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74081, "success": 1, "steps": 182}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74082, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74083, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74084, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74085, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74086, "success": 1, "steps": 181}
+{"task": 3, "layout": "moving_table", "teacher": "script", "offset_cm": 6, "seed": 74087, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74072, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74073, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74074, "success": 1, "steps": 182}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74075, "success": 1, "steps": 182}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74076, "success": 1, "steps": 182}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74077, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74078, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74079, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74080, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74081, "success": 1, "steps": 182}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74082, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74083, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74084, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74085, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74086, "success": 1, "steps": 181}
+{"task": 3, "layout": "fixed_table", "teacher": "script", "offset_cm": 6, "seed": 74087, "success": 1, "steps": 181}

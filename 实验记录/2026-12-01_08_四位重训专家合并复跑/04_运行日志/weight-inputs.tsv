@@ -1,0 +1,7 @@
+staged_path	source_path
+checkpoint-links/Pretrained-VLM	/data/user2/mergevla/outputs/four-stations-updated-expert-20261201/checkpoint-links/Pretrained-VLM
+experts/dual/T1	/data/user2/mergevla/outputs/expert-qualification-20261201/specialists-preserve-moving/T1
+experts/dual/T2	/data/user2/mergevla/outputs/expert-qualification-20261201/specialists/T2
+experts/dual/T3	/data/user2/mergevla/outputs/expert-qualification-20261201/specialists-policy/T3
+experts/dual/T4	/data/user2/mergevla/outputs/expert-qualification-20261201/specialists-mixed-t4/T4
+fusion/wrist/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL	/data/user2/mergevla/outputs/four-stations-updated-expert-20261201/fusion/wrist/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL

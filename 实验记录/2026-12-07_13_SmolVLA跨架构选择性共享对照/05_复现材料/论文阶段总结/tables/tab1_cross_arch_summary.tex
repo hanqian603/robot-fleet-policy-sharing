@@ -1,0 +1,17 @@
+\begin{tabular}{lcc}
+\hline
+\textbf{Architectural Property / Result} & \textbf{MergeVLA (OpenVLA-OFT)} & \textbf{SmolVLA (Control)} \\
+\hline
+VLM Backbone & Qwen2.5-0.5B + SigLIP/DINOv2 & SmolVLM2-500M (12V + 16T) \\
+Action Head Architecture & 24-block MLPResNet (L1, 1-step) & 16-layer Cross-Attn Flow Expert (10 Euler) \\
+Total Parameters (per expert) & 1.41B (2.63 GiB bf16) & 450.0M (0.84 GiB bf16) \\
+Drift vs. Sensitivity Correlation & $r = -0.15$ (decoupled) & All $r = 0.65$; Expert $\rho = 0.36$ \\
+Lossless Shared Boundary & VLM + MLP Blocks 0--19 & Full VLM (Vision + Conn. + Text) \\
+Per-Task Private Footprint & 50.6 MiB (3.6\%) & 190.5 MiB (22.2\%) \\
+4-Task Static Storage (Ind $\to$ Sel) & 10.53 $\to$ 2.78 GiB ($-$73.6\%) & 3.35 $\to$ 1.40 GiB ($-$58.4\%) \\
+Holdout Success (Ind $\to$ Sel) & 88.75\% $\to$ 92.50\% ($+$3.75 pp) & 78.75\% $\to$ 83.75\% ($+$5.00 pp) \\
+Full-Mean Merging Failure & 0.00\% (abrupt terminal cliff) & 10.00\% (gradual expert erosion) \\
+$B=4$ Mixed Throughput (vs. Ind-Seq) & 39.28 vs. 23.54 c/s ($1.67\times$) & 9.74 vs. 8.91 c/s ($1.09\times$) \\
+$K=32$ Resident Static VRAM (bf16) & 4.20 GiB (Ind OOM @ $K=16$) & 6.81 vs. 27.46 GiB ($-$75.2\%) \\
+\hline
+\end{tabular}

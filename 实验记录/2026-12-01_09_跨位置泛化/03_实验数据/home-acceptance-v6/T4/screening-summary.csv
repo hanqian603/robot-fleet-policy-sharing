@@ -1,0 +1,7 @@
+training,step,moving_successes,fixed_successes,trials_per_layout
+consistent-teacher,160,1,0,6
+consistent-teacher,400,2,0,6
+consistent-teacher,720,4,0,6
+head-training,160,6,0,6
+head-training,400,6,0,6
+head-training,720,5,0,6

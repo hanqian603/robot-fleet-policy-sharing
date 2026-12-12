@@ -1,0 +1,11 @@
+Four-station MergeVLA follow-up
+
+In this directory, run:
+
+  python make_artifacts.py
+  tectonic four_station_mergevla_update.tex
+
+Matplotlib creates the figure and both LaTeX tables. The IEEE conference
+class and references are carried over from the earlier pilot manuscript.
+The two CSV inputs are exact copies of the recorded 384 paired rollouts
+and the summary of the 360 separate holdout runs.

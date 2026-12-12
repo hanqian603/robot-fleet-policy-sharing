@@ -1,0 +1,28 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+1 moving_table 0 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+1 moving_table 1 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+1 fixed_table 0 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+1 fixed_table 1 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+2 moving_table 0 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+2 moving_table 1 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+2 fixed_table 0 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+2 fixed_table 1 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+3 moving_table 0 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+3 moving_table 1 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+3 fixed_table 0 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+3 fixed_table 1 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+4 moving_table 0 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+4 moving_table 1 e36cc3d4a1b81d3c08a35a9f0a6e968bf0e3d0ac7fc55e07858d80da0e08f84c unresolved_timeout
+4 fixed_table 0 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+4 fixed_table 1 fd8ae2f5cd0e21a596e4475c5cf1a223b8fdbcaf6b87ce47c0f8c2577d9e6294 unresolved_timeout
+Verified pair hashes and control telemetry on 16 simulator resets.

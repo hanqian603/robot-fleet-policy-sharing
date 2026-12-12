@@ -1,0 +1,642 @@
+
+2026-12-03T06:05:30Z eval-independent
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-03 06:05:47.848145: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 06:05:47.875352: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 06:05:47.875507: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 06:05:47.876406: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 06:05:47.880816: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 06:05:48.637960: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T1/config.json.back.20261203_060605
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT independent T1 moving_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 moving_table -12cm seed=64002 success=1 steps=115 
+ROLLOUT independent T1 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 moving_table -12cm seed=64004 success=1 steps=113 
+ROLLOUT independent T1 moving_table -12cm seed=64005 success=1 steps=120 
+ROLLOUT independent T1 moving_table -12cm seed=64006 success=1 steps=126 
+ROLLOUT independent T1 moving_table -12cm seed=64007 success=1 steps=114 
+ROLLOUT independent T1 moving_table -9cm seed=64000 success=1 steps=125 
+ROLLOUT independent T1 moving_table -9cm seed=64001 success=1 steps=131 
+ROLLOUT independent T1 moving_table -9cm seed=64002 success=1 steps=123 
+ROLLOUT independent T1 moving_table -9cm seed=64003 success=1 steps=106 
+ROLLOUT independent T1 moving_table -9cm seed=64004 success=1 steps=124 
+ROLLOUT independent T1 moving_table -9cm seed=64005 success=1 steps=121 
+ROLLOUT independent T1 moving_table -9cm seed=64006 success=1 steps=112 
+ROLLOUT independent T1 moving_table -9cm seed=64007 success=1 steps=119 
+ROLLOUT independent T1 moving_table -6cm seed=64000 success=1 steps=138 
+ROLLOUT independent T1 moving_table -6cm seed=64001 success=1 steps=113 
+ROLLOUT independent T1 moving_table -6cm seed=64002 success=1 steps=132 
+ROLLOUT independent T1 moving_table -6cm seed=64003 success=1 steps=139 
+ROLLOUT independent T1 moving_table -6cm seed=64004 success=1 steps=121 
+ROLLOUT independent T1 moving_table -6cm seed=64005 success=1 steps=123 
+ROLLOUT independent T1 moving_table -6cm seed=64006 success=1 steps=117 
+ROLLOUT independent T1 moving_table -6cm seed=64007 success=1 steps=120 
+ROLLOUT independent T1 moving_table -3cm seed=64000 success=1 steps=133 
+ROLLOUT independent T1 moving_table -3cm seed=64001 success=1 steps=114 
+ROLLOUT independent T1 moving_table -3cm seed=64002 success=1 steps=136 
+ROLLOUT independent T1 moving_table -3cm seed=64003 success=1 steps=112 
+ROLLOUT independent T1 moving_table -3cm seed=64004 success=1 steps=138 
+ROLLOUT independent T1 moving_table -3cm seed=64005 success=1 steps=124 
+ROLLOUT independent T1 moving_table -3cm seed=64006 success=1 steps=122 
+ROLLOUT independent T1 moving_table -3cm seed=64007 success=1 steps=131 
+ROLLOUT independent T1 moving_table +0cm seed=64000 success=1 steps=159 
+ROLLOUT independent T1 moving_table +0cm seed=64001 success=1 steps=119 
+ROLLOUT independent T1 moving_table +0cm seed=64002 success=1 steps=127 
+ROLLOUT independent T1 moving_table +0cm seed=64003 success=1 steps=122 
+ROLLOUT independent T1 moving_table +0cm seed=64004 success=1 steps=121 
+ROLLOUT independent T1 moving_table +0cm seed=64005 success=1 steps=122 
+ROLLOUT independent T1 moving_table +0cm seed=64006 success=1 steps=123 
+ROLLOUT independent T1 moving_table +0cm seed=64007 success=1 steps=122 
+ROLLOUT independent T1 moving_table +3cm seed=64000 success=1 steps=118 
+ROLLOUT independent T1 moving_table +3cm seed=64001 success=1 steps=122 
+ROLLOUT independent T1 moving_table +3cm seed=64002 success=1 steps=137 
+ROLLOUT independent T1 moving_table +3cm seed=64003 success=1 steps=120 
+ROLLOUT independent T1 moving_table +3cm seed=64004 success=1 steps=123 
+ROLLOUT independent T1 moving_table +3cm seed=64005 success=1 steps=121 
+ROLLOUT independent T1 moving_table +3cm seed=64006 success=1 steps=120 
+ROLLOUT independent T1 moving_table +3cm seed=64007 success=1 steps=120 
+ROLLOUT independent T1 moving_table +6cm seed=64000 success=1 steps=121 
+ROLLOUT independent T1 moving_table +6cm seed=64001 success=1 steps=119 
+ROLLOUT independent T1 moving_table +6cm seed=64002 success=1 steps=119 
+ROLLOUT independent T1 moving_table +6cm seed=64003 success=1 steps=129 
+ROLLOUT independent T1 moving_table +6cm seed=64004 success=1 steps=120 
+ROLLOUT independent T1 moving_table +6cm seed=64005 success=1 steps=123 
+ROLLOUT independent T1 moving_table +6cm seed=64006 success=1 steps=115 
+ROLLOUT independent T1 moving_table +6cm seed=64007 success=1 steps=113 
+ROLLOUT independent T1 moving_table +9cm seed=64000 success=1 steps=117 
+ROLLOUT independent T1 moving_table +9cm seed=64001 success=1 steps=119 
+ROLLOUT independent T1 moving_table +9cm seed=64002 success=1 steps=113 
+ROLLOUT independent T1 moving_table +9cm seed=64003 success=1 steps=111 
+ROLLOUT independent T1 moving_table +9cm seed=64004 success=1 steps=117 
+ROLLOUT independent T1 moving_table +9cm seed=64005 success=1 steps=115 
+ROLLOUT independent T1 moving_table +9cm seed=64006 success=1 steps=117 
+ROLLOUT independent T1 moving_table +9cm seed=64007 success=1 steps=114 
+ROLLOUT independent T1 moving_table +12cm seed=64000 success=1 steps=115 
+ROLLOUT independent T1 moving_table +12cm seed=64001 success=1 steps=112 
+ROLLOUT independent T1 moving_table +12cm seed=64002 success=1 steps=112 
+ROLLOUT independent T1 moving_table +12cm seed=64003 success=1 steps=112 
+ROLLOUT independent T1 moving_table +12cm seed=64004 success=1 steps=112 
+ROLLOUT independent T1 moving_table +12cm seed=64005 success=1 steps=113 
+ROLLOUT independent T1 moving_table +12cm seed=64006 success=1 steps=119 
+ROLLOUT independent T1 moving_table +12cm seed=64007 success=1 steps=109 
+ROLLOUT independent T1 fixed_table -12cm seed=64000 success=1 steps=127 
+ROLLOUT independent T1 fixed_table -12cm seed=64001 success=1 steps=132 
+ROLLOUT independent T1 fixed_table -12cm seed=64002 success=1 steps=123 
+ROLLOUT independent T1 fixed_table -12cm seed=64003 success=1 steps=130 
+ROLLOUT independent T1 fixed_table -12cm seed=64004 success=1 steps=132 
+ROLLOUT independent T1 fixed_table -12cm seed=64005 success=1 steps=129 
+ROLLOUT independent T1 fixed_table -12cm seed=64006 success=1 steps=139 
+ROLLOUT independent T1 fixed_table -12cm seed=64007 success=1 steps=134 
+ROLLOUT independent T1 fixed_table -9cm seed=64000 success=1 steps=125 
+ROLLOUT independent T1 fixed_table -9cm seed=64001 success=1 steps=125 
+ROLLOUT independent T1 fixed_table -9cm seed=64002 success=1 steps=121 
+ROLLOUT independent T1 fixed_table -9cm seed=64003 success=1 steps=125 
+ROLLOUT independent T1 fixed_table -9cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table -9cm seed=64005 success=1 steps=136 
+ROLLOUT independent T1 fixed_table -9cm seed=64006 success=1 steps=136 
+ROLLOUT independent T1 fixed_table -9cm seed=64007 success=1 steps=128 
+ROLLOUT independent T1 fixed_table -6cm seed=64000 success=1 steps=124 
+ROLLOUT independent T1 fixed_table -6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table -6cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table -6cm seed=64003 success=1 steps=126 
+ROLLOUT independent T1 fixed_table -6cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table -6cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table -6cm seed=64006 success=1 steps=122 
+ROLLOUT independent T1 fixed_table -6cm seed=64007 success=1 steps=192 
+ROLLOUT independent T1 fixed_table -3cm seed=64000 success=1 steps=116 
+ROLLOUT independent T1 fixed_table -3cm seed=64001 success=1 steps=134 
+ROLLOUT independent T1 fixed_table -3cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table -3cm seed=64003 success=1 steps=115 
+ROLLOUT independent T1 fixed_table -3cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table -3cm seed=64005 success=1 steps=188 
+ROLLOUT independent T1 fixed_table -3cm seed=64006 success=1 steps=125 
+ROLLOUT independent T1 fixed_table -3cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table +0cm seed=64000 success=1 steps=159 
+ROLLOUT independent T1 fixed_table +0cm seed=64001 success=1 steps=119 
+ROLLOUT independent T1 fixed_table +0cm seed=64002 success=1 steps=127 
+ROLLOUT independent T1 fixed_table +0cm seed=64003 success=1 steps=122 
+ROLLOUT independent T1 fixed_table +0cm seed=64004 success=1 steps=121 
+ROLLOUT independent T1 fixed_table +0cm seed=64005 success=1 steps=122 
+ROLLOUT independent T1 fixed_table +0cm seed=64006 success=1 steps=123 
+ROLLOUT independent T1 fixed_table +0cm seed=64007 success=1 steps=122 
+ROLLOUT independent T1 fixed_table +3cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT independent T1 fixed_table +3cm seed=64001 success=0 steps=300 missed_grasp_candidate
+ROLLOUT independent T1 fixed_table +3cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +3cm seed=64003 success=1 steps=120 
+ROLLOUT independent T1 fixed_table +3cm seed=64004 success=1 steps=142 
+ROLLOUT independent T1 fixed_table +3cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +3cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +3cm seed=64007 success=0 steps=300 missed_grasp_candidate
+ROLLOUT independent T1 fixed_table +6cm seed=64000 success=0 steps=300 wrong_target_candidate
+ROLLOUT independent T1 fixed_table +6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +6cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +6cm seed=64003 success=1 steps=129 
+ROLLOUT independent T1 fixed_table +6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +6cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +9cm seed=64001 success=0 steps=300 wrong_target_candidate
+ROLLOUT independent T1 fixed_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +9cm seed=64003 success=0 steps=300 wrong_target_candidate
+ROLLOUT independent T1 fixed_table +9cm seed=64004 success=0 steps=300 wrong_target_candidate
+ROLLOUT independent T1 fixed_table +9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +12cm seed=64000 success=0 steps=300 missed_grasp_candidate
+ROLLOUT independent T1 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T1 fixed_table +12cm seed=64005 success=0 steps=300 wrong_target_candidate
+ROLLOUT independent T1 fixed_table +12cm seed=64006 success=0 steps=300 wrong_target_candidate
+ROLLOUT independent T1 fixed_table +12cm seed=64007 success=0 steps=300 wrong_target_candidate
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T2/config.json.back.20261203_061732
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT independent T2 moving_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -6cm seed=64002 success=1 steps=144 
+ROLLOUT independent T2 moving_table -6cm seed=64003 success=1 steps=159 
+ROLLOUT independent T2 moving_table -6cm seed=64004 success=1 steps=143 
+ROLLOUT independent T2 moving_table -6cm seed=64005 success=1 steps=133 
+ROLLOUT independent T2 moving_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table -3cm seed=64000 success=1 steps=121 
+ROLLOUT independent T2 moving_table -3cm seed=64001 success=1 steps=146 
+ROLLOUT independent T2 moving_table -3cm seed=64002 success=1 steps=127 
+ROLLOUT independent T2 moving_table -3cm seed=64003 success=1 steps=142 
+ROLLOUT independent T2 moving_table -3cm seed=64004 success=1 steps=126 
+ROLLOUT independent T2 moving_table -3cm seed=64005 success=1 steps=126 
+ROLLOUT independent T2 moving_table -3cm seed=64006 success=1 steps=125 
+ROLLOUT independent T2 moving_table -3cm seed=64007 success=1 steps=130 
+ROLLOUT independent T2 moving_table +0cm seed=64000 success=1 steps=125 
+ROLLOUT independent T2 moving_table +0cm seed=64001 success=1 steps=130 
+ROLLOUT independent T2 moving_table +0cm seed=64002 success=1 steps=113 
+ROLLOUT independent T2 moving_table +0cm seed=64003 success=1 steps=124 
+ROLLOUT independent T2 moving_table +0cm seed=64004 success=1 steps=130 
+ROLLOUT independent T2 moving_table +0cm seed=64005 success=1 steps=117 
+ROLLOUT independent T2 moving_table +0cm seed=64006 success=1 steps=120 
+ROLLOUT independent T2 moving_table +0cm seed=64007 success=1 steps=123 
+ROLLOUT independent T2 moving_table +3cm seed=64000 success=1 steps=115 
+ROLLOUT independent T2 moving_table +3cm seed=64001 success=1 steps=125 
+ROLLOUT independent T2 moving_table +3cm seed=64002 success=1 steps=114 
+ROLLOUT independent T2 moving_table +3cm seed=64003 success=1 steps=112 
+ROLLOUT independent T2 moving_table +3cm seed=64004 success=1 steps=117 
+ROLLOUT independent T2 moving_table +3cm seed=64005 success=1 steps=112 
+ROLLOUT independent T2 moving_table +3cm seed=64006 success=1 steps=119 
+ROLLOUT independent T2 moving_table +3cm seed=64007 success=1 steps=114 
+ROLLOUT independent T2 moving_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +6cm seed=64001 success=1 steps=102 
+ROLLOUT independent T2 moving_table +6cm seed=64002 success=1 steps=106 
+ROLLOUT independent T2 moving_table +6cm seed=64003 success=1 steps=194 
+ROLLOUT independent T2 moving_table +6cm seed=64004 success=1 steps=105 
+ROLLOUT independent T2 moving_table +6cm seed=64005 success=1 steps=109 
+ROLLOUT independent T2 moving_table +6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 moving_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -6cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT independent T2 fixed_table -6cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT independent T2 fixed_table -6cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -6cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table -3cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT independent T2 fixed_table -3cm seed=64001 success=1 steps=134 
+ROLLOUT independent T2 fixed_table -3cm seed=64002 success=1 steps=122 
+ROLLOUT independent T2 fixed_table -3cm seed=64003 success=1 steps=129 
+ROLLOUT independent T2 fixed_table -3cm seed=64004 success=1 steps=130 
+ROLLOUT independent T2 fixed_table -3cm seed=64005 success=1 steps=128 
+ROLLOUT independent T2 fixed_table -3cm seed=64006 success=1 steps=119 
+ROLLOUT independent T2 fixed_table -3cm seed=64007 success=1 steps=116 
+ROLLOUT independent T2 fixed_table +0cm seed=64000 success=1 steps=125 
+ROLLOUT independent T2 fixed_table +0cm seed=64001 success=1 steps=130 
+ROLLOUT independent T2 fixed_table +0cm seed=64002 success=1 steps=113 
+ROLLOUT independent T2 fixed_table +0cm seed=64003 success=1 steps=124 
+ROLLOUT independent T2 fixed_table +0cm seed=64004 success=1 steps=130 
+ROLLOUT independent T2 fixed_table +0cm seed=64005 success=1 steps=117 
+ROLLOUT independent T2 fixed_table +0cm seed=64006 success=1 steps=120 
+ROLLOUT independent T2 fixed_table +0cm seed=64007 success=1 steps=123 
+ROLLOUT independent T2 fixed_table +3cm seed=64000 success=1 steps=124 
+ROLLOUT independent T2 fixed_table +3cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +3cm seed=64002 success=1 steps=117 
+ROLLOUT independent T2 fixed_table +3cm seed=64003 success=1 steps=122 
+ROLLOUT independent T2 fixed_table +3cm seed=64004 success=1 steps=114 
+ROLLOUT independent T2 fixed_table +3cm seed=64005 success=1 steps=119 
+ROLLOUT independent T2 fixed_table +3cm seed=64006 success=1 steps=110 
+ROLLOUT independent T2 fixed_table +3cm seed=64007 success=1 steps=132 
+ROLLOUT independent T2 fixed_table +6cm seed=64000 success=1 steps=112 
+ROLLOUT independent T2 fixed_table +6cm seed=64001 success=1 steps=106 
+ROLLOUT independent T2 fixed_table +6cm seed=64002 success=1 steps=107 
+ROLLOUT independent T2 fixed_table +6cm seed=64003 success=1 steps=109 
+ROLLOUT independent T2 fixed_table +6cm seed=64004 success=1 steps=110 
+ROLLOUT independent T2 fixed_table +6cm seed=64005 success=1 steps=114 
+ROLLOUT independent T2 fixed_table +6cm seed=64006 success=1 steps=113 
+ROLLOUT independent T2 fixed_table +6cm seed=64007 success=1 steps=121 
+ROLLOUT independent T2 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +9cm seed=64002 success=1 steps=119 
+ROLLOUT independent T2 fixed_table +9cm seed=64003 success=1 steps=100 
+ROLLOUT independent T2 fixed_table +9cm seed=64004 success=1 steps=126 
+ROLLOUT independent T2 fixed_table +9cm seed=64005 success=1 steps=93 
+ROLLOUT independent T2 fixed_table +9cm seed=64006 success=1 steps=94 
+ROLLOUT independent T2 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T2 fixed_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T3/config.json.back.20261203_063116
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT independent T3 moving_table -12cm seed=64000 success=1 steps=86 
+ROLLOUT independent T3 moving_table -12cm seed=64001 success=1 steps=209 
+ROLLOUT independent T3 moving_table -12cm seed=64002 success=1 steps=75 
+ROLLOUT independent T3 moving_table -12cm seed=64003 success=1 steps=84 
+ROLLOUT independent T3 moving_table -12cm seed=64004 success=1 steps=79 
+ROLLOUT independent T3 moving_table -12cm seed=64005 success=1 steps=85 
+ROLLOUT independent T3 moving_table -12cm seed=64006 success=1 steps=74 
+ROLLOUT independent T3 moving_table -12cm seed=64007 success=1 steps=86 
+ROLLOUT independent T3 moving_table -9cm seed=64000 success=1 steps=81 
+ROLLOUT independent T3 moving_table -9cm seed=64001 success=1 steps=85 
+ROLLOUT independent T3 moving_table -9cm seed=64002 success=1 steps=75 
+ROLLOUT independent T3 moving_table -9cm seed=64003 success=1 steps=124 
+ROLLOUT independent T3 moving_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 moving_table -9cm seed=64005 success=1 steps=80 
+ROLLOUT independent T3 moving_table -9cm seed=64006 success=1 steps=118 
+ROLLOUT independent T3 moving_table -9cm seed=64007 success=1 steps=85 
+ROLLOUT independent T3 moving_table -6cm seed=64000 success=1 steps=81 
+ROLLOUT independent T3 moving_table -6cm seed=64001 success=1 steps=82 
+ROLLOUT independent T3 moving_table -6cm seed=64002 success=1 steps=74 
+ROLLOUT independent T3 moving_table -6cm seed=64003 success=1 steps=125 
+ROLLOUT independent T3 moving_table -6cm seed=64004 success=1 steps=77 
+ROLLOUT independent T3 moving_table -6cm seed=64005 success=1 steps=83 
+ROLLOUT independent T3 moving_table -6cm seed=64006 success=1 steps=81 
+ROLLOUT independent T3 moving_table -6cm seed=64007 success=1 steps=125 
+ROLLOUT independent T3 moving_table -3cm seed=64000 success=1 steps=82 
+ROLLOUT independent T3 moving_table -3cm seed=64001 success=1 steps=84 
+ROLLOUT independent T3 moving_table -3cm seed=64002 success=1 steps=73 
+ROLLOUT independent T3 moving_table -3cm seed=64003 success=1 steps=82 
+ROLLOUT independent T3 moving_table -3cm seed=64004 success=1 steps=81 
+ROLLOUT independent T3 moving_table -3cm seed=64005 success=1 steps=78 
+ROLLOUT independent T3 moving_table -3cm seed=64006 success=1 steps=76 
+ROLLOUT independent T3 moving_table -3cm seed=64007 success=1 steps=79 
+ROLLOUT independent T3 moving_table +0cm seed=64000 success=1 steps=249 
+ROLLOUT independent T3 moving_table +0cm seed=64001 success=1 steps=132 
+ROLLOUT independent T3 moving_table +0cm seed=64002 success=1 steps=75 
+ROLLOUT independent T3 moving_table +0cm seed=64003 success=1 steps=125 
+ROLLOUT independent T3 moving_table +0cm seed=64004 success=1 steps=81 
+ROLLOUT independent T3 moving_table +0cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 moving_table +0cm seed=64006 success=1 steps=122 
+ROLLOUT independent T3 moving_table +0cm seed=64007 success=1 steps=83 
+ROLLOUT independent T3 moving_table +3cm seed=64000 success=1 steps=150 
+ROLLOUT independent T3 moving_table +3cm seed=64001 success=1 steps=124 
+ROLLOUT independent T3 moving_table +3cm seed=64002 success=1 steps=75 
+ROLLOUT independent T3 moving_table +3cm seed=64003 success=1 steps=113 
+ROLLOUT independent T3 moving_table +3cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 moving_table +3cm seed=64005 success=1 steps=76 
+ROLLOUT independent T3 moving_table +3cm seed=64006 success=1 steps=76 
+ROLLOUT independent T3 moving_table +3cm seed=64007 success=1 steps=120 
+ROLLOUT independent T3 moving_table +6cm seed=64000 success=1 steps=202 
+ROLLOUT independent T3 moving_table +6cm seed=64001 success=1 steps=118 
+ROLLOUT independent T3 moving_table +6cm seed=64002 success=1 steps=76 
+ROLLOUT independent T3 moving_table +6cm seed=64003 success=1 steps=91 
+ROLLOUT independent T3 moving_table +6cm seed=64004 success=1 steps=86 
+ROLLOUT independent T3 moving_table +6cm seed=64005 success=1 steps=76 
+ROLLOUT independent T3 moving_table +6cm seed=64006 success=1 steps=81 
+ROLLOUT independent T3 moving_table +6cm seed=64007 success=1 steps=79 
+ROLLOUT independent T3 moving_table +9cm seed=64000 success=1 steps=88 
+ROLLOUT independent T3 moving_table +9cm seed=64001 success=1 steps=96 
+ROLLOUT independent T3 moving_table +9cm seed=64002 success=1 steps=74 
+ROLLOUT independent T3 moving_table +9cm seed=64003 success=1 steps=81 
+ROLLOUT independent T3 moving_table +9cm seed=64004 success=1 steps=65 
+ROLLOUT independent T3 moving_table +9cm seed=64005 success=1 steps=75 
+ROLLOUT independent T3 moving_table +9cm seed=64006 success=1 steps=82 
+ROLLOUT independent T3 moving_table +9cm seed=64007 success=1 steps=101 
+ROLLOUT independent T3 moving_table +12cm seed=64000 success=1 steps=88 
+ROLLOUT independent T3 moving_table +12cm seed=64001 success=1 steps=83 
+ROLLOUT independent T3 moving_table +12cm seed=64002 success=1 steps=78 
+ROLLOUT independent T3 moving_table +12cm seed=64003 success=1 steps=83 
+ROLLOUT independent T3 moving_table +12cm seed=64004 success=1 steps=69 
+ROLLOUT independent T3 moving_table +12cm seed=64005 success=1 steps=77 
+ROLLOUT independent T3 moving_table +12cm seed=64006 success=1 steps=76 
+ROLLOUT independent T3 moving_table +12cm seed=64007 success=1 steps=77 
+ROLLOUT independent T3 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -9cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT independent T3 fixed_table -9cm seed=64001 success=1 steps=92 
+ROLLOUT independent T3 fixed_table -9cm seed=64002 success=1 steps=177 
+ROLLOUT independent T3 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -9cm seed=64004 success=1 steps=173 
+ROLLOUT independent T3 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -9cm seed=64006 success=1 steps=217 
+ROLLOUT independent T3 fixed_table -9cm seed=64007 success=1 steps=198 
+ROLLOUT independent T3 fixed_table -6cm seed=64000 success=1 steps=97 
+ROLLOUT independent T3 fixed_table -6cm seed=64001 success=1 steps=83 
+ROLLOUT independent T3 fixed_table -6cm seed=64002 success=1 steps=80 
+ROLLOUT independent T3 fixed_table -6cm seed=64003 success=1 steps=91 
+ROLLOUT independent T3 fixed_table -6cm seed=64004 success=1 steps=71 
+ROLLOUT independent T3 fixed_table -6cm seed=64005 success=1 steps=300 
+ROLLOUT independent T3 fixed_table -6cm seed=64006 success=1 steps=123 
+ROLLOUT independent T3 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -3cm seed=64000 success=1 steps=169 
+ROLLOUT independent T3 fixed_table -3cm seed=64001 success=1 steps=161 
+ROLLOUT independent T3 fixed_table -3cm seed=64002 success=1 steps=76 
+ROLLOUT independent T3 fixed_table -3cm seed=64003 success=1 steps=226 
+ROLLOUT independent T3 fixed_table -3cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table -3cm seed=64005 success=1 steps=128 
+ROLLOUT independent T3 fixed_table -3cm seed=64006 success=1 steps=111 
+ROLLOUT independent T3 fixed_table -3cm seed=64007 success=1 steps=91 
+ROLLOUT independent T3 fixed_table +0cm seed=64000 success=1 steps=249 
+ROLLOUT independent T3 fixed_table +0cm seed=64001 success=1 steps=132 
+ROLLOUT independent T3 fixed_table +0cm seed=64002 success=1 steps=75 
+ROLLOUT independent T3 fixed_table +0cm seed=64003 success=1 steps=125 
+ROLLOUT independent T3 fixed_table +0cm seed=64004 success=1 steps=81 
+ROLLOUT independent T3 fixed_table +0cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +0cm seed=64006 success=1 steps=122 
+ROLLOUT independent T3 fixed_table +0cm seed=64007 success=1 steps=83 
+ROLLOUT independent T3 fixed_table +3cm seed=64000 success=1 steps=82 
+ROLLOUT independent T3 fixed_table +3cm seed=64001 success=1 steps=77 
+ROLLOUT independent T3 fixed_table +3cm seed=64002 success=1 steps=77 
+ROLLOUT independent T3 fixed_table +3cm seed=64003 success=1 steps=82 
+ROLLOUT independent T3 fixed_table +3cm seed=64004 success=1 steps=79 
+ROLLOUT independent T3 fixed_table +3cm seed=64005 success=1 steps=79 
+ROLLOUT independent T3 fixed_table +3cm seed=64006 success=1 steps=71 
+ROLLOUT independent T3 fixed_table +3cm seed=64007 success=1 steps=82 
+ROLLOUT independent T3 fixed_table +6cm seed=64000 success=1 steps=86 
+ROLLOUT independent T3 fixed_table +6cm seed=64001 success=1 steps=79 
+ROLLOUT independent T3 fixed_table +6cm seed=64002 success=1 steps=79 
+ROLLOUT independent T3 fixed_table +6cm seed=64003 success=1 steps=88 
+ROLLOUT independent T3 fixed_table +6cm seed=64004 success=1 steps=80 
+ROLLOUT independent T3 fixed_table +6cm seed=64005 success=1 steps=80 
+ROLLOUT independent T3 fixed_table +6cm seed=64006 success=1 steps=78 
+ROLLOUT independent T3 fixed_table +6cm seed=64007 success=1 steps=80 
+ROLLOUT independent T3 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T3 fixed_table +12cm seed=64007 success=0 steps=300 missed_grasp_candidate
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T4/config.json.back.20261203_064157
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/experts/dual/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT independent T4 moving_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -12cm seed=64001 success=1 steps=154 
+ROLLOUT independent T4 moving_table -12cm seed=64002 success=1 steps=146 
+ROLLOUT independent T4 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -12cm seed=64006 success=1 steps=147 
+ROLLOUT independent T4 moving_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -9cm seed=64003 success=1 steps=147 
+ROLLOUT independent T4 moving_table -9cm seed=64004 success=1 steps=152 
+ROLLOUT independent T4 moving_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -9cm seed=64006 success=1 steps=137 
+ROLLOUT independent T4 moving_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -6cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -6cm seed=64003 success=1 steps=140 
+ROLLOUT independent T4 moving_table -6cm seed=64004 success=1 steps=263 
+ROLLOUT independent T4 moving_table -6cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -6cm seed=64006 success=1 steps=195 
+ROLLOUT independent T4 moving_table -6cm seed=64007 success=1 steps=137 
+ROLLOUT independent T4 moving_table -3cm seed=64000 success=1 steps=149 
+ROLLOUT independent T4 moving_table -3cm seed=64001 success=1 steps=143 
+ROLLOUT independent T4 moving_table -3cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -3cm seed=64003 success=1 steps=149 
+ROLLOUT independent T4 moving_table -3cm seed=64004 success=1 steps=141 
+ROLLOUT independent T4 moving_table -3cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 moving_table -3cm seed=64006 success=1 steps=124 
+ROLLOUT independent T4 moving_table -3cm seed=64007 success=1 steps=152 
+ROLLOUT independent T4 moving_table +0cm seed=64000 success=1 steps=143 
+ROLLOUT independent T4 moving_table +0cm seed=64001 success=1 steps=135 
+ROLLOUT independent T4 moving_table +0cm seed=64002 success=1 steps=154 
+ROLLOUT independent T4 moving_table +0cm seed=64003 success=1 steps=139 
+ROLLOUT independent T4 moving_table +0cm seed=64004 success=1 steps=134 
+ROLLOUT independent T4 moving_table +0cm seed=64005 success=1 steps=134 
+ROLLOUT independent T4 moving_table +0cm seed=64006 success=1 steps=134 
+ROLLOUT independent T4 moving_table +0cm seed=64007 success=1 steps=142 
+ROLLOUT independent T4 moving_table +3cm seed=64000 success=1 steps=140 
+ROLLOUT independent T4 moving_table +3cm seed=64001 success=1 steps=132 
+ROLLOUT independent T4 moving_table +3cm seed=64002 success=1 steps=137 
+ROLLOUT independent T4 moving_table +3cm seed=64003 success=1 steps=136 
+ROLLOUT independent T4 moving_table +3cm seed=64004 success=1 steps=137 
+ROLLOUT independent T4 moving_table +3cm seed=64005 success=1 steps=140 
+ROLLOUT independent T4 moving_table +3cm seed=64006 success=1 steps=132 
+ROLLOUT independent T4 moving_table +3cm seed=64007 success=1 steps=135 
+ROLLOUT independent T4 moving_table +6cm seed=64000 success=1 steps=140 
+ROLLOUT independent T4 moving_table +6cm seed=64001 success=1 steps=131 
+ROLLOUT independent T4 moving_table +6cm seed=64002 success=1 steps=125 
+ROLLOUT independent T4 moving_table +6cm seed=64003 success=1 steps=135 
+ROLLOUT independent T4 moving_table +6cm seed=64004 success=1 steps=132 
+ROLLOUT independent T4 moving_table +6cm seed=64005 success=1 steps=140 
+ROLLOUT independent T4 moving_table +6cm seed=64006 success=1 steps=127 
+ROLLOUT independent T4 moving_table +6cm seed=64007 success=1 steps=133 
+ROLLOUT independent T4 moving_table +9cm seed=64000 success=1 steps=136 
+ROLLOUT independent T4 moving_table +9cm seed=64001 success=1 steps=134 
+ROLLOUT independent T4 moving_table +9cm seed=64002 success=1 steps=128 
+ROLLOUT independent T4 moving_table +9cm seed=64003 success=1 steps=135 
+ROLLOUT independent T4 moving_table +9cm seed=64004 success=1 steps=134 
+ROLLOUT independent T4 moving_table +9cm seed=64005 success=1 steps=130 
+ROLLOUT independent T4 moving_table +9cm seed=64006 success=1 steps=124 
+ROLLOUT independent T4 moving_table +9cm seed=64007 success=1 steps=149 
+ROLLOUT independent T4 moving_table +12cm seed=64000 success=1 steps=132 
+ROLLOUT independent T4 moving_table +12cm seed=64001 success=1 steps=127 
+ROLLOUT independent T4 moving_table +12cm seed=64002 success=1 steps=123 
+ROLLOUT independent T4 moving_table +12cm seed=64003 success=1 steps=198 
+ROLLOUT independent T4 moving_table +12cm seed=64004 success=1 steps=126 
+ROLLOUT independent T4 moving_table +12cm seed=64005 success=1 steps=130 
+ROLLOUT independent T4 moving_table +12cm seed=64006 success=1 steps=125 
+ROLLOUT independent T4 moving_table +12cm seed=64007 success=1 steps=129 
+ROLLOUT independent T4 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -12cm seed=64002 success=0 steps=300 missed_grasp_candidate
+ROLLOUT independent T4 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -12cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT independent T4 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -6cm seed=64000 success=1 steps=93 
+ROLLOUT independent T4 fixed_table -6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -6cm seed=64002 success=1 steps=103 
+ROLLOUT independent T4 fixed_table -6cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -6cm seed=64005 success=1 steps=101 
+ROLLOUT independent T4 fixed_table -6cm seed=64006 success=0 steps=300 collision_candidate
+ROLLOUT independent T4 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -3cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table -3cm seed=64001 success=1 steps=131 
+ROLLOUT independent T4 fixed_table -3cm seed=64002 success=1 steps=186 
+ROLLOUT independent T4 fixed_table -3cm seed=64003 success=1 steps=144 
+ROLLOUT independent T4 fixed_table -3cm seed=64004 success=1 steps=140 
+ROLLOUT independent T4 fixed_table -3cm seed=64005 success=1 steps=162 
+ROLLOUT independent T4 fixed_table -3cm seed=64006 success=1 steps=105 
+ROLLOUT independent T4 fixed_table -3cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table +0cm seed=64000 success=1 steps=143 
+ROLLOUT independent T4 fixed_table +0cm seed=64001 success=1 steps=135 
+ROLLOUT independent T4 fixed_table +0cm seed=64002 success=1 steps=154 
+ROLLOUT independent T4 fixed_table +0cm seed=64003 success=1 steps=139 
+ROLLOUT independent T4 fixed_table +0cm seed=64004 success=1 steps=134 
+ROLLOUT independent T4 fixed_table +0cm seed=64005 success=1 steps=134 
+ROLLOUT independent T4 fixed_table +0cm seed=64006 success=1 steps=134 
+ROLLOUT independent T4 fixed_table +0cm seed=64007 success=1 steps=142 
+ROLLOUT independent T4 fixed_table +3cm seed=64000 success=1 steps=192 
+ROLLOUT independent T4 fixed_table +3cm seed=64001 success=1 steps=154 
+ROLLOUT independent T4 fixed_table +3cm seed=64002 success=1 steps=142 
+ROLLOUT independent T4 fixed_table +3cm seed=64003 success=1 steps=170 
+ROLLOUT independent T4 fixed_table +3cm seed=64004 success=1 steps=177 
+ROLLOUT independent T4 fixed_table +3cm seed=64005 success=1 steps=142 
+ROLLOUT independent T4 fixed_table +3cm seed=64006 success=1 steps=150 
+ROLLOUT independent T4 fixed_table +3cm seed=64007 success=1 steps=145 
+ROLLOUT independent T4 fixed_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table +6cm seed=64001 success=1 steps=170 
+ROLLOUT independent T4 fixed_table +6cm seed=64002 success=1 steps=151 
+ROLLOUT independent T4 fixed_table +6cm seed=64003 success=1 steps=175 
+ROLLOUT independent T4 fixed_table +6cm seed=64004 success=1 steps=158 
+ROLLOUT independent T4 fixed_table +6cm seed=64005 success=1 steps=166 
+ROLLOUT independent T4 fixed_table +6cm seed=64006 success=1 steps=159 
+ROLLOUT independent T4 fixed_table +6cm seed=64007 success=1 steps=156 
+ROLLOUT independent T4 fixed_table +9cm seed=64000 success=1 steps=166 
+ROLLOUT independent T4 fixed_table +9cm seed=64001 success=1 steps=160 
+ROLLOUT independent T4 fixed_table +9cm seed=64002 success=1 steps=159 
+ROLLOUT independent T4 fixed_table +9cm seed=64003 success=1 steps=177 
+ROLLOUT independent T4 fixed_table +9cm seed=64004 success=1 steps=163 
+ROLLOUT independent T4 fixed_table +9cm seed=64005 success=1 steps=158 
+ROLLOUT independent T4 fixed_table +9cm seed=64006 success=1 steps=157 
+ROLLOUT independent T4 fixed_table +9cm seed=64007 success=1 steps=150 
+ROLLOUT independent T4 fixed_table +12cm seed=64000 success=1 steps=155 
+ROLLOUT independent T4 fixed_table +12cm seed=64001 success=1 steps=155 
+ROLLOUT independent T4 fixed_table +12cm seed=64002 success=1 steps=157 
+ROLLOUT independent T4 fixed_table +12cm seed=64003 success=1 steps=156 
+ROLLOUT independent T4 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT independent T4 fixed_table +12cm seed=64005 success=1 steps=154 
+ROLLOUT independent T4 fixed_table +12cm seed=64006 success=1 steps=149 
+ROLLOUT independent T4 fixed_table +12cm seed=64007 success=1 steps=151 

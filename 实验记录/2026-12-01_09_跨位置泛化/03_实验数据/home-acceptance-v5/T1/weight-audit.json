@@ -1,0 +1,32 @@
+{
+  "residual-030": {
+    "changed_head_parameters": [
+      "model.fc2.weight"
+    ],
+    "max_absolute_change": {
+      "model.fc2.weight": 0.00115966796875
+    },
+    "weight_checks": {
+      "model.safetensors": "verified same source file",
+      "action_head--checkpoint.pt": "verified SHA-256",
+      "proprio_projector--checkpoint.pt": "verified same source file",
+      "dataset_statistics.json": "verified same source file",
+      "config.json": "verified SHA-256"
+    }
+  },
+  "residual-065": {
+    "changed_head_parameters": [
+      "model.fc2.weight"
+    ],
+    "max_absolute_change": {
+      "model.fc2.weight": 0.00244140625
+    },
+    "weight_checks": {
+      "model.safetensors": "verified same source file",
+      "action_head--checkpoint.pt": "verified SHA-256",
+      "proprio_projector--checkpoint.pt": "verified same source file",
+      "dataset_statistics.json": "verified same source file",
+      "config.json": "verified SHA-256"
+    }
+  }
+}

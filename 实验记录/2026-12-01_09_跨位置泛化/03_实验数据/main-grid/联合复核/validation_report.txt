@@ -1,0 +1,19 @@
+数据目录: H:/codex_project/mergeVLA/实验记录/2026-12-01_09_跨位置泛化/03_实验数据/main-grid/results
+行数总计: 2304
+
+[PASS] independent 行数=576 实际 576
+[PASS] mean 行数=576 实际 576
+[PASS] merged_goal_base 行数=576 实际 576
+[PASS] original_base 行数=576 实际 576
+[PASS] 每格恰 8 冻结种子 64000-64007 
+[PASS] 无 (method,task,layout,station,seed) 重复行 重复 0
+[PASS] station↔base_y_cm 与 9 工位网格一致 got={1: -12, 2: -9, 3: -6, 4: -3, 5: 0, 6: 3, 7: 6, 8: 9, 9: 12}
+[PASS] is_home 与本任务训练工位一致 
+[PASS] is_unseen 与原四工位集合一致 
+[PASS] success∈{0,1} 且无缺失 取值=[np.int64(0), np.int64(1)]
+[PASS] 配对键 (task,layout,station,reset_seed) 覆盖 4任务×2布局×9工位×8种子 实际 576
+[PASS] 四方法间 sim_state_sha256 / initial_pose_sha256 逐格一致 
+[PASS] 布局恰为 fixed_table / moving_table 
+[PASS] 任务恰 T1-T4 
+
+总体: PASS — 全部验证通过, 以下数字可引用

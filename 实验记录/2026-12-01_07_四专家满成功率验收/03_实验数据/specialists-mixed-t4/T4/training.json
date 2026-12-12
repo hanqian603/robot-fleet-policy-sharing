@@ -1,0 +1,108 @@
+{
+  "trained_from": "weights/goal",
+  "task": 4,
+  "action_format": "physical_motion",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "random_seed": 53,
+  "demonstrations": {
+    "moving_table": [
+      "goal-55500.h5",
+      "goal-55501.h5",
+      "goal-55502.h5",
+      "goal-55503.h5",
+      "goal-55504.h5",
+      "goal-55505.h5",
+      "goal-55507.h5",
+      "goal-55508.h5",
+      "goal-55509.h5",
+      "goal-55510.h5",
+      "goal-55511.h5",
+      "goal-55512.h5",
+      "goal-55513.h5",
+      "goal-55514.h5",
+      "goal-55515.h5",
+      "goal-55516.h5"
+    ],
+    "fixed_table": [
+      "recover-56501.h5",
+      "recover-56502.h5",
+      "recover-56503.h5",
+      "recover-56504.h5",
+      "recover-56505.h5",
+      "recover-56506.h5",
+      "recover-56507.h5",
+      "recover-56508.h5",
+      "recover-56509.h5",
+      "recover-56510.h5",
+      "recover-56511.h5",
+      "recover-56512.h5",
+      "recover-56513.h5",
+      "recover-56514.h5",
+      "recover-56515.h5",
+      "recover-56516.h5",
+      "script-53000.h5",
+      "script-53001.h5",
+      "script-53002.h5",
+      "script-53003.h5",
+      "script-53004.h5",
+      "script-53005.h5",
+      "script-53006.h5",
+      "script-53007.h5"
+    ]
+  },
+  "selected": {
+    "step": 120,
+    "score": [
+      2,
+      6,
+      -1511
+    ],
+    "details": {
+      "moving_table": [
+        {
+          "index": 0,
+          "success": 1,
+          "steps": 165
+        },
+        {
+          "index": 1,
+          "success": 1,
+          "steps": 148
+        },
+        {
+          "index": 10,
+          "success": 1,
+          "steps": 150
+        },
+        {
+          "index": 11,
+          "success": 1,
+          "steps": 144
+        }
+      ],
+      "fixed_table": [
+        {
+          "index": 0,
+          "success": 1,
+          "steps": 153
+        },
+        {
+          "index": 1,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "index": 10,
+          "success": 1,
+          "steps": 151
+        },
+        {
+          "index": 11,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  }
+}

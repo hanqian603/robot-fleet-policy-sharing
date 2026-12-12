@@ -1,0 +1,3 @@
+Task selector mapping: {'T1': 0, 'T2': 1, 'T3': 2, 'T4': 3}
+Native T1 copied action-head tensors matching updated T1: 22/22
+Copied tensors different from previous T1: 22/22

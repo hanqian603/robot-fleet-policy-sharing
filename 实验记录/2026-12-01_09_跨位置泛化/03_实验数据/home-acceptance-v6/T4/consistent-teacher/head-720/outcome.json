@@ -1,0 +1,9 @@
+{
+  "step": 720,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/consistent-teacher/head-720/checkpoint/T4",
+  "screen": {
+    "moving_table": 4,
+    "fixed_table": 0
+  },
+  "development": null
+}

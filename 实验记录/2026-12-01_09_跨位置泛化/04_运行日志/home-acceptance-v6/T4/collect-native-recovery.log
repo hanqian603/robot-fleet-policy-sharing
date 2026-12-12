@@ -1,0 +1,111 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 15:49:33.591998: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 15:49:33.628628: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 15:49:33.628813: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 15:49:33.629647: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 15:49:33.634600: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 15:49:34.465148: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+{"seed": 67400, "template_seed": 59725, "success": 0, "state_sha256": "e47d615687535f1f9a7cc4d1ea115e124e125d7cdc80e566235a01dd5b05fbdd", "prefix_steps": 16}
+{"seed": 67400, "template_seed": 59737, "success": 0, "state_sha256": "e47d615687535f1f9a7cc4d1ea115e124e125d7cdc80e566235a01dd5b05fbdd", "prefix_steps": 16}
+{"seed": 67400, "template_seed": 59743, "success": 0, "state_sha256": "e47d615687535f1f9a7cc4d1ea115e124e125d7cdc80e566235a01dd5b05fbdd", "prefix_steps": 16}
+{"seed": 67400, "template_seed": 59768, "success": 0, "state_sha256": "e47d615687535f1f9a7cc4d1ea115e124e125d7cdc80e566235a01dd5b05fbdd", "prefix_steps": 16}
+{"seed": 67400, "template_seed": 59783, "success": 1, "state_sha256": "e47d615687535f1f9a7cc4d1ea115e124e125d7cdc80e566235a01dd5b05fbdd", "prefix_steps": 16}
+{"seed": 67401, "template_seed": 59737, "success": 1, "state_sha256": "9d05f6465a80368aef4a660795963619601b6cc7cce873d6e6ae6df12826e299", "prefix_steps": 24}
+{"seed": 67402, "template_seed": 59743, "success": 0, "state_sha256": "ca46b9892738effd714fc49c0111b93b19720ba2dbe3ab27ac4a4ca0663fd48f", "prefix_steps": 32}
+{"seed": 67402, "template_seed": 59768, "success": 1, "state_sha256": "ca46b9892738effd714fc49c0111b93b19720ba2dbe3ab27ac4a4ca0663fd48f", "prefix_steps": 32}
+{"seed": 67403, "template_seed": 59768, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59783, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59808, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59811, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59818, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59725, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59737, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67403, "template_seed": 59743, "success": 0, "state_sha256": "7ef42baa79477bf9283d5d406a7aaeeace1e5b346b10fe343401343738d860ba", "prefix_steps": 40}
+{"seed": 67404, "template_seed": 59783, "success": 1, "state_sha256": "2fb25b78c429b1bbcc1e6057d449c4764b4287171ab5fdacf00d3c984f1a27b6", "prefix_steps": 16}
+{"seed": 67405, "template_seed": 59808, "success": 0, "state_sha256": "950bcc50fa7248161c74a9b8c443bfa26d876b1d41551689acad9224194f8b87", "prefix_steps": 24}
+{"seed": 67405, "template_seed": 59811, "success": 0, "state_sha256": "950bcc50fa7248161c74a9b8c443bfa26d876b1d41551689acad9224194f8b87", "prefix_steps": 24}
+{"seed": 67405, "template_seed": 59818, "success": 0, "state_sha256": "950bcc50fa7248161c74a9b8c443bfa26d876b1d41551689acad9224194f8b87", "prefix_steps": 24}
+{"seed": 67405, "template_seed": 59725, "success": 0, "state_sha256": "950bcc50fa7248161c74a9b8c443bfa26d876b1d41551689acad9224194f8b87", "prefix_steps": 24}
+{"seed": 67405, "template_seed": 59737, "success": 0, "state_sha256": "950bcc50fa7248161c74a9b8c443bfa26d876b1d41551689acad9224194f8b87", "prefix_steps": 24}
+{"seed": 67405, "template_seed": 59743, "success": 1, "state_sha256": "950bcc50fa7248161c74a9b8c443bfa26d876b1d41551689acad9224194f8b87", "prefix_steps": 24}
+{"seed": 67406, "template_seed": 59811, "success": 0, "state_sha256": "000388159488318efd7df83fb2c83912ac084caeb1dce6eb9f0890ca3abd1a78", "prefix_steps": 32}
+{"seed": 67406, "template_seed": 59818, "success": 0, "state_sha256": "000388159488318efd7df83fb2c83912ac084caeb1dce6eb9f0890ca3abd1a78", "prefix_steps": 32}
+{"seed": 67406, "template_seed": 59725, "success": 0, "state_sha256": "000388159488318efd7df83fb2c83912ac084caeb1dce6eb9f0890ca3abd1a78", "prefix_steps": 32}
+{"seed": 67406, "template_seed": 59737, "success": 0, "state_sha256": "000388159488318efd7df83fb2c83912ac084caeb1dce6eb9f0890ca3abd1a78", "prefix_steps": 32}
+{"seed": 67406, "template_seed": 59743, "success": 1, "state_sha256": "000388159488318efd7df83fb2c83912ac084caeb1dce6eb9f0890ca3abd1a78", "prefix_steps": 32}
+{"seed": 67407, "template_seed": 59818, "success": 0, "state_sha256": "4c9b6f5e13bb5a11b656981edcea501d86c6942cb8e5c288fe90e341c0da08c4", "prefix_steps": 40}
+{"seed": 67407, "template_seed": 59725, "success": 0, "state_sha256": "4c9b6f5e13bb5a11b656981edcea501d86c6942cb8e5c288fe90e341c0da08c4", "prefix_steps": 40}
+{"seed": 67407, "template_seed": 59737, "success": 0, "state_sha256": "4c9b6f5e13bb5a11b656981edcea501d86c6942cb8e5c288fe90e341c0da08c4", "prefix_steps": 40}
+{"seed": 67407, "template_seed": 59743, "success": 1, "state_sha256": "4c9b6f5e13bb5a11b656981edcea501d86c6942cb8e5c288fe90e341c0da08c4", "prefix_steps": 40}
+{"seed": 67408, "template_seed": 59725, "success": 0, "state_sha256": "8852f15d9f3985cd0b16ecc0856e1af692af34b863966de7f9826a68d95ded46", "prefix_steps": 16}
+{"seed": 67408, "template_seed": 59737, "success": 1, "state_sha256": "8852f15d9f3985cd0b16ecc0856e1af692af34b863966de7f9826a68d95ded46", "prefix_steps": 16}
+{"seed": 67409, "template_seed": 59737, "success": 1, "state_sha256": "ce59e72f195f8ccf1eb66008d5ffd949b6d41c9a909c75216402c579ff286d57", "prefix_steps": 24}
+{"seed": 67410, "template_seed": 59743, "success": 1, "state_sha256": "52d695eadd848a3575b915a3a588b07806dc460ca7b8704fb3fce82b9cc273c9", "prefix_steps": 32}
+{"seed": 67411, "template_seed": 59768, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59783, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59808, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59811, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59818, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59725, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59737, "success": 0, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67411, "template_seed": 59743, "success": 1, "state_sha256": "70e57d086a314b02a5458377d93f408f8338fdba238cc0e2cb349ed6d2522f1f", "prefix_steps": 40}
+{"seed": 67412, "template_seed": 59783, "success": 1, "state_sha256": "0d40977167c622a82514fcaa2f4413761d2c67697a3594411d84d5f610868252", "prefix_steps": 16}
+{"seed": 67413, "template_seed": 59808, "success": 1, "state_sha256": "f77d0c90da4a3ca6826389315549e977d620c027e4b7a9c5f35bfa5c21f58de3", "prefix_steps": 24}
+{"seed": 67414, "template_seed": 59811, "success": 1, "state_sha256": "ea7f5499356bfdcec575aa17b43ed20dd607a8932e87a19ce6f7b3445d032c2b", "prefix_steps": 32}
+{"seed": 67415, "template_seed": 59818, "success": 1, "state_sha256": "618b2862e535aa7d3c113a354e731f45ad1f70ffbb7e7e8ae8a797ae6d402d81", "prefix_steps": 40}
+{"seed": 67416, "template_seed": 59725, "success": 0, "state_sha256": "ced6d8b26a85fa16ea738c0e13bdc98fb657cae153b8a00bc10bbed1f3f7e907", "prefix_steps": 16}
+{"seed": 67416, "template_seed": 59737, "success": 0, "state_sha256": "ced6d8b26a85fa16ea738c0e13bdc98fb657cae153b8a00bc10bbed1f3f7e907", "prefix_steps": 16}
+{"seed": 67416, "template_seed": 59743, "success": 1, "state_sha256": "ced6d8b26a85fa16ea738c0e13bdc98fb657cae153b8a00bc10bbed1f3f7e907", "prefix_steps": 16}
+{"seed": 67417, "template_seed": 59737, "success": 0, "state_sha256": "ea286b8761a5f919f9af58deaecf9a420a2ed5ea31443bcbfbcb2a0069ad7700", "prefix_steps": 24}
+{"seed": 67417, "template_seed": 59743, "success": 1, "state_sha256": "ea286b8761a5f919f9af58deaecf9a420a2ed5ea31443bcbfbcb2a0069ad7700", "prefix_steps": 24}
+{"seed": 67418, "template_seed": 59743, "success": 1, "state_sha256": "4816753b4da1613286c1a33f8142fbe9e5d52aeb0229dfd3f529a14c2e6c0324", "prefix_steps": 32}
+{"seed": 67419, "template_seed": 59768, "success": 0, "state_sha256": "55554b1e271030a8dcbaa6124ae77227006bf3a10f602ef20cfae7369a95b9a9", "prefix_steps": 40}
+{"seed": 67419, "template_seed": 59783, "success": 0, "state_sha256": "55554b1e271030a8dcbaa6124ae77227006bf3a10f602ef20cfae7369a95b9a9", "prefix_steps": 40}
+{"seed": 67419, "template_seed": 59808, "success": 1, "state_sha256": "55554b1e271030a8dcbaa6124ae77227006bf3a10f602ef20cfae7369a95b9a9", "prefix_steps": 40}
+{"seed": 67420, "template_seed": 59783, "success": 1, "state_sha256": "9ce925b4889064449b04b2329b3ab92d33a5549c320048dcfe7968fede65f73e", "prefix_steps": 16}
+{"seed": 67421, "template_seed": 59808, "success": 1, "state_sha256": "f55a0893d4ae3f99bca0f755e4a393f9c82ed322aa1933d3ea30ee03a8550e92", "prefix_steps": 24}
+{"seed": 67422, "template_seed": 59811, "success": 1, "state_sha256": "1dfa13015f1f18f67e76713d7cdea4355d157d08f7b184ee3bfc3ec46ff0037b", "prefix_steps": 32}
+{"seed": 67423, "template_seed": 59818, "success": 1, "state_sha256": "41bed4bb5f7b2f5489db0a9f47ef20623daf7d400d284f0b905f5b3cc0f645de", "prefix_steps": 40}
+{"seed": 67424, "template_seed": 59725, "success": 0, "state_sha256": "2a00a6abd48f614ca21508c9f849b82243f6ce521e88cb6189ca27926142428f", "prefix_steps": 16}
+{"seed": 67424, "template_seed": 59737, "success": 0, "state_sha256": "2a00a6abd48f614ca21508c9f849b82243f6ce521e88cb6189ca27926142428f", "prefix_steps": 16}
+{"seed": 67424, "template_seed": 59743, "success": 1, "state_sha256": "2a00a6abd48f614ca21508c9f849b82243f6ce521e88cb6189ca27926142428f", "prefix_steps": 16}
+{"seed": 67425, "template_seed": 59737, "success": 1, "state_sha256": "72247cf4a5996d3be26aa2fd4a93b443e8b27f2fea8d1184b7a5fef6974f3c62", "prefix_steps": 24}
+{"seed": 67426, "template_seed": 59743, "success": 1, "state_sha256": "a88af9ff3807cfb478e45d3ca9b280edff65d9c1d95cc588c4105e6c3593ba14", "prefix_steps": 32}
+{"seed": 67427, "template_seed": 59768, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59783, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59808, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59811, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59818, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59725, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59737, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67427, "template_seed": 59743, "success": 0, "state_sha256": "9e7cbb28e925123bd2648ac4fed2c238b6786c72f48d6ee51c9886827f0e29b0", "prefix_steps": 40}
+{"seed": 67428, "template_seed": 59783, "success": 1, "state_sha256": "24f18a908da78ddfc24f6be5c5a5fb79518b47ff47e6369af1f5126e0705b634", "prefix_steps": 16}
+{"seed": 67429, "template_seed": 59808, "success": 1, "state_sha256": "93af18383c976fb181c44750956b55286512b85b3c4dad92c60f5e0efa72a7bc", "prefix_steps": 24}
+{"seed": 67430, "template_seed": 59811, "success": 1, "state_sha256": "3025e2b70beb8a44d19ace7ffddb18c2cb9781c4d68111dd58d102b464d471b1", "prefix_steps": 32}
+{"seed": 67431, "template_seed": 59818, "success": 1, "state_sha256": "c7050a9d6befc97402d639ac6cda1a64c118feb0ef374a01b84a64ade005d72e", "prefix_steps": 40}
+{"seed": 67432, "template_seed": 59725, "success": 0, "state_sha256": "8438778ad6249bf0365cac96893ef35fca34168896b94895125fad0ba26e4768", "prefix_steps": 16}
+{"seed": 67432, "template_seed": 59737, "success": 0, "state_sha256": "8438778ad6249bf0365cac96893ef35fca34168896b94895125fad0ba26e4768", "prefix_steps": 16}
+{"seed": 67432, "template_seed": 59743, "success": 1, "state_sha256": "8438778ad6249bf0365cac96893ef35fca34168896b94895125fad0ba26e4768", "prefix_steps": 16}
+{"seed": 67433, "template_seed": 59737, "success": 0, "state_sha256": "af2b60dde3050f6b69dadc47ba5a5ff5d8932fdfde27f81f0ef87e125dd6d110", "prefix_steps": 24}
+{"seed": 67433, "template_seed": 59743, "success": 1, "state_sha256": "af2b60dde3050f6b69dadc47ba5a5ff5d8932fdfde27f81f0ef87e125dd6d110", "prefix_steps": 24}
+VERIFIED_REPLAY_DEMOS 32

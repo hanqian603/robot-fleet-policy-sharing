@@ -1,0 +1,18 @@
+{
+  "candidate": "residual-030",
+  "scale": 0.3,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v5/T1/output/residual-030/checkpoint/T1",
+  "sha256": {
+    "model.safetensors": "1c47eeab272c05b9a0243dd9df138998178feb1a1599d7b6b47468a45842b3c8",
+    "action_head--checkpoint.pt": "31fc2af0bac00a1599ef3bd61f32804b1432a3a843d5cca1227b4353f353a8ad",
+    "proprio_projector--checkpoint.pt": "d0a117d624c2199f3ee0a973a1c07e970e1bdcddaecefe75b5767c5ec40c7b0e",
+    "dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34",
+    "config.json": "ee721e3d59c99c0f903814569bc5d37e5bb908fb5c13cc02b006950d0d75cc25"
+  },
+  "screen": {
+    "moving_table": 7,
+    "fixed_table": 5
+  },
+  "screen_trials": 8,
+  "development": null
+}

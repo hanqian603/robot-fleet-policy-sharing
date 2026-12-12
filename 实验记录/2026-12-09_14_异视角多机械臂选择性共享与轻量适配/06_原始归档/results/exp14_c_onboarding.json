@@ -1,0 +1,11 @@
+{
+  "e5_endpoint": "T1@V4 (comp_m45_dn)",
+  "e5_dev_successes": 8,
+  "e5_disk_mib": 103.214,
+  "steady_b4_p95_ms": 185.31,
+  "register_only_ms": 296.89,
+  "register_to_first_service_ms": 457.64,
+  "first_service_b4_ms": 160.75,
+  "t1_to_t4_output_delta_after_e5": 0.0,
+  "dropped_requests": 0
+}

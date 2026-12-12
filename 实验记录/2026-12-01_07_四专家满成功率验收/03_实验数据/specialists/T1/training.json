@@ -1,0 +1,116 @@
+{
+  "trained_from": "weights/goal",
+  "task": 1,
+  "action_format": "physical_motion",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "random_seed": 50,
+  "demonstrations": {
+    "moving_table": [
+      "script-53000.h5",
+      "script-53001.h5",
+      "script-53002.h5",
+      "script-53003.h5",
+      "script-53004.h5",
+      "script-53005.h5",
+      "script-53006.h5",
+      "script-53007.h5",
+      "script-53008.h5",
+      "script-53009.h5",
+      "script-53010.h5",
+      "script-53011.h5",
+      "script-53012.h5",
+      "script-53013.h5",
+      "script-53014.h5",
+      "script-53015.h5",
+      "script-53016.h5",
+      "script-53017.h5",
+      "script-53018.h5",
+      "script-53019.h5",
+      "script-53020.h5",
+      "script-53021.h5",
+      "script-53022.h5",
+      "script-53023.h5"
+    ],
+    "fixed_table": [
+      "script-53000.h5",
+      "script-53001.h5",
+      "script-53002.h5",
+      "script-53003.h5",
+      "script-53004.h5",
+      "script-53005.h5",
+      "script-53006.h5",
+      "script-53007.h5",
+      "script-53008.h5",
+      "script-53009.h5",
+      "script-53010.h5",
+      "script-53011.h5",
+      "script-53012.h5",
+      "script-53013.h5",
+      "script-53014.h5",
+      "script-53015.h5",
+      "script-53016.h5",
+      "script-53017.h5",
+      "script-53018.h5",
+      "script-53019.h5",
+      "script-53020.h5",
+      "script-53021.h5",
+      "script-53022.h5",
+      "script-53023.h5"
+    ]
+  },
+  "selected": {
+    "step": 960,
+    "score": [
+      0,
+      1,
+      -2228
+    ],
+    "details": {
+      "moving_table": [
+        {
+          "index": 0,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "index": 1,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "index": 10,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "index": 11,
+          "success": 0,
+          "steps": 300
+        }
+      ],
+      "fixed_table": [
+        {
+          "index": 0,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "index": 1,
+          "success": 1,
+          "steps": 128
+        },
+        {
+          "index": 10,
+          "success": 0,
+          "steps": 300
+        },
+        {
+          "index": 11,
+          "success": 0,
+          "steps": 300
+        }
+      ]
+    }
+  }
+}

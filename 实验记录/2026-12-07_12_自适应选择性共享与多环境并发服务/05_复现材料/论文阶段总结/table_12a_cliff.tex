@@ -1,0 +1,13 @@
+\begin{tabular}{lcccccc}
+\toprule
+Configuration & Priv./Task & 4-Fleet (GiB) & Dev (80) & Worst Drop & Mean 6D MAE & Holdout (160) \\
+\midrule
+Independent (Spec) & 1413.4M & 10.53 & 70/80 (87.5\%) & +0.0 pp & -- & 142/160 (88.8\%) \\
+Selective + Head 0--15 & 99.7 MiB & 2.92 & 71/80 (88.8\%) & +5.0 pp & 0.0119 & 146/160 (91.2\%) \\
+Selective + Head 0--18 & 62.9 MiB & 2.82 & 70/80 (87.5\%) & +15.0 pp & 0.0119 & -- \\
+\textbf{Selective + Head 0--19 (k\_deploy)} & \textbf{50.6 MiB} & \textbf{2.78} & 74/80 (92.5\%) & +0.0 pp & 0.0119 & 148/160 (92.5\%) \\
+Selective + Head 0--22 (LOTO tau) & 13.8 MiB & 2.67 & 68/80 (85.0\%) & +5.0 pp & 0.0147 & 141/160 (88.1\%) \\
+Selective + Head 0--23 & 1.56 MiB & 2.64 & 58/80 (72.5\%) & +50.0 pp & 0.0286 & -- \\
+VLM + Full Head (spec proj) & 1.55 MiB & 2.64 & 0/80 (0.0\%) & +100.0 pp & 0.2037 & -- \\
+\bottomrule
+\end{tabular}

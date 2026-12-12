@@ -1,0 +1,20 @@
+{
+  "step": 90,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v7/T4/native-distill/step-90/checkpoint/T4",
+  "screen": {
+    "moving_table": 8,
+    "fixed_table": 6
+  },
+  "development": {
+    "moving_table": 20,
+    "fixed_table": 18
+  },
+  "passed": true,
+  "misses": {
+    "moving_table": [],
+    "fixed_table": [
+      65448,
+      65450
+    ]
+  }
+}

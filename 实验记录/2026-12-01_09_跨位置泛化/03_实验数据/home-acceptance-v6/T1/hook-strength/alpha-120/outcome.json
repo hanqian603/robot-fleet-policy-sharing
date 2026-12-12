@@ -1,0 +1,12 @@
+{
+  "alpha": 1.2,
+  "checkpoint": "/workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T1/hook-strength/alpha-120/checkpoint/T1",
+  "screen": {
+    "moving_table": 10,
+    "fixed_table": 8
+  },
+  "development": {
+    "moving_table": 20,
+    "fixed_table": 16
+  }
+}

@@ -1,0 +1,176 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-06 18:21:36.843178: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 18:21:36.870153: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 18:21:36.870275: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 18:21:36.871253: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 18:21:36.875619: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 18:21:37.633765: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json.back.20261206_182154
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[HoldoutDeep][T1][moving_table][head_0_19] 18/20
+[HoldoutDeep][T1][moving_table][head_0_22] 13/20
+[HoldoutDeep][T1][fixed_table][head_0_19] 19/20
+[HoldoutDeep][T1][fixed_table][head_0_22] 18/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T2/config.json.back.20261206_182701
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[HoldoutDeep][T2][moving_table][head_0_19] 16/20
+[HoldoutDeep][T2][moving_table][head_0_22] 15/20
+[HoldoutDeep][T2][fixed_table][head_0_19] 20/20
+[HoldoutDeep][T2][fixed_table][head_0_22] 20/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T3/config.json.back.20261206_183207
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[HoldoutDeep][T3][moving_table][head_0_19] 20/20
+[HoldoutDeep][T3][moving_table][head_0_22] 18/20
+[HoldoutDeep][T3][fixed_table][head_0_19] 19/20
+[HoldoutDeep][T3][fixed_table][head_0_22] 19/20
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T4/config.json.back.20261206_183602
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[HoldoutDeep][T4][moving_table][head_0_19] 18/20
+[HoldoutDeep][T4][moving_table][head_0_22] 20/20
+[HoldoutDeep][T4][fixed_table][head_0_19] 18/20
+[HoldoutDeep][T4][fixed_table][head_0_22] 18/20
+HOLDOUT DEEP SUMMARY: {
+  "candidates": {
+    "head_0_19": {
+      "k_end": 19,
+      "successes": 148,
+      "n": 160,
+      "rate": 0.925,
+      "wilson_95": [
+        0.8735,
+        0.9566
+      ],
+      "worst_task_drop_vs_ind_pp": 5.0,
+      "passed_non_inferiority_5pp": true,
+      "paired_vs_ind": {
+        "both": 135,
+        "only_ind": 7,
+        "only_method": 13,
+        "neither": 5,
+        "mcnemar_p": 0.2632
+      },
+      "tasks": {
+        "T1": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "drop_vs_ind_pp": -20.0
+        },
+        "T2": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "drop_vs_ind_pp": 5.0
+        },
+        "T3": {
+          "successes": 39,
+          "n": 40,
+          "rate": 0.975,
+          "drop_vs_ind_pp": 0.0
+        },
+        "T4": {
+          "successes": 36,
+          "n": 40,
+          "rate": 0.9,
+          "drop_vs_ind_pp": 0.0
+        }
+      }
+    },
+    "head_0_22": {
+      "k_end": 22,
+      "successes": 141,
+      "n": 160,
+      "rate": 0.8812,
+      "wilson_95": [
+        0.822,
+        0.9226
+      ],
+      "worst_task_drop_vs_ind_pp": 7.5,
+      "passed_non_inferiority_5pp": false,
+      "paired_vs_ind": {
+        "both": 130,
+        "only_ind": 12,
+        "only_method": 11,
+        "neither": 7,
+        "mcnemar_p": 1.0
+      },
+      "tasks": {
+        "T1": {
+          "successes": 31,
+          "n": 40,
+          "rate": 0.775,
+          "drop_vs_ind_pp": -5.0
+        },
+        "T2": {
+          "successes": 35,
+          "n": 40,
+          "rate": 0.875,
+          "drop_vs_ind_pp": 7.5
+        },
+        "T3": {
+          "successes": 37,
+          "n": 40,
+          "rate": 0.925,
+          "drop_vs_ind_pp": 5.0
+        },
+        "T4": {
+          "successes": 38,
+          "n": 40,
+          "rate": 0.95,
+          "drop_vs_ind_pp": -5.0
+        }
+      }
+    }
+  },
+  "elapsed_sec": 1158.3,
+  "k_deploy": 19
+}

@@ -1,0 +1,149 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-06 16:19:15.258686: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 16:19:15.286700: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 16:19:15.286822: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 16:19:15.287769: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 16:19:15.292217: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 16:19:15.941017: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+=== Reusing verified Stage 1 dense_offline_probe.csv (44 rows) ===
+=== Stage 2: Closed-Loop Dev Sweep k=16..23 + head_all ===
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json.back.20261206_161932
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[DevSweep T1][moving_table][head_0_16] 8/10
+[DevSweep T1][moving_table][head_0_17] 7/10
+[DevSweep T1][moving_table][head_0_18] 9/10
+[DevSweep T1][moving_table][head_0_19] 8/10
+[DevSweep T1][moving_table][head_0_20] 8/10
+[DevSweep T1][moving_table][head_0_21] 8/10
+[DevSweep T1][moving_table][head_0_22] 7/10
+[DevSweep T1][moving_table][head_0_23] 5/10
+[DevSweep T1][moving_table][head_all] 0/10
+[DevSweep T1][fixed_table][head_0_16] 8/10
+[DevSweep T1][fixed_table][head_0_17] 7/10
+[DevSweep T1][fixed_table][head_0_18] 9/10
+[DevSweep T1][fixed_table][head_0_19] 8/10
+[DevSweep T1][fixed_table][head_0_20] 8/10
+[DevSweep T1][fixed_table][head_0_21] 6/10
+[DevSweep T1][fixed_table][head_0_22] 7/10
+[DevSweep T1][fixed_table][head_0_23] 9/10
+[DevSweep T1][fixed_table][head_all] 0/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T2/config.json.back.20261206_163240
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[DevSweep T2][moving_table][head_0_16] 9/10
+[DevSweep T2][moving_table][head_0_17] 8/10
+[DevSweep T2][moving_table][head_0_18] 7/10
+[DevSweep T2][moving_table][head_0_19] 9/10
+[DevSweep T2][moving_table][head_0_20] 8/10
+[DevSweep T2][moving_table][head_0_21] 8/10
+[DevSweep T2][moving_table][head_0_22] 7/10
+[DevSweep T2][moving_table][head_0_23] 7/10
+[DevSweep T2][moving_table][head_all] 0/10
+[DevSweep T2][fixed_table][head_0_16] 10/10
+[DevSweep T2][fixed_table][head_0_17] 10/10
+[DevSweep T2][fixed_table][head_0_18] 10/10
+[DevSweep T2][fixed_table][head_0_19] 10/10
+[DevSweep T2][fixed_table][head_0_20] 10/10
+[DevSweep T2][fixed_table][head_0_21] 10/10
+[DevSweep T2][fixed_table][head_0_22] 10/10
+[DevSweep T2][fixed_table][head_0_23] 10/10
+[DevSweep T2][fixed_table][head_all] 0/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T3/config.json.back.20261206_164447
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[DevSweep T3][moving_table][head_0_16] 8/10
+[DevSweep T3][moving_table][head_0_17] 8/10
+[DevSweep T3][moving_table][head_0_18] 8/10
+[DevSweep T3][moving_table][head_0_19] 10/10
+[DevSweep T3][moving_table][head_0_20] 9/10
+[DevSweep T3][moving_table][head_0_21] 9/10
+[DevSweep T3][moving_table][head_0_22] 9/10
+[DevSweep T3][moving_table][head_0_23] 10/10
+[DevSweep T3][moving_table][head_all] 0/10
+[DevSweep T3][fixed_table][head_0_16] 10/10
+[DevSweep T3][fixed_table][head_0_17] 10/10
+[DevSweep T3][fixed_table][head_0_18] 9/10
+[DevSweep T3][fixed_table][head_0_19] 10/10
+[DevSweep T3][fixed_table][head_0_20] 9/10
+[DevSweep T3][fixed_table][head_0_21] 9/10
+[DevSweep T3][fixed_table][head_0_22] 10/10
+[DevSweep T3][fixed_table][head_0_23] 9/10
+[DevSweep T3][fixed_table][head_all] 0/10
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T4/config.json.back.20261206_165449
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/exp12-20261207/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[DevSweep T4][moving_table][head_0_16] 9/10
+[DevSweep T4][moving_table][head_0_17] 9/10
+[DevSweep T4][moving_table][head_0_18] 8/10
+[DevSweep T4][moving_table][head_0_19] 9/10
+[DevSweep T4][moving_table][head_0_20] 7/10
+[DevSweep T4][moving_table][head_0_21] 10/10
+[DevSweep T4][moving_table][head_0_22] 10/10
+[DevSweep T4][moving_table][head_0_23] 8/10
+[DevSweep T4][moving_table][head_all] 0/10
+[DevSweep T4][fixed_table][head_0_16] 10/10
+[DevSweep T4][fixed_table][head_0_17] 10/10
+[DevSweep T4][fixed_table][head_0_18] 10/10
+[DevSweep T4][fixed_table][head_0_19] 10/10
+[DevSweep T4][fixed_table][head_0_20] 10/10
+[DevSweep T4][fixed_table][head_0_21] 9/10
+[DevSweep T4][fixed_table][head_0_22] 8/10
+[DevSweep T4][fixed_table][head_0_23] 0/10
+[DevSweep T4][fixed_table][head_all] 0/10
+=== Stage 3: Dense Cliff Analysis & 4-Fold LOTO ===
+Selected deepest sequential-safe cut: head_0_15 (k_end=15)
+Exp 12-A Complete: {
+  "selected_kstar_cfg": "head_0_15",
+  "selected_k_end": 15,
+  "loto_motion_mae_tau": 0.030412,
+  "loto_norm_mae_tau": 0.030412,
+  "holdout": null,
+  "unseen": null,
+  "elapsed_sec": 2895.8
+}

@@ -1,0 +1,122 @@
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-06 11:26:48.957130: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 11:26:48.985073: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 11:26:48.985358: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 11:26:48.986336: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 11:26:48.990767: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 11:26:49.664227: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Selected method for 5-station unseen eval: selective_shared_head_0_15 (sel_drop=5.0pp, vlm_drop=5.0pp)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json.back.20261206_112706
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T1][moving_table][S1(-12cm)] 4/8
+[T1][moving_table][S3(-6cm)] 8/8
+[T1][moving_table][S5(+0cm)] 8/8
+[T1][moving_table][S7(+6cm)] 8/8
+[T1][moving_table][S9(+12cm)] 8/8
+[T1][fixed_table][S1(-12cm)] 7/8
+[T1][fixed_table][S3(-6cm)] 7/8
+[T1][fixed_table][S5(+0cm)] 8/8
+[T1][fixed_table][S7(+6cm)] 3/8
+[T1][fixed_table][S9(+12cm)] 0/8
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json.back.20261206_113238
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T2][moving_table][S1(-12cm)] 0/8
+[T2][moving_table][S3(-6cm)] 2/8
+[T2][moving_table][S5(+0cm)] 7/8
+[T2][moving_table][S7(+6cm)] 6/8
+[T2][moving_table][S9(+12cm)] 0/8
+[T2][fixed_table][S1(-12cm)] 0/8
+[T2][fixed_table][S3(-6cm)] 0/8
+[T2][fixed_table][S5(+0cm)] 7/8
+[T2][fixed_table][S7(+6cm)] 8/8
+[T2][fixed_table][S9(+12cm)] 0/8
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json.back.20261206_113952
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T3][moving_table][S1(-12cm)] 7/8
+[T3][moving_table][S3(-6cm)] 7/8
+[T3][moving_table][S5(+0cm)] 8/8
+[T3][moving_table][S7(+6cm)] 8/8
+[T3][moving_table][S9(+12cm)] 8/8
+[T3][fixed_table][S1(-12cm)] 1/8
+[T3][fixed_table][S3(-6cm)] 7/8
+[T3][fixed_table][S5(+0cm)] 8/8
+[T3][fixed_table][S7(+6cm)] 8/8
+[T3][fixed_table][S9(+12cm)] 1/8
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json.back.20261206_114501
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[T4][moving_table][S1(-12cm)] 2/8
+[T4][moving_table][S3(-6cm)] 6/8
+[T4][moving_table][S5(+0cm)] 8/8
+[T4][moving_table][S7(+6cm)] 8/8
+[T4][moving_table][S9(+12cm)] 8/8
+[T4][fixed_table][S1(-12cm)] 0/8
+[T4][fixed_table][S3(-6cm)] 6/8
+[T4][fixed_table][S5(+0cm)] 8/8
+[T4][fixed_table][S7(+6cm)] 7/8
+[T4][fixed_table][S9(+12cm)] 7/8
+{
+  "chosen_method": "selective_shared_head_0_15",
+  "unseen_offsets_cm": [
+    -12,
+    -6,
+    0,
+    6,
+    12
+  ],
+  "n_episodes": 320,
+  "chosen_successes": 214,
+  "chosen_moving": 121,
+  "chosen_fixed": 93,
+  "exp09_independent_successes": 208,
+  "exp09_merged_goal_base_successes": 204,
+  "elapsed_sec": 1433.5
+}

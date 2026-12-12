@@ -1,0 +1,262 @@
+{
+  "T1": {
+    "vision_featurizer": {
+      "diff_tensors": 93,
+      "total_tensors": 343,
+      "numel": 303230976,
+      "rel_frobenius": 0.002574741321649376,
+      "svd_2d_count": 92,
+      "rank8_energy_mean": 0.8431727109129603,
+      "rank16_energy_mean": 0.8737980060727445
+    },
+    "vision_fused": {
+      "diff_tensors": 105,
+      "total_tensors": 342,
+      "numel": 427680704,
+      "rel_frobenius": 0.0030631888071982693,
+      "svd_2d_count": 104,
+      "rank8_energy_mean": 0.8646712424130899,
+      "rank16_energy_mean": 0.9112342236781755
+    },
+    "vision_projector": {
+      "diff_tensors": 3,
+      "total_tensors": 6,
+      "numel": 27552000,
+      "rel_frobenius": 0.01622100941514996,
+      "svd_2d_count": 3,
+      "rank8_energy_mean": 0.8989482847285569,
+      "rank16_energy_mean": 0.9523554835980134
+    },
+    "lm_early": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.003676129945614312,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8694710024561587,
+      "rank16_energy_mean": 0.9146027055630505
+    },
+    "lm_mid": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.004825816365115952,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8696449348224832,
+      "rank16_energy_mean": 0.9198861520309143
+    },
+    "lm_late": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.006243325902427001,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8798408686622962,
+      "rank16_energy_mean": 0.9216457291906351
+    },
+    "action_queries": {
+      "diff_tensors": 1,
+      "total_tensors": 1,
+      "numel": 57344,
+      "rel_frobenius": 0.0030623826179532933,
+      "svd_2d_count": 1,
+      "rank8_energy_mean": 0.23021067662052988,
+      "rank16_energy_mean": 0.40254450107699585
+    }
+  },
+  "T2": {
+    "vision_featurizer": {
+      "diff_tensors": 93,
+      "total_tensors": 343,
+      "numel": 303230976,
+      "rel_frobenius": 0.001708702399309576,
+      "svd_2d_count": 92,
+      "rank8_energy_mean": 0.8372974856462211,
+      "rank16_energy_mean": 0.8431844831937986
+    },
+    "vision_fused": {
+      "diff_tensors": 105,
+      "total_tensors": 342,
+      "numel": 427680704,
+      "rel_frobenius": 0.002083797789617803,
+      "svd_2d_count": 104,
+      "rank8_energy_mean": 0.8866574421920148,
+      "rank16_energy_mean": 0.8891594950393552
+    },
+    "vision_projector": {
+      "diff_tensors": 3,
+      "total_tensors": 6,
+      "numel": 27552000,
+      "rel_frobenius": 0.010011420882105104,
+      "svd_2d_count": 3,
+      "rank8_energy_mean": 0.927195633965021,
+      "rank16_energy_mean": 0.9291841523481313
+    },
+    "lm_early": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.0022900765040129115,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8742135064814802,
+      "rank16_energy_mean": 0.8833075848686932
+    },
+    "lm_mid": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.003077197544748038,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8894909498171042,
+      "rank16_energy_mean": 0.8968073197104065
+    },
+    "lm_late": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.003457242810120478,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8615134172923385,
+      "rank16_energy_mean": 0.8702526516767205
+    },
+    "action_queries": {
+      "diff_tensors": 1,
+      "total_tensors": 1,
+      "numel": 57344,
+      "rel_frobenius": 0.0020175114711735585,
+      "svd_2d_count": 1,
+      "rank8_energy_mean": 0.2182772609881754,
+      "rank16_energy_mean": 0.3915404361257695
+    }
+  },
+  "T3": {
+    "vision_featurizer": {
+      "diff_tensors": 93,
+      "total_tensors": 343,
+      "numel": 303230976,
+      "rel_frobenius": 0.002030767827282892,
+      "svd_2d_count": 92,
+      "rank8_energy_mean": 0.8679340950232589,
+      "rank16_energy_mean": 0.8723141660035354
+    },
+    "vision_fused": {
+      "diff_tensors": 105,
+      "total_tensors": 342,
+      "numel": 427680704,
+      "rel_frobenius": 0.0022809890369154613,
+      "svd_2d_count": 104,
+      "rank8_energy_mean": 0.9032807306228888,
+      "rank16_energy_mean": 0.9053871460339143
+    },
+    "vision_projector": {
+      "diff_tensors": 3,
+      "total_tensors": 6,
+      "numel": 27552000,
+      "rel_frobenius": 0.011814178864943781,
+      "svd_2d_count": 3,
+      "rank8_energy_mean": 0.9507454776119472,
+      "rank16_energy_mean": 0.951993999748643
+    },
+    "lm_early": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.002854877051196331,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.9110644902228466,
+      "rank16_energy_mean": 0.9175313279329612
+    },
+    "lm_mid": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.003774617686507452,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.9174803876699595,
+      "rank16_energy_mean": 0.9232810674781274
+    },
+    "lm_late": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.0046421864347647055,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.9119467313197079,
+      "rank16_energy_mean": 0.9177083355736476
+    },
+    "action_queries": {
+      "diff_tensors": 1,
+      "total_tensors": 1,
+      "numel": 57344,
+      "rel_frobenius": 0.002959700192962469,
+      "svd_2d_count": 1,
+      "rank8_energy_mean": 0.21460524360571556,
+      "rank16_energy_mean": 0.38730825502948496
+    }
+  },
+  "T4": {
+    "vision_featurizer": {
+      "diff_tensors": 93,
+      "total_tensors": 343,
+      "numel": 303230976,
+      "rel_frobenius": 0.0019076393050669127,
+      "svd_2d_count": 92,
+      "rank8_energy_mean": 0.7979845606850281,
+      "rank16_energy_mean": 0.8362751207949668
+    },
+    "vision_fused": {
+      "diff_tensors": 105,
+      "total_tensors": 342,
+      "numel": 427680704,
+      "rel_frobenius": 0.002056304053447182,
+      "svd_2d_count": 104,
+      "rank8_energy_mean": 0.7717283518106322,
+      "rank16_energy_mean": 0.8606211342471316
+    },
+    "vision_projector": {
+      "diff_tensors": 3,
+      "total_tensors": 6,
+      "numel": 27552000,
+      "rel_frobenius": 0.01154313115600072,
+      "svd_2d_count": 3,
+      "rank8_energy_mean": 0.8508709790656631,
+      "rank16_energy_mean": 0.9336666256725138
+    },
+    "lm_early": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.0027357552210425795,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8274610224224767,
+      "rank16_energy_mean": 0.8896612752279323
+    },
+    "lm_mid": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.0036274399258702412,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8238686329143532,
+      "rank16_energy_mean": 0.895522462317282
+    },
+    "lm_late": {
+      "diff_tensors": 56,
+      "total_tensors": 96,
+      "numel": 119299072,
+      "rel_frobenius": 0.00457033064197283,
+      "svd_2d_count": 56,
+      "rank8_energy_mean": 0.8284117704688999,
+      "rank16_energy_mean": 0.8920918336211866
+    },
+    "action_queries": {
+      "diff_tensors": 1,
+      "total_tensors": 1,
+      "numel": 57344,
+      "rel_frobenius": 0.0023666559099805515,
+      "svd_2d_count": 1,
+      "rank8_energy_mean": 0.21467198698930362,
+      "rank16_energy_mean": 0.3876518277285068
+    }
+  }
+}

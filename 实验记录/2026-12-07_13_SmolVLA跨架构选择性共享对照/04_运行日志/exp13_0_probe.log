@@ -1,0 +1,220 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 8177.07it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/robosuite/scripts/setup_macros.py
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[0]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=0 | n_envs=1
+[T1] (open the middle drawer of the cabinet) ep=0: success=False steps=124
+[T1] (open the middle drawer of the cabinet) ep=1: success=False steps=146
+[T1] (open the middle drawer of the cabinet) ep=2: success=False steps=132
+[T1] (open the middle drawer of the cabinet) ep=3: success=False steps=126
+[T1] (open the middle drawer of the cabinet) ep=4: success=False steps=125
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[2]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=2 | n_envs=1
+[T2] (put the wine bottle on top of the cabinet) ep=0: success=False steps=91
+[T2] (put the wine bottle on top of the cabinet) ep=1: success=False steps=300
+[T2] (put the wine bottle on top of the cabinet) ep=2: success=False steps=104
+[T2] (put the wine bottle on top of the cabinet) ep=3: success=False steps=98
+[T2] (put the wine bottle on top of the cabinet) ep=4: success=False steps=95
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[4]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=4 | n_envs=1
+[T3] (put the bowl on top of the cabinet) ep=0: success=False steps=116
+[T3] (put the bowl on top of the cabinet) ep=1: success=False steps=85
+[T3] (put the bowl on top of the cabinet) ep=2: success=False steps=83
+[T3] (put the bowl on top of the cabinet) ep=3: success=False steps=87
+[T3] (put the bowl on top of the cabinet) ep=4: success=False steps=89
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=9 | n_envs=1
+[T4] (put the wine bottle on the rack) ep=0: success=False steps=142
+[T4] (put the wine bottle on the rack) ep=1: success=False steps=137
+[T4] (put the wine bottle on the rack) ep=2: success=False steps=170
+[T4] (put the wine bottle on the rack) ep=3: success=False steps=300
+[T4] (put the wine bottle on the rack) ep=4: success=False steps=135
+SUMMARY: {
+  "elapsed_s": 82.80737566947937,
+  "tasks": [
+    {
+      "task_label": "T1",
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_description": "open the middle drawer of the cabinet",
+      "n_init_states": 50,
+      "successes": 0,
+      "episodes": 5,
+      "rate": 0.0,
+      "details": [
+        {
+          "init_id": 0,
+          "success": false,
+          "steps": 124,
+          "init_sha256": "b3d24b164c8a8d38"
+        },
+        {
+          "init_id": 1,
+          "success": false,
+          "steps": 146,
+          "init_sha256": "8fd78b6d168e7ce7"
+        },
+        {
+          "init_id": 2,
+          "success": false,
+          "steps": 132,
+          "init_sha256": "4d6fd15bcec79fcc"
+        },
+        {
+          "init_id": 3,
+          "success": false,
+          "steps": 126,
+          "init_sha256": "c6ef06f64700c973"
+        },
+        {
+          "init_id": 4,
+          "success": false,
+          "steps": 125,
+          "init_sha256": "ed4ba1b32438c8e1"
+        }
+      ]
+    },
+    {
+      "task_label": "T2",
+      "suite": "libero_goal",
+      "task_id": 2,
+      "task_description": "put the wine bottle on top of the cabinet",
+      "n_init_states": 50,
+      "successes": 0,
+      "episodes": 5,
+      "rate": 0.0,
+      "details": [
+        {
+          "init_id": 0,
+          "success": false,
+          "steps": 91,
+          "init_sha256": "bd37a1ae3f7eb2ff"
+        },
+        {
+          "init_id": 1,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "9962b124be02d202"
+        },
+        {
+          "init_id": 2,
+          "success": false,
+          "steps": 104,
+          "init_sha256": "07ba0812dddb9631"
+        },
+        {
+          "init_id": 3,
+          "success": false,
+          "steps": 98,
+          "init_sha256": "c16273537a77eb55"
+        },
+        {
+          "init_id": 4,
+          "success": false,
+          "steps": 95,
+          "init_sha256": "d45ead3132213283"
+        }
+      ]
+    },
+    {
+      "task_label": "T3",
+      "suite": "libero_goal",
+      "task_id": 4,
+      "task_description": "put the bowl on top of the cabinet",
+      "n_init_states": 50,
+      "successes": 0,
+      "episodes": 5,
+      "rate": 0.0,
+      "details": [
+        {
+          "init_id": 0,
+          "success": false,
+          "steps": 116,
+          "init_sha256": "681cae3712d5bec7"
+        },
+        {
+          "init_id": 1,
+          "success": false,
+          "steps": 85,
+          "init_sha256": "a7a43b9bc82adfa2"
+        },
+        {
+          "init_id": 2,
+          "success": false,
+          "steps": 83,
+          "init_sha256": "c883ae079631e7ff"
+        },
+        {
+          "init_id": 3,
+          "success": false,
+          "steps": 87,
+          "init_sha256": "9bc336840f80c12e"
+        },
+        {
+          "init_id": 4,
+          "success": false,
+          "steps": 89,
+          "init_sha256": "d225d88dcb6b491f"
+        }
+      ]
+    },
+    {
+      "task_label": "T4",
+      "suite": "libero_goal",
+      "task_id": 9,
+      "task_description": "put the wine bottle on the rack",
+      "n_init_states": 50,
+      "successes": 0,
+      "episodes": 5,
+      "rate": 0.0,
+      "details": [
+        {
+          "init_id": 0,
+          "success": false,
+          "steps": 142,
+          "init_sha256": "4aaec19818750b8d"
+        },
+        {
+          "init_id": 1,
+          "success": false,
+          "steps": 137,
+          "init_sha256": "ec1cf06e76a8b2db"
+        },
+        {
+          "init_id": 2,
+          "success": false,
+          "steps": 170,
+          "init_sha256": "161ef2e271b6f656"
+        },
+        {
+          "init_id": 3,
+          "success": false,
+          "steps": 300,
+          "init_sha256": "b6df53ff5c81451f"
+        },
+        {
+          "init_id": 4,
+          "success": false,
+          "steps": 135,
+          "init_sha256": "3753f86cab8c3fbb"
+        }
+      ]
+    }
+  ]
+}

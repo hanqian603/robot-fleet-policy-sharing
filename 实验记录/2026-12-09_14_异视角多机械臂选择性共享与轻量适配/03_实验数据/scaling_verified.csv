@@ -1,0 +1,19 @@
+mode,K,status,static_alloc_gib,peak_alloc_gib,peak_reserved_gib,nvml_used_gib,error,source
+independent_fullft,1,ok,2.6608,2.9437,2.9883,6.5771,,exp14_c_scaling.csv
+independent_fullft,2,ok,5.3239,5.6061,5.6523,9.2412,,exp14_c_scaling.csv
+independent_fullft,4,ok,10.6489,10.9311,11.0195,14.6084,,exp14_c_scaling.csv
+independent_fullft,8,ok,21.2976,21.5798,21.7461,25.335,,exp14_c_scaling.csv
+independent_fullft,16,ok,42.5949,42.8772,43.1992,46.7881,,exp14_c_scaling.csv
+independent_fullft,32,oom,,,,,CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 26.19 MiB is free. Pro,exp14_c_scaling.csv
+fullft_view_selective,1,ok,4.0854,4.3681,4.4316,4.8633,,repair_scaling_20261212/k1.log
+fullft_view_selective,2,ok,5.5609,5.8435,5.9551,6.3867,,repair_scaling_20261212/k2.log
+fullft_view_selective,4,ok,8.5129,8.7954,8.9727,9.4043,,repair_scaling_20261212/k4.log
+fullft_view_selective,8,ok,14.4178,14.7003,15.0137,15.4453,,repair_scaling_20261212/k8.log
+fullft_view_selective,16,ok,26.2285,26.511,27.0898,27.5215,,repair_scaling_20261212/k16.log
+fullft_view_selective,32,oom,,,,,CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 29.50 MiB is free. Inc,repair_scaling_20261212/k32.log
+multiview_selective_light,1,ok,2.7122,2.9734,3.0,6.5889,,exp14_c_scaling.csv
+multiview_selective_light,2,ok,2.8138,3.074,3.1133,6.7021,,exp14_c_scaling.csv
+multiview_selective_light,4,ok,3.0169,3.2777,3.3359,6.9248,,exp14_c_scaling.csv
+multiview_selective_light,8,ok,3.4236,3.6847,3.75,7.3389,,exp14_c_scaling.csv
+multiview_selective_light,16,ok,4.2367,4.4969,4.5801,8.1689,,exp14_c_scaling.csv
+multiview_selective_light,32,ok,5.8633,6.1236,6.2891,9.8779,,exp14_c_scaling.csv

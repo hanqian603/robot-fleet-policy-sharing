@@ -1,0 +1,5 @@
+task,name,station,layout,mode,state_index,state_sha256,reset_seed,success,steps
+1,open_the_middle_drawer_of_the_cabinet,1,moving_table,current,0,5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4,7,0,300
+1,open_the_middle_drawer_of_the_cabinet,1,moving_table,current,1,7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655,7,0,300
+1,open_the_middle_drawer_of_the_cabinet,1,moving_table,current,10,358f09a6861cce71b38fe5c338f6325a1c86b3e6fc334644a6d4c1b2d7b3469b,7,1,121
+1,open_the_middle_drawer_of_the_cabinet,1,moving_table,current,11,aaa06e7806508f9c6fe2ffcee515ebcc896e411a0ada55f2b4a8c9d865a0bead,7,0,300

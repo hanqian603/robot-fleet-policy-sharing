@@ -1,0 +1,678 @@
+
+2026-12-03T06:53:38Z eval-merged_goal_base
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-03 06:53:40.953420: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 06:53:40.980356: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 06:53:40.980700: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 06:53:40.981630: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-03 06:53:40.985964: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 06:53:41.731154: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json.back.20261203_065358
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261203_065410
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64002 success=1 steps=112 
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64004 success=1 steps=149 
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64005 success=1 steps=118 
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64001 success=1 steps=266 
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64002 success=1 steps=116 
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64004 success=1 steps=121 
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64005 success=1 steps=122 
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64006 success=1 steps=118 
+ROLLOUT merged_goal_base T1 moving_table -9cm seed=64007 success=1 steps=112 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64000 success=1 steps=171 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64001 success=1 steps=124 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64002 success=1 steps=123 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64003 success=1 steps=197 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64004 success=1 steps=113 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64005 success=1 steps=116 
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 moving_table -6cm seed=64007 success=1 steps=113 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64000 success=1 steps=137 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64001 success=1 steps=134 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64002 success=1 steps=121 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64003 success=1 steps=285 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64004 success=1 steps=135 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64005 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64006 success=1 steps=112 
+ROLLOUT merged_goal_base T1 moving_table -3cm seed=64007 success=1 steps=119 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64000 success=1 steps=126 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64001 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64002 success=1 steps=125 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64003 success=1 steps=113 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64004 success=1 steps=118 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64005 success=1 steps=119 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64006 success=1 steps=119 
+ROLLOUT merged_goal_base T1 moving_table +0cm seed=64007 success=1 steps=115 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64000 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64001 success=1 steps=116 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64002 success=1 steps=129 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64003 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64004 success=1 steps=125 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64005 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64006 success=1 steps=118 
+ROLLOUT merged_goal_base T1 moving_table +3cm seed=64007 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64000 success=1 steps=121 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64001 success=1 steps=116 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64002 success=1 steps=118 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64003 success=1 steps=119 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64004 success=1 steps=123 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64005 success=1 steps=120 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64006 success=1 steps=114 
+ROLLOUT merged_goal_base T1 moving_table +6cm seed=64007 success=1 steps=118 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64000 success=1 steps=117 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64001 success=1 steps=115 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64002 success=1 steps=110 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64003 success=1 steps=111 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64004 success=1 steps=116 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64005 success=1 steps=113 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64006 success=1 steps=114 
+ROLLOUT merged_goal_base T1 moving_table +9cm seed=64007 success=1 steps=119 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64000 success=1 steps=112 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64001 success=1 steps=111 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64002 success=1 steps=113 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64003 success=1 steps=111 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64004 success=1 steps=115 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64005 success=1 steps=110 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64006 success=1 steps=111 
+ROLLOUT merged_goal_base T1 moving_table +12cm seed=64007 success=1 steps=111 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64000 success=1 steps=143 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64002 success=1 steps=130 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64003 success=1 steps=170 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64004 success=1 steps=145 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64005 success=1 steps=134 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64006 success=1 steps=139 
+ROLLOUT merged_goal_base T1 fixed_table -12cm seed=64007 success=1 steps=138 
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64000 success=1 steps=142 
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64002 success=1 steps=135 
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64003 success=1 steps=125 
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64005 success=1 steps=138 
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64006 success=1 steps=216 
+ROLLOUT merged_goal_base T1 fixed_table -9cm seed=64007 success=1 steps=128 
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64000 success=1 steps=121 
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64001 success=1 steps=126 
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64003 success=1 steps=127 
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64006 success=1 steps=110 
+ROLLOUT merged_goal_base T1 fixed_table -6cm seed=64007 success=1 steps=165 
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64000 success=1 steps=113 
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64001 success=1 steps=190 
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64004 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64005 success=1 steps=184 
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64006 success=1 steps=122 
+ROLLOUT merged_goal_base T1 fixed_table -3cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64000 success=1 steps=126 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64001 success=1 steps=120 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64002 success=1 steps=125 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64003 success=1 steps=113 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64004 success=1 steps=118 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64005 success=1 steps=119 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64006 success=1 steps=119 
+ROLLOUT merged_goal_base T1 fixed_table +0cm seed=64007 success=1 steps=115 
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64001 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64002 success=1 steps=135 
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64003 success=1 steps=117 
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64004 success=1 steps=152 
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64005 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64006 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +3cm seed=64007 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64001 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64002 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64005 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table +6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64000 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64001 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64002 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64003 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64004 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64006 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +9cm seed=64007 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64000 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64001 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64002 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64003 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64004 success=0 steps=300 missed_grasp_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64005 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64006 success=0 steps=300 wrong_target_candidate
+ROLLOUT merged_goal_base T1 fixed_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json.back.20261203_070422
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261203_070433
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64000 success=1 steps=219 
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64001 success=1 steps=221 
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64002 success=1 steps=139 
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64005 success=1 steps=182 
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64000 success=1 steps=121 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64001 success=1 steps=155 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64002 success=1 steps=119 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64003 success=1 steps=141 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64004 success=1 steps=129 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64005 success=1 steps=120 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64006 success=1 steps=140 
+ROLLOUT merged_goal_base T2 moving_table -3cm seed=64007 success=1 steps=123 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64000 success=1 steps=120 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64001 success=1 steps=126 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64002 success=1 steps=113 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64003 success=1 steps=122 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64004 success=1 steps=125 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64005 success=1 steps=116 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64006 success=1 steps=114 
+ROLLOUT merged_goal_base T2 moving_table +0cm seed=64007 success=1 steps=126 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64000 success=1 steps=113 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64001 success=1 steps=121 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64002 success=1 steps=111 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64003 success=1 steps=113 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64004 success=1 steps=116 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64005 success=1 steps=111 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64006 success=1 steps=121 
+ROLLOUT merged_goal_base T2 moving_table +3cm seed=64007 success=1 steps=113 
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64002 success=1 steps=109 
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64003 success=1 steps=106 
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64004 success=1 steps=152 
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64006 success=1 steps=112 
+ROLLOUT merged_goal_base T2 moving_table +6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 moving_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64001 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64003 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64001 success=1 steps=118 
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64002 success=1 steps=123 
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64003 success=1 steps=115 
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64004 success=1 steps=123 
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64005 success=1 steps=121 
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64006 success=1 steps=118 
+ROLLOUT merged_goal_base T2 fixed_table -3cm seed=64007 success=1 steps=117 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64000 success=1 steps=120 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64001 success=1 steps=126 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64002 success=1 steps=113 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64003 success=1 steps=122 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64004 success=1 steps=125 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64005 success=1 steps=116 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64006 success=1 steps=114 
+ROLLOUT merged_goal_base T2 fixed_table +0cm seed=64007 success=1 steps=126 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64000 success=1 steps=127 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64001 success=1 steps=111 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64002 success=1 steps=142 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64003 success=1 steps=122 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64004 success=1 steps=103 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64005 success=1 steps=124 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64006 success=1 steps=106 
+ROLLOUT merged_goal_base T2 fixed_table +3cm seed=64007 success=1 steps=129 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64000 success=1 steps=107 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64001 success=1 steps=106 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64002 success=1 steps=105 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64003 success=1 steps=110 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64004 success=1 steps=109 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64005 success=1 steps=114 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64006 success=1 steps=104 
+ROLLOUT merged_goal_base T2 fixed_table +6cm seed=64007 success=1 steps=123 
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64003 success=1 steps=100 
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64004 success=1 steps=109 
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64005 success=1 steps=90 
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64006 success=1 steps=114 
+ROLLOUT merged_goal_base T2 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T2 fixed_table +12cm seed=64007 success=0 steps=300 unresolved_timeout
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json.back.20261203_071634
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261203_071645
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64000 success=1 steps=84 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64001 success=1 steps=72 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64002 success=1 steps=74 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64003 success=1 steps=82 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64004 success=1 steps=162 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64005 success=1 steps=85 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64006 success=1 steps=126 
+ROLLOUT merged_goal_base T3 moving_table -12cm seed=64007 success=1 steps=176 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64000 success=1 steps=78 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64001 success=1 steps=120 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64002 success=1 steps=86 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64003 success=1 steps=82 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64005 success=1 steps=72 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64006 success=1 steps=115 
+ROLLOUT merged_goal_base T3 moving_table -9cm seed=64007 success=1 steps=74 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64000 success=1 steps=80 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64001 success=1 steps=78 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64002 success=1 steps=73 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64003 success=1 steps=80 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64004 success=1 steps=74 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64005 success=1 steps=83 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64006 success=1 steps=77 
+ROLLOUT merged_goal_base T3 moving_table -6cm seed=64007 success=1 steps=142 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64000 success=1 steps=80 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64001 success=1 steps=81 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64002 success=1 steps=83 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64003 success=1 steps=81 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64004 success=1 steps=77 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64005 success=1 steps=79 
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 moving_table -3cm seed=64007 success=1 steps=80 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64000 success=1 steps=134 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64001 success=1 steps=85 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64002 success=1 steps=75 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64003 success=1 steps=82 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64004 success=1 steps=74 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64005 success=1 steps=77 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64006 success=1 steps=75 
+ROLLOUT merged_goal_base T3 moving_table +0cm seed=64007 success=1 steps=240 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64000 success=1 steps=83 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64001 success=1 steps=127 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64002 success=1 steps=73 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64003 success=1 steps=83 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64004 success=1 steps=119 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64005 success=1 steps=138 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64006 success=1 steps=76 
+ROLLOUT merged_goal_base T3 moving_table +3cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64000 success=1 steps=86 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64001 success=1 steps=137 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64002 success=1 steps=75 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64003 success=1 steps=86 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64004 success=1 steps=82 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64005 success=1 steps=77 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64006 success=1 steps=77 
+ROLLOUT merged_goal_base T3 moving_table +6cm seed=64007 success=1 steps=114 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64000 success=1 steps=81 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64001 success=1 steps=91 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64002 success=1 steps=83 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64003 success=1 steps=81 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64004 success=1 steps=69 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64005 success=1 steps=71 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64006 success=1 steps=78 
+ROLLOUT merged_goal_base T3 moving_table +9cm seed=64007 success=1 steps=111 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64000 success=1 steps=89 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64001 success=1 steps=84 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64002 success=1 steps=77 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64003 success=1 steps=96 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64004 success=1 steps=169 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64006 success=1 steps=79 
+ROLLOUT merged_goal_base T3 moving_table +12cm seed=64007 success=1 steps=78 
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64000 success=1 steps=114 
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64002 success=1 steps=180 
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64006 success=1 steps=238 
+ROLLOUT merged_goal_base T3 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64001 success=1 steps=215 
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64002 success=1 steps=89 
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64005 success=1 steps=104 
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -9cm seed=64007 success=1 steps=140 
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64000 success=1 steps=91 
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64001 success=1 steps=90 
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64002 success=1 steps=79 
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64003 success=1 steps=163 
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64005 success=1 steps=264 
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64001 success=1 steps=179 
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64002 success=1 steps=75 
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64003 success=1 steps=93 
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64004 success=1 steps=226 
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64005 success=1 steps=110 
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64006 success=1 steps=126 
+ROLLOUT merged_goal_base T3 fixed_table -3cm seed=64007 success=1 steps=82 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64000 success=1 steps=134 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64001 success=1 steps=85 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64002 success=1 steps=75 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64003 success=1 steps=82 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64004 success=1 steps=74 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64005 success=1 steps=77 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64006 success=1 steps=75 
+ROLLOUT merged_goal_base T3 fixed_table +0cm seed=64007 success=1 steps=240 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64000 success=1 steps=80 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64001 success=1 steps=77 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64002 success=1 steps=78 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64003 success=1 steps=83 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64004 success=1 steps=77 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64005 success=1 steps=77 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64006 success=1 steps=75 
+ROLLOUT merged_goal_base T3 fixed_table +3cm seed=64007 success=1 steps=87 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64000 success=1 steps=85 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64002 success=1 steps=71 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64003 success=1 steps=87 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64004 success=1 steps=78 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64005 success=1 steps=138 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64006 success=1 steps=72 
+ROLLOUT merged_goal_base T3 fixed_table +6cm seed=64007 success=1 steps=96 
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64001 success=1 steps=286 
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64006 success=1 steps=134 
+ROLLOUT merged_goal_base T3 fixed_table +9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64000 success=0 steps=300 missed_grasp_candidate
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64004 success=0 steps=300 missed_grasp_candidate
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T3 fixed_table +12cm seed=64007 success=0 steps=300 missed_grasp_candidate
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json.back.20261203_072547
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/inputs/goal/checkpoint-links/Pretrained-VLM/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json.back.20261203_072559
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/main-grid/merges/goal-native/dual/merged_4_libero_TATallMask_VLM_weighted_average_AQ_PP_AH_MoE_ALL/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64000 success=1 steps=155 
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64005 success=1 steps=209 
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -12cm seed=64007 success=1 steps=273 
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64003 success=1 steps=147 
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64004 success=1 steps=146 
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64001 success=1 steps=141 
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64002 success=1 steps=140 
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64003 success=1 steps=139 
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64004 success=1 steps=141 
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64006 success=1 steps=136 
+ROLLOUT merged_goal_base T4 moving_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64000 success=1 steps=142 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64001 success=1 steps=143 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64002 success=1 steps=139 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64003 success=1 steps=147 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64004 success=1 steps=141 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64005 success=1 steps=141 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64006 success=1 steps=141 
+ROLLOUT merged_goal_base T4 moving_table -3cm seed=64007 success=1 steps=136 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64000 success=1 steps=140 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64001 success=1 steps=136 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64002 success=1 steps=138 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64003 success=1 steps=150 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64004 success=1 steps=132 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64005 success=1 steps=134 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64006 success=1 steps=135 
+ROLLOUT merged_goal_base T4 moving_table +0cm seed=64007 success=1 steps=137 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64000 success=1 steps=140 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64001 success=1 steps=137 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64002 success=1 steps=131 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64003 success=1 steps=137 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64004 success=1 steps=139 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64005 success=1 steps=135 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64006 success=1 steps=135 
+ROLLOUT merged_goal_base T4 moving_table +3cm seed=64007 success=1 steps=135 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64000 success=1 steps=138 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64001 success=1 steps=160 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64002 success=1 steps=126 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64003 success=1 steps=134 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64004 success=1 steps=135 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64005 success=1 steps=131 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64006 success=1 steps=131 
+ROLLOUT merged_goal_base T4 moving_table +6cm seed=64007 success=1 steps=132 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64000 success=1 steps=169 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64001 success=1 steps=132 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64002 success=1 steps=131 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64003 success=1 steps=130 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64004 success=1 steps=133 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64005 success=1 steps=134 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64006 success=1 steps=136 
+ROLLOUT merged_goal_base T4 moving_table +9cm seed=64007 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64000 success=1 steps=130 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64001 success=1 steps=126 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64002 success=1 steps=127 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64003 success=1 steps=207 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64004 success=1 steps=127 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64005 success=1 steps=134 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64006 success=1 steps=127 
+ROLLOUT merged_goal_base T4 moving_table +12cm seed=64007 success=1 steps=129 
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64002 success=0 steps=300 missed_grasp_candidate
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -12cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64000 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64001 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64005 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64006 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -9cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64000 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64001 success=1 steps=86 
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64003 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64005 success=0 steps=300 collision_candidate
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64006 success=1 steps=87 
+ROLLOUT merged_goal_base T4 fixed_table -6cm seed=64007 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64000 success=1 steps=121 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64001 success=1 steps=131 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64002 success=1 steps=132 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64003 success=1 steps=152 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64004 success=1 steps=132 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64005 success=1 steps=139 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64006 success=1 steps=126 
+ROLLOUT merged_goal_base T4 fixed_table -3cm seed=64007 success=1 steps=133 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64000 success=1 steps=140 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64001 success=1 steps=136 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64002 success=1 steps=138 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64003 success=1 steps=150 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64004 success=1 steps=132 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64005 success=1 steps=134 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64006 success=1 steps=135 
+ROLLOUT merged_goal_base T4 fixed_table +0cm seed=64007 success=1 steps=137 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64000 success=1 steps=183 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64001 success=1 steps=163 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64002 success=1 steps=132 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64003 success=1 steps=159 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64004 success=1 steps=145 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64005 success=1 steps=148 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64006 success=1 steps=138 
+ROLLOUT merged_goal_base T4 fixed_table +3cm seed=64007 success=1 steps=146 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64000 success=1 steps=172 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64001 success=1 steps=161 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64002 success=1 steps=145 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64003 success=1 steps=170 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64004 success=1 steps=165 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64005 success=1 steps=154 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64006 success=1 steps=161 
+ROLLOUT merged_goal_base T4 fixed_table +6cm seed=64007 success=1 steps=167 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64000 success=1 steps=163 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64001 success=1 steps=162 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64002 success=1 steps=150 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64003 success=1 steps=159 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64004 success=1 steps=196 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64005 success=1 steps=157 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64006 success=1 steps=160 
+ROLLOUT merged_goal_base T4 fixed_table +9cm seed=64007 success=1 steps=155 
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64000 success=1 steps=160 
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64001 success=1 steps=158 
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64002 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64003 success=1 steps=156 
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64004 success=0 steps=300 unresolved_timeout
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64005 success=1 steps=149 
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64006 success=1 steps=141 
+ROLLOUT merged_goal_base T4 fixed_table +12cm seed=64007 success=1 steps=149 

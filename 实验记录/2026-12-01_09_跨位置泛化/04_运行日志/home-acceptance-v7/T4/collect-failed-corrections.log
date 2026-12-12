@@ -1,0 +1,236 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-02 16:54:03.073802: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 16:54:03.104827: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-02 16:54:03.104937: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-02 16:54:03.105781: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-02 16:54:03.110038: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 16:54:03.945816: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json.back.20261202_165419
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/home-acceptance-v6/T4/native-lora/model/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+{"seed": 68100, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 156, "state_sha256": "85e9a87a5af28c9fa6921b1153e36eb0a7c4f8294ecd8cf4ebc3c9e1cbaeb552"}
+{"seed": 68100, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 156, "state_sha256": "85e9a87a5af28c9fa6921b1153e36eb0a7c4f8294ecd8cf4ebc3c9e1cbaeb552"}
+{"seed": 68100, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 156, "state_sha256": "85e9a87a5af28c9fa6921b1153e36eb0a7c4f8294ecd8cf4ebc3c9e1cbaeb552"}
+{"seed": 68101, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "6f6af705a718a9ada18ad7b82c603a7427b17b804877dfbabf6a9011f8c8e750"}
+{"seed": 68101, "template_seed": 58895, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "6f6af705a718a9ada18ad7b82c603a7427b17b804877dfbabf6a9011f8c8e750"}
+{"seed": 68101, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "6f6af705a718a9ada18ad7b82c603a7427b17b804877dfbabf6a9011f8c8e750"}
+{"seed": 68101, "template_seed": 58903, "success": 1, "phase": "grasp", "prefix_steps": 90, "state_sha256": "6f6af705a718a9ada18ad7b82c603a7427b17b804877dfbabf6a9011f8c8e750"}
+{"seed": 68102, "status": "policy_success", "prefix_steps": 167}
+{"seed": 68103, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 168, "state_sha256": "193b89df7e3672b0e68fa774cd5787b69187a69eec43f6828b3aad867ce0579b"}
+{"seed": 68103, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 168, "state_sha256": "193b89df7e3672b0e68fa774cd5787b69187a69eec43f6828b3aad867ce0579b"}
+{"seed": 68103, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 168, "state_sha256": "193b89df7e3672b0e68fa774cd5787b69187a69eec43f6828b3aad867ce0579b"}
+{"seed": 68104, "status": "policy_success", "prefix_steps": 174}
+{"seed": 68105, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "dae3f10b24eb27396d766f3e29de98ed43b9f67964709357bf41f528e533cc29"}
+{"seed": 68105, "template_seed": 58892, "success": 1, "phase": "grasp", "prefix_steps": 86, "state_sha256": "dae3f10b24eb27396d766f3e29de98ed43b9f67964709357bf41f528e533cc29"}
+{"seed": 68106, "status": "policy_success", "prefix_steps": 171}
+{"seed": 68107, "status": "policy_success", "prefix_steps": 158}
+{"seed": 68108, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "e93ba6ec94c2867804a68ea5f700842eaf0fb9c2d6a1fdc1905478b7bece9476"}
+{"seed": 68108, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "e93ba6ec94c2867804a68ea5f700842eaf0fb9c2d6a1fdc1905478b7bece9476"}
+{"seed": 68108, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "e93ba6ec94c2867804a68ea5f700842eaf0fb9c2d6a1fdc1905478b7bece9476"}
+{"seed": 68108, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "e93ba6ec94c2867804a68ea5f700842eaf0fb9c2d6a1fdc1905478b7bece9476"}
+{"seed": 68108, "template_seed": 58901, "success": 1, "phase": "grasp", "prefix_steps": 91, "state_sha256": "e93ba6ec94c2867804a68ea5f700842eaf0fb9c2d6a1fdc1905478b7bece9476"}
+{"seed": 68109, "status": "policy_success", "prefix_steps": 163}
+{"seed": 68110, "status": "policy_success", "prefix_steps": 175}
+{"seed": 68111, "status": "policy_success", "prefix_steps": 158}
+{"seed": 68112, "status": "policy_success", "prefix_steps": 163}
+{"seed": 68113, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68114, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 142, "state_sha256": "fd8158529732a76accad868f27542ccc6b65d7f4b3a3684ab4b7db358224fadd"}
+{"seed": 68114, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 142, "state_sha256": "fd8158529732a76accad868f27542ccc6b65d7f4b3a3684ab4b7db358224fadd"}
+{"seed": 68114, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 142, "state_sha256": "fd8158529732a76accad868f27542ccc6b65d7f4b3a3684ab4b7db358224fadd"}
+{"seed": 68115, "status": "policy_success", "prefix_steps": 168}
+{"seed": 68116, "status": "policy_success", "prefix_steps": 167}
+{"seed": 68117, "status": "policy_success", "prefix_steps": 158}
+{"seed": 68118, "status": "policy_success", "prefix_steps": 194}
+{"seed": 68119, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "5720ff0094470695cd04f62930b1f72c34c9f7e8bfd314cb24d0c0878f4f5888"}
+{"seed": 68119, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "5720ff0094470695cd04f62930b1f72c34c9f7e8bfd314cb24d0c0878f4f5888"}
+{"seed": 68119, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "5720ff0094470695cd04f62930b1f72c34c9f7e8bfd314cb24d0c0878f4f5888"}
+{"seed": 68120, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 159, "state_sha256": "b411e51f5a962454f710ca820ee5b32b6f4278745f9474be604d42d49fa61304"}
+{"seed": 68120, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 159, "state_sha256": "b411e51f5a962454f710ca820ee5b32b6f4278745f9474be604d42d49fa61304"}
+{"seed": 68120, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 159, "state_sha256": "b411e51f5a962454f710ca820ee5b32b6f4278745f9474be604d42d49fa61304"}
+{"seed": 68121, "status": "policy_success", "prefix_steps": 164}
+{"seed": 68122, "status": "policy_success", "prefix_steps": 161}
+{"seed": 68123, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "cc31ae4ea12c4ea5efa462bc38a928c4c863664b5ed01d456aa45c9c1517687c"}
+{"seed": 68123, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "cc31ae4ea12c4ea5efa462bc38a928c4c863664b5ed01d456aa45c9c1517687c"}
+{"seed": 68123, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "cc31ae4ea12c4ea5efa462bc38a928c4c863664b5ed01d456aa45c9c1517687c"}
+{"seed": 68123, "template_seed": 58894, "success": 1, "phase": "grasp", "prefix_steps": 92, "state_sha256": "cc31ae4ea12c4ea5efa462bc38a928c4c863664b5ed01d456aa45c9c1517687c"}
+{"seed": 68124, "status": "policy_success", "prefix_steps": 155}
+{"seed": 68125, "status": "policy_success", "prefix_steps": 168}
+{"seed": 68126, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 165, "state_sha256": "c35bf814ec445b5489647c0cb62b278d8bd71bdda28aef729739a4a00da923a0"}
+{"seed": 68126, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 165, "state_sha256": "c35bf814ec445b5489647c0cb62b278d8bd71bdda28aef729739a4a00da923a0"}
+{"seed": 68126, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 165, "state_sha256": "c35bf814ec445b5489647c0cb62b278d8bd71bdda28aef729739a4a00da923a0"}
+{"seed": 68127, "status": "policy_success", "prefix_steps": 161}
+{"seed": 68128, "status": "policy_success", "prefix_steps": 163}
+{"seed": 68129, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "8a9ea6b90ea46e0673f0bb120fcb2b6aa30ae16054042ee3140353bb61d8d568"}
+{"seed": 68129, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "8a9ea6b90ea46e0673f0bb120fcb2b6aa30ae16054042ee3140353bb61d8d568"}
+{"seed": 68129, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "8a9ea6b90ea46e0673f0bb120fcb2b6aa30ae16054042ee3140353bb61d8d568"}
+{"seed": 68129, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "8a9ea6b90ea46e0673f0bb120fcb2b6aa30ae16054042ee3140353bb61d8d568"}
+{"seed": 68129, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "8a9ea6b90ea46e0673f0bb120fcb2b6aa30ae16054042ee3140353bb61d8d568"}
+{"seed": 68130, "status": "policy_success", "prefix_steps": 175}
+{"seed": 68131, "status": "policy_success", "prefix_steps": 273}
+{"seed": 68132, "status": "policy_success", "prefix_steps": 153}
+{"seed": 68133, "status": "policy_success", "prefix_steps": 170}
+{"seed": 68134, "status": "policy_success", "prefix_steps": 160}
+{"seed": 68135, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68136, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68137, "template_seed": 58898, "success": 1, "phase": "release", "prefix_steps": 164, "state_sha256": "ae586e31beb42dab03750e00e1f417c9153bb83cb4162495509826265fd476ae"}
+{"seed": 68138, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "319c5224f5c3734250ed2c9c8eab0f2e9d16d83273fbe445048087db26a8f064"}
+{"seed": 68138, "template_seed": 58901, "success": 1, "phase": "grasp", "prefix_steps": 90, "state_sha256": "319c5224f5c3734250ed2c9c8eab0f2e9d16d83273fbe445048087db26a8f064"}
+{"seed": 68139, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "2a637fcb3d2872786c53579806f5287f7665f69d6609f0c76e416087e585aa31"}
+{"seed": 68139, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "2a637fcb3d2872786c53579806f5287f7665f69d6609f0c76e416087e585aa31"}
+{"seed": 68139, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "2a637fcb3d2872786c53579806f5287f7665f69d6609f0c76e416087e585aa31"}
+{"seed": 68140, "status": "policy_success", "prefix_steps": 177}
+{"seed": 68141, "template_seed": 58892, "success": 1, "phase": "grasp", "prefix_steps": 83, "state_sha256": "6e4ef4359cd099125ea3ee54f66bbf4f7af9d7abd121fe8e42de1ad7a41f1def"}
+{"seed": 68142, "status": "policy_success", "prefix_steps": 167}
+{"seed": 68143, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 156, "state_sha256": "53f7cd3254b27b0328e5a4511b17a2a3fba8bf2294c76ecb59b7b2148fab47f6"}
+{"seed": 68143, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 156, "state_sha256": "53f7cd3254b27b0328e5a4511b17a2a3fba8bf2294c76ecb59b7b2148fab47f6"}
+{"seed": 68143, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 156, "state_sha256": "53f7cd3254b27b0328e5a4511b17a2a3fba8bf2294c76ecb59b7b2148fab47f6"}
+{"seed": 68144, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68145, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 93, "state_sha256": "1f62dfe435b65c73e84de9da33dfb4a61af4ac1e86d12b3e5f326125767a0f74"}
+{"seed": 68145, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 93, "state_sha256": "1f62dfe435b65c73e84de9da33dfb4a61af4ac1e86d12b3e5f326125767a0f74"}
+{"seed": 68145, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 93, "state_sha256": "1f62dfe435b65c73e84de9da33dfb4a61af4ac1e86d12b3e5f326125767a0f74"}
+{"seed": 68145, "template_seed": 58901, "success": 1, "phase": "grasp", "prefix_steps": 93, "state_sha256": "1f62dfe435b65c73e84de9da33dfb4a61af4ac1e86d12b3e5f326125767a0f74"}
+{"seed": 68146, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "d3acfc385362d371c929e8ef513d585aa8ac2806d373b9020fbc7ea1338b2d08"}
+{"seed": 68146, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "d3acfc385362d371c929e8ef513d585aa8ac2806d373b9020fbc7ea1338b2d08"}
+{"seed": 68146, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "d3acfc385362d371c929e8ef513d585aa8ac2806d373b9020fbc7ea1338b2d08"}
+{"seed": 68146, "template_seed": 58892, "success": 1, "phase": "grasp", "prefix_steps": 85, "state_sha256": "d3acfc385362d371c929e8ef513d585aa8ac2806d373b9020fbc7ea1338b2d08"}
+{"seed": 68147, "template_seed": 58899, "success": 1, "phase": "release", "prefix_steps": 163, "state_sha256": "7abfce0df2c813d57b6a0dd29e146f2bf4bf296bd6b82d40c582399df56e207f"}
+{"seed": 68148, "status": "policy_success", "prefix_steps": 166}
+{"seed": 68149, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "69b1ed0009d8af503648dc7664aa0b5cda3b97c9494985fa4df0d3442223f2ce"}
+{"seed": 68149, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "69b1ed0009d8af503648dc7664aa0b5cda3b97c9494985fa4df0d3442223f2ce"}
+{"seed": 68149, "template_seed": 58896, "success": 1, "phase": "grasp", "prefix_steps": 92, "state_sha256": "69b1ed0009d8af503648dc7664aa0b5cda3b97c9494985fa4df0d3442223f2ce"}
+{"seed": 68150, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8b7c1bfaa14a16e5e2e204f050e3dcedf6e8fb0375fe832e99b4ba8a9f4f55fa"}
+{"seed": 68150, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8b7c1bfaa14a16e5e2e204f050e3dcedf6e8fb0375fe832e99b4ba8a9f4f55fa"}
+{"seed": 68150, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8b7c1bfaa14a16e5e2e204f050e3dcedf6e8fb0375fe832e99b4ba8a9f4f55fa"}
+{"seed": 68150, "template_seed": 58894, "success": 1, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8b7c1bfaa14a16e5e2e204f050e3dcedf6e8fb0375fe832e99b4ba8a9f4f55fa"}
+{"seed": 68151, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "877b473452a3f2612ca79bcb283938a25cf7a377574fa18d93de1c6f8c05df66"}
+{"seed": 68151, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "877b473452a3f2612ca79bcb283938a25cf7a377574fa18d93de1c6f8c05df66"}
+{"seed": 68151, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 163, "state_sha256": "877b473452a3f2612ca79bcb283938a25cf7a377574fa18d93de1c6f8c05df66"}
+{"seed": 68152, "status": "policy_success", "prefix_steps": 163}
+{"seed": 68153, "status": "policy_success", "prefix_steps": 165}
+{"seed": 68154, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "405ab8cca874f6fc45291f6fac9c683f2f216fb0a3e0b9cdd31e254478e42e5b"}
+{"seed": 68154, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "405ab8cca874f6fc45291f6fac9c683f2f216fb0a3e0b9cdd31e254478e42e5b"}
+{"seed": 68154, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "405ab8cca874f6fc45291f6fac9c683f2f216fb0a3e0b9cdd31e254478e42e5b"}
+{"seed": 68154, "template_seed": 58898, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "405ab8cca874f6fc45291f6fac9c683f2f216fb0a3e0b9cdd31e254478e42e5b"}
+{"seed": 68154, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "405ab8cca874f6fc45291f6fac9c683f2f216fb0a3e0b9cdd31e254478e42e5b"}
+{"seed": 68155, "status": "policy_success", "prefix_steps": 160}
+{"seed": 68156, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 160, "state_sha256": "b21cef051b1f3cbcad189b7458d3610f80c94b16c41c8add23ea17478c6d2ca5"}
+{"seed": 68156, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 160, "state_sha256": "b21cef051b1f3cbcad189b7458d3610f80c94b16c41c8add23ea17478c6d2ca5"}
+{"seed": 68156, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 160, "state_sha256": "b21cef051b1f3cbcad189b7458d3610f80c94b16c41c8add23ea17478c6d2ca5"}
+{"seed": 68157, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "ef386eaa445a7702f2241344e95ebed21eb04b3d4b3848c645b35de98fa9ca8e"}
+{"seed": 68157, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "ef386eaa445a7702f2241344e95ebed21eb04b3d4b3848c645b35de98fa9ca8e"}
+{"seed": 68157, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "ef386eaa445a7702f2241344e95ebed21eb04b3d4b3848c645b35de98fa9ca8e"}
+{"seed": 68157, "template_seed": 58894, "success": 1, "phase": "grasp", "prefix_steps": 91, "state_sha256": "ef386eaa445a7702f2241344e95ebed21eb04b3d4b3848c645b35de98fa9ca8e"}
+{"seed": 68158, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8099b25885a08233f803f843a6006c1c4f01f703776ea95ff89bc823d6f3ece6"}
+{"seed": 68158, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8099b25885a08233f803f843a6006c1c4f01f703776ea95ff89bc823d6f3ece6"}
+{"seed": 68158, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8099b25885a08233f803f843a6006c1c4f01f703776ea95ff89bc823d6f3ece6"}
+{"seed": 68158, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8099b25885a08233f803f843a6006c1c4f01f703776ea95ff89bc823d6f3ece6"}
+{"seed": 68158, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "8099b25885a08233f803f843a6006c1c4f01f703776ea95ff89bc823d6f3ece6"}
+{"seed": 68159, "status": "policy_success", "prefix_steps": 166}
+{"seed": 68160, "status": "policy_success", "prefix_steps": 267}
+{"seed": 68161, "status": "policy_success", "prefix_steps": 160}
+{"seed": 68162, "status": "policy_success", "prefix_steps": 160}
+{"seed": 68163, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "cd95165f58b1e57d60df2e787b1329ad1c74e5101ee72b2e59a92b8110cfcd8a"}
+{"seed": 68163, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "cd95165f58b1e57d60df2e787b1329ad1c74e5101ee72b2e59a92b8110cfcd8a"}
+{"seed": 68163, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "cd95165f58b1e57d60df2e787b1329ad1c74e5101ee72b2e59a92b8110cfcd8a"}
+{"seed": 68163, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "cd95165f58b1e57d60df2e787b1329ad1c74e5101ee72b2e59a92b8110cfcd8a"}
+{"seed": 68163, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "cd95165f58b1e57d60df2e787b1329ad1c74e5101ee72b2e59a92b8110cfcd8a"}
+{"seed": 68164, "status": "policy_success", "prefix_steps": 158}
+{"seed": 68165, "template_seed": 58900, "success": 0, "phase": "grasp", "prefix_steps": 160, "state_sha256": "920d480b9e1cf0d6db01c92fc95ef3d24ffcb00dce59015215b39247b9ab639f"}
+{"seed": 68165, "template_seed": 58902, "success": 0, "phase": "grasp", "prefix_steps": 160, "state_sha256": "920d480b9e1cf0d6db01c92fc95ef3d24ffcb00dce59015215b39247b9ab639f"}
+{"seed": 68165, "template_seed": 58907, "success": 0, "phase": "grasp", "prefix_steps": 160, "state_sha256": "920d480b9e1cf0d6db01c92fc95ef3d24ffcb00dce59015215b39247b9ab639f"}
+{"seed": 68165, "template_seed": 58905, "success": 0, "phase": "grasp", "prefix_steps": 160, "state_sha256": "920d480b9e1cf0d6db01c92fc95ef3d24ffcb00dce59015215b39247b9ab639f"}
+{"seed": 68165, "template_seed": 58910, "success": 0, "phase": "grasp", "prefix_steps": 160, "state_sha256": "920d480b9e1cf0d6db01c92fc95ef3d24ffcb00dce59015215b39247b9ab639f"}
+{"seed": 68166, "status": "policy_success", "prefix_steps": 177}
+{"seed": 68167, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "963bf00047b11b065b5b854f27792380ef4dd929cc15be793f468e76ca9c53c3"}
+{"seed": 68167, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "963bf00047b11b065b5b854f27792380ef4dd929cc15be793f468e76ca9c53c3"}
+{"seed": 68167, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 90, "state_sha256": "963bf00047b11b065b5b854f27792380ef4dd929cc15be793f468e76ca9c53c3"}
+{"seed": 68167, "template_seed": 58894, "success": 1, "phase": "grasp", "prefix_steps": 90, "state_sha256": "963bf00047b11b065b5b854f27792380ef4dd929cc15be793f468e76ca9c53c3"}
+{"seed": 68168, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68169, "status": "policy_success", "prefix_steps": 155}
+{"seed": 68170, "status": "policy_success", "prefix_steps": 171}
+{"seed": 68171, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "637a3dfd9c27817a8355dedecdb40fe6af2578174545f977bb8c0410af17c751"}
+{"seed": 68171, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "637a3dfd9c27817a8355dedecdb40fe6af2578174545f977bb8c0410af17c751"}
+{"seed": 68171, "template_seed": 58892, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "637a3dfd9c27817a8355dedecdb40fe6af2578174545f977bb8c0410af17c751"}
+{"seed": 68171, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "637a3dfd9c27817a8355dedecdb40fe6af2578174545f977bb8c0410af17c751"}
+{"seed": 68171, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "637a3dfd9c27817a8355dedecdb40fe6af2578174545f977bb8c0410af17c751"}
+{"seed": 68172, "status": "policy_success", "prefix_steps": 166}
+{"seed": 68173, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "4f534e1603145c1adba01878d20d36a8c74a92c9383b1ec8b29d4c433be57b5d"}
+{"seed": 68173, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "4f534e1603145c1adba01878d20d36a8c74a92c9383b1ec8b29d4c433be57b5d"}
+{"seed": 68173, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "4f534e1603145c1adba01878d20d36a8c74a92c9383b1ec8b29d4c433be57b5d"}
+{"seed": 68173, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "4f534e1603145c1adba01878d20d36a8c74a92c9383b1ec8b29d4c433be57b5d"}
+{"seed": 68173, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "4f534e1603145c1adba01878d20d36a8c74a92c9383b1ec8b29d4c433be57b5d"}
+{"seed": 68174, "status": "policy_success", "prefix_steps": 170}
+{"seed": 68175, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "d936cc4dc764559c63675a9005b1e680930909525b5f042e006f8baeb3a6c547"}
+{"seed": 68175, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "d936cc4dc764559c63675a9005b1e680930909525b5f042e006f8baeb3a6c547"}
+{"seed": 68175, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "d936cc4dc764559c63675a9005b1e680930909525b5f042e006f8baeb3a6c547"}
+{"seed": 68175, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "d936cc4dc764559c63675a9005b1e680930909525b5f042e006f8baeb3a6c547"}
+{"seed": 68175, "template_seed": 58907, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "d936cc4dc764559c63675a9005b1e680930909525b5f042e006f8baeb3a6c547"}
+{"seed": 68176, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68177, "status": "policy_success", "prefix_steps": 164}
+{"seed": 68178, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "9c2cba3b12e2252c460575810e4eacb36fe4c949f143ff5d23f41ae4acd46d64"}
+{"seed": 68178, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "9c2cba3b12e2252c460575810e4eacb36fe4c949f143ff5d23f41ae4acd46d64"}
+{"seed": 68178, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "9c2cba3b12e2252c460575810e4eacb36fe4c949f143ff5d23f41ae4acd46d64"}
+{"seed": 68178, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "9c2cba3b12e2252c460575810e4eacb36fe4c949f143ff5d23f41ae4acd46d64"}
+{"seed": 68178, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 85, "state_sha256": "9c2cba3b12e2252c460575810e4eacb36fe4c949f143ff5d23f41ae4acd46d64"}
+{"seed": 68179, "status": "policy_success", "prefix_steps": 163}
+{"seed": 68180, "status": "policy_success", "prefix_steps": 175}
+{"seed": 68181, "status": "policy_success", "prefix_steps": 176}
+{"seed": 68182, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 88, "state_sha256": "35cfb2733ba3afc6e82195af5f27eecb67332bed8aecae5359c4b018f893e6cb"}
+{"seed": 68182, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 88, "state_sha256": "35cfb2733ba3afc6e82195af5f27eecb67332bed8aecae5359c4b018f893e6cb"}
+{"seed": 68182, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 88, "state_sha256": "35cfb2733ba3afc6e82195af5f27eecb67332bed8aecae5359c4b018f893e6cb"}
+{"seed": 68182, "template_seed": 58892, "success": 1, "phase": "grasp", "prefix_steps": 88, "state_sha256": "35cfb2733ba3afc6e82195af5f27eecb67332bed8aecae5359c4b018f893e6cb"}
+{"seed": 68183, "status": "policy_success", "prefix_steps": 177}
+{"seed": 68184, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "aec904b38df09834078e1ec3aff219bb210d4600b282a26934f276bcdd09c15c"}
+{"seed": 68184, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "aec904b38df09834078e1ec3aff219bb210d4600b282a26934f276bcdd09c15c"}
+{"seed": 68184, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "aec904b38df09834078e1ec3aff219bb210d4600b282a26934f276bcdd09c15c"}
+{"seed": 68184, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "aec904b38df09834078e1ec3aff219bb210d4600b282a26934f276bcdd09c15c"}
+{"seed": 68184, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 92, "state_sha256": "aec904b38df09834078e1ec3aff219bb210d4600b282a26934f276bcdd09c15c"}
+{"seed": 68185, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 86, "state_sha256": "2bc28f289047d1fa49ff637e52e0cf5fbca00e568e156ccfdc80c72980654b73"}
+{"seed": 68185, "template_seed": 58892, "success": 1, "phase": "grasp", "prefix_steps": 86, "state_sha256": "2bc28f289047d1fa49ff637e52e0cf5fbca00e568e156ccfdc80c72980654b73"}
+{"seed": 68186, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68187, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 155, "state_sha256": "a4c7a00fe4c468be058ae79948015d6e6e7263c1b5a759cf89383820e01dce1c"}
+{"seed": 68187, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 155, "state_sha256": "a4c7a00fe4c468be058ae79948015d6e6e7263c1b5a759cf89383820e01dce1c"}
+{"seed": 68187, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 155, "state_sha256": "a4c7a00fe4c468be058ae79948015d6e6e7263c1b5a759cf89383820e01dce1c"}
+{"seed": 68188, "status": "policy_success", "prefix_steps": 186}
+{"seed": 68189, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 165, "state_sha256": "04870e83efeaa19ee139f8ebd4a38d8bd3d28e31c1edb65fd5fc85f71cca8337"}
+{"seed": 68189, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 165, "state_sha256": "04870e83efeaa19ee139f8ebd4a38d8bd3d28e31c1edb65fd5fc85f71cca8337"}
+{"seed": 68189, "template_seed": 58898, "success": 1, "phase": "release", "prefix_steps": 165, "state_sha256": "04870e83efeaa19ee139f8ebd4a38d8bd3d28e31c1edb65fd5fc85f71cca8337"}
+{"seed": 68190, "status": "policy_success", "prefix_steps": 157}
+{"seed": 68191, "template_seed": 58909, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "045124418020e40068dc9c422ad3c3fbcacb72bedc8ead0c2bf28a0631dd867b"}
+{"seed": 68191, "template_seed": 58896, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "045124418020e40068dc9c422ad3c3fbcacb72bedc8ead0c2bf28a0631dd867b"}
+{"seed": 68191, "template_seed": 58901, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "045124418020e40068dc9c422ad3c3fbcacb72bedc8ead0c2bf28a0631dd867b"}
+{"seed": 68191, "template_seed": 58908, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "045124418020e40068dc9c422ad3c3fbcacb72bedc8ead0c2bf28a0631dd867b"}
+{"seed": 68191, "template_seed": 58894, "success": 0, "phase": "grasp", "prefix_steps": 91, "state_sha256": "045124418020e40068dc9c422ad3c3fbcacb72bedc8ead0c2bf28a0631dd867b"}
+{"seed": 68192, "status": "policy_success", "prefix_steps": 160}
+{"seed": 68193, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 168, "state_sha256": "4a7026a986501c47e53851029a18612f1935c71e43bc49716910d03dcf18aecc"}
+{"seed": 68193, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 168, "state_sha256": "4a7026a986501c47e53851029a18612f1935c71e43bc49716910d03dcf18aecc"}
+{"seed": 68193, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 168, "state_sha256": "4a7026a986501c47e53851029a18612f1935c71e43bc49716910d03dcf18aecc"}
+{"seed": 68194, "status": "policy_success", "prefix_steps": 169}
+{"seed": 68195, "template_seed": 58898, "success": 0, "phase": "release", "prefix_steps": 182, "state_sha256": "b3adb503f3b9e68bfaf85cfd8e3206b509c510ee208775b090fa2c9cda7ad2b1"}
+{"seed": 68195, "template_seed": 58900, "success": 0, "phase": "release", "prefix_steps": 182, "state_sha256": "b3adb503f3b9e68bfaf85cfd8e3206b509c510ee208775b090fa2c9cda7ad2b1"}
+{"seed": 68195, "template_seed": 58899, "success": 0, "phase": "release", "prefix_steps": 182, "state_sha256": "b3adb503f3b9e68bfaf85cfd8e3206b509c510ee208775b090fa2c9cda7ad2b1"}
+VERIFIED_PLACEMENT_CORRECTIONS 17

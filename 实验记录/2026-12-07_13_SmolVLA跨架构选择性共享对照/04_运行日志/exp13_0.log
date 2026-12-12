@@ -1,0 +1,181 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 7510.37it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /data/user2/smolvla-fresh-20261104/outputs/smolvla-libero-20261130-160604/sim-overlay/robosuite/scripts/setup_macros.py
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[0]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=0 | n_envs=1
+[T1] ZS init=20: success=True steps=122
+[T1] ZS init=21: success=False steps=300
+[T1] ZS init=22: success=True steps=122
+[T1] ZS init=23: success=True steps=125
+[T1] ZS init=24: success=True steps=129
+[T1] ZS init=25: success=True steps=128
+[T1] ZS init=26: success=True steps=122
+[T1] ZS init=27: success=True steps=139
+[T1] ZS init=28: success=True steps=139
+[T1] ZS init=29: success=True steps=138
+[T1] CALIB collected 1/4 (init=30, steps=128)
+[T1] CALIB collected 2/4 (init=31, steps=133)
+[T1] CALIB collected 3/4 (init=32, steps=131)
+[T1] CALIB collected 4/4 (init=30, steps=126)
+[T1] TRAIN collected 1/16 (init=34, steps=124)
+[T1] TRAIN collected 2/16 (init=35, steps=120)
+[T1] TRAIN collected 3/16 (init=37, steps=123)
+[T1] TRAIN collected 4/16 (init=38, steps=127)
+[T1] TRAIN collected 5/16 (init=39, steps=130)
+[T1] TRAIN collected 6/16 (init=40, steps=128)
+[T1] TRAIN collected 7/16 (init=41, steps=138)
+[T1] TRAIN collected 8/16 (init=42, steps=122)
+[T1] TRAIN collected 9/16 (init=43, steps=119)
+[T1] TRAIN collected 10/16 (init=44, steps=130)
+[T1] TRAIN collected 11/16 (init=45, steps=129)
+[T1] TRAIN collected 12/16 (init=46, steps=118)
+[T1] TRAIN collected 13/16 (init=47, steps=143)
+[T1] TRAIN collected 14/16 (init=48, steps=122)
+[T1] TRAIN collected 15/16 (init=49, steps=135)
+[T1] TRAIN collected 16/16 (init=34, steps=120)
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[5]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=5 | n_envs=1
+[T2] ZS init=20: success=True steps=140
+[T2] ZS init=21: success=False steps=300
+[T2] ZS init=22: success=False steps=300
+[T2] ZS init=23: success=True steps=119
+[T2] ZS init=24: success=True steps=135
+[T2] ZS init=25: success=False steps=300
+[T2] ZS init=26: success=True steps=128
+[T2] ZS init=27: success=False steps=300
+[T2] ZS init=28: success=True steps=133
+[T2] ZS init=29: success=True steps=130
+[T2] CALIB collected 1/4 (init=30, steps=124)
+[T2] CALIB collected 2/4 (init=31, steps=129)
+[T2] CALIB collected 3/4 (init=32, steps=129)
+[T2] CALIB collected 4/4 (init=33, steps=128)
+[T2] TRAIN collected 1/16 (init=34, steps=136)
+[T2] TRAIN collected 2/16 (init=37, steps=117)
+[T2] TRAIN collected 3/16 (init=38, steps=125)
+[T2] TRAIN collected 4/16 (init=39, steps=124)
+[T2] TRAIN collected 5/16 (init=40, steps=121)
+[T2] TRAIN collected 6/16 (init=41, steps=118)
+[T2] TRAIN collected 7/16 (init=42, steps=119)
+[T2] TRAIN collected 8/16 (init=43, steps=138)
+[T2] TRAIN collected 9/16 (init=44, steps=107)
+[T2] TRAIN collected 10/16 (init=45, steps=139)
+[T2] TRAIN collected 11/16 (init=46, steps=120)
+[T2] TRAIN collected 12/16 (init=47, steps=201)
+[T2] TRAIN collected 13/16 (init=49, steps=145)
+[T2] TRAIN collected 14/16 (init=34, steps=136)
+[T2] TRAIN collected 15/16 (init=36, steps=151)
+[T2] TRAIN collected 16/16 (init=37, steps=117)
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[8]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=8 | n_envs=1
+[T3] ZS init=20: success=True steps=81
+[T3] ZS init=21: success=True steps=82
+[T3] ZS init=22: success=True steps=81
+[T3] ZS init=23: success=True steps=79
+[T3] ZS init=24: success=False steps=300
+[T3] ZS init=25: success=True steps=80
+[T3] ZS init=26: success=True steps=81
+[T3] ZS init=27: success=True steps=81
+[T3] ZS init=28: success=False steps=300
+[T3] ZS init=29: success=True steps=84
+[T3] CALIB collected 1/4 (init=30, steps=82)
+[T3] CALIB collected 2/4 (init=31, steps=82)
+[T3] CALIB collected 3/4 (init=32, steps=79)
+[T3] CALIB collected 4/4 (init=33, steps=83)
+[T3] TRAIN collected 1/16 (init=34, steps=77)
+[T3] TRAIN collected 2/16 (init=35, steps=74)
+[T3] TRAIN collected 3/16 (init=36, steps=79)
+[T3] TRAIN collected 4/16 (init=37, steps=84)
+[T3] TRAIN collected 5/16 (init=38, steps=84)
+[T3] TRAIN collected 6/16 (init=41, steps=74)
+[T3] TRAIN collected 7/16 (init=42, steps=89)
+[T3] TRAIN collected 8/16 (init=43, steps=81)
+[T3] TRAIN collected 9/16 (init=44, steps=74)
+[T3] TRAIN collected 10/16 (init=45, steps=83)
+[T3] TRAIN collected 11/16 (init=47, steps=77)
+[T3] TRAIN collected 12/16 (init=49, steps=81)
+[T3] TRAIN collected 13/16 (init=34, steps=77)
+[T3] TRAIN collected 14/16 (init=37, steps=87)
+[T3] TRAIN collected 15/16 (init=38, steps=81)
+[T3] TRAIN collected 16/16 (init=39, steps=86)
+Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+Restricting to task_ids=[9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Built vec env | suite=libero_goal | task_id=9 | n_envs=1
+[T4] ZS init=20: success=False steps=300
+[T4] ZS init=21: success=False steps=300
+[T4] ZS init=22: success=False steps=300
+[T4] ZS init=23: success=False steps=300
+[T4] ZS init=24: success=True steps=133
+[T4] ZS init=25: success=True steps=137
+[T4] ZS init=26: success=True steps=128
+[T4] ZS init=27: success=False steps=300
+[T4] ZS init=28: success=False steps=300
+[T4] ZS init=29: success=False steps=300
+[T4] CALIB collected 1/4 (init=30, steps=135)
+[T4] CALIB collected 2/4 (init=32, steps=122)
+[T4] CALIB collected 3/4 (init=33, steps=122)
+[T4] CALIB collected 4/4 (init=31, steps=140)
+[T4] TRAIN collected 1/16 (init=34, steps=144)
+[T4] TRAIN collected 2/16 (init=35, steps=119)
+[T4] TRAIN collected 3/16 (init=36, steps=131)
+[T4] TRAIN collected 4/16 (init=37, steps=114)
+[T4] TRAIN collected 5/16 (init=39, steps=132)
+[T4] TRAIN collected 6/16 (init=42, steps=165)
+[T4] TRAIN collected 7/16 (init=44, steps=142)
+[T4] TRAIN collected 8/16 (init=45, steps=128)
+[T4] TRAIN collected 9/16 (init=46, steps=126)
+[T4] TRAIN collected 10/16 (init=47, steps=126)
+[T4] TRAIN collected 11/16 (init=48, steps=144)
+[T4] TRAIN collected 12/16 (init=49, steps=129)
+[T4] TRAIN collected 13/16 (init=34, steps=236)
+[T4] TRAIN collected 14/16 (init=35, steps=130)
+[T4] TRAIN collected 15/16 (init=36, steps=132)
+[T4] TRAIN collected 16/16 (init=37, steps=115)
+DONE EXP13_0 {
+  "T1": {
+    "task_description": "open the middle drawer of the cabinet",
+    "task_id": 0,
+    "train_episodes": 16,
+    "train_steps": 2028,
+    "calib_episodes": 4,
+    "calib_steps": 518
+  },
+  "T2": {
+    "task_description": "push the plate to the front of the stove",
+    "task_id": 5,
+    "train_episodes": 16,
+    "train_steps": 2114,
+    "calib_episodes": 4,
+    "calib_steps": 510
+  },
+  "T3": {
+    "task_description": "put the bowl on the plate",
+    "task_id": 8,
+    "train_episodes": 16,
+    "train_steps": 1288,
+    "calib_episodes": 4,
+    "calib_steps": 326
+  },
+  "T4": {
+    "task_description": "put the wine bottle on the rack",
+    "task_id": 9,
+    "train_episodes": 16,
+    "train_steps": 2213,
+    "calib_episodes": 4,
+    "calib_steps": 519
+  }
+}

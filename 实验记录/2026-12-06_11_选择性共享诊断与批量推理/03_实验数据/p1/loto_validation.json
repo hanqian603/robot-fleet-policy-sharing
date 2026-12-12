@@ -1,0 +1,276 @@
+{
+  "component_params": {
+    "total_vlm_params": 1252553792,
+    "vlm_group_params": {
+      "action_queries": 57344,
+      "other": 136135552,
+      "lm_early": 119299072,
+      "lm_mid": 119299072,
+      "lm_late": 119299072,
+      "vision_projector": 27552000,
+      "vision_featurizer": 303230976,
+      "vision_fused": 427680704
+    },
+    "proprio_projector_params": 811776,
+    "action_head_total_params": 159996959,
+    "action_head_blocks_0_15_params": 108536976,
+    "action_head_blocks_16_23_out_params": 51459983,
+    "single_expert_total_params": 1413362527
+  },
+  "configs_fleet_footprint": {
+    "0_none": {
+      "shared_params": 0,
+      "per_task_private_params": 1413362527,
+      "fleet_4_params": 5653450108,
+      "fleet_4_bf16_gib": 10.5304,
+      "fleet_param_sharing_ratio": 0.0
+    },
+    "2_vision_proj": {
+      "shared_params": 894599232,
+      "per_task_private_params": 518763295,
+      "fleet_4_params": 2969652412,
+      "fleet_4_bf16_gib": 5.5314,
+      "fleet_param_sharing_ratio": 0.4747
+    },
+    "6_full_vlm_plus_aq": {
+      "shared_params": 1252553792,
+      "per_task_private_params": 160808735,
+      "fleet_4_params": 1895788732,
+      "fleet_4_bf16_gib": 3.5312,
+      "fleet_param_sharing_ratio": 0.6647
+    },
+    "6_full_vlm_goal_proj": {
+      "shared_params": 1253365568,
+      "per_task_private_params": 159996959,
+      "fleet_4_params": 1893353404,
+      "fleet_4_bf16_gib": 3.5266,
+      "fleet_param_sharing_ratio": 0.6651
+    },
+    "7_full_vlm_head_0_15": {
+      "shared_params": 1361090768,
+      "per_task_private_params": 52271759,
+      "fleet_4_params": 1570177804,
+      "fleet_4_bf16_gib": 2.9247,
+      "fleet_param_sharing_ratio": 0.7223
+    },
+    "8_all_goal": {
+      "shared_params": 1413362527,
+      "per_task_private_params": 0,
+      "fleet_4_params": 1413362527,
+      "fleet_4_bf16_gib": 2.6326,
+      "fleet_param_sharing_ratio": 0.75
+    }
+  },
+  "closed_loop_dev_rates": {
+    "T1": {
+      "0_none": 0.75,
+      "6_full_vlm_plus_aq": 0.8,
+      "2_vision_proj": 0.85,
+      "6_full_vlm_goal_proj": 0.8,
+      "7_full_vlm_head_0_15": 0.85,
+      "8_all_goal": 0.0
+    },
+    "T2": {
+      "0_none": 0.85,
+      "6_full_vlm_plus_aq": 0.9,
+      "2_vision_proj": 0.95,
+      "6_full_vlm_goal_proj": 0.9,
+      "7_full_vlm_head_0_15": 0.85,
+      "8_all_goal": 0.0
+    },
+    "T3": {
+      "0_none": 1.0,
+      "6_full_vlm_plus_aq": 0.95,
+      "2_vision_proj": 0.9,
+      "6_full_vlm_goal_proj": 0.95,
+      "7_full_vlm_head_0_15": 0.95,
+      "8_all_goal": 0.0
+    },
+    "T4": {
+      "0_none": 0.9,
+      "6_full_vlm_plus_aq": 1.0,
+      "2_vision_proj": 0.95,
+      "6_full_vlm_goal_proj": 0.95,
+      "7_full_vlm_head_0_15": 0.9,
+      "8_all_goal": 0.0
+    }
+  },
+  "correlations": {
+    "offline_mae_vs_closed_drop_spearman": 0.5764705882352941,
+    "offline_mae_vs_closed_drop_pearson": 0.9694490607232075,
+    "one_minus_cka_vs_closed_drop_spearman": -0.40588235294117647,
+    "vlm_rel_frobenius_vs_module_mae_spearman": 0.1417624521072797,
+    "vlm_rel_frobenius_vs_module_mae_pearson": -0.152087017929056
+  },
+  "loto_validation": {
+    "overall_accuracy": 0.8125,
+    "correct": 13,
+    "total": 16,
+    "folds": [
+      {
+        "held_out_task": "T1",
+        "train_safe_max_mae": 0.015516,
+        "train_unsafe_min_mae": 0.009422,
+        "threshold_tau": 0.012469000000000001,
+        "accuracy": 0.5,
+        "predictions": [
+          {
+            "config": "2_vision_proj",
+            "mae": 0.011214,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": -10.0,
+            "correct": 1
+          },
+          {
+            "config": "6_full_vlm_plus_aq",
+            "mae": 0.015651,
+            "pred_safe": 0,
+            "actual_safe": 1,
+            "drop_pp": -5.0,
+            "correct": 0
+          },
+          {
+            "config": "7_full_vlm_head_0_15",
+            "mae": 0.015656,
+            "pred_safe": 0,
+            "actual_safe": 1,
+            "drop_pp": -10.0,
+            "correct": 0
+          },
+          {
+            "config": "8_all_goal",
+            "mae": 0.196883,
+            "pred_safe": 0,
+            "actual_safe": 0,
+            "drop_pp": 75.0,
+            "correct": 1
+          }
+        ]
+      },
+      {
+        "held_out_task": "T2",
+        "train_safe_max_mae": 0.015656,
+        "train_unsafe_min_mae": 0.009422,
+        "threshold_tau": 0.012539,
+        "accuracy": 1.0,
+        "predictions": [
+          {
+            "config": "2_vision_proj",
+            "mae": 0.005882,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": -10.0,
+            "correct": 1
+          },
+          {
+            "config": "6_full_vlm_plus_aq",
+            "mae": 0.008463,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": -5.0,
+            "correct": 1
+          },
+          {
+            "config": "7_full_vlm_head_0_15",
+            "mae": 0.008493,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": 0.0,
+            "correct": 1
+          },
+          {
+            "config": "8_all_goal",
+            "mae": 0.177456,
+            "pred_safe": 0,
+            "actual_safe": 0,
+            "drop_pp": 85.0,
+            "correct": 1
+          }
+        ]
+      },
+      {
+        "held_out_task": "T3",
+        "train_safe_max_mae": 0.015656,
+        "train_unsafe_min_mae": 0.177456,
+        "threshold_tau": 0.096556,
+        "accuracy": 0.75,
+        "predictions": [
+          {
+            "config": "2_vision_proj",
+            "mae": 0.009422,
+            "pred_safe": 1,
+            "actual_safe": 0,
+            "drop_pp": 10.0,
+            "correct": 0
+          },
+          {
+            "config": "6_full_vlm_plus_aq",
+            "mae": 0.015512,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": 5.0,
+            "correct": 1
+          },
+          {
+            "config": "7_full_vlm_head_0_15",
+            "mae": 0.015516,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": 5.0,
+            "correct": 1
+          },
+          {
+            "config": "8_all_goal",
+            "mae": 0.182739,
+            "pred_safe": 0,
+            "actual_safe": 0,
+            "drop_pp": 100.0,
+            "correct": 1
+          }
+        ]
+      },
+      {
+        "held_out_task": "T4",
+        "train_safe_max_mae": 0.015656,
+        "train_unsafe_min_mae": 0.009422,
+        "threshold_tau": 0.012539,
+        "accuracy": 1.0,
+        "predictions": [
+          {
+            "config": "2_vision_proj",
+            "mae": 0.005073,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": -5.0,
+            "correct": 1
+          },
+          {
+            "config": "6_full_vlm_plus_aq",
+            "mae": 0.007946,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": -10.0,
+            "correct": 1
+          },
+          {
+            "config": "7_full_vlm_head_0_15",
+            "mae": 0.007943,
+            "pred_safe": 1,
+            "actual_safe": 1,
+            "drop_pp": 0.0,
+            "correct": 1
+          },
+          {
+            "config": "8_all_goal",
+            "mae": 0.249339,
+            "pred_safe": 0,
+            "actual_safe": 0,
+            "drop_pp": 90.0,
+            "correct": 1
+          }
+        ]
+      }
+    ]
+  }
+}

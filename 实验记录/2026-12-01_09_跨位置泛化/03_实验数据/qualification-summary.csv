@@ -1,0 +1,12 @@
+task,version,seed_start,moving_successes,fixed_successes,trials_per_layout,passed_both
+1,baseline,63000,15,7,20,0
+2,baseline,63000,20,13,20,0
+3,baseline,63000,19,17,20,0
+4,baseline,63000,16,3,20,0
+1,repaired,63310,12,18,20,0
+2,repaired,63330,20,19,20,1
+3,corrective_alternate,63350,20,20,20,1
+4,grasp_repair,63370,20,2,20,0
+4,matched_preprocessing,63470,19,0,20,0
+1,layout_distillation,63610,17,15,20,0
+4,transport_repair,63670,19,0,20,0

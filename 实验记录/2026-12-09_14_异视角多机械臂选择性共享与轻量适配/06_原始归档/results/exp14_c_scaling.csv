@@ -1,0 +1,34 @@
+mode,K,status,static_alloc_gib,peak_alloc_gib,peak_reserved_gib,nvml_used_gib,error
+independent_fullft,1,ok,2.6608,2.9437,2.9883,6.5771,
+independent_fullft,2,ok,5.3239,5.6061,5.6523,9.2412,
+independent_fullft,4,ok,10.6489,10.9311,11.0195,14.6084,
+independent_fullft,8,ok,21.2976,21.5798,21.7461,25.335,
+independent_fullft,16,ok,42.5949,42.8772,43.1992,46.7881,
+independent_fullft,32,oom,,,,,CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 26.19 MiB is free. Pro
+fullft_view_selective,1,error,,,,,"/nn/modules/conv.py"", line 456, in _conv_forward
+    return F.conv2d(input, weight, bias, self.stride,
+RuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same
+"
+fullft_view_selective,2,error,,,,,"/nn/modules/conv.py"", line 456, in _conv_forward
+    return F.conv2d(input, weight, bias, self.stride,
+RuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same
+"
+fullft_view_selective,4,error,,,,,"/nn/modules/conv.py"", line 456, in _conv_forward
+    return F.conv2d(input, weight, bias, self.stride,
+RuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same
+"
+fullft_view_selective,8,error,,,,,"/nn/modules/conv.py"", line 456, in _conv_forward
+    return F.conv2d(input, weight, bias, self.stride,
+RuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same
+"
+fullft_view_selective,16,error,,,,,"/nn/modules/conv.py"", line 456, in _conv_forward
+    return F.conv2d(input, weight, bias, self.stride,
+RuntimeError: Input type (CUDABFloat16Type) and weight type (CPUBFloat16Type) should be the same
+"
+fullft_view_selective,32,oom,,,,,CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 26.19 MiB is free. Pro
+multiview_selective_light,1,ok,2.7122,2.9734,3.0,6.5889,
+multiview_selective_light,2,ok,2.8138,3.074,3.1133,6.7021,
+multiview_selective_light,4,ok,3.0169,3.2777,3.3359,6.9248,
+multiview_selective_light,8,ok,3.4236,3.6847,3.75,7.3389,
+multiview_selective_light,16,ok,4.2367,4.4969,4.5801,8.1689,
+multiview_selective_light,32,ok,5.8633,6.1236,6.2891,9.8779,

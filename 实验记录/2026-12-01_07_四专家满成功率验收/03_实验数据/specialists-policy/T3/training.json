@@ -1,0 +1,100 @@
+{
+  "trained_from": "weights/goal",
+  "task": 3,
+  "action_format": "physical_motion",
+  "proprio_format": "libero_goal",
+  "horizon": 8,
+  "random_seed": 52,
+  "demonstrations": {
+    "moving_table": [
+      "goal-54500.h5",
+      "goal-54502.h5",
+      "goal-54505.h5",
+      "goal-54506.h5",
+      "goal-54507.h5",
+      "goal-54509.h5",
+      "goal-54511.h5",
+      "goal-54512.h5",
+      "goal-54513.h5",
+      "goal-54514.h5",
+      "goal-54515.h5",
+      "goal-54516.h5",
+      "goal-54517.h5",
+      "goal-54518.h5",
+      "goal-54519.h5",
+      "goal-54521.h5"
+    ],
+    "fixed_table": [
+      "goal-54500.h5",
+      "goal-54501.h5",
+      "goal-54502.h5",
+      "goal-54503.h5",
+      "goal-54504.h5",
+      "goal-54505.h5",
+      "goal-54506.h5",
+      "goal-54507.h5",
+      "goal-54508.h5",
+      "goal-54509.h5",
+      "goal-54510.h5",
+      "goal-54511.h5",
+      "goal-54512.h5",
+      "goal-54513.h5",
+      "goal-54514.h5",
+      "goal-54515.h5"
+    ]
+  },
+  "selected": {
+    "step": 120,
+    "score": [
+      4,
+      8,
+      -708
+    ],
+    "details": {
+      "moving_table": [
+        {
+          "index": 0,
+          "success": 1,
+          "steps": 121
+        },
+        {
+          "index": 1,
+          "success": 1,
+          "steps": 85
+        },
+        {
+          "index": 10,
+          "success": 1,
+          "steps": 84
+        },
+        {
+          "index": 11,
+          "success": 1,
+          "steps": 81
+        }
+      ],
+      "fixed_table": [
+        {
+          "index": 0,
+          "success": 1,
+          "steps": 81
+        },
+        {
+          "index": 1,
+          "success": 1,
+          "steps": 89
+        },
+        {
+          "index": 10,
+          "success": 1,
+          "steps": 81
+        },
+        {
+          "index": 11,
+          "success": 1,
+          "steps": 86
+        }
+      ]
+    }
+  }
+}

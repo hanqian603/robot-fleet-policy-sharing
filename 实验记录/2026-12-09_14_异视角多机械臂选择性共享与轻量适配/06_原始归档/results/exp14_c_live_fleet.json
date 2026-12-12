@@ -1,0 +1,33 @@
+{
+  "episodes_total": 80,
+  "fleet_successes": 69,
+  "fleet_rate": 0.8625,
+  "holdout_ref_successes": 72,
+  "holdout_ref_rate": 0.9,
+  "per_task": {
+    "T1": {
+      "fleet_successes": 20,
+      "holdout_ref_successes": 19,
+      "episodes": 20
+    },
+    "T2": {
+      "fleet_successes": 15,
+      "holdout_ref_successes": 15,
+      "episodes": 20
+    },
+    "T3": {
+      "fleet_successes": 18,
+      "holdout_ref_successes": 20,
+      "episodes": 20
+    },
+    "T4": {
+      "fleet_successes": 16,
+      "holdout_ref_successes": 18,
+      "episodes": 20
+    }
+  },
+  "wall_clock_s": 276.7,
+  "total_sim_steps_across_4_arms": 11344,
+  "inference_chunks": 1455,
+  "effective_fleet_control_hz": 41.0
+}

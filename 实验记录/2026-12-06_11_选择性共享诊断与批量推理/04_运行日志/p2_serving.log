@@ -1,0 +1,236 @@
+2026-12-06 11:14:21.485980: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 11:14:21.513201: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-06 11:14:21.513275: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-06 11:14:21.514261: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-06 11:14:21.518474: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-06 11:14:22.180014: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+12/06 [11:14:35] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /workspace/venvs/mergevla/lib/python3.10/             
+                          site-packages/robosuite/scripts/setup_mac             
+                          ros.py                                                
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+                 INFO     | >> Failed to load library (       ctypesloader.py:70
+                          'libOpenGL.so.0' ): libOpenGL.so.0:                   
+                          cannot open shared object file: No                    
+                          such file or directory                                
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/goal/config.json.back.20261206_111437
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json.back.20261206_111450
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json.back.20261206_111503
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json.back.20261206_111516
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json.back.20261206_111529
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+PARITY CHECK: {
+  "shared_vlm_mixed_batch": {
+    "T1": {
+      "motion_max_abs": 0.003906,
+      "motion_mae": 0.001085,
+      "gripper_flips": 0
+    },
+    "T2": {
+      "motion_max_abs": 0.003906,
+      "motion_mae": 0.000983,
+      "gripper_flips": 0
+    },
+    "T3": {
+      "motion_max_abs": 0.005859,
+      "motion_mae": 0.00102,
+      "gripper_flips": 0
+    },
+    "T4": {
+      "motion_max_abs": 0.006348,
+      "motion_mae": 0.000755,
+      "gripper_flips": 0
+    }
+  },
+  "selective_head_0_15_mixed_batch": {
+    "T1": {
+      "motion_max_abs": 0.005859,
+      "motion_mae": 0.001031,
+      "gripper_flips": 0
+    },
+    "T2": {
+      "motion_max_abs": 0.004883,
+      "motion_mae": 0.000926,
+      "gripper_flips": 0
+    },
+    "T3": {
+      "motion_max_abs": 0.005859,
+      "motion_mae": 0.000905,
+      "gripper_flips": 0
+    },
+    "T4": {
+      "motion_max_abs": 0.007324,
+      "motion_mae": 0.00102,
+      "gripper_flips": 0
+    }
+  }
+}
+Shared-VLM + 4 Heads static allocated: 3.6891 GiB
+[shared_vlm_grouped][balanced][B=1] e2e_p95=47.551ms gpu_p95=38.171ms tput=22.72c/s alloc=3.9391G
+[shared_vlm_grouped][balanced][B=2] e2e_p95=91.88ms gpu_p95=75.896ms tput=23.5c/s alloc=3.9645G
+[shared_vlm_grouped][balanced][B=4] e2e_p95=174.119ms gpu_p95=145.006ms tput=23.81c/s alloc=3.9668G
+[shared_vlm_grouped][balanced][B=8] e2e_p95=216.407ms gpu_p95=160.786ms tput=38.04c/s alloc=4.2351G
+[shared_vlm_grouped][balanced][B=16] e2e_p95=383.926ms gpu_p95=279.292ms tput=43.34c/s alloc=4.7815G
+[shared_vlm_grouped][skewed][B=1] e2e_p95=44.559ms gpu_p95=36.659ms tput=23.33c/s alloc=3.9391G
+[shared_vlm_grouped][skewed][B=2] e2e_p95=87.064ms gpu_p95=72.835ms tput=27.9c/s alloc=4.1795G
+[shared_vlm_grouped][skewed][B=4] e2e_p95=135.879ms gpu_p95=108.454ms tput=35.04c/s alloc=4.4302G
+[shared_vlm_grouped][skewed][B=8] e2e_p95=232.607ms gpu_p95=181.479ms tput=38.11c/s alloc=5.16G
+[shared_vlm_grouped][skewed][B=16] e2e_p95=412.897ms gpu_p95=308.152ms tput=40.76c/s alloc=6.6287G
+[shared_vlm_mixed_batch][balanced][B=1] e2e_p95=44.291ms gpu_p95=36.48ms tput=22.97c/s alloc=3.9391G
+[shared_vlm_mixed_batch][balanced][B=2] e2e_p95=71.721ms gpu_p95=56.835ms tput=28.7c/s alloc=4.1857G
+[shared_vlm_mixed_batch][balanced][B=4] e2e_p95=140.226ms gpu_p95=110.373ms tput=29.66c/s alloc=4.6828G
+[shared_vlm_mixed_batch][balanced][B=8] e2e_p95=224.387ms gpu_p95=172.798ms tput=37.71c/s alloc=5.6757G
+[shared_vlm_mixed_batch][balanced][B=16] e2e_p95=420.652ms gpu_p95=314.658ms tput=39.23c/s alloc=7.663G
+[shared_vlm_mixed_batch][skewed][B=1] e2e_p95=51.35ms gpu_p95=40.376ms tput=21.96c/s alloc=3.9391G
+[shared_vlm_mixed_batch][skewed][B=2] e2e_p95=76.71ms gpu_p95=59.709ms tput=30.35c/s alloc=4.1857G
+[shared_vlm_mixed_batch][skewed][B=4] e2e_p95=124.371ms gpu_p95=96.236ms tput=35.75c/s alloc=4.6828G
+[shared_vlm_mixed_batch][skewed][B=8] e2e_p95=222.483ms gpu_p95=171.672ms tput=38.44c/s alloc=5.6757G
+[shared_vlm_mixed_batch][skewed][B=16] e2e_p95=430.06ms gpu_p95=323.127ms tput=38.05c/s alloc=7.663G
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/goal/config.json.back.20261206_111917
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/goal/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Selective Shared (VLM + Head 0..15 + 4 Late Heads) static allocated: 3.2783 GiB
+[selective_shared_head_0_15_mixed_batch][balanced][B=1] e2e_p95=45.354ms gpu_p95=36.939ms tput=22.56c/s alloc=3.5298G
+[selective_shared_head_0_15_mixed_batch][balanced][B=2] e2e_p95=64.917ms gpu_p95=50.371ms tput=31.9c/s alloc=3.7749G
+[selective_shared_head_0_15_mixed_batch][balanced][B=4] e2e_p95=114.944ms gpu_p95=83.743ms tput=36.47c/s alloc=4.2709G
+[selective_shared_head_0_15_mixed_batch][balanced][B=8] e2e_p95=204.543ms gpu_p95=148.238ms tput=41.43c/s alloc=5.2642G
+[selective_shared_head_0_15_mixed_batch][balanced][B=16] e2e_p95=407.538ms gpu_p95=296.478ms tput=40.73c/s alloc=7.2516G
+[selective_shared_head_0_15_mixed_batch][skewed][B=1] e2e_p95=47.257ms gpu_p95=37.181ms tput=22.36c/s alloc=3.5298G
+[selective_shared_head_0_15_mixed_batch][skewed][B=2] e2e_p95=65.057ms gpu_p95=49.521ms tput=32.93c/s alloc=3.7749G
+[selective_shared_head_0_15_mixed_batch][skewed][B=4] e2e_p95=106.549ms gpu_p95=79.222ms tput=39.32c/s alloc=4.2709G
+[selective_shared_head_0_15_mixed_batch][skewed][B=8] e2e_p95=202.448ms gpu_p95=145.835ms tput=42.2c/s alloc=5.2642G
+[selective_shared_head_0_15_mixed_batch][skewed][B=16] e2e_p95=415.576ms gpu_p95=302.452ms tput=40.33c/s alloc=7.2516G
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json.back.20261206_112109
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T1/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json.back.20261206_112122
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T2/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json.back.20261206_112134
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T3/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json.back.20261206_112147
+Updated config.json at: /workspace/outputs/cross-station-generalization-20261201/selective-sharing-20261206/inputs/T4/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+4 Resident Independent Specialists static allocated: 10.7638 GiB
+[4_experts_resident_seq][balanced][B=1] e2e_p95=51.941ms tput=22.07c/s alloc=11.012G
+[4_experts_resident_seq][balanced][B=2] e2e_p95=91.015ms tput=23.37c/s alloc=11.0374G
+[4_experts_resident_seq][balanced][B=4] e2e_p95=176.45ms tput=23.54c/s alloc=11.0401G
+[4_experts_resident_seq][balanced][B=8] e2e_p95=345.026ms tput=23.73c/s alloc=11.0457G
+[4_experts_resident_seq][balanced][B=16] e2e_p95=684.272ms tput=23.78c/s alloc=11.0572G
+[4_experts_resident_seq][skewed][B=1] e2e_p95=48.862ms tput=22.37c/s alloc=11.012G
+[4_experts_resident_seq][skewed][B=2] e2e_p95=93.124ms tput=22.68c/s alloc=11.0374G
+[4_experts_resident_seq][skewed][B=4] e2e_p95=176.036ms tput=23.39c/s alloc=11.0401G
+[4_experts_resident_seq][skewed][B=8] e2e_p95=346.998ms tput=23.58c/s alloc=11.0457G
+[4_experts_resident_seq][skewed][B=16] e2e_p95=679.699ms tput=23.87c/s alloc=11.0572G
+[4_experts_resident_grouped][balanced][B=1] e2e_p95=45.473ms tput=23.01c/s alloc=11.012G
+[4_experts_resident_grouped][balanced][B=2] e2e_p95=85.969ms tput=23.72c/s alloc=11.0374G
+[4_experts_resident_grouped][balanced][B=4] e2e_p95=179.302ms tput=23.19c/s alloc=11.0401G
+[4_experts_resident_grouped][balanced][B=8] e2e_p95=214.828ms tput=38.04c/s alloc=11.3092G
+[4_experts_resident_grouped][balanced][B=16] e2e_p95=391.152ms tput=42.74c/s alloc=11.8554G
+[4_experts_resident_grouped][skewed][B=1] e2e_p95=48.835ms tput=22.62c/s alloc=11.012G
+[4_experts_resident_grouped][skewed][B=2] e2e_p95=89.375ms tput=27.31c/s alloc=11.2541G
+[4_experts_resident_grouped][skewed][B=4] e2e_p95=138.717ms tput=34.65c/s alloc=11.4991G
+[4_experts_resident_grouped][skewed][B=8] e2e_p95=236.718ms tput=36.87c/s alloc=12.2338G
+[4_experts_resident_grouped][skewed][B=16] e2e_p95=420.449ms tput=40.01c/s alloc=13.7043G
+P2 COMPLETE in 714.9s
