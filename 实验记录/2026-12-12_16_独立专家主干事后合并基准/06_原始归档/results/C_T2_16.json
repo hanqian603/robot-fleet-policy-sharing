@@ -1,0 +1,50 @@
+[
+  {
+    "method": "C",
+    "task": "T2",
+    "view": "V2",
+    "seed": 160136,
+    "state_sha": "f93446da3c5c35acd011730101199b12c3cd8f9d1e4ad1a2ded9f8b5d49265d9",
+    "settled_sha": "599dcb4bee0579b1033372a7c3d4302378c65b892147e149e5d68e140247f7f4",
+    "wrist_sha": "2979280efc6161a4bee1c627510e618d4250ca68264de636eb490c49a5456d61",
+    "front_sha": "25f314269f1425545765a68c3f192f48d63bd60a9762ec06b25567d22cf75b07",
+    "steps": 300,
+    "success": 0
+  },
+  {
+    "method": "C",
+    "task": "T2",
+    "view": "V2",
+    "seed": 160137,
+    "state_sha": "bff337dcf67eeb55c46bf4b69c71af51d236819370730aa5a5066a68b6d74784",
+    "settled_sha": "d059941d90fb937c72db7f2e5a9c12d02c79fdf5a84043398afabbd219d3df06",
+    "wrist_sha": "080c52b3af730c916260ff22fbbad4347b974a17d28eaf8ebe9dbd1b0df1d916",
+    "front_sha": "a8eb9d1662f53808c8d7a3b008689a1e2023db8eef7ccac0169a30cb716074fd",
+    "steps": 300,
+    "success": 0
+  },
+  {
+    "method": "C",
+    "task": "T2",
+    "view": "V2",
+    "seed": 160138,
+    "state_sha": "e76e69dbad3f8ec67ab5298ba74fca4006ed55428a9559cecce37e239140e3aa",
+    "settled_sha": "e93240bfb500e35b77ef2db3909f4c1f29413950b964c4fc878b84efd947e0fe",
+    "wrist_sha": "fb3333b4fd186cb6cd4fb314f82af7067f3c44d2e1730c53b05f9aec2bae28b4",
+    "front_sha": "3121ecc7a2d03a1bffc9b69600b76beca7219d30cd0f25e5379843d4ab2052e8",
+    "steps": 300,
+    "success": 0
+  },
+  {
+    "method": "C",
+    "task": "T2",
+    "view": "V2",
+    "seed": 160139,
+    "state_sha": "9453da064210c472c3f563a653cd4e42dc5664c7c1d5e5d4c00e977290f8063d",
+    "settled_sha": "9335885db256d1cf035511ff86b84ecb70a224d6c9dc937562b549e36c2f1e60",
+    "wrist_sha": "b1492e43ddfc917281b31ed0985a6e2d09ec4d363ad152d1878ad9fe5d755ee3",
+    "front_sha": "1e16e67e6c1d9260ffcef87be66e8af5ba1da240037787393a0b40b54ab7d4ad",
+    "steps": 300,
+    "success": 0
+  }
+]

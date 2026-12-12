@@ -1,0 +1,126 @@
+{
+  "python": "3.10.12",
+  "packages": {
+    "torch": "2.2.0+cu121",
+    "numpy": "1.26.4",
+    "peft": "0.11.1",
+    "mujoco": "3.2.7",
+    "safetensors": "0.8.0",
+    "transformers": "4.48.3",
+    "robosuite": "1.4.1"
+  },
+  "dependencies": {
+    "outputs/exp14-viewpoint-20261209/scripts/exp14_a_viewpoint_boundary.py": "a52732cf2467763dfd204f9d11b732c136800de6f3ebd709d61d76012e4342ed",
+    "outputs/exp14-viewpoint-20261209/scripts/exp14_b1_demos_and_fullft.py": "45e1f3bb8cec6cd997bdab008f5dac35e3f0b372098c943f9cebaf0c6ec554d4",
+    "outputs/exp14-viewpoint-20261209/scripts/exp14_b2_lightweight_and_holdout.py": "73ee5934c2eb0c6986090a56b70095cda7403dc49e5df51b4038f6bcc4718a80",
+    "outputs/exp14-viewpoint-20261209/scripts/exp14_c_multiview_serving.py": "803d8fe2b388b4fa1a29cd43a7b4c3572ffe12e6c6a32ff193be58d8ea8fa1a0",
+    "outputs/exp14-viewpoint-20261209/results/exp14_a_selected_views.json": "931f9f84e456cede7aa2e2e006e2405d20243a8df92339a7952b1012f3f318d5",
+    "outputs/cross-station-generalization-20261201/stations.py": "e8890876f15e40bc46a51d38a8397fa7a9001407f2412016fdb07c3d57e90cb5",
+    "outputs/cross-station-generalization-20261201/qualify_experts.py": "05ddbf3a92a5d1cee4260282e50463c469ce41046b04af18838a0ba3d9cb913e",
+    "MergeVLA/experiments/robot/openvla_utils.py": "e280e671fb821571366826a84a0038d4616238572fdfbfadde9a5c58c5b463e2",
+    "MergeVLA/experiments/robot/robot_utils.py": "6c80ec446a586c9cccbb0a609f70788aa74974a9e3a8f240e3465b04af814e53",
+    "MergeVLA/experiments/robot/libero/run_libero_eval.py": "d65535d89dd4db2aed259bc54c9729bfe6c78a3df3fdac6bebebc7e856ba92b8",
+    "MergeVLA/model_merging/mergy.py": "2fe9ba8fdcab319c209b0f2b3d092340d339a96cb4794d6eb13fefe880468dd9",
+    "MergeVLA/prismatic/extern/hf/modeling_prismatic.py": "03b79e899bdf40c70ccec485e60244c0cd8649cf458a03e4646e22619b8b3cd8"
+  },
+  "scripts": {
+    "audit16.py": "a017d38e050b4c9091ba2c8b97c2a32a60808ae08603d490388913c16fd0a13b",
+    "env.sh": "b671b02336ed9498d861ff3782ce4b5d7615bcfe890541fb5fa27774b17f13a4",
+    "evaluate16.py": "d028c879beced68e288e97374c15c1ef4f229dc4c842fc95456a36ff4380ccf4",
+    "merge16.py": "1db3cc96f4e48f777e992e158f155ea2e5065ba2c335df6ec2c81e40abf34aca",
+    "prepare.sh": "f5d06b7d4b3033f770c7f85c9e54c3e6c0c8e6518770aeb04d14a56c2807dcef",
+    "protocol.txt": "7eadc87f848cc44cfaf22ee35fa2044e949bef973ddbae2b82adfa40ff3b01da",
+    "provenance16.py": "f8c403581a5eb7473b709ae292627c83a0b0389a2f6832a18c36391e6dbd18ff",
+    "sim16.py": "d349a4b73dbca559a125e5b42b72d2cd94ac75be38a46c8f024a8695a1b7d9c3"
+  },
+  "adapters": {
+    "fullft_T1_V1": {
+      "peft_type": "LORA",
+      "r": 8,
+      "lora_alpha": 16,
+      "target_modules": [
+        "proj",
+        "v_proj",
+        "fc3",
+        "fc2",
+        "o_proj",
+        "q",
+        "q_proj",
+        "k_proj",
+        "lm_head",
+        "gate_proj",
+        "up_proj",
+        "down_proj",
+        "fc1",
+        "kv",
+        "qkv"
+      ]
+    },
+    "fullft_T2_V2": {
+      "peft_type": "LORA",
+      "r": 8,
+      "lora_alpha": 16,
+      "target_modules": [
+        "proj",
+        "v_proj",
+        "fc3",
+        "fc2",
+        "o_proj",
+        "q",
+        "q_proj",
+        "k_proj",
+        "lm_head",
+        "gate_proj",
+        "up_proj",
+        "down_proj",
+        "fc1",
+        "kv",
+        "qkv"
+      ]
+    },
+    "fullft_T3_V3": {
+      "peft_type": "LORA",
+      "r": 8,
+      "lora_alpha": 16,
+      "target_modules": [
+        "proj",
+        "v_proj",
+        "fc3",
+        "fc2",
+        "o_proj",
+        "q",
+        "q_proj",
+        "k_proj",
+        "lm_head",
+        "gate_proj",
+        "up_proj",
+        "down_proj",
+        "fc1",
+        "kv",
+        "qkv"
+      ]
+    },
+    "fullft_T4_V4": {
+      "peft_type": "LORA",
+      "r": 8,
+      "lora_alpha": 16,
+      "target_modules": [
+        "proj",
+        "v_proj",
+        "fc3",
+        "fc2",
+        "o_proj",
+        "q",
+        "q_proj",
+        "k_proj",
+        "lm_head",
+        "gate_proj",
+        "up_proj",
+        "down_proj",
+        "fc1",
+        "kv",
+        "qkv"
+      ]
+    }
+  }
+}

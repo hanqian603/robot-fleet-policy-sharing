@@ -1,0 +1,77 @@
+{
+  "sources": {
+    "staged_base/goal/model.safetensors": "09e67afa3d15ef992308241c79ab4cb068ad579720d94f9ac91a5eaac9d2efa2",
+    "models/fullft_T1_V1/model.safetensors": "50ba01e300b5c2359af564446ec6571d5f7d4729df99220a18c4a9b6abffd8c2",
+    "models/fullft_T2_V2/model.safetensors": "cfa351dc4ceb19bacee57418c5343983067b7fdd968611b14273716d3919857a",
+    "models/fullft_T3_V3/model.safetensors": "4acf70fb4b139c6a61f9eb7e6afa873b7b62290054f9955014663693c36bd5f9",
+    "models/fullft_T4_V4/model.safetensors": "ac00cfeaa62a32eebb93dcd5a59d9e6695559e09f046d03c0480487a8d681714",
+    "models/fullft_T1_V1/action_queries.pt": "a6fddf96dd3cfc01bfa124f628649d23986a5b8ae8cb51bd4d2a5ca2ae4175c5",
+    "models/fullft_T1_V1/selected-adapter/adapter_model.safetensors": "d6df100502c2dfa8e517dc0eaad66ff170d6e106b9994d2321b101f45e4b7414",
+    "models/fullft_T1_V1/selected-adapter/adapter_config.json": "77e098a9fddbea3e9f9609ffacc411260f3a159a0635d12220906631dee8bad7",
+    "models/fullft_T1_V1/action_head--checkpoint.pt": "caf1a6fdc6a53286ffe3ab885182a2bfc10ea36b83ee9b301a9447986cf8eb47",
+    "models/fullft_T1_V1/proprio_projector--checkpoint.pt": "92af85cf09e6567ff55bd5990ec5ecbe20920c52f49bf377ffefabadf70939a8",
+    "models/fullft_T1_V1/dataset_statistics.json": "9b1583caa93527e92092022a03b95c2447860c0ef8f22504aaa150a8bddd3a34",
+    "models/fullft_T2_V2/action_queries.pt": "112e5d7eba9803b42fb0aa33558f9ef8ed448c7e80c36aebd4cda2d06bf540a4",
+    "models/fullft_T2_V2/selected-adapter/adapter_model.safetensors": "8d764bc128d9d762fce7af1df869f6398a9addad3fd9a5eb36a5abeb4b74093c",
+    "models/fullft_T2_V2/selected-adapter/adapter_config.json": "77e098a9fddbea3e9f9609ffacc411260f3a159a0635d12220906631dee8bad7",
+    "models/fullft_T2_V2/action_head--checkpoint.pt": "ba89fba6dca689fcd876f82378d7732841014f5b91351ca6491d075d59d65a40",
+    "models/fullft_T2_V2/proprio_projector--checkpoint.pt": "963d096efe6a6c1b1674c2f05b2290f743135974b6ca81c1aa25977540332c11",
+    "models/fullft_T2_V2/dataset_statistics.json": "52529713ffa976577526fb925099dff2814146188bc97b9a81514b8df0ebbeed",
+    "models/fullft_T3_V3/action_queries.pt": "54f2f21496f9e641f21dbd8ac7f244f3adfa4e307735ef49da0284b4ca070ba7",
+    "models/fullft_T3_V3/selected-adapter/adapter_model.safetensors": "86b3a92e26bd48a463bd911132338b69c2915e5ca30620b772f1a9b5f9c821d9",
+    "models/fullft_T3_V3/selected-adapter/adapter_config.json": "77e098a9fddbea3e9f9609ffacc411260f3a159a0635d12220906631dee8bad7",
+    "models/fullft_T3_V3/action_head--checkpoint.pt": "745d2b83f6b8395402ebf4b014e77a8e31be852249f0af770cbbe814e1af7d2d",
+    "models/fullft_T3_V3/proprio_projector--checkpoint.pt": "0e6aa95a65e54333acf03311fd6fc767fc5f130ea7b7610fc253bb7c810ff4de",
+    "models/fullft_T3_V3/dataset_statistics.json": "d992c503468fb6bcfc1b7cc37d96231965f33927dff624c68b04884db52f3ea5",
+    "models/fullft_T4_V4/action_queries.pt": "1dcfa16908d8f7e32c94435bada9af74d0343c6590438b08598bd9de9df194ee",
+    "models/fullft_T4_V4/selected-adapter/adapter_model.safetensors": "5f394b4b42a6878a0b6df862212ff8fd5c2414bc9f00a2499eee160b961121f6",
+    "models/fullft_T4_V4/selected-adapter/adapter_config.json": "77e098a9fddbea3e9f9609ffacc411260f3a159a0635d12220906631dee8bad7",
+    "models/fullft_T4_V4/action_head--checkpoint.pt": "c75b059e6800f4fa3a14b993456de939d6f14e24bb15f15153a97d5d584fb308",
+    "models/fullft_T4_V4/proprio_projector--checkpoint.pt": "df242351a4af8a573a822d3a2317d595ac7cd410915618b5b116b953ec1c397f",
+    "models/fullft_T4_V4/dataset_statistics.json": "37fea1da3447acb7fa14d3446221af437796e7e540df9d2a76ab0e7630c81112"
+  },
+  "outputs": {
+    "C": "1129e5eb3a73accbfbeff2dd2b3307038e4a44ab9ebd8c358b6a44ea887b2973",
+    "D": "b6ffa40dc4b34f01c798a03e1196f3ee9b135df567a44fd67fa57d2ebaa7dffc",
+    "E": "e5e610f98a63038f21d25ddd593890beadaedb8f01cbc5759b48d6f836e406f5",
+    "F": "0eb91350f02d1aa8e9fff2bd0f3296b678e58751f82a9f61df2ef42f5b783204",
+    "G1": "4e7890fde2f4cf2936d1fe337a1281824527fb398dbb62ca0a9012089f82d00d",
+    "G2": "0ef0542dfbc2ecf49cd61305b738f28d52d111444b537c390de052f36056c75e",
+    "G3": "414fee72183e32068ef08881b41aee82af9467c311638526db47c72e89110ef4",
+    "G4": "b412fa18ef26aa41cefdec5c71e4d201abfddeb20778d224c2ef6c9e196f7476"
+  },
+  "torch": "2.2.0+cu121",
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "protocol": "7eadc87f848cc44cfaf22ee35fa2044e949bef973ddbae2b82adfa40ff3b01da",
+  "code": "1db3cc96f4e48f777e992e158f155ea2e5065ba2c335df6ec2c81e40abf34aca",
+  "total_and_changed_keys": {
+    "action_queries": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "language_model": [
+      290,
+      168,
+      168,
+      168,
+      168
+    ],
+    "projector": [
+      6,
+      3,
+      3,
+      3,
+      3
+    ],
+    "vision_backbone": [
+      685,
+      198,
+      198,
+      198,
+      198
+    ]
+  }
+}

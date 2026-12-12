@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "state_dict_arithmetic.py": "8775d8128c46daea3b0e97bb61d6b2834af0b5a62f72e5a48f854abec1a99c1e",
+    "utils.py": "5ee92172af78988ee45e6d81bfc99936124547fe2234a91d9c3decf149c44a2a"
+  },
+  "checks": {
+    "vision_backbone.featurizer.blocks.0.attn.proj.weight": {
+      "numel": 1048576,
+      "changed": {
+        "C": 742649,
+        "D": 949265,
+        "E": 619729,
+        "F": 738176,
+        "G1": 283573,
+        "G2": 299394,
+        "G3": 529413,
+        "G4": 435488
+      }
+    },
+    "projector.fc1.weight": {
+      "numel": 18939904,
+      "changed": {
+        "C": 15865032,
+        "D": 18180722,
+        "E": 12106687,
+        "F": 15418955,
+        "G1": 7884770,
+        "G2": 7121420,
+        "G3": 9023134,
+        "G4": 8032702
+      }
+    },
+    "language_model.model.layers.0.mlp.down_proj.weight": {
+      "numel": 4358144,
+      "changed": {
+        "C": 3490641,
+        "D": 4133903,
+        "E": 2592095,
+        "F": 3442355,
+        "G1": 1832344,
+        "G2": 1436939,
+        "G3": 2000526,
+        "G4": 1954255
+      }
+    },
+    "action_queries.weight": {
+      "numel": 57344,
+      "changed": {
+        "C": 19126,
+        "D": 22863,
+        "E": 18833,
+        "F": 17832,
+        "G1": 19126,
+        "G2": 19126,
+        "G3": 19126,
+        "G4": 19126
+      }
+    }
+  }
+}

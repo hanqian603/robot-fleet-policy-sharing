@@ -1,0 +1,49 @@
+HASH model.safetensors 2
+HASH model.safetensors 3
+HASH model.safetensors 5
+HASH model.safetensors 7
+HASH model.safetensors 8
+HASH action_queries.pt 8
+HASH adapter_model.safetensors 8
+HASH adapter_config.json 8
+HASH action_head--checkpoint.pt 9
+HASH proprio_projector--checkpoint.pt 9
+HASH dataset_statistics.json 9
+HASH action_queries.pt 9
+HASH adapter_model.safetensors 9
+HASH adapter_config.json 9
+HASH action_head--checkpoint.pt 9
+HASH proprio_projector--checkpoint.pt 9
+HASH dataset_statistics.json 9
+HASH action_queries.pt 9
+HASH adapter_model.safetensors 9
+HASH adapter_config.json 9
+HASH action_head--checkpoint.pt 10
+HASH proprio_projector--checkpoint.pt 10
+HASH dataset_statistics.json 10
+HASH action_queries.pt 10
+HASH adapter_model.safetensors 10
+HASH adapter_config.json 10
+HASH action_head--checkpoint.pt 10
+HASH proprio_projector--checkpoint.pt 10
+HASH dataset_statistics.json 10
+MERGE 0 982 10
+MERGE 100 982 12
+MERGE 200 982 14
+MERGE 300 982 16
+MERGE 400 982 17
+MERGE 500 982 19
+MERGE 600 982 20
+MERGE 700 982 21
+MERGE 800 982 23
+MERGE 900 982 24
+{'action_queries': [1, 1, 1, 1, 1], 'language_model': [290, 168, 168, 168, 168], 'projector': [6, 3, 3, 3, 3], 'vision_backbone': [685, 198, 198, 198, 198]}
+SAVED C 45
+SAVED D 63
+SAVED E 81
+SAVED F 97
+SAVED G1 113
+SAVED G2 129
+SAVED G3 145
+SAVED G4 162
+LOCKED 18fc9eaf5c9070a3a51c0b2fd0e7352f02a625ccb9f8e69d61d57998aee58b81

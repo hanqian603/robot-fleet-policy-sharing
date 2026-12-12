@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验 16 · 主干合并与任务保留</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e37;background:#f7f8f7;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1070px;padding:36px 26px 55px;margin:auto} header{border-top:4px solid #113b42;padding:12px 0 18px}small,.note{color:#49636a;font-size:13px}header div{display:flex;justify-content:space-between;gap:12px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(25px,3.6vw,35px);margin:16px 0 5px;line-height:1.35;letter-spacing:-.03em}
+h2{font-size:20px;margin:30px 0 8px} .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:3px 0 12px}
+figure{background:white;display:flex;align-items:center;gap:11px;border:1px solid #d6e1df;border-radius:5px;overflow:hidden}
+img{width:75px;display:block}figcaption{font-size:14px;line-height:1.45;padding:4px 5px 4px 0}figcaption b{display:block;color:#147266}
+.scroll{overflow:auto}table{min-width:750px;width:100%;border-collapse:collapse;background:white;text-align:right}
+td,th{border-bottom:1px solid #dce3e2;white-space:nowrap;padding:7px 12px}th:first-child{text-align:left;font-weight:600}thead{color:#f6ffff;background:#173e47;font-size:14px}
+tbody tr:nth-child(3),tbody tr:nth-child(7){border-top:2px solid #92a8aa}tbody tr.selected{background:#e2f3ec}
+tr:hover{outline:1px inset #afc3c5}tbody th span{display:inline-block;width:27px;color:#2c6e69}td.pct{font-weight:700}
+.panel{padding:17px 19px 20px;border:1px solid #c8d8d6;background:white;margin:12px 0}
+.tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap}select,button{font:inherit;background:#fff;border:1px solid #72898f;color:#133942;padding:6px 9px;border-radius:4px}
+button{cursor:pointer}button:hover,select:hover{background:#e8f3f3} #compare{font-weight:600;margin:13px 0 10px} .key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+#grid{display:grid;grid-template-columns:34px repeat(20,minmax(24px,1fr));gap:4px;min-width:680px;text-align:center;align-items:center}
+#grid b{font-size:13px} #grid button{padding:4px 0;border:1px solid transparent;font-weight:bold}
+#grid button:focus,#grid button:hover{outline:2px solid #193449;outline-offset:-2px}
+.win{color:white;background:#08786a}.loss{color:white;background:#ac431e}.ok{color:#184e5f;background:#d7e9ee}.fail{color:#4f5f65;background:#edecea}
+#detail{margin-top:12px;background:#f4f6f6;padding:7px 10px;font-size:14px}
+.note{margin:7px 0 0}summary{cursor:pointer;font-weight:bold}details p{margin:.6em 0}details{margin-top:19px}
+@media(max-width:780px){main{padding:16px 12px}.strip{grid-template-columns:repeat(2,1fr);gap:5px}img{width:52px}figure{gap:6px}figcaption,figcaption small{font-size:12px}.panel{padding:10px}.tools{gap:7px}th,td{padding:7px}table{min-width:650px}tbody th,thead th:first-child{position:sticky;left:0;background:inherit}tbody th{background:white}thead th:first-child{background:#173e47}}
+</style>
+<main>
+<header>
+<div><small>机器人集群策略共享　/　实验 16</small><small>LIBERO Goal　·　2026.12.12</small></div>
+<h1>主干合并后，四项任务各保留了多少能力？</h1>
+<p>四套独立微调专家，八组主干配置，640 回合。各任务沿用自己的完整动作头、状态投影和归一化参数。</p>
+</header>
+<section class="strip" id="tasks"></section>
+<p class="note">画面取自种子 160120 的前视相机。每个任务只测试自己的训练视角，四个任务共用 20 个不同的物理布局。</p>
+<h2>各任务的成功回合数</h2>
+<div class="scroll"><table><thead><tr><th>主干配置</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>合计</th><th>成功率</th><th>最大单项损失</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="note">每项满分 20。最大单项损失取独立专家 A 减去该组的最大任务差值，单位为百分点。C–F 各自使用一套合并主干。G 和 H 仍需任务私有参数。</p>
+<h2>同一场景下，哪些回合发生了变化？</h2>
+<section class="panel">
+<div class="tools">
+<label>方法 <select id="method"></select></label><label>对照 <select id="ref"></select></label>
+<button id="reset">主比较 C 与 B</button>
+</div>
+<p id="compare" aria-live="polite"></p>
+<div class="scroll"><div id="grid"></div></div>
+<p id="detail" aria-live="polite"></p>
+<div class="note">列号为种子末两位，完整范围 160120–160139。选中任一格可查看该场景八组结果。</div>
+</section>
+<details open><summary>实验边界与统计口径</summary>
+<p>四个专家从同一 Goal 出发，分别在主干线性层训练 rank-8 LoRA，并更新动作查询。合并只读取权重，未用观测选层、调参或追加训练。动作查询计入主干。</p>
+<p>D 为四个增量之和加回 Goal。E 逐张量按绝对值保留前 20%（阈值并列保留），再按同号平均。F 随机丢弃一半增量元素，放大两倍后平均。G 按 MergeVLA 的 TALL 公式为每个任务恢复权重，动作查询取均值。H 直接加载各自原始 LoRA 和动作查询。</p>
+<p id="stat"></p>
+<p>每个任务每次并行四个初态，最多 300 步。本轮只评测仿真成功率。逐任务贡献仍需通过移除增量验证，异构批量吞吐需另测。</p>
+</details>
+</main>
+<script>
+const data=__PAYLOAD__;
+const $=id=>document.getElementById(id);
+const names={A:'独立专家',B:'Goal 基座',C:'等权平均',D:'增量求和',E:'TIES',F:'DARE 平均',G:'TALL 任务掩码',H:'私有 LoRA'};
+const tasks=['打开中间抽屉','把盘子推到炉前','把碗放到盘子上','把酒瓶放上架子'];
+$('tasks').innerHTML=tasks.map((x,i)=>'<figure><img alt="任务 '+(i+1)+' 视角" src="data:image/png;base64,'+data.images[i]+'"><figcaption><b>T'+(i+1)+' · V'+(i+1)+'</b>'+x+'</figcaption></figure>').join('');
+for(const id of ['method','ref']){
+  for(const [k,v] of Object.entries(names))$(id).add(new Option(k+' '+v,k));
+  $(id).onchange=update;
+}
+$('body').innerHTML=data.summary.map(r=>'<tr id="row'+r.method+'"><th scope="row"><span>'+r.method+'</span>'+names[r.method]+'</th>'+[r.T1,r.T2,r.T3,r.T4,r.total+'/80'].map(x=>'<td>'+x+'</td>').join('')+'<td class="pct">'+Number(r.pct).toFixed(2)+'%</td><td>'+(r.method==='A'?'—':r.worst_loss_pp+(+r.worst_loss_pp>0?' · '+r.worst_tasks:''))+'</td></tr>').join('');
+function show(r){
+  $('detail').textContent=r.task+'　种子 '+r.seed+'　'+Object.keys(names).map(k=>k+(+r[k]?' 成功':' 失败')).join('　');
+}
+function update(){
+  const a=$('method').value,b=$('ref').value;
+  Object.keys(names).forEach(k=>$('row'+k).classList.toggle('selected',k===a));
+  const g=$('grid');g.innerHTML='<b></b>'+Array.from({length:20},(_,i)=>'<small>'+(i+20)+'</small>').join('');
+  let n=[0,0,0,0],first;
+  for(const r of data.layouts){
+    if(+r.seed===160120)g.insertAdjacentHTML('beforeend','<b>'+r.task+'</b>');
+    const state=2*Number(r[a])+Number(r[b]);
+    n[state]++;
+    if((state===1||state===2)&&!first)first=r;
+    const button=document.createElement('button');
+    button.className=['fail','loss','win','ok'][state];
+    button.textContent=['×','−','+','✓'][state];
+    button.title=r.task+' · '+r.seed+' · '+['均失败','仅 '+b+' 成功','仅 '+a+' 成功','均成功'][state];
+    button.setAttribute('aria-label',button.title);
+    button.onclick=()=>show(r);button.onfocus=()=>show(r);g.append(button);
+  }
+  const d=(n[2]-n[1])*1.25;
+  $('compare').textContent=a+' 相对 '+b+'　'+(d>0?'+':'')+d.toFixed(2)+' 个百分点　　+ 仅方法成功 '+n[2]+'　− 仅对照成功 '+n[1]+'　✓ 均成功 '+n[3]+'　× 均失败 '+n[0];
+  show(first||data.layouts[0]);
+}
+const cb=data.paired.find(x=>x.method==='C'&&x.reference==='B');
+$('stat').textContent='预先指定的主比较为 C 对 B，成功率相差 '+(+cb.delta_pp>0?'+':'')+cb.delta_pp+' 个百分点，双侧 p = '+Number(cb.block_p).toPrecision(4)+'。将同一种子的四个任务作为一个整体，枚举 2²⁰ 种符号翻转，前提是各布局独立且零假设下差值符号可交换。其他方法对比用于参照或探索。没有预设非劣效界值。';
+$('reset').onclick=()=>{$('method').value='C';$('ref').value='B';update()};$('reset').click();
+</script>
+</html>

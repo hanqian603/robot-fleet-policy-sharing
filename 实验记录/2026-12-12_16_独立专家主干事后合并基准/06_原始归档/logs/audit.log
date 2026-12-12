@@ -1,0 +1,11 @@
+Generating TALL masks.
+Traceback (most recent call last):
+  File "/workspace/outputs/exp16-backbone-20261212/audit16.py", line 63, in <module>
+    if __name__=="__main__":main()
+  File "/workspace/outputs/exp16-backbone-20261212/audit16.py", line 50, in main
+    mask=fn({k:total},{k:d},0.6)[k]
+  File "/workspace/MergeVLA/fusion_bench/fusion_bench/method/tall_mask/utils.py", line 17, in generate_task_masks
+    multi_task_vector: OrderedDict,
+  File "/workspace/MergeVLA/fusion_bench/fusion_bench/utils/state_dict_arithmetic.py", line 73, in state_dict_diff_abs
+    result_dict = state_dict_add(self, other, strict=True)
+NameError: name 'state_dict_sub' is not defined. Did you mean: 'state_dict_mul'?
