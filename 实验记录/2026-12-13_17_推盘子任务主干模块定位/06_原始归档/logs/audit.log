@@ -1,0 +1,1 @@
+{'vision_backbone': {'keys': 685, 'elements': 730911680, 'mismatch': 0, 'max_abs': 0.0}, 'projector': {'keys': 6, 'elements': 27552000, 'mismatch': 0, 'max_abs': 0.0}, 'language_model': {'keys': 290, 'elements': 494032768, 'mismatch': 0, 'max_abs': 0.0}, 'action_queries': {'keys': 1, 'elements': 57344, 'mismatch': 0, 'max_abs': 0.0}}

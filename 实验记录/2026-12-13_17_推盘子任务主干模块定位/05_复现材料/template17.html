@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验 17 · 推盘子任务的主干模块定位</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132f35;background:#f2f5f3;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1120px;margin:auto;padding:26px 24px 42px}header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 2px 18px}img{border-radius:12px;width:114px;height:114px}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,34px);letter-spacing:-.5px;line-height:1.35;margin:4px 0 8px}h2{font-size:19px;margin-bottom:6px}p,small{color:#48656a}small{font-size:13px}.kicker{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:1.4px;color:#116b60}.cols{display:grid;grid-template-columns:1.07fr 1fr;gap:16px}section{background:white;border-radius:14px;border:1px solid #dbe3e0;padding:20px;min-width:0}section+section.wide,.wide{margin-top:16px}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #c9d7d4;border-radius:7px;background:white;padding:6px 10px}button:hover{outline:2px solid #174742}button:focus-visible,select:focus-visible{outline:3px solid #ec9235}#matrix{display:grid;grid-template-columns:1.1fr repeat(4,1fr);gap:6px;text-align:center;margin:16px 0 12px}#matrix span{align-self:center;font-size:13px;font-weight:600}#matrix button{height:59px;font-size:21px;font-weight:700;border:0;padding:3px 0;line-height:1.15}#matrix button small{display:block;color:inherit;font:12px monospace;margin-bottom:3px}#matrix .active{outline:3px solid #c57514;outline-offset:0}label{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px}select{flex:1;min-width:0}#score{font-size:23px;font-weight:700;margin:12px 0 0}#grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:8px 0}#grid button{font-size:13px;font-weight:650;border:0;padding:7px 0}.good{background:#106859;color:white}.bad{background:#a1432a;color:white}.both{background:#c5e3d5}.none{background:#e7eceb}#grid .chosen{outline:2px solid #1a3447;outline-offset:0}#legend{font-size:13px}#detail{padding:8px 10px;background:#f4f7f6;border-radius:7px;font-size:14px;margin-top:10px}table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap;text-align:right}th,td{padding:6px 9px;border-bottom:1px solid #e4ece9}th{font-weight:600;color:#47686b;background:#f3f7f5}th:first-child,td:first-child{text-align:left}td button{padding:1px 8px;color:#12564f}td strong{color:#076553}.scroll{overflow:auto;margin:14px 0 10px}.effects{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:10px 0}.effects div{padding:10px;background:#f0f6f4;border-radius:7px}.effects b{display:block;font-size:19px}footer{margin-top:18px;font-size:13px;color:#526d70}#legend b{display:inline-block;padding:2px 5px;border-radius:4px;margin:2px 3px 0 0}a{color:#12564f}@media(max-width:860px){.cols{grid-template-columns:1fr}.effects{grid-template-columns:repeat(3,1fr)}img{display:none}}@media(max-width:520px){main{padding:15px 10px}section{padding:14px}#matrix span{font-size:11px}#grid{grid-template-columns:repeat(5,1fr)}.effects{grid-template-columns:repeat(2,1fr)}#score{font-size:20px}}@media print{main{padding:0}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main><header><div><div class="kicker">LIBERO GOAL　/　实验 17　/　T2 · V2</div><h1>推盘子任务中，哪些模块需要保留？</h1><p>20 个新布局 × 16 种主干组合。所有组固定使用推盘子专家的完整动作头、状态投影和归一化参数。</p></div><img alt="推盘子任务，布局 170120 的首帧" src="data:image/png;base64,__FRAME__"></header>
+<section style="margin-bottom:16px;background:#e3efea;border-color:#cbdfd5"><h2 id="joint"></h2><p id="context"></p></section>
+<div class="cols"><section><h2>每种组合成功了几次？</h2><p>四位依次为 V 视觉编码器、P 视觉投影器、L 语言模型、Q 动作查询。1 取推盘子专家权重，0 取四专家等权平均。</p><div id="matrix"></div><small>行和列标出保留的专家模块。各格满分 20，颜色越深成功越多。点选格子可更改对照中的观察组。</small></section>
+<section id="comparison"><h2>同一布局上的两组对照</h2><p>每个格子代表一个布局，编号为种子末两位。</p><label>观察组<select id="a"></select></label><label>参照组<select id="b"></select></label><div id="score" aria-live="polite"></div><div id="legend"></div><div id="grid"></div><div id="detail" aria-live="polite"></div><small>点击布局查看实际步数。上限 300 步，起始静置 10 步另计。</small></section></div>
+<section class="wide"><h2>单独换回一个模块，有多大作用？</h2><p>“其余平均”从全平均开始换回一项。“其余私有”只将这一项从平均换回专家权重。差值均按换回后减换回前计算。</p><div class="scroll"><table><thead><tr><th>模块</th><th>背景</th><th>换回前 → 后</th><th>成功数</th><th>新增 / 丢失</th><th>差值（百分点）</th><th>校正后 p</th></tr></thead><tbody id="tests"></tbody></table></div><small>点击组合编号可查看配对。对 8 项预设比较做双侧精确 McNemar 检验，Holm 校正后 p &lt; 0.05 加粗。未检出差异不能证明等效。</small></section>
+<section class="wide"><h2>平均效应和模块间的相互影响</h2><p>主效应在其他模块的 8 种组合上等权平均。交互效应衡量换回一项后，另一项的收益改变多少，在剩余 4 种组合上等权平均。单位均为百分点。</p><div class="effects" id="terms"></div><small>以上为描述性统计。交互为正表示两项一起保留时，增益高于各自单独增益之和。请结合各组成功数解读。</small></section>
+<footer>独立样本按 20 个布局计。主干按预先固定的规则从已折叠的独立微调专家和平均权重中选取。合并未用示教数据或额外梯度。仅评估一个仿真任务与一个视角，未验证其他任务、真机或多任务混批吞吐。<br>数据来源为本次归档的 80 个仿真批次，全部数据内嵌，可离线查看。</footer></main>
+<script>
+const {episodes,comparisons,terms,seeds}=__DATA__;
+const $=s=>document.getElementById(s), names={V:'视觉编码器',P:'视觉投影器',L:'语言模型',Q:'动作查询'};
+const configs=Object.keys(episodes).sort(),total=b=>episodes[b].reduce((s,r)=>s+r[0],0);
+const signs=v=>(v>0?'+':'')+v, pair=['00','10','01','11'];
+function label(b){return b==='1111'?'完整专家':b==='0000'?'全部平均':'保留 '+[...'VPLQ'].filter((m,i)=>b[i]==='1').join(' + ')}
+const opts=configs.map(b=>`<option value="${b}">${b}　${label(b)}</option>`).join('');
+$('a').innerHTML=$('b').innerHTML=opts;
+$('matrix').innerHTML='<span>VP ↓　LQ →</span>'+['无','L','Q','L + Q'].map(x=>`<span>${x}</span>`).join('');
+pair.forEach((v,i)=>{
+ $('matrix').insertAdjacentHTML('beforeend',`<span>${['无','V','P','V + P'][i]}</span>`);
+ pair.forEach(l=>{
+  const b=v+l,n=total(b),btn=document.createElement('button');btn.dataset.bits=b;
+  btn.innerHTML=`<small>${b}</small>${n}`;btn.title=label(b)+`，${n}/20`;
+  btn.style.background=`hsl(169 51% ${96-3.7*n}%)`;btn.style.color=n>=13?'white':'#103941';
+  btn.onclick=()=>{select(b,$('b').value);if(innerWidth<860)$('comparison').scrollIntoView()};$('matrix').append(btn);
+ });
+});
+let chosen=0;
+function select(a,b){$('a').value=a;$('b').value=b;update()}
+function update(){
+ const a=$('a').value,b=$('b').value;
+ for(const el of $('matrix').querySelectorAll('button'))el.classList.toggle('active',el.dataset.bits===a);
+ $('score').textContent=`${total(a)}/20 对 ${total(b)}/20　${signs(5*(total(a)-total(b)))} 个百分点`;
+ const classes=['none','bad','good','both'],count=[0,0,0,0];$('grid').replaceChildren();
+ seeds.forEach((seed,i)=>{
+  const [x,y]=[episodes[a][i],episodes[b][i]],k=2*x[0]+y[0];count[k]++;
+  const btn=document.createElement('button');btn.textContent=String(seed).slice(-2);btn.className=classes[k];
+  const txt=r=>(r[0]?'成功':'失败')+' '+r[1]+' 步';btn.title=`${seed}　${a} ${txt(x)}　${b} ${txt(y)}`;
+  btn.onclick=()=>{chosen=i;$('grid').querySelectorAll('button').forEach(z=>z.classList.toggle('chosen',z===btn));$('detail').textContent=btn.title};
+  $('grid').append(btn);if(i===chosen)btn.click();
+ });
+ $('legend').innerHTML=[2,1,3,0].map(k=>`<b class="${classes[k]}">${['均失败','仅参照','仅观察','均成功'][k]} ${count[k]}</b>`).join('');
+}
+$('a').onchange=$('b').onchange=update;
+comparisons.forEach(({one,zero,module,wins,losses,delta_pp,holm},i)=>{
+ const p=Number(holm.toPrecision(4)).toString();
+ $('tests').insertAdjacentHTML('beforeend',`<tr><td>${module}　${names[module]}</td><td>${i%2?'其余私有':'其余平均'}</td><td><button>${zero} → ${one}</button></td><td>${total(zero)} → ${total(one)}</td><td>${wins} / ${losses}</td><td>${signs(delta_pp)}</td><td>${holm<.05?'<strong>'+p+'</strong>':p}</td></tr>`);
+ $('tests').lastElementChild.querySelector('button').onclick=()=>{select(one,zero);$('comparison').scrollIntoView({block:'center'})};
+});
+$('terms').innerHTML=terms.map(({term,pp})=>`<div>${term} ${names[term]||'交互'}<b>${signs(pp)}</b></div>`).join('');
+const extra=seeds.filter((s,i)=>episodes['1010'][i][0] && !episodes['1000'][i][0] && !episodes['0010'][i][0]);
+$('joint').textContent=`一起保留视觉编码器和语言模型，成功 ${total('1010')}/20。单独保留分别为 ${total('1000')}/20 和 ${total('0010')}/20。`;
+$('context').textContent=`投影器和动作查询都取平均时，有 ${extra.length} 个布局在两种单独保留条件下均失败，一起保留后成功。此时平均的两个模块只占主干检查点元素数的 __SHARE__，不能据此推算加速比。`;
+select('1010','0010');
+</script></html>

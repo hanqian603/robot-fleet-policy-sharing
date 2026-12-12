@@ -1,0 +1,169 @@
+MODULES {'vision_backbone': {'keys': 685, 'changed': 198, 'elements': 730911680, 'different': 575792780}, 'projector': {'keys': 6, 'changed': 3, 'elements': 27552000, 'different': 25024909}, 'language_model': {'keys': 290, 'changed': 168, 'elements': 494032768, 'different': 308749406}, 'action_queries': {'keys': 1, 'changed': 1, 'elements': 57344, 'different': 19667}}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/workspace/venvs/mergevla/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+2026-12-12 20:25:27.649315: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-12 20:25:27.674655: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-12 20:25:27.674755: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-12 20:25:27.675718: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-12 20:25:27.680023: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-12 20:25:28.444836: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+POOL 2 20 50 (20, 79) push the plate to the front of the stove
+CHECK 2 2 ['46b298cb68', '8c203ca915', 'd04dc964e8', '0ef3271a80']
+LOCKED 41d32928cce620939ad40a4db498d1dea67ae1a1fb421d3ce34d8e414da4c278
+Instantiating pretrained VLA policy...
+Created backup of original config at: /workspace/outputs/exp17-isolation-20261213/goal17/config.json.back.20261212_202604
+Updated config.json at: /workspace/outputs/exp17-isolation-20261213/goal17/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+WARNING: `modeling_prismatic.py` is not found anywhere in the current directory.
+WARNING: `configuration_prismatic.py` is not found anywhere in the current directory.
+Loaded model: <class 'prismatic.extern.hf.modeling_prismatic.OpenVLAForActionPrediction'>
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /workspace/venvs/mergevla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+READY push the plate to the front of the stove
+CONFIG 1111 A
+NATIVE T2 [{'mae': 0.0006430489708491741, 'maximum': 0.0039062500195312655, 'flips': 0}, {'mae': 0.0009525844069671488, 'maximum': 0.0078125, 'flips': 0}, {'mae': 0.0010615757565634518, 'maximum': 0.0078125, 'flips': 0}, {'mae': 0.0007051740409142629, 'maximum': 0.005371093776855407, 'flips': 0}]
+BATCH T2 A 0 [1, 1, 1, 1] 5.22
+BATCH T2 A 4 [1, 1, 1, 1] 4.67
+BATCH T2 A 8 [1, 1, 1, 1] 8.64
+BATCH T2 A 12 [1, 1, 1, 1] 9.05
+BATCH T2 A 16 [1, 1, 1, 1] 8.94
+CONFIG 0000 C
+BATCH T2 C 0 [0, 0, 0, 0] 10.01
+BATCH T2 C 4 [0, 0, 0, 0] 10.02
+BATCH T2 C 8 [0, 0, 0, 0] 10.0
+BATCH T2 C 12 [0, 0, 0, 0] 9.98
+BATCH T2 C 16 [0, 0, 0, 0] 10.16
+CONFIG 1000 M1000
+BATCH T2 M1000 0 [1, 0, 0, 0] 9.47
+BATCH T2 M1000 4 [0, 0, 0, 0] 9.78
+BATCH T2 M1000 8 [0, 0, 0, 0] 9.95
+BATCH T2 M1000 12 [0, 0, 1, 0] 9.96
+BATCH T2 M1000 16 [0, 0, 0, 0] 10.0
+CONFIG 0100 M0100
+BATCH T2 M0100 0 [0, 0, 0, 0] 9.96
+BATCH T2 M0100 4 [0, 0, 0, 0] 10.04
+BATCH T2 M0100 8 [0, 0, 0, 0] 10.07
+BATCH T2 M0100 12 [0, 0, 0, 0] 10.03
+BATCH T2 M0100 16 [0, 0, 0, 0] 10.23
+CONFIG 0010 M0010
+BATCH T2 M0010 0 [1, 0, 0, 1] 9.81
+BATCH T2 M0010 4 [1, 0, 0, 1] 9.92
+BATCH T2 M0010 8 [0, 0, 1, 1] 9.87
+BATCH T2 M0010 12 [0, 0, 1, 0] 10.12
+BATCH T2 M0010 16 [0, 0, 0, 0] 10.21
+CONFIG 0001 M0001
+BATCH T2 M0001 0 [0, 0, 0, 0] 10.13
+BATCH T2 M0001 4 [0, 0, 0, 0] 10.21
+BATCH T2 M0001 8 [0, 0, 0, 0] 10.07
+BATCH T2 M0001 12 [0, 0, 0, 0] 10.18
+BATCH T2 M0001 16 [0, 0, 0, 0] 10.1
+CONFIG 0111 M0111
+BATCH T2 M0111 0 [1, 0, 0, 0] 9.9
+BATCH T2 M0111 4 [1, 0, 0, 0] 10.04
+BATCH T2 M0111 8 [0, 0, 0, 1] 9.82
+BATCH T2 M0111 12 [0, 0, 1, 0] 9.99
+BATCH T2 M0111 16 [0, 1, 0, 1] 10.0
+CONFIG 1011 M1011
+BATCH T2 M1011 0 [1, 1, 1, 1] 4.92
+BATCH T2 M1011 4 [1, 1, 1, 1] 8.71
+BATCH T2 M1011 8 [1, 1, 1, 1] 5.38
+BATCH T2 M1011 12 [0, 1, 1, 1] 9.18
+BATCH T2 M1011 16 [0, 1, 1, 1] 9.15
+CONFIG 1101 M1101
+BATCH T2 M1101 0 [1, 0, 0, 0] 9.44
+BATCH T2 M1101 4 [0, 0, 0, 0] 9.83
+BATCH T2 M1101 8 [0, 0, 0, 0] 9.87
+BATCH T2 M1101 12 [0, 0, 1, 0] 9.87
+BATCH T2 M1101 16 [0, 0, 1, 0] 9.84
+CONFIG 1110 M1110
+BATCH T2 M1110 0 [1, 1, 1, 1] 6.24
+BATCH T2 M1110 4 [1, 1, 1, 0] 9.14
+BATCH T2 M1110 8 [1, 1, 0, 1] 9.1
+BATCH T2 M1110 12 [1, 1, 1, 1] 4.81
+BATCH T2 M1110 16 [1, 1, 1, 1] 6.84
+CONFIG 1100 M1100
+BATCH T2 M1100 0 [0, 0, 0, 0] 9.64
+BATCH T2 M1100 4 [0, 0, 1, 0] 9.76
+BATCH T2 M1100 8 [0, 0, 1, 0] 9.77
+BATCH T2 M1100 12 [0, 0, 1, 0] 9.87
+BATCH T2 M1100 16 [0, 0, 0, 0] 9.99
+CONFIG 1010 M1010
+BATCH T2 M1010 0 [1, 1, 1, 1] 4.97
+BATCH T2 M1010 4 [1, 1, 1, 1] 4.76
+BATCH T2 M1010 8 [1, 1, 1, 1] 7.98
+BATCH T2 M1010 12 [0, 1, 1, 1] 9.26
+BATCH T2 M1010 16 [1, 1, 1, 1] 7.48
+CONFIG 1001 M1001
+BATCH T2 M1001 0 [1, 0, 0, 0] 9.54
+BATCH T2 M1001 4 [0, 0, 0, 0] 9.92
+BATCH T2 M1001 8 [0, 0, 0, 0] 9.93
+BATCH T2 M1001 12 [0, 0, 1, 0] 9.88
+BATCH T2 M1001 16 [0, 0, 1, 0] 9.98
+CONFIG 0110 M0110
+BATCH T2 M0110 0 [1, 0, 0, 0] 9.84
+BATCH T2 M0110 4 [1, 0, 1, 1] 9.89
+BATCH T2 M0110 8 [0, 0, 0, 1] 9.89
+BATCH T2 M0110 12 [0, 1, 1, 0] 9.86
+BATCH T2 M0110 16 [0, 0, 0, 1] 10.04
+CONFIG 0101 M0101
+BATCH T2 M0101 0 [0, 0, 0, 0] 10.12
+BATCH T2 M0101 4 [0, 0, 0, 0] 10.21
+BATCH T2 M0101 8 [0, 0, 0, 0] 10.18
+BATCH T2 M0101 12 [0, 0, 0, 0] 10.23
+BATCH T2 M0101 16 [0, 0, 0, 0] 10.23
+CONFIG 0011 M0011
+BATCH T2 M0011 0 [1, 0, 0, 1] 9.85
+BATCH T2 M0011 4 [1, 0, 0, 1] 9.93
+BATCH T2 M0011 8 [0, 0, 0, 1] 9.88
+BATCH T2 M0011 12 [0, 0, 1, 0] 9.99
+BATCH T2 M0011 16 [0, 0, 0, 0] 10.12
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+COMPLETE 41d32928cce620939ad40a4db498d1dea67ae1a1fb421d3ce34d8e414da4c278

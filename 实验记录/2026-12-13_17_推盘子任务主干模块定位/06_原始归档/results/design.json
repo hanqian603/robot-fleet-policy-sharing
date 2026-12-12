@@ -1,0 +1,95 @@
+{
+  "sources": {
+    "model.safetensors": "cfa351dc4ceb19bacee57418c5343983067b7fdd968611b14273716d3919857a",
+    "action_head--checkpoint.pt": "ba89fba6dca689fcd876f82378d7732841014f5b91351ca6491d075d59d65a40",
+    "proprio_projector--checkpoint.pt": "963d096efe6a6c1b1674c2f05b2290f743135974b6ca81c1aa25977540332c11",
+    "dataset_statistics.json": "52529713ffa976577526fb925099dff2814146188bc97b9a81514b8df0ebbeed"
+  },
+  "C": "1129e5eb3a73accbfbeff2dd2b3307038e4a44ab9ebd8c358b6a44ea887b2973",
+  "weights16": "18fc9eaf5c9070a3a51c0b2fd0e7352f02a625ccb9f8e69d61d57998aee58b81",
+  "env16": "ae6ca5d88113cd322059ab7dee0cdafaedd034dcfded3407a6f2309c0dc693d1",
+  "hashes": {
+    "env.sh": "b671b02336ed9498d861ff3782ce4b5d7615bcfe890541fb5fa27774b17f13a4",
+    "merge16.py": "1db3cc96f4e48f777e992e158f155ea2e5065ba2c335df6ec2c81e40abf34aca",
+    "evaluate16.py": "d028c879beced68e288e97374c15c1ef4f229dc4c842fc95456a36ff4380ccf4",
+    "sim17.py": "e8374d8252ae0ade8cb9839170440fa825647a77c8911cb0c64269b8b64c2a7c",
+    "evaluate17.py": "3c2a8264eeffeae49edc3a39379ca8de39638e223126393bb6d4fa0e66949a96",
+    "protocol17.txt": "a12a3b525bc42bcb4bb3cc4392304221a0e1cd757b18a1220425352c147c5eb3",
+    "inputs/T2.npy": "68ba456f2d6eb3a7a3203df69cb79968fd26381cbc33395bc6deb78f67a7a399",
+    "inputs/T2_official.json": "a26ce82424008b982c45422d28047318f7154d7646c55ba606553940e6dae358"
+  },
+  "modules": [
+    "vision_backbone",
+    "projector",
+    "language_model",
+    "action_queries"
+  ],
+  "counts": {
+    "vision_backbone": {
+      "keys": 685,
+      "changed": 198,
+      "elements": 730911680,
+      "different": 575792780
+    },
+    "projector": {
+      "keys": 6,
+      "changed": 3,
+      "elements": 27552000,
+      "different": 25024909
+    },
+    "language_model": {
+      "keys": 290,
+      "changed": 168,
+      "elements": 494032768,
+      "different": 308749406
+    },
+    "action_queries": {
+      "keys": 1,
+      "changed": 1,
+      "elements": 57344,
+      "different": 19667
+    }
+  },
+  "order": [
+    "1111",
+    "0000",
+    "1000",
+    "0100",
+    "0010",
+    "0001",
+    "0111",
+    "1011",
+    "1101",
+    "1110",
+    "1100",
+    "1010",
+    "1001",
+    "0110",
+    "0101",
+    "0011"
+  ],
+  "seeds": [
+    170120,
+    170121,
+    170122,
+    170123,
+    170124,
+    170125,
+    170126,
+    170127,
+    170128,
+    170129,
+    170130,
+    170131,
+    170132,
+    170133,
+    170134,
+    170135,
+    170136,
+    170137,
+    170138,
+    170139
+  ],
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "torch": "2.2.0+cu121"
+}

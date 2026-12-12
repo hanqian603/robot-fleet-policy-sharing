@@ -1,0 +1,36 @@
+{
+  "hashes": [
+    "50ba01e300b5c2359af564446ec6571d5f7d4729df99220a18c4a9b6abffd8c2",
+    "cfa351dc4ceb19bacee57418c5343983067b7fdd968611b14273716d3919857a",
+    "4acf70fb4b139c6a61f9eb7e6afa873b7b62290054f9955014663693c36bd5f9",
+    "ac00cfeaa62a32eebb93dcd5a59d9e6695559e09f046d03c0480487a8d681714",
+    "1129e5eb3a73accbfbeff2dd2b3307038e4a44ab9ebd8c358b6a44ea887b2973"
+  ],
+  "counts": {
+    "vision_backbone": {
+      "keys": 685,
+      "elements": 730911680,
+      "mismatch": 0,
+      "max_abs": 0.0
+    },
+    "projector": {
+      "keys": 6,
+      "elements": 27552000,
+      "mismatch": 0,
+      "max_abs": 0.0
+    },
+    "language_model": {
+      "keys": 290,
+      "elements": 494032768,
+      "mismatch": 0,
+      "max_abs": 0.0
+    },
+    "action_queries": {
+      "keys": 1,
+      "elements": 57344,
+      "mismatch": 0,
+      "max_abs": 0.0
+    }
+  },
+  "code": "96fca4ca71ae63cf4ade99c73d4a14bfe1a24fbd58a5a23c900e056de328bf3d"
+}

@@ -1,0 +1,10 @@
+Exp17 | T2 push plate, V2 | fixed before evaluation
+Four binary factors V vision_backbone, P projector, L language_model, Q action_queries, in that order.
+0 = Exp16 C four-expert mean. 1 = Exp16 A folded T2. Evaluate every combination.
+Retain T2 action head, proprio projector, normalization, prompt and fixed B=4 rollout as in Exp16.
+No demonstrations, fitting, gradients or calibration. Episodes only evaluate predetermined configurations.
+20 fresh seed IDs 170120..170139. Exclude exact official, Exp15 and Exp16 T2 states. Hold all four initial hashes fixed per seed.
+Primary family: 4 single recoveries vs 0000 and 1111 vs 4 single substitutions. Higher = benefit of T2 weight.
+Two-sided exact McNemar. Holm over 8 contrasts at family alpha .05. Independent layouts assumed.
+Secondary: descriptive marginal effects over 8 contexts and pairwise differences of differences over 4, equally weighted.
+Replicate unit is layout. Do not select thresholds or assert equivalence from these data. Diagnosis only, no serving claims.
