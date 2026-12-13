@@ -1,0 +1,15 @@
+{
+  "mean_sha": "55a39085b05bab59552f8006d4b6af6259270fe42d2e61d2091e3a5d512dea2e",
+  "depth": 2,
+  "tied_keys": 451,
+  "tied_elements": 504774432,
+  "conflicts": 0,
+  "changed": 0,
+  "scores": {},
+  "excluded": [],
+  "matrices": 138,
+  "private_elements": 18762496,
+  "relative_sq_error": 0.23843569204606893,
+  "factor_sha": "d4e27b85d960223b2997e2c74a64577a7e484656dba6a0140e7d5ebdc5c8b51c",
+  "resident": 8427053568
+}

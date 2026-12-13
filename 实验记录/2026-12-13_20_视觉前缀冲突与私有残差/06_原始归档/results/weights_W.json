@@ -1,0 +1,38 @@
+{
+  "mean_sha": "f0770fe4029a82639f7c5ddb3bde2aa066fe8d9215da9e8403b9fdecd2cc6cce",
+  "depth": 1,
+  "tied_keys": 349,
+  "tied_elements": 390782096,
+  "conflicts": 0,
+  "changed": 0,
+  "scores": {
+    "vision_backbone.featurizer.blocks.10": 0.7497421963719091,
+    "vision_backbone.featurizer.blocks.11": 0.7499675428801268,
+    "vision_backbone.featurizer.blocks.12": 0.7497024834780225,
+    "vision_backbone.featurizer.blocks.13": 0.7495932898080815,
+    "vision_backbone.featurizer.blocks.14": 0.7495423477862211,
+    "vision_backbone.featurizer.blocks.15": 0.7499964038008101,
+    "vision_backbone.featurizer.blocks.8": 0.7500227322300229,
+    "vision_backbone.featurizer.blocks.9": 0.7495756812571281,
+    "vision_backbone.fused_featurizer.blocks.10": 0.7501437007009004,
+    "vision_backbone.fused_featurizer.blocks.11": 0.7498918298600912,
+    "vision_backbone.fused_featurizer.blocks.12": 0.7499583267744172,
+    "vision_backbone.fused_featurizer.blocks.13": 0.7499924294686613,
+    "vision_backbone.fused_featurizer.blocks.14": 0.7499782881165389,
+    "vision_backbone.fused_featurizer.blocks.15": 0.75018142007611,
+    "vision_backbone.fused_featurizer.blocks.16": 0.7500829429899007,
+    "vision_backbone.fused_featurizer.blocks.17": 0.7499173490177368,
+    "vision_backbone.fused_featurizer.blocks.9": 0.7498136907186386
+  },
+  "excluded": [
+    "vision_backbone.fused_featurizer.blocks.15",
+    "vision_backbone.fused_featurizer.blocks.10",
+    "vision_backbone.fused_featurizer.blocks.16",
+    "vision_backbone.featurizer.blocks.8",
+    "vision_backbone.featurizer.blocks.15",
+    "vision_backbone.fused_featurizer.blocks.13",
+    "vision_backbone.fused_featurizer.blocks.14",
+    "vision_backbone.featurizer.blocks.11"
+  ],
+  "resident": 9082843136
+}

@@ -1,0 +1,354 @@
+{
+  "counts": {
+    "A": [
+      49,
+      43,
+      49,
+      42
+    ],
+    "N": [
+      49,
+      40,
+      50,
+      41
+    ],
+    "H": [
+      49,
+      35,
+      50,
+      39
+    ],
+    "M": [
+      49,
+      30,
+      50,
+      38
+    ],
+    "P": [
+      49,
+      33,
+      50,
+      38
+    ],
+    "Q": [
+      50,
+      32,
+      50,
+      41
+    ],
+    "PQ": [
+      50,
+      33,
+      50,
+      40
+    ],
+    "C": [
+      48,
+      33,
+      50,
+      44
+    ],
+    "W": [
+      50,
+      35,
+      50,
+      41
+    ],
+    "R": [
+      49,
+      36,
+      50,
+      41
+    ]
+  },
+  "tests": [
+    {
+      "method": "A",
+      "task": "T1",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "A",
+      "task": "T2",
+      "wins": 15,
+      "losses": 2,
+      "p": 0.002349853515625,
+      "holm": 0.0845947265625
+    },
+    {
+      "method": "A",
+      "task": "T3",
+      "wins": 0,
+      "losses": 1,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "A",
+      "task": "T4",
+      "wins": 9,
+      "losses": 5,
+      "p": 0.4239501953125,
+      "holm": 1.0
+    },
+    {
+      "method": "N",
+      "task": "T1",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "N",
+      "task": "T2",
+      "wins": 13,
+      "losses": 3,
+      "p": 0.021270751953125,
+      "holm": 0.744476318359375
+    },
+    {
+      "method": "N",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "N",
+      "task": "T4",
+      "wins": 7,
+      "losses": 4,
+      "p": 0.548828125,
+      "holm": 1.0
+    },
+    {
+      "method": "H",
+      "task": "T1",
+      "wins": 1,
+      "losses": 1,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "H",
+      "task": "T2",
+      "wins": 10,
+      "losses": 5,
+      "p": 0.3017578125,
+      "holm": 1.0
+    },
+    {
+      "method": "H",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "H",
+      "task": "T4",
+      "wins": 4,
+      "losses": 3,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "P",
+      "task": "T1",
+      "wins": 1,
+      "losses": 1,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "P",
+      "task": "T2",
+      "wins": 4,
+      "losses": 1,
+      "p": 0.375,
+      "holm": 1.0
+    },
+    {
+      "method": "P",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "P",
+      "task": "T4",
+      "wins": 3,
+      "losses": 3,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "Q",
+      "task": "T1",
+      "wins": 1,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "Q",
+      "task": "T2",
+      "wins": 5,
+      "losses": 3,
+      "p": 0.7265625,
+      "holm": 1.0
+    },
+    {
+      "method": "Q",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "Q",
+      "task": "T4",
+      "wins": 4,
+      "losses": 1,
+      "p": 0.375,
+      "holm": 1.0
+    },
+    {
+      "method": "PQ",
+      "task": "T1",
+      "wins": 1,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "PQ",
+      "task": "T2",
+      "wins": 5,
+      "losses": 2,
+      "p": 0.453125,
+      "holm": 1.0
+    },
+    {
+      "method": "PQ",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "PQ",
+      "task": "T4",
+      "wins": 4,
+      "losses": 2,
+      "p": 0.6875,
+      "holm": 1.0
+    },
+    {
+      "method": "C",
+      "task": "T1",
+      "wins": 1,
+      "losses": 2,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "C",
+      "task": "T2",
+      "wins": 7,
+      "losses": 4,
+      "p": 0.548828125,
+      "holm": 1.0
+    },
+    {
+      "method": "C",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "C",
+      "task": "T4",
+      "wins": 8,
+      "losses": 2,
+      "p": 0.109375,
+      "holm": 1.0
+    },
+    {
+      "method": "W",
+      "task": "T1",
+      "wins": 1,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "W",
+      "task": "T2",
+      "wins": 9,
+      "losses": 4,
+      "p": 0.266845703125,
+      "holm": 1.0
+    },
+    {
+      "method": "W",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "W",
+      "task": "T4",
+      "wins": 6,
+      "losses": 3,
+      "p": 0.5078125,
+      "holm": 1.0
+    },
+    {
+      "method": "R",
+      "task": "T1",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "R",
+      "task": "T2",
+      "wins": 10,
+      "losses": 4,
+      "p": 0.1795654296875,
+      "holm": 1.0
+    },
+    {
+      "method": "R",
+      "task": "T3",
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "method": "R",
+      "task": "T4",
+      "wins": 7,
+      "losses": 4,
+      "p": 0.548828125,
+      "holm": 1.0
+    }
+  ]
+}

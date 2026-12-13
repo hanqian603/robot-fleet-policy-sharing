@@ -1,0 +1,14 @@
+Exp20. Freeze before rollouts. 50 new layouts 200120..200169, T1..T4 original views.
+Common Goal, folded experts and C from Exp16. No training, demonstrations or observation calibration.
+A: independent. N: private vision, mean projector and queries. H: mean patch plus first 8/9 blocks. M: mean patch plus first 16/18 blocks.
+P, Q, PQ: M with private projector, queries or both. H and all following methods except P,Q,PQ have mean projector and queries.
+C: like M, replace mixed-sign coordinates of the 4 visual deltas relative to Goal by Goal, ignoring zeros.
+W: like M, except keep 8 of the 17 blocks after H and before the M boundary private. Rank by sum squared deviations from
+the 4-expert centroid / sum squared deltas from Goal, descending, break ties by name. Only H is batched. Other selected means tied.
+R: M plus private rank-8 corrections inside all changed visual prefix projections, derived from expert minus rounded mean.
+Randomized SVD, q=24, two power iterations, seed 200020, sorted keys. No gradient updates. Include correction cost.
+Task-specific visual suffix, language model, head, proprio and normalization retained throughout. Four synchronized active tasks,
+no padding or replacement. No change in task/seed alignment. 300 steps, action chunks of 8. Record model and service timing.
+Compare each non-M condition minus M per task by two-sided exact McNemar and Holm across 36 tests. No equivalence margin.
+A and N run serial forwards. H,W use 8/9 prefix batching. M,P,Q,PQ,C,R use 16/18. A/N vs M also differ in execution.
+Timing is descriptive; retain source hashes, actual ties and peak allocated CUDA tensors. No method selection on these data.
